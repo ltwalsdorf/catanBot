@@ -101,9 +101,12 @@ class Bot:
         return 0
 
 
-def simulate(seed, *, balanced=False, limit=20000):
+def simulate(seed, *, balanced=False, limit=20000, bots=None):
     game = Game(seed, balanced=balanced)
-    bots = [Bot(seed*4+seat) for seat in range(4)]
+    if bots is None:
+        bots = [Bot(seed*4+seat) for seat in range(4)]
+    observers = [(seat, bot.observe) for seat, bot in enumerate(bots)
+                 if hasattr(bot, "observe")]
     offsets = [0]*4
     actions = []
     for _ in range(limit):
@@ -111,8 +114,11 @@ def simulate(seed, *, balanced=False, limit=20000):
         action = bots[seat].choose(game.view(offsets[seat]))
         offsets[seat] = len(game.events)
         actions.append(action)
+        event_start = len(game.events)
         game.step(action)
         game.check_invariants()
+        for observer, observe in observers:
+            observe(game.view(event_start, seat=observer))
         if game.winner is not None:
             break
     return game, actions
