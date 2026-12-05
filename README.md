@@ -45,3 +45,31 @@ Run `python tournament.py --planning --tuning-seeds 8 --evaluation-seeds 24` to 
 Road planning looks up to three additional roads past the proposed edge, discounts distant settlement sites, and excludes routes through occupied intersections. Trade planning values the change in resources needed for a specific build and checks whether the board has a legal settlement site or an upgradable settlement.
 
 On the 24 held-out board seeds, the planning policy beat the original weighted policy 83 to 61 across 144 games. In the same-policy comparison, the tracker-enabled and tracker-disabled sides split the wins 72 to 72. Use `WeightedBot(seed, seat, PLANNING_WEIGHTS)` from `weighted_bot.py` to instantiate the selected planning policy.
+
+The planning policy is the frozen Step 4 benchmark. Use `WeightedBot(seed, seat, PLANNING_WEIGHTS)` with the default tracker enabled and robber experiment disabled. In the confirmation run on seeds 60000 through 60239, it beat the original weighted policy 804 to 636 (55.8%) across 1,440 games. The 95% confidence interval was 53.4% to 58.3%, calculated across board seeds to account for the six seat assignments on each seed.
+
+The benchmark implementation is pinned to commit [`7f7e65e`](https://github.com/ltwalsdorf/catanBot/commit/7f7e65e). To reproduce the confirmation run from that checkout with Python 3.12, run:
+
+```powershell
+python -c "from tournament import ORIGINAL, head_to_head; from weighted_bot import PLANNING_WEIGHTS; print(sum(head_to_head(PLANNING_WEIGHTS, ORIGINAL, range(60000, 60240))))"
+```
+
+The command prints the planning policy's win count. Both policies use the tracker and independent dice in this comparison.
+
+### Hand-aware robber experiment
+
+Run `python tournament.py --robber --evaluation-seeds 24` to compare the planning policy with and without hand-aware robber scoring. The experimental policy keeps the normal blocking and opponent-score terms and adds the expected improvement in build progress from the stolen card. The probability of drawing a resource is the estimated count of that resource divided by the victim's visible hand size. Set `robber_hand=1` on the planning weights to enable it.
+
+The experimental policy won 81 of 144 games (56.3%) against the committed planning policy across 24 fresh seeds and all six seat assignments per seed. A larger follow-up on seeds 51000 through 51239 yielded 733/1440 wins (50.9%), with a board-seed 95% confidence interval of 48.6% to 53.2%. The default planning weights leave this experiment disabled.
+
+### Award-race experiments
+
+Set `road_race=1` or `army_race=1` on a copy of `PLANNING_WEIGHTS` to enable one experiment. Road scoring measures the change in the longest connected path after a legal placement. Army scoring uses public Knight plays, the current award holder, and the bot's own dev cards. The bonus for buying a dev card discounts the estimated chance of a Knight and the delay before it can be played.
+
+Each variant faced the frozen planning policy in 720 two-versus-two games using seeds 61000 through 61119 and all six seat assignments. Road scoring won 397/720 (55.1%, board-seed 95% confidence interval 52.3% to 57.9%). Army scoring won 362/720 (50.3%, interval 48.1% to 52.4%). Both are opt-in so the frozen benchmark remains reproducible.
+
+```powershell
+python -c "from dataclasses import replace; from tournament import head_to_head; from weighted_bot import PLANNING_WEIGHTS as w; print(sum(head_to_head(replace(w, road_race=1), w, range(61000, 61120))))"
+```
+
+Use `army_race=1` in place of `road_race=1` to reproduce the army comparison.

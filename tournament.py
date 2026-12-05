@@ -115,10 +115,19 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--tuning-seeds", type=int, default=24)
     parser.add_argument("--evaluation-seeds", type=int, default=40)
-    parser.add_argument("--planning", action="store_true", help="Run direct two-versus-two comparisons")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--planning", action="store_true", help="Run direct two-versus-two comparisons")
+    mode.add_argument("--robber", action="store_true", help="Compare hand-aware robber decisions with the planning policy")
     args = parser.parse_args()
     if not 1 <= args.tuning_seeds <= 10000 or args.evaluation_seeds < 1:
         parser.error("Use 1 to 10000 tuning seeds and at least one evaluation seed")
+    if args.robber:
+        seeds = range(50000, 50000 + args.evaluation_seeds)
+        candidate = replace(PLANNING_WEIGHTS, robber_hand=1)
+        wins = sum(head_to_head(candidate, PLANNING_WEIGHTS, seeds))
+        games = 6*len(seeds)
+        print(f"Hand-aware robber: {wins}/{games} ({wins/games:.1%})")
+        return 0
     if args.planning:
         return compare_planning(args.tuning_seeds, args.evaluation_seeds)
     tuning = range(args.tuning_seeds)

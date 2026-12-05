@@ -4,7 +4,7 @@ from dataclasses import dataclass
 from board import EDGES, INCIDENT, NEIGHBORS, TILES, TOUCHES
 from resource_tracker import ResourceTracker, change
 from run import Bot
-from simulator import Action, COSTS, SEATS, bundle
+from simulator import Action, COSTS, DECK, Game, SEATS, bundle, longest_road
 
 
 @dataclass(frozen=True)
@@ -17,6 +17,9 @@ class Weights:
     city_resources: float = 0
     city_focus: float = 0
     plan_builds: bool = False
+    robber_hand: float = 0
+    road_race: float = 0
+    army_race: float = 0
 
 
 TUNED_WEIGHTS = Weights(production=1.3, diversity=1.2, expansion=1.8, development=0.5, trading=3)
@@ -164,7 +167,10 @@ class WeightedBot(Bot):
             gain = self.exchange_value(view, offer.maker, offer.take, offer.give)
             return Action("accept" if gain > 0 else "reject")
 
-        candidates = [(self.score(view, action), action) for action in view.actions
+        road_lengths = None
+        if self.weights.road_race and any(a.kind == "road" for a in view.actions):
+            road_lengths = tuple(longest_road(view.buildings, view.roads, seat) for seat in SEATS)
+        candidates = [(self.score(view, action, road_lengths), action) for action in view.actions
                       if action.kind != "offer"]
         if Action("offer") in view.actions and self.last_offer != view.turn:
             candidates.extend(self.offers(view))
@@ -173,16 +179,68 @@ class WeightedBot(Bot):
             self.last_offer = view.turn
         return chosen
 
-    def score(self, view, action):
+    def steal_value(self, view, victim):
+        """Expected build progress from a uniformly drawn card in the victim's hand."""
+        current = self.build_progress(view, view.hand)
+        gains = [self.build_progress(view, change(view.hand, take=bundle([resource]))) - current
+                 for resource in range(len(view.hand))]
+        counts = self.tracker.expected_counts(victim)
+        return sum(n*gain for n, gain in zip(counts, gains)) / view.hand_sizes[victim]
+
+    @staticmethod
+    def award_progress(view, counts, next_count, threshold, holder):
+        seat = view.seat
+        if next_count <= counts[seat]:
+            return 0
+        updated = list(counts)
+        updated[seat] = next_count
+        if holder != seat and Game.award(updated, threshold, holder) == seat:
+            return 100 if view.scores[seat] >= 8 else 5
+        rival = max(counts[p] for p in SEATS if p != seat)
+        if holder == seat:
+            return 1 if counts[seat] - rival <= 1 else 0
+        target = max(threshold, rival + 1)
+        gap = target - next_count
+        return {1: 2, 2: 0.75}.get(gap, 0)
+
+    def road_race_bonus(self, view, edge, counts):
+        roads = list(view.roads)
+        roads[edge] = view.seat
+        length = longest_road(view.buildings, roads, view.seat)
+        return self.award_progress(view, counts, length, 5, view.road_award)
+
+    def knight_purchase_bonus(self, view):
+        held = sum(card == "knight" for card, _ in view.development)
+        unaccounted = DECK.count("knight") - sum(view.knights_played) - held
+        hidden = view.development_remaining + sum(view.development_sizes[p]
+                                                for p in SEATS if p != view.seat)
+        if unaccounted <= 0 or not hidden:
+            return 0
+        counts = list(view.knights_played)
+        counts[view.seat] += held
+        progress = self.award_progress(view, counts, counts[view.seat]+1, 3, view.army_award)
+        if progress == 100:
+            progress = 5
+        return progress * (unaccounted/hidden) * 0.65**(held+1)
+
+    def score(self, view, action, road_lengths=None):
         kind, args = action.kind, action.args
         if kind == "settlement":
             return 10 + self.site_value(view, args[0])
         if kind == "city":
             return 12 + self.site_value(view, args[0])
         if kind == "road":
-            return self.weights.expansion*self.road_value(view, args[0]) - 0.4
+            value = self.weights.expansion*self.road_value(view, args[0]) - 0.4
+            if road_lengths is not None:
+                value += self.weights.road_race*self.road_race_bonus(view, args[0], road_lengths)
+            return value
         if kind == "buy":
-            return self.weights.development
+            bonus = self.knight_purchase_bonus(view) if self.weights.army_race else 0
+            return self.weights.development + self.weights.army_race*bonus
+        if kind == "knight" and self.weights.army_race:
+            bonus = self.award_progress(view, view.knights_played,
+                                        view.knights_played[view.seat]+1, 3, view.army_award)
+            return 18 + self.weights.army_race*bonus
         if kind in ("knight", "roads"):
             return 18
         if kind == "robber":
@@ -190,7 +248,12 @@ class WeightedBot(Bot):
             blocking = sum((level if owner != view.seat else -3*level)
                            for vertex in TILES[tile] if (building := view.buildings[vertex])
                            for owner, level in [building])
-            return blocking + (2 + view.scores[victim]/2 if victim is not None else 0)
+            if victim is None:
+                return blocking
+            value = blocking + 2 + view.scores[victim]/2
+            if self.weights.robber_hand and self.tracker is not None:
+                value += self.weights.robber_hand*self.steal_value(view, victim)
+            return value
         if kind == "plenty":
             return 18 + self.hand_value(change(view.hand, take=args))
         if kind == "monopoly":

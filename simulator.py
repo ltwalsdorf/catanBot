@@ -21,6 +21,17 @@ def bundle(indices):
     return tuple(indices.count(r) for r in range(5))
 
 
+def longest_road(buildings, roads, seat):
+    def walk(vertex, used):
+        if used and buildings[vertex] and buildings[vertex][0] != seat:
+            return 0
+        return max((1 + walk(next(v for v in EDGES[e] if v != vertex), used | {e})
+                    for e in INCIDENT[vertex] if roads[e] == seat and e not in used),
+                   default=0)
+    starts = {v for e, owner in enumerate(roads) if owner == seat for v in EDGES[e]}
+    return max((walk(v, set()) for v in starts), default=0)
+
+
 @dataclass(frozen=True)
 class Action:
     kind: str
@@ -67,6 +78,10 @@ class Observation:
     offer: Offer | None
     actions: tuple
     events: tuple
+    knights_played: tuple = (0,)*len(SEATS)
+    road_award: int | None = None
+    army_award: int | None = None
+    development_remaining: int = len(DECK)
 
 
 class Game:
@@ -123,7 +138,9 @@ class Game:
                            tuple(self.score(p, p == seat or p == self.winner) for p in SEATS), tuple(self.bank),
                            self.offer, tuple(self.legal_actions()) if seat == self.actor else (),
                            tuple(e for e in self.events[offset:] if e.viewers is None
-                                 or seat in e.viewers))
+                                 or seat in e.viewers),
+                           tuple(p.knights for p in self.players), self.road_award,
+                           self.army_award, len(self.deck))
 
     def score(self, seat, private=False):
         return (sum(b[1] for b in self.buildings if b and b[0] == seat)
@@ -443,14 +460,7 @@ class Game:
         return leaders[0] if len(leaders) == 1 else None
 
     def longest_road(self, seat):
-        def walk(vertex, used):
-            if used and self.buildings[vertex] and self.buildings[vertex][0] != seat:
-                return 0
-            return max((1 + walk(next(v for v in EDGES[e] if v != vertex), used | {e})
-                        for e in INCIDENT[vertex] if self.roads[e] == seat and e not in used),
-                       default=0)
-        starts = {v for e, owner in enumerate(self.roads) if owner == seat for v in EDGES[e]}
-        return max((walk(v, set()) for v in starts), default=0)
+        return longest_road(self.buildings, self.roads, seat)
 
     def check_invariants(self):
         for r, quantity in enumerate(self.bank):
