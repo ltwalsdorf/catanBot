@@ -6,7 +6,8 @@ if find_spec("torch") is None:
 
 import torch
 
-from ppo_policy import ActorCritic, PpoBot, candidates
+from ppo_policy import ActorCritic, PpoBot, action_groups, candidates
+from ppo_trade import TradeFeatures
 from simulator import Action, Game, bundle
 from train_ppo import Demonstrator, episode_advantages, ppo_update
 
@@ -30,6 +31,28 @@ class PpoTests(unittest.TestCase):
             game.validate(action)
         self.assertFalse(any(action.kind == "offer"
                              for action in candidates(game.view(), game.turn, -1)))
+
+    def test_trade_features_recognize_city_completion_without_masking_other_offers(self):
+        game = Game()
+        game.phase = "main"
+        game.buildings[0] = (0, 1)
+        for seat, resources in enumerate(([0, 0, 3, 3, 4, 4], [4])):
+            cards = bundle(resources)
+            game.transfer(None, seat, cards)
+            game.emit("gain", seat, cards)
+
+        bot = PpoBot(ActorCritic(trade_features=True), 1, 0)
+        view = game.view()
+        bot.observe(view)
+        groups, _ = action_groups(view, -1, -1)
+        features = TradeFeatures(view, bot.tracker, groups)
+        useful = Action("offer", (1, bundle([0]), bundle([4])))
+        unhelpful = Action("offer", (1, bundle([4]), bundle([1])))
+        self.assertGreater(features.details[useful][0], 0)
+        self.assertLess(features.details[unhelpful][0], 0)
+        self.assertGreater(features.summary[0], 0)
+        self.assertIn(unhelpful, tuple(candidates(view, -1, -1)))
+        game.validate(bot.choose(view))
 
     def test_discard_candidates_are_legal(self):
         game = Game()

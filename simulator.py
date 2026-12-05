@@ -21,6 +21,12 @@ def bundle(indices):
     return tuple(indices.count(r) for r in range(5))
 
 
+def bank_rate(ports, buildings, seat, resource):
+    return min([4] + [2 if kind == resource else 3 for a, b, kind in ports
+                      if kind in (None, resource) and any(
+                          buildings[v] and buildings[v][0] == seat for v in (a, b))])
+
+
 def longest_road(buildings, roads, seat):
     def walk(vertex, used):
         if used and buildings[vertex] and buildings[vertex][0] != seat:
@@ -84,6 +90,15 @@ class Observation:
     development_remaining: int = len(DECK)
 
 
+@dataclass(frozen=True)
+class ResourceObservation:
+    seat: int
+    hand: tuple
+    hand_sizes: tuple
+    bank: tuple
+    events: tuple
+
+
 class Game:
     def __init__(self, seed=0, *, board=None, dice=(), deck=None, balanced=False,
                  public_discards=True):
@@ -142,6 +157,15 @@ class Game:
                            tuple(p.knights for p in self.players), self.road_award,
                            self.army_award, len(self.deck))
 
+    def resource_views(self, offset, seats):
+        """Share the public resource snapshot across tracker-only observers."""
+        sizes = tuple(sum(p.cards) for p in self.players)
+        bank = tuple(self.bank)
+        events = self.events[offset:]
+        for seat in seats:
+            visible = tuple(e for e in events if e.viewers is None or seat in e.viewers)
+            yield ResourceObservation(seat, tuple(self.players[seat].cards), sizes, bank, visible)
+
     def score(self, seat, private=False):
         return (sum(b[1] for b in self.buildings if b and b[0] == seat)
                 + 2*(self.road_award == seat) + 2*(self.army_award == seat)
@@ -161,9 +185,7 @@ class Game:
                             any(self.roads[i] == seat for i in INCIDENT[v])) for v in ends)]
 
     def rate(self, seat, resource):
-        return min([4] + [2 if r == resource else 3 for a, b, r in self.board.ports
-                          if (r is None or r == resource) and any(
-                              self.buildings[v] and self.buildings[v][0] == seat for v in (a, b))])
+        return bank_rate(self.board.ports, self.buildings, seat, resource)
 
     def legal_actions(self):
         seat = self.actor

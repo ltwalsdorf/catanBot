@@ -3,7 +3,7 @@ from collections import defaultdict
 from itertools import product
 from math import fsum
 
-from simulator import SEATS, ZERO, Observation, covers
+from simulator import SEATS, ZERO, Observation, ResourceObservation, covers
 
 RESOURCE_TYPES = range(len(ZERO))
 
@@ -79,7 +79,7 @@ class ResourceTracker:
         self.seat = seat
         self._weights = {(ZERO,)*len(SEATS): 1.0}
 
-    def update(self, observation: Observation):
+    def update(self, observation: Observation | ResourceObservation):
         """Consume the unseen events and visible card counts from one completed action."""
         if observation.seat != self.seat:
             raise ValueError("Observation belongs to a different seat")

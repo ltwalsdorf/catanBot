@@ -1,11 +1,13 @@
 """Player-visible features, legal action masks, and the PPO actor-critic."""
 from dataclasses import dataclass
+from functools import lru_cache
 
 import torch
 from torch import nn
 from torch.distributions import Categorical
 
 from board import CENTERS, EDGES, POINTS, TOUCHES
+from ppo_trade import TRADE_DETAIL_SIZE, TRADE_STATE_SIZE, TradeFeatures
 from resource_tracker import ResourceTracker, discard_choices
 from simulator import Action, SEATS, ZERO, bundle
 
@@ -19,35 +21,54 @@ KINDS = (
 KIND_INDEX = {kind: i for i, kind in enumerate(KINDS)}
 RESOURCES = range(len(ZERO))
 SINGLE = tuple(bundle([r]) for r in RESOURCES)
+CERTAIN = torch.ones(1)
 STATE_SIZE = (len(PHASES) + 2 + 9*len(CENTERS) + 5*len(POINTS) + 4*len(EDGES)
               + 9*8 + 4*11 + 2*len(CARDS) + 5 + 18)
 DETAIL_SIZE = 3 + 4 + 2*len(ZERO) + 1
 WIDTH = 96
 
 
+@lru_cache(maxsize=64)
 def one_hot(value, size):
-    return [float(index == value) for index in range(size)]
+    return tuple(float(index == value) for index in range(size))
 
 
 def relative(seat, origin):
     return None if seat is None else (seat - origin) % len(SEATS)
 
 
-def state_features(view, tracker):
+@lru_cache(maxsize=128)
+def terrain_features(board):
+    tiles, ports = [], []
+    for resource, number in zip(board.resources, board.numbers):
+        tiles.extend(one_hot(5 if resource is None else resource, 6))
+        tiles.extend((number/12, pips(number)/5, 0.0))
+    for a, b, kind in board.ports:
+        ports.extend((a/len(POINTS), b/len(POINTS)))
+        ports.extend(one_hot(5 if kind is None else kind, 6))
+    return tuple(tiles), tuple(ports)
+
+
+@lru_cache(maxsize=512)
+def ownership_features(buildings, roads, seat):
+    features = []
+    for building in buildings:
+        owner, level = building if building else (None, 0)
+        features.extend(one_hot(relative(owner, seat), 4))
+        features.append(level/2)
+    for owner in roads:
+        features.extend(one_hot(relative(owner, seat), 4))
+    return tuple(features)
+
+
+def state_features(view, tracker, trade=None):
     state = [float(view.phase == phase) for phase in PHASES]
     state.extend((min(view.turn, 400)/400, view.development_remaining/25))
-    for tile, (resource, number) in enumerate(zip(view.board.resources, view.board.numbers)):
-        state.extend(one_hot(5 if resource is None else resource, 6))
-        state.extend((number/12, pips(number)/5, float(tile == view.robber)))
-    for building in view.buildings:
-        owner, level = building if building else (None, 0)
-        state.extend(one_hot(relative(owner, view.seat), 4))
-        state.append(level/2)
-    for owner in view.roads:
-        state.extend(one_hot(relative(owner, view.seat), 4))
-    for a, b, kind in view.board.ports:
-        state.extend((a/len(POINTS), b/len(POINTS)))
-        state.extend(one_hot(5 if kind is None else kind, 6))
+    tiles, ports = terrain_features(view.board)
+    state.extend(tiles)
+    state[len(PHASES) + 2 + view.robber*9 + 8] = 1.0
+    state.extend(ownership_features(view.buildings, view.roads, view.seat))
+    state.extend(ports)
     for offset in SEATS:
         seat = (view.seat+offset) % len(SEATS)
         state.extend((view.scores[seat]/10, view.hand_sizes[seat]/30,
@@ -65,6 +86,8 @@ def state_features(view, tracker):
         state.extend(n/19 for n in (*offer.give, *offer.take))
     else:
         state.extend([0.0]*18)
+    if trade is not None:
+        state.extend(trade.summary)
     return torch.tensor(state, dtype=torch.float32)
 
 
@@ -148,25 +171,29 @@ class Sample(Decision):
 
 
 class ActorCritic(nn.Module):
-    def __init__(self):
+    def __init__(self, *, trade_features=False):
         super().__init__()
-        self.encoder = nn.Sequential(nn.Linear(STATE_SIZE, WIDTH), nn.Tanh(),
+        self.trade_features = trade_features
+        state_size = STATE_SIZE + TRADE_STATE_SIZE*trade_features
+        detail_size = DETAIL_SIZE + TRADE_DETAIL_SIZE*trade_features
+        self.encoder = nn.Sequential(nn.Linear(state_size, WIDTH), nn.Tanh(),
                                      nn.Linear(WIDTH, WIDTH), nn.Tanh())
         self.types = nn.Linear(WIDTH, len(KINDS))
         self.value = nn.Linear(WIDTH, 1)
         self.kind_embedding = nn.Embedding(len(KINDS), WIDTH)
-        self.detail = nn.Linear(DETAIL_SIZE, WIDTH)
+        self.detail = nn.Linear(detail_size, WIDTH)
         self.detail_score = nn.Linear(WIDTH, 1)
 
     def type_distribution(self, embedding, mask):
-        return Categorical(logits=self.types(embedding).masked_fill(~mask, -torch.inf))
+        return Categorical(logits=self.types(embedding).masked_fill(~mask, -torch.inf),
+                           validate_args=self.training)
 
     def detail_distribution(self, embedding, kind, details, mask=None):
         context = (embedding + self.kind_embedding(kind)).unsqueeze(-2)
         logits = self.detail_score(torch.tanh(context + self.detail(details))).squeeze(-1)
         if mask is not None:
             logits = logits.masked_fill(~mask, -torch.inf)
-        return Categorical(logits=logits)
+        return Categorical(logits=logits, validate_args=self.training)
 
 
 def action_groups(view, last_offer, last_counter):
@@ -177,14 +204,18 @@ def action_groups(view, last_offer, last_counter):
     return groups, mask
 
 
-def action_details(view, options, tracker):
+def action_details(view, options, tracker, trade=None):
     afford = {}
     if options[0].kind in ("offer", "counter"):
         for target in {action.args[0] for action in options}:
             probabilities = tracker.hand_probabilities(target)
             afford[target] = [sum(p for h, p in probabilities.items() if h[r])
                               for r in RESOURCES]
-    return torch.tensor([detail_features(view, action, afford) for action in options])
+    rows = [detail_features(view, action, afford) for action in options]
+    if trade is not None:
+        zeros = (0.0,)*TRADE_DETAIL_SIZE
+        rows = [(*row, *trade.details.get(action, zeros)) for row, action in zip(rows, options)]
+    return torch.tensor(rows)
 
 
 class PpoBot:
@@ -201,12 +232,20 @@ class PpoBot:
     @torch.no_grad()
     def choose(self, view):
         groups, mask = action_groups(view, self.last_offer, self.last_counter)
-        state = state_features(view, self.tracker)
+        if self.samples is None and not self.model.training and len(groups) == 1:
+            forced = next(iter(groups.values()))
+            if len(forced) == 1:
+                # Preserve both sampling draws so later choices replay from the same seed.
+                torch.multinomial(mask.float(), 1, generator=self.rng)
+                torch.multinomial(CERTAIN, 1, generator=self.rng)
+                return forced[0]
+        trade = TradeFeatures(view, self.tracker, groups) if self.model.trade_features else None
+        state = state_features(view, self.tracker, trade)
         embedding = self.model.encoder(state)
         kinds = self.model.type_distribution(embedding, mask)
         kind = torch.multinomial(kinds.probs, 1, generator=self.rng).squeeze(0)
         options = groups[kind.item()]
-        details = action_details(view, options, self.tracker)
+        details = action_details(view, options, self.tracker, trade)
         choices = self.model.detail_distribution(embedding, kind, details)
         choice = torch.multinomial(choices.probs, 1, generator=self.rng).squeeze(0)
         action = options[choice.item()]

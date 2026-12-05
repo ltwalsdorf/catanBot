@@ -1,10 +1,11 @@
 """Weighted Catan policy with optional opponent-hand estimates."""
 from dataclasses import dataclass
+from functools import lru_cache
 
 from board import EDGES, INCIDENT, NEIGHBORS, TILES, TOUCHES
 from resource_tracker import ResourceTracker, change
 from run import Bot
-from simulator import Action, COSTS, DECK, Game, SEATS, bundle, longest_road
+from simulator import Action, COSTS, DECK, Game, SEATS, bank_rate, bundle, longest_road
 
 
 @dataclass(frozen=True)
@@ -27,6 +28,38 @@ TUNED_WEIGHTS = Weights(production=1.3, diversity=1.2, expansion=1.8, developmen
 
 PLANNING_WEIGHTS = Weights(production=1.3, diversity=1.2, expansion=1,
                            development=0.5, trading=1, plan_builds=True)
+
+
+def build_objectives(view):
+    return position_build_objectives(view.buildings, view.roads, view.seat)
+
+
+@lru_cache(maxsize=2048)
+def position_build_objectives(buildings, roads, seat):
+    settlement = any(buildings[v] is None and all(buildings[n] is None for n in NEIGHBORS[v])
+                     and any(roads[e] == seat for e in INCIDENT[v])
+                     for v in range(len(buildings)))
+    options = {}
+    if buildings.count((seat, 1)) < 5:
+        options["settlement"] = 4.5 if settlement else 1.2
+    if buildings.count((seat, 2)) < 4 and (seat, 1) in buildings:
+        options["city"] = 5
+    if roads.count(seat) < 15:
+        options["road"] = 0.9
+    options["buy"] = 1.4
+    return tuple(options.items())
+
+
+@lru_cache(maxsize=8192)
+def build_deficit(hand, cost):
+    return sum(max(0, n-h) for h, n in zip(hand, cost))
+
+
+@lru_cache(maxsize=4096)
+def hand_progress(hand, objectives):
+    progress = max(value / (1 + build_deficit(hand, COSTS[kind]))**2
+                   for kind, value in objectives)
+    return progress + 0.12*sum(min(n, 3) for n in hand)
 
 
 class WeightedBot(Bot):
@@ -103,22 +136,7 @@ class WeightedBot(Bot):
         return best
 
     def build_progress(self, view, hand):
-        seat = view.seat
-        settlement = any(self.open_site(view, v) and any(view.roads[e] == seat
-                         for e in INCIDENT[v]) for v in range(len(view.buildings)))
-        options = {}
-        if view.buildings.count((seat, 1)) < 5:
-            options["settlement"] = 4.5 if settlement else 1.2
-        if view.buildings.count((seat, 2)) < 4 and (seat, 1) in view.buildings:
-            options["city"] = 5
-        if view.roads.count(seat) < 15:
-            options["road"] = 0.9
-        options["buy"] = 1.4
-        progress = []
-        for kind, value in options.items():
-            deficit = sum(max(0, n-h) for h, n in zip(hand, COSTS[kind]))
-            progress.append(value / (1 + deficit)**2)
-        return max(progress) + 0.12*sum(min(n, 3) for n in hand)
+        return hand_progress(hand, build_objectives(view))
 
     def hand_value(self, hand):
         objectives = {"settlement": 3.5, "city": 4 + self.weights.city_focus,
@@ -262,9 +280,7 @@ class WeightedBot(Bot):
             return total - 1.5
         if kind == "bank":
             outgoing, incoming = args
-            ports = [2 if r == outgoing else 3 for a, b, r in view.board.ports
-                     if r in (None, outgoing) and any(
-                         view.buildings[v] and view.buildings[v][0] == view.seat for v in (a, b))]
-            give = bundle([outgoing]*min([4, *ports]))
+            rate = bank_rate(view.board.ports, view.buildings, view.seat, outgoing)
+            give = bundle([outgoing]*rate)
             return self.weights.trading * self.exchange_value(view, None, give, bundle([incoming]))
         return 0

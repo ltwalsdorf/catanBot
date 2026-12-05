@@ -115,3 +115,49 @@ The imitation run used 32,075 decisions from 160 expert games and reduced its me
 | Road-aware bot | 1/72 | 1/72 |
 
 On a separate panel of 72 direct games, the fine-tuned checkpoint won 39 against the imitation checkpoint. Both evaluations used all six two-versus-two seat assignments per seed. The head-to-head result is preliminary, and fine-tuning did not improve win rates against the weighted benchmarks on this panel.
+
+## Trade decision diagnosis
+
+The audit uses a shadow road-aware bot to score the same positions visited by the neural policy. Both see the acting player's observations and share that seat's resource tracker. The warm PPO checkpoint made 451 of 737 offers with nonpositive value under the teacher's trade heuristic. It also spent 49 of 196 main-turn road placements on moves with nonpositive teacher scores. These counts measure disagreement with the heuristic.
+
+The trade-feature model adds the exchange's effect on each build cost and the best estimated value and positive-value share of each available exchange type. The inputs use the actual bank or port rate and the tracker when estimating whether another player can fulfill an offer. The feature flag changes what the model sees while preserving the existing action masks. Earlier checkpoints still load with their original features.
+
+```powershell
+.\.venv\Scripts\python.exe diagnose_ppo.py checkpoints/ppo-warm.pt
+.\.venv\Scripts\python.exe diagnose_ppo.py checkpoints/imitation.pt
+.\.venv\Scripts\python.exe train_ppo.py imitate --trade-features --games 160 --epochs 10 --checkpoint checkpoints/imitation-trade.pt
+.\.venv\Scripts\python.exe diagnose_ppo.py checkpoints/imitation-trade.pt
+.\.venv\Scripts\python.exe train_ppo.py evaluate --checkpoint checkpoints/imitation-trade.pt --opponent planning --seed 400000 --seeds 12
+.\.venv\Scripts\python.exe train_ppo.py evaluate --checkpoint checkpoints/imitation-trade.pt --reference-checkpoint checkpoints/imitation.pt --seed 430000 --seeds 12
+```
+
+Use `--opponent road` with the same benchmark seeds for the road-aware comparison. The feature experiment used the same 32,075 demonstrations and ten epochs as the initial imitation run.
+
+On the 24-game audit panel, the original imitation policy made 393 of 706 offers with nonpositive teacher value (55.7%). The trade-feature policy made 57 of 645 (8.8%). The two policies visited different decisions within the same board and seat assignments.
+
+| Benchmark on the same held-out seeds | Original imitation | Trade features |
+| --- | ---: | ---: |
+| Frozen planning bot | 2/72 | 6/72 |
+| Road-aware bot | 1/72 | 11/72 |
+
+On a separate 72-game panel, the trade-feature checkpoint beat the original imitation checkpoint 64 to 8. This experiment was run before PPO fine-tuning. The weighted benchmarks remain ahead.
+
+### Full policy benchmark
+
+Run the five-matchup benchmark with the local imitation and trade-feature checkpoints. Each matchup uses 504 fresh seeds and all six two-versus-two seat assignments, for 3,024 games per matchup. The report records checkpoint hashes, per-seed win counts, any unfinished games, and 95% intervals that account for games sharing a seed. The script saves completed blocks and resumes when the same output path, seeds, and checkpoints are supplied.
+
+```powershell
+.\.venv\Scripts\python.exe benchmark_ppo.py --workers 7
+```
+
+The default report is `checkpoints/trade-benchmark.json`. Both policies are evaluated against the same weighted opponents on the same seed blocks.
+
+The full benchmark completed all 15,120 games on seeds 700000 through 700503. Each matchup finished 3,024 games.
+
+| Matchup | Win count | Win share | 95% board-seed interval |
+| --- | ---: | ---: | ---: |
+| Original imitation vs. frozen planning | 60/3,024 | 2.0% | 1.5% to 2.5% |
+| Trade-feature imitation vs. frozen planning | 503/3,024 | 16.6% | 15.2% to 18.0% |
+| Original imitation vs. road-aware | 49/3,024 | 1.6% | 1.2% to 2.1% |
+| Trade-feature imitation vs. road-aware | 435/3,024 | 14.4% | 13.0% to 15.7% |
+| Trade-feature imitation vs. original imitation | 2,593/3,024 | 85.7% | 84.4% to 87.0% |
