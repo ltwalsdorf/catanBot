@@ -1,0 +1,222 @@
+"""Player-visible features, legal action masks, and the PPO actor-critic."""
+from dataclasses import dataclass
+
+import torch
+from torch import nn
+from torch.distributions import Categorical
+
+from board import CENTERS, EDGES, POINTS, TOUCHES
+from resource_tracker import ResourceTracker, discard_choices
+from simulator import Action, SEATS, ZERO, bundle
+
+PHASES = ("setup_settlement", "setup_road", "roll", "main", "discard", "robber", "free_road")
+CARDS = ("knight", "roads", "plenty", "monopoly", "point")
+KINDS = (
+    "roll", "end", "settlement", "road", "city", "buy", "knight", "roads", "plenty",
+    "monopoly", "robber", "bank", "offer", "counter", "accept", "reject", "confirm",
+    "cancel", "discard", "skip",
+)
+KIND_INDEX = {kind: i for i, kind in enumerate(KINDS)}
+RESOURCES = range(len(ZERO))
+SINGLE = tuple(bundle([r]) for r in RESOURCES)
+STATE_SIZE = (len(PHASES) + 2 + 9*len(CENTERS) + 5*len(POINTS) + 4*len(EDGES)
+              + 9*8 + 4*11 + 2*len(CARDS) + 5 + 18)
+DETAIL_SIZE = 3 + 4 + 2*len(ZERO) + 1
+WIDTH = 96
+
+
+def one_hot(value, size):
+    return [float(index == value) for index in range(size)]
+
+
+def relative(seat, origin):
+    return None if seat is None else (seat - origin) % len(SEATS)
+
+
+def state_features(view, tracker):
+    state = [float(view.phase == phase) for phase in PHASES]
+    state.extend((min(view.turn, 400)/400, view.development_remaining/25))
+    for tile, (resource, number) in enumerate(zip(view.board.resources, view.board.numbers)):
+        state.extend(one_hot(5 if resource is None else resource, 6))
+        state.extend((number/12, pips(number)/5, float(tile == view.robber)))
+    for building in view.buildings:
+        owner, level = building if building else (None, 0)
+        state.extend(one_hot(relative(owner, view.seat), 4))
+        state.append(level/2)
+    for owner in view.roads:
+        state.extend(one_hot(relative(owner, view.seat), 4))
+    for a, b, kind in view.board.ports:
+        state.extend((a/len(POINTS), b/len(POINTS)))
+        state.extend(one_hot(5 if kind is None else kind, 6))
+    for offset in SEATS:
+        seat = (view.seat+offset) % len(SEATS)
+        state.extend((view.scores[seat]/10, view.hand_sizes[seat]/30,
+                      view.development_sizes[seat]/10, view.knights_played[seat]/14,
+                      float(view.road_award == seat), float(view.army_award == seat)))
+        state.extend(n/19 for n in tracker.expected_counts(seat))
+    for card in CARDS:
+        held = [turn for kind, turn in view.development if kind == card]
+        state.extend((len(held)/14, sum(turn < view.turn for turn in held)/14))
+    state.extend(n/19 for n in view.bank)
+    offer = view.offer
+    if offer:
+        state.extend(one_hot(relative(offer.maker, view.seat), 4))
+        state.extend(one_hot(relative(offer.target, view.seat), 4))
+        state.extend(n/19 for n in (*offer.give, *offer.take))
+    else:
+        state.extend([0.0]*18)
+    return torch.tensor(state, dtype=torch.float32)
+
+
+def pips(number):
+    return 6 - abs(7-number) if number else 0
+
+
+def location_features(view, vertices):
+    x = sum(POINTS[v][0] for v in vertices)/len(vertices)
+    y = sum(POINTS[v][1] for v in vertices)/len(vertices)
+    adjacent = {tile for v in vertices for tile in TOUCHES[v]}
+    production = sum(pips(view.board.numbers[tile]) for tile in adjacent)
+    return x/6, y/9, production/30
+
+
+def detail_features(view, action, afford):
+    kind, args = action.kind, action.args
+    location = (0, 0, 0)
+    give = take = ZERO
+    target = None
+    probability = 0
+    if kind in ("settlement", "city"):
+        location = location_features(view, (args[0],))
+    elif kind == "road":
+        location = location_features(view, EDGES[args[0]])
+    elif kind == "robber":
+        tile, target = args
+        x, y = CENTERS[tile]
+        location = (x/6, y/9, pips(view.board.numbers[tile])/5)
+    elif kind in ("offer", "counter"):
+        target, give, take = args
+        probability = afford[target][take.index(1)]
+    elif kind == "bank":
+        give, take = (SINGLE[resource] for resource in args)
+    elif kind == "monopoly":
+        take = SINGLE[args[0]]
+    elif kind == "plenty":
+        take = args
+    elif kind == "discard":
+        give = args
+    return (*location, *one_hot(relative(target, view.seat), 4),
+            *(n/4 for n in (*give, *take)), probability)
+
+
+def candidates(view, last_offer, last_counter):
+    """Expand simulator actions into valid detail choices from the acting seat's view."""
+    for action in view.actions:
+        kind = action.kind
+        if kind in ("offer", "counter"):
+            if view.turn == (last_offer if kind == "offer" else last_counter):
+                continue
+            opponents = (view.offer.maker,) if kind == "counter" else SEATS
+            for rival in opponents:
+                if rival == view.seat or not view.hand_sizes[rival]:
+                    continue
+                for outgoing in RESOURCES:
+                    if view.hand[outgoing]:
+                        for incoming in RESOURCES:
+                            if outgoing != incoming:
+                                yield Action(kind, (rival, SINGLE[outgoing], SINGLE[incoming]))
+        elif kind == "discard":
+            yield from (Action("discard", cards)
+                        for cards in discard_choices(view.hand, sum(view.hand)//2))
+        else:
+            yield action
+
+
+@dataclass
+class Decision:
+    state: torch.Tensor
+    mask: torch.Tensor
+    kind: int
+    details: torch.Tensor
+    choice: int
+
+
+@dataclass
+class Sample(Decision):
+    log_prob: float
+    value: float
+
+
+class ActorCritic(nn.Module):
+    def __init__(self):
+        super().__init__()
+        self.encoder = nn.Sequential(nn.Linear(STATE_SIZE, WIDTH), nn.Tanh(),
+                                     nn.Linear(WIDTH, WIDTH), nn.Tanh())
+        self.types = nn.Linear(WIDTH, len(KINDS))
+        self.value = nn.Linear(WIDTH, 1)
+        self.kind_embedding = nn.Embedding(len(KINDS), WIDTH)
+        self.detail = nn.Linear(DETAIL_SIZE, WIDTH)
+        self.detail_score = nn.Linear(WIDTH, 1)
+
+    def type_distribution(self, embedding, mask):
+        return Categorical(logits=self.types(embedding).masked_fill(~mask, -torch.inf))
+
+    def detail_distribution(self, embedding, kind, details, mask=None):
+        context = (embedding + self.kind_embedding(kind)).unsqueeze(-2)
+        logits = self.detail_score(torch.tanh(context + self.detail(details))).squeeze(-1)
+        if mask is not None:
+            logits = logits.masked_fill(~mask, -torch.inf)
+        return Categorical(logits=logits)
+
+
+def action_groups(view, last_offer, last_counter):
+    groups = {}
+    for action in candidates(view, last_offer, last_counter):
+        groups.setdefault(KIND_INDEX[action.kind], []).append(action)
+    mask = torch.tensor([index in groups for index in range(len(KINDS))])
+    return groups, mask
+
+
+def action_details(view, options, tracker):
+    afford = {}
+    if options[0].kind in ("offer", "counter"):
+        for target in {action.args[0] for action in options}:
+            probabilities = tracker.hand_probabilities(target)
+            afford[target] = [sum(p for h, p in probabilities.items() if h[r])
+                              for r in RESOURCES]
+    return torch.tensor([detail_features(view, action, afford) for action in options])
+
+
+class PpoBot:
+    def __init__(self, model, seed, seat, *, record=False):
+        self.model = model
+        self.tracker = ResourceTracker(seat)
+        self.rng = torch.Generator().manual_seed(seed)
+        self.last_offer = self.last_counter = -1
+        self.samples = [] if record else None
+
+    def observe(self, view):
+        self.tracker.update(view)
+
+    @torch.no_grad()
+    def choose(self, view):
+        groups, mask = action_groups(view, self.last_offer, self.last_counter)
+        state = state_features(view, self.tracker)
+        embedding = self.model.encoder(state)
+        kinds = self.model.type_distribution(embedding, mask)
+        kind = torch.multinomial(kinds.probs, 1, generator=self.rng).squeeze(0)
+        options = groups[kind.item()]
+        details = action_details(view, options, self.tracker)
+        choices = self.model.detail_distribution(embedding, kind, details)
+        choice = torch.multinomial(choices.probs, 1, generator=self.rng).squeeze(0)
+        action = options[choice.item()]
+        if action.kind == "offer":
+            self.last_offer = view.turn
+        elif action.kind == "counter":
+            self.last_counter = view.turn
+        if self.samples is not None:
+            self.samples.append(Sample(
+                state, mask, kind.item(), details, choice.item(),
+                (kinds.log_prob(kind) + choices.log_prob(choice)).item(),
+                self.model.value(embedding).item()))
+        return action

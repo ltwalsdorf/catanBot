@@ -73,3 +73,45 @@ python -c "from dataclasses import replace; from tournament import head_to_head;
 ```
 
 Use `army_race=1` in place of `road_race=1` to reproduce the army comparison.
+
+## PPO training smoke test
+
+The first Step 4 policy uses a small actor-critic network and [clipped PPO](https://arxiv.org/abs/1707.06347). It sees the player's view of the board, its own cards, public opponent statistics, and resource-tracker estimates. It chooses a masked action type and then a masked action detail. Player trade offers and counters are limited to one-for-one exchanges and one of each per player per turn. Offer choices use the learner's own cards and public hand sizes. Estimated affordability is a model feature.
+
+Each training game places one learner at a rotating seat. The opponent pool includes the frozen planning policy, the road-aware variant, and frozen snapshots from previous updates. The learner receives a reward of one for a win and zero otherwise. The training command saves a policy checkpoint for evaluation.
+
+Use Python 3.12 and the optional PyTorch CPU dependency. The simulator and its tests can still run without PyTorch.
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install --index-url https://download.pytorch.org/whl/cpu "torch==2.15.0"
+.\.venv\Scripts\python.exe -m unittest
+.\.venv\Scripts\python.exe train_ppo.py train --updates 2 --batch-actions 1024 --checkpoint checkpoints/ppo-smoke.pt
+.\.venv\Scripts\python.exe train_ppo.py evaluate --checkpoint checkpoints/ppo-smoke.pt --opponent planning --seeds 2
+.\.venv\Scripts\python.exe train_ppo.py evaluate --checkpoint checkpoints/ppo-smoke.pt --opponent road --seeds 2
+```
+
+The smoke run with training seed 100000 collected 2,197 learner decisions across 28 completed games, with 173 completed trades involving the learner and zero learner wins. The saved checkpoint completed all 24 evaluation games on seeds 200000 and 200001, with 205 completed trades involving PPO and zero PPO wins. These runs verify the training, trade, checkpoint, and evaluation paths. Beating the frozen benchmark remains the Step 4 completion criterion.
+
+## Imitation warm start
+
+The imitation command collects legal moves from the road-aware weighted bot and teaches the masked policy to select the same action type and details. It also trains the value head on each demonstration game's discounted win outcome. The PPO fine-tune loads that checkpoint and gathers its own moves. One game in three uses frozen neural opponents so the learner has a chance to see winning trajectories. The remaining games mix a frozen neural opponent with weighted opponents.
+
+```powershell
+.\.venv\Scripts\python.exe train_ppo.py imitate --games 160 --epochs 10 --checkpoint checkpoints/imitation.pt
+.\.venv\Scripts\python.exe train_ppo.py evaluate --checkpoint checkpoints/imitation.pt --opponent planning --seed 400000 --seeds 12
+.\.venv\Scripts\python.exe train_ppo.py train --initialize-from checkpoints/imitation.pt --updates 4 --batch-actions 4096 --learning-rate 0.0001 --seed 500000 --checkpoint checkpoints/ppo-warm.pt
+.\.venv\Scripts\python.exe train_ppo.py evaluate --checkpoint checkpoints/ppo-warm.pt --opponent planning --seed 400000 --seeds 12
+.\.venv\Scripts\python.exe train_ppo.py evaluate --checkpoint checkpoints/ppo-warm.pt --reference-checkpoint checkpoints/imitation.pt --seed 410000 --seeds 12
+```
+
+Use `--opponent road` with the same seeds to compare against the road-aware weighted bot.
+
+The imitation run used 32,075 decisions from 160 expert games and reduced its mean action loss from 1.2196 to 0.9183 over ten epochs. PPO fine-tuning collected 16,776 learner decisions and 14 wins in 144 training games against mixed opponents.
+
+| Held-out opponent | Imitation wins | Fine-tuned PPO wins |
+| --- | ---: | ---: |
+| Frozen planning bot | 2/72 | 1/72 |
+| Road-aware bot | 1/72 | 1/72 |
+
+On a separate panel of 72 direct games, the fine-tuned checkpoint won 39 against the imitation checkpoint. Both evaluations used all six two-versus-two seat assignments per seed. The head-to-head result is preliminary, and fine-tuning did not improve win rates against the weighted benchmarks on this panel.
