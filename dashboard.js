@@ -14,14 +14,17 @@ let selected = 0;
 let xPositions = [];
 
 function changeFor(index) {
+  if (view.control !== undefined) {
+    return index === view.control ? null : percent(view.points[index]) - percent(view.points[view.control]);
+  }
   return view.trend && index > 0
     ? percent(view.points[index]) - percent(view.points[index - 1])
     : null;
 }
 
 function deltaText(value) {
-  if (value === null) return "?";
-  const sign = value < 0 ? "?" : value > 0 ? "+" : "";
+  if (value === null) return "\u2014";
+  const sign = value < 0 ? "\u2212" : value > 0 ? "+" : "";
   return sign + Math.abs(value).toFixed(1) + " pp";
 }
 
@@ -37,10 +40,10 @@ function selectPoint(index) {
   get("rate").textContent = percent(point).toFixed(1) + "%";
   get("change").textContent = change === null
     ? counts.format(point.wins) + " / " + counts.format(point.games) + " wins"
-    : deltaText(change) + " from prior iteration";
+    : deltaText(change) + (view.control === undefined ? " from prior iteration" : " vs. parent");
   get("change").className = tone(change);
   const interval = point.interval
-    ? " 95% interval " + point.interval.map(n => n.toFixed(1) + "%").join("?") + "."
+    ? " 95% interval " + point.interval.map(n => n.toFixed(1) + "%").join("\u2013") + "."
     : "";
   get("detail").textContent = point.note + interval;
   get("rows").querySelectorAll("tr").forEach((row, i) => {
@@ -66,7 +69,7 @@ function renderRows() {
     const delta = row.insertCell();
     delta.textContent = deltaText(changeFor(index));
     delta.className = tone(changeFor(index));
-    delta.hidden = !view.trend;
+    delta.hidden = !view.trend && view.control === undefined;
   });
 }
 
@@ -81,7 +84,14 @@ function selectView(key) {
   get("ref-legend").hidden = view.reference === null;
   get("ref-label").textContent = view.reference + "% equal-strength reference";
   get("ci-legend").hidden = !view.points.some(point => point.interval);
-  get("delta-heading").hidden = !view.trend;
+  const hasControl = view.control !== undefined;
+  get("delta-heading").hidden = !view.trend && !hasControl;
+  get("delta-heading").textContent = hasControl ? "Vs. parent" : "Change";
+  get("footnote").textContent = hasControl
+    ? "Change is measured in percentage points against the unmutated parent. The graph shows 95% intervals for each win rate."
+    : view.trend
+      ? "Change is measured in percentage points from the prior dot in the same trend. Intervals are shown where the benchmark recorded them."
+      : "Intervals are shown where the benchmark recorded them.";
   renderRows();
   selectPoint(view.selected);
 }
@@ -146,7 +156,13 @@ function draw() {
     if (view.trend && index > 0) {
       line(xPositions[index - 1], y(percent(view.points[index - 1])), x, currentY, color, 2.5);
     } else if (!view.trend) {
-      ctx.fillStyle = index === selected ? colors.green : "#4a8764";
+      if (index === view.control) {
+        ctx.fillStyle = colors.amber;
+      } else if (view.control !== undefined && valueChange < 0) {
+        ctx.fillStyle = index === selected ? colors.red : "#a6685d";
+      } else {
+        ctx.fillStyle = index === selected ? colors.green : "#4a8764";
+      }
       const barWidth = Math.min(62, slot * 0.56);
       ctx.fillRect(x - barWidth / 2, currentY, barWidth, bottom - currentY);
     }

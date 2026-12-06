@@ -1,5 +1,96 @@
 const RESULTS = [
   {
+    "key": "mutations",
+    "tab": "Mutations",
+    "title": "Neural network mutations",
+    "format": "One vs. three",
+    "reference": 25,
+    "max": 40,
+    "trend": false,
+    "selected": 1,
+    "control": 0,
+    "points": [
+      {
+        "label": "Opening checkpoint (parent)",
+        "short": "Parent",
+        "wins": 90,
+        "games": 400,
+        "note": "Unmutated checkpoint used as the control for all six variants.",
+        "interval": [
+          18.85,
+          26.15
+        ]
+      },
+      {
+        "label": "Mutation 1",
+        "short": "M1",
+        "wins": 96,
+        "games": 400,
+        "note": "Gaussian noise at 2.5% of each policy tensor's RMS weight. Paired change +1.50 pp, with a 95% interval of -0.57 to +3.57 pp. Selected for confirmation on fresh boards.",
+        "interval": [
+          20.25,
+          27.75
+        ]
+      },
+      {
+        "label": "Mutation 2",
+        "short": "M2",
+        "wins": 90,
+        "games": 400,
+        "note": "Gaussian noise at 2.5% of each policy tensor's RMS weight. Paired change +0.00 pp, with a 95% interval of -1.97 to +1.97 pp.",
+        "interval": [
+          18.72,
+          26.28
+        ]
+      },
+      {
+        "label": "Mutation 3",
+        "short": "M3",
+        "wins": 90,
+        "games": 400,
+        "note": "Gaussian noise at 5.0% of each policy tensor's RMS weight. Paired change +0.00 pp, with a 95% interval of -2.95 to +2.95 pp.",
+        "interval": [
+          18.85,
+          26.15
+        ]
+      },
+      {
+        "label": "Mutation 4",
+        "short": "M4",
+        "wins": 92,
+        "games": 400,
+        "note": "Gaussian noise at 5.0% of each policy tensor's RMS weight. Paired change +0.50 pp, with a 95% interval of -2.61 to +3.61 pp.",
+        "interval": [
+          19.4,
+          26.6
+        ]
+      },
+      {
+        "label": "Mutation 5",
+        "short": "M5",
+        "wins": 89,
+        "games": 400,
+        "note": "Gaussian noise at 10.0% of each policy tensor's RMS weight. Paired change -0.25 pp, with a 95% interval of -3.40 to +2.90 pp.",
+        "interval": [
+          18.2,
+          26.3
+        ]
+      },
+      {
+        "label": "Mutation 6",
+        "short": "M6",
+        "wins": 73,
+        "games": 400,
+        "note": "Gaussian noise at 10.0% of each policy tensor's RMS weight. Paired change -4.25 pp, with a 95% interval of -7.67 to -0.83 pp.",
+        "interval": [
+          14.32,
+          22.18
+        ]
+      }
+    ],
+    "description": "Six variants and their unmutated parent each played 400 games against three frozen planning bots, using the same 100 boards in all four seats."
+  },
+  {
     "key": "planning",
     "tab": "Frozen planning",
     "title": "Frozen planning bot",
