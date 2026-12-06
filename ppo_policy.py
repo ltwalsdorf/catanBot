@@ -7,6 +7,9 @@ from torch import nn
 from torch.distributions import Categorical
 
 from board import CENTERS, EDGES, POINTS, TOUCHES
+from ppo_beliefs import BELIEF_DETAIL_SIZE, BELIEF_STATE_SIZE, opponent_affordability, robber_details
+from ppo_opening import OPENING_DETAIL_SIZE, opening_details
+from ppo_road import ROAD_DETAIL_SIZE, ROAD_STATE_SIZE, RoadFeatures
 from ppo_trade import TRADE_DETAIL_SIZE, TRADE_STATE_SIZE, TradeFeatures
 from resource_tracker import ResourceTracker, discard_choices
 from simulator import Action, SEATS, ZERO, bundle
@@ -61,7 +64,7 @@ def ownership_features(buildings, roads, seat):
     return tuple(features)
 
 
-def state_features(view, tracker, trade=None):
+def state_features(view, tracker, trade=None, road=None, *, belief_features=False):
     state = [float(view.phase == phase) for phase in PHASES]
     state.extend((min(view.turn, 400)/400, view.development_remaining/25))
     tiles, ports = terrain_features(view.board)
@@ -88,6 +91,10 @@ def state_features(view, tracker, trade=None):
         state.extend([0.0]*18)
     if trade is not None:
         state.extend(trade.summary)
+    if road is not None:
+        state.extend(road.summary)
+    if belief_features:
+        state.extend(opponent_affordability(view, tracker))
     return torch.tensor(state, dtype=torch.float32)
 
 
@@ -171,11 +178,18 @@ class Sample(Decision):
 
 
 class ActorCritic(nn.Module):
-    def __init__(self, *, trade_features=False):
+    def __init__(self, *, trade_features=False, road_features=False, opening_features=False,
+                 belief_features=False):
         super().__init__()
         self.trade_features = trade_features
-        state_size = STATE_SIZE + TRADE_STATE_SIZE*trade_features
-        detail_size = DETAIL_SIZE + TRADE_DETAIL_SIZE*trade_features
+        self.road_features = road_features
+        self.opening_features = opening_features
+        self.belief_features = belief_features
+        state_size = (STATE_SIZE + TRADE_STATE_SIZE*trade_features
+                      + ROAD_STATE_SIZE*road_features + BELIEF_STATE_SIZE*belief_features)
+        detail_size = (DETAIL_SIZE + TRADE_DETAIL_SIZE*trade_features
+                       + ROAD_DETAIL_SIZE*road_features + OPENING_DETAIL_SIZE*opening_features
+                       + BELIEF_DETAIL_SIZE*belief_features)
         self.encoder = nn.Sequential(nn.Linear(state_size, WIDTH), nn.Tanh(),
                                      nn.Linear(WIDTH, WIDTH), nn.Tanh())
         self.types = nn.Linear(WIDTH, len(KINDS))
@@ -188,9 +202,12 @@ class ActorCritic(nn.Module):
         return Categorical(logits=self.types(embedding).masked_fill(~mask, -torch.inf),
                            validate_args=self.training)
 
+    def score_details(self, context, details):
+        return self.detail_score(torch.tanh(context + self.detail(details))).squeeze(-1)
+
     def detail_distribution(self, embedding, kind, details, mask=None):
         context = (embedding + self.kind_embedding(kind)).unsqueeze(-2)
-        logits = self.detail_score(torch.tanh(context + self.detail(details))).squeeze(-1)
+        logits = self.score_details(context, details)
         if mask is not None:
             logits = logits.masked_fill(~mask, -torch.inf)
         return Categorical(logits=logits, validate_args=self.training)
@@ -204,7 +221,8 @@ def action_groups(view, last_offer, last_counter):
     return groups, mask
 
 
-def action_details(view, options, tracker, trade=None):
+def action_details(view, options, tracker, trade=None, road=None, *, opening_features=False,
+                   belief_features=False):
     afford = {}
     if options[0].kind in ("offer", "counter"):
         for target in {action.args[0] for action in options}:
@@ -215,7 +233,23 @@ def action_details(view, options, tracker, trade=None):
     if trade is not None:
         zeros = (0.0,)*TRADE_DETAIL_SIZE
         rows = [(*row, *trade.details.get(action, zeros)) for row, action in zip(rows, options)]
+    if road is not None:
+        zeros = (0.0,)*ROAD_DETAIL_SIZE
+        rows = [(*row, *road.details.get(action, zeros)) for row, action in zip(rows, options)]
+    if opening_features:
+        rows = [(*row, *opening) for row, opening in zip(rows, opening_details(view, options))]
+    if belief_features:
+        rows = [(*row, *belief) for row, belief in zip(rows, robber_details(view, options, tracker))]
     return torch.tensor(rows)
+
+
+@dataclass
+class PolicyInput:
+    groups: dict
+    mask: torch.Tensor
+    state: torch.Tensor
+    trade: TradeFeatures | None
+    road: RoadFeatures | None
 
 
 class PpoBot:
@@ -229,8 +263,7 @@ class PpoBot:
     def observe(self, view):
         self.tracker.update(view)
 
-    @torch.no_grad()
-    def choose(self, view):
+    def prepare(self, view):
         groups, mask = action_groups(view, self.last_offer, self.last_counter)
         if self.samples is None and not self.model.training and len(groups) == 1:
             forced = next(iter(groups.values()))
@@ -240,22 +273,40 @@ class PpoBot:
                 torch.multinomial(CERTAIN, 1, generator=self.rng)
                 return forced[0]
         trade = TradeFeatures(view, self.tracker, groups) if self.model.trade_features else None
-        state = state_features(view, self.tracker, trade)
-        embedding = self.model.encoder(state)
-        kinds = self.model.type_distribution(embedding, mask)
+        road = RoadFeatures(view, groups) if self.model.road_features else None
+        state = state_features(view, self.tracker, trade, road,
+                               belief_features=self.model.belief_features)
+        return PolicyInput(groups, mask, state, trade, road)
+
+    def detail_inputs(self, view, prepared, kind):
+        options = prepared.groups[kind]
+        details = action_details(view, options, self.tracker, prepared.trade, prepared.road,
+                                 opening_features=self.model.opening_features,
+                                 belief_features=self.model.belief_features)
+        return options, details
+
+    def remember(self, action, turn):
+        if action.kind == "offer":
+            self.last_offer = turn
+        elif action.kind == "counter":
+            self.last_counter = turn
+
+    @torch.no_grad()
+    def choose(self, view):
+        prepared = self.prepare(view)
+        if isinstance(prepared, Action):
+            return prepared
+        embedding = self.model.encoder(prepared.state)
+        kinds = self.model.type_distribution(embedding, prepared.mask)
         kind = torch.multinomial(kinds.probs, 1, generator=self.rng).squeeze(0)
-        options = groups[kind.item()]
-        details = action_details(view, options, self.tracker, trade)
+        options, details = self.detail_inputs(view, prepared, kind.item())
         choices = self.model.detail_distribution(embedding, kind, details)
         choice = torch.multinomial(choices.probs, 1, generator=self.rng).squeeze(0)
         action = options[choice.item()]
-        if action.kind == "offer":
-            self.last_offer = view.turn
-        elif action.kind == "counter":
-            self.last_counter = view.turn
+        self.remember(action, view.turn)
         if self.samples is not None:
             self.samples.append(Sample(
-                state, mask, kind.item(), details, choice.item(),
+                prepared.state, prepared.mask, kind.item(), details, choice.item(),
                 (kinds.log_prob(kind) + choices.log_prob(choice)).item(),
                 self.model.value(embedding).item()))
         return action

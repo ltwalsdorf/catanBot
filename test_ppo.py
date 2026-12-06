@@ -1,3 +1,4 @@
+from dataclasses import replace
 from importlib.util import find_spec
 import unittest
 
@@ -6,10 +7,18 @@ if find_spec("torch") is None:
 
 import torch
 
+from batched_ppo import simulate_batch
+from benchmark_ppo import paired_difference
+from board import EDGES, TILES, TOUCHES
 from ppo_policy import ActorCritic, PpoBot, action_groups, candidates
+from ppo_beliefs import opponent_affordability, robber_details
+from ppo_opening import OPENING_DETAIL_SIZE, opening_details
+from ppo_road import RoadFeatures
 from ppo_trade import TradeFeatures
+from run import simulate
 from simulator import Action, Game, bundle
-from train_ppo import Demonstrator, episode_advantages, ppo_update
+from train_ppo import Demonstrator, episode_advantages, evaluation_bots, ppo_update
+from weighted_bot import PLANNING_WEIGHTS
 
 
 class PpoTests(unittest.TestCase):
@@ -53,6 +62,112 @@ class PpoTests(unittest.TestCase):
         self.assertGreater(features.summary[0], 0)
         self.assertIn(unhelpful, tuple(candidates(view, -1, -1)))
         game.validate(bot.choose(view))
+
+    def test_road_features_detect_winning_route_and_blocked_route(self):
+        game = Game()
+        game.phase = "main"
+        vertices = TILES[0]
+        ring = [EDGES.index(tuple(sorted(pair))) for pair in
+                zip(vertices, vertices[1:] + vertices[:1])]
+        for edge in ring[:4]:
+            game.roads[edge] = 0
+        hand = bundle([0, 1])
+        game.transfer(None, 0, hand)
+        game.emit("gain", 0, hand)
+
+        action = Action("road", (ring[4],))
+        view = replace(game.view(), scores=(8, 5, 0, 0))
+        groups, _ = action_groups(view, -1, -1)
+        features = RoadFeatures(view, groups)
+        self.assertAlmostEqual(features.details[action][2], 1/15)
+        self.assertEqual(features.details[action][3:5], (1.0, 1.0))
+        self.assertEqual(features.summary[4], 1.0)
+
+        game.buildings[vertices[2]] = (1, 1)
+        blocked_view = replace(game.view(), scores=(8, 5, 0, 0))
+        groups, _ = action_groups(blocked_view, -1, -1)
+        self.assertEqual(RoadFeatures(blocked_view, groups).details[action][3:5], (0.0, 0.0))
+
+        bot = PpoBot(ActorCritic(trade_features=True, road_features=True), 5, 0)
+        bot.observe(blocked_view)
+        game.validate(bot.choose(blocked_view))
+
+    def test_opening_features_show_second_placement_grants(self):
+        game = Game(9)
+        first = game.legal_actions()[0]
+        row = opening_details(game.view(), [first])[0]
+        self.assertEqual(len(row), OPENING_DETAIL_SIZE)
+        self.assertEqual(row[15:20], (0.0,)*5)
+
+        game.buildings[first.args[0]] = (0, 1)
+        view = game.view()
+        second = next(action for action in view.actions
+                      if any(view.board.resources[t] is not None for t in TOUCHES[action.args[0]]))
+        row = opening_details(view, [second])[0]
+        expected = [0]*5
+        for tile in TOUCHES[second.args[0]]:
+            resource = view.board.resources[tile]
+            if resource is not None:
+                expected[resource] += 1
+        self.assertEqual(row[15:20], tuple(n/3 for n in expected))
+        self.assertTrue(all(combined >= single/2 for single, combined in zip(row[:5], row[5:10])))
+        bot = PpoBot(ActorCritic(trade_features=True, road_features=True, opening_features=True), 5, 0)
+        game.validate(bot.choose(view))
+
+    def test_batched_inference_preserves_seeded_actions_with_mixed_models(self):
+        torch.manual_seed(22)
+        model = ActorCritic(trade_features=True, road_features=True, opening_features=True).eval()
+        reference = ActorCritic().eval()
+        cases = ((30, (0, 2), reference), (31, (1, 3), None), (32, (0, 3), None))
+        expected = {}
+        matches = []
+        for seed, seats, opponent in cases:
+            bots = evaluation_bots(model, PLANNING_WEIGHTS, opponent, seed, seats)
+            expected[seed] = simulate(seed, limit=160, bots=bots, resource_observers=True)
+            fresh = evaluation_bots(model, PLANNING_WEIGHTS, opponent, seed, seats)
+            matches.append((seed, seed, fresh))
+
+        actual = dict(simulate_batch(matches, 2, limit=160))
+        self.assertEqual(set(actual), set(expected))
+        for seed, (game, actions) in expected.items():
+            self.assertEqual(actual[seed].actions, actions)
+            self.assertEqual(actual[seed].game.events, game.events)
+            self.assertEqual(actual[seed].game.winner, game.winner)
+
+    def test_belief_features_use_the_distribution_after_a_hidden_steal(self):
+        game = Game(9)
+        game.buildings[0] = (0, 1)
+        for seat, resources in ((0, [3, 3, 4, 4]), (1, [0, 3, 3, 4, 4, 4])):
+            cards = bundle(resources)
+            game.transfer(None, seat, cards)
+            game.emit("gain", seat, cards)
+
+        game.transfer(1, 2, bundle([4]))
+        game.emit("steal", 2, 1)
+        game.emit("stolen_resource", 2, 1, 4, viewers=(1, 2))
+        view = game.view()
+        bot = PpoBot(ActorCritic(belief_features=True), 9, 0)
+        bot.observe(view)
+        features = opponent_affordability(view, bot.tracker)
+        self.assertAlmostEqual(features[1], 1/6)  # A city is affordable if wood was stolen.
+        row, no_steal = robber_details(view, [Action("robber", (0, 1)),
+                                             Action("robber", (0, None))], bot.tracker)
+        self.assertAlmostEqual(sum(row[:5]), 1)
+        self.assertAlmostEqual(row[4], 0.5)
+        self.assertGreater(row[-1], 0)
+        self.assertEqual(no_steal, (0.0,)*6)
+        game.validate(bot.choose(view))
+
+    def test_promotion_comparison_uses_paired_seed_differences(self):
+        control = {"1": [0, 4, 0], "2": [3, 4, 0]}
+        improved = {"1": [1, 4, 0], "2": [4, 4, 0]}
+        result = paired_difference(improved, control, 4)
+        self.assertEqual(result["gain"], 0.25)
+        self.assertEqual(result["ci95"], [0.25, 0.25])
+        self.assertTrue(result["clear_gain"])
+        uncertain = paired_difference({"1": [2, 4, 0], "2": [2, 4, 0]}, control, 4)
+        self.assertFalse(uncertain["clear_gain"])
+        self.assertFalse(paired_difference({"1": [1, 3, 0], "2": [4, 4, 0]}, control, 4)["clear_gain"])
 
     def test_discard_candidates_are_legal(self):
         game = Game()

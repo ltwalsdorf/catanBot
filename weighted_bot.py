@@ -2,7 +2,7 @@
 from dataclasses import dataclass
 from functools import lru_cache
 
-from board import EDGES, INCIDENT, NEIGHBORS, TILES, TOUCHES
+from board import EDGES, INCIDENT, TILES, TOUCHES, road_expansion_sites, settlement_site_open
 from resource_tracker import ResourceTracker, change
 from run import Bot
 from simulator import Action, COSTS, DECK, Game, SEATS, bank_rate, bundle, longest_road
@@ -36,7 +36,7 @@ def build_objectives(view):
 
 @lru_cache(maxsize=2048)
 def position_build_objectives(buildings, roads, seat):
-    settlement = any(buildings[v] is None and all(buildings[n] is None for n in NEIGHBORS[v])
+    settlement = any(settlement_site_open(buildings, v)
                      and any(roads[e] == seat for e in INCIDENT[v])
                      for v in range(len(buildings)))
     options = {}
@@ -62,6 +62,19 @@ def hand_progress(hand, objectives):
     return progress + 0.12*sum(min(n, 3) for n in hand)
 
 
+def settlement_value(view, site, weights):
+    tiles = [t for t in TOUCHES[site] if view.board.numbers[t]]
+    production = sum(6 - abs(7 - view.board.numbers[t]) for t in tiles)
+    city_production = sum(6 - abs(7 - view.board.numbers[t]) for t in tiles
+                          if view.board.resources[t] in (3, 4))
+    resources = {view.board.resources[t] for t in tiles}
+    existing = {view.board.resources[t] for v, building in enumerate(view.buildings)
+                if building and building[0] == view.seat for t in TOUCHES[v]}
+    return (weights.production*production/4
+            + weights.diversity*len(resources - existing)
+            + weights.city_resources*city_production/4)
+
+
 class WeightedBot(Bot):
     def __init__(self, seed, seat, weights=Weights(), *, use_tracker=True):
         super().__init__(seed)
@@ -73,21 +86,11 @@ class WeightedBot(Bot):
             self.tracker.update(view)
 
     def site_value(self, view, site):
-        tiles = [t for t in TOUCHES[site] if view.board.numbers[t]]
-        production = sum(6 - abs(7 - view.board.numbers[t]) for t in tiles)
-        city_production = sum(6 - abs(7 - view.board.numbers[t]) for t in tiles
-                              if view.board.resources[t] in (3, 4))
-        resources = {view.board.resources[t] for t in tiles}
-        existing = {view.board.resources[t] for v, building in enumerate(view.buildings)
-                    if building and building[0] == view.seat for t in TOUCHES[v]}
-        return (self.weights.production*production/4
-                + self.weights.diversity*len(resources - existing)
-                + self.weights.city_resources*city_production/4)
+        return settlement_value(view, site, self.weights)
 
     @staticmethod
     def open_site(view, vertex):
-        return view.buildings[vertex] is None and all(
-            view.buildings[n] is None for n in NEIGHBORS[vertex])
+        return settlement_site_open(view.buildings, vertex)
 
     def road_value(self, view, edge):
         if self.weights.plan_builds:
@@ -109,31 +112,9 @@ class WeightedBot(Bot):
         return best
 
     def expansion_value(self, view, edge):
-        """Score the best new settlement reachable after committing this road."""
-        def connected(vertex):
-            return any(view.roads[e] == view.seat for e in INCIDENT[vertex])
-
-        ends = EDGES[edge]
-        frontier = {v for v in ends if view.buildings[v] is None and not connected(v)}
-        visited = set(ends)
-        best = 0
-        for additional in range(4):
-            following = set()
-            for vertex in frontier:
-                if self.open_site(view, vertex):
-                    best = max(best, self.site_value(view, vertex) / (1 + 1.5*additional))
-                for onward in INCIDENT[vertex]:
-                    if view.roads[onward] is not None:
-                        continue
-                    destination = next(v for v in EDGES[onward] if v != vertex)
-                    if (destination not in visited and view.buildings[destination] is None
-                            and not connected(destination)):
-                        following.add(destination)
-            visited.update(following)
-            frontier = following
-            if not frontier:
-                break
-        return best
+        sites = road_expansion_sites(view.buildings, view.roads, view.seat, edge)
+        return max(0, max((self.site_value(view, site) / (1 + 1.5*distance)
+                           for site, distance in sites), default=0))
 
     def build_progress(self, view, hand):
         return hand_progress(hand, build_objectives(view))

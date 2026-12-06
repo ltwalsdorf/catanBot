@@ -161,3 +161,95 @@ The full benchmark completed all 15,120 games on seeds 700000 through 700503. Ea
 | Original imitation vs. road-aware | 49/3,024 | 1.6% | 1.2% to 2.1% |
 | Trade-feature imitation vs. road-aware | 435/3,024 | 14.4% | 13.0% to 15.7% |
 | Trade-feature imitation vs. original imitation | 2,593/3,024 | 85.7% | 84.4% to 87.0% |
+
+## Road-planning features
+
+The road-feature policy adds inputs for each legal road. They identify newly reachable settlement sites and the extra roads needed to reach them, estimate the best site's value, and show how the placement changes the longest connected route. Award and immediate-win indicators use the simulator's Longest Road rules. The action-type head also receives a summary of the best available road options.
+
+```powershell
+.\.venv\Scripts\python.exe train_ppo.py imitate --trade-features --road-features --games 160 --epochs 10 --checkpoint checkpoints/imitation-trade-road.pt
+.\.venv\Scripts\python.exe diagnose_ppo.py checkpoints/imitation-trade-road.pt
+.\.venv\Scripts\python.exe benchmark_ppo.py --road-checkpoint checkpoints/imitation-trade-road.pt --workers 7
+```
+
+The imitation run reused the 32,075 expert decisions and ten epochs from the trade experiment. The benchmark uses fresh seeds 800000 through 800503, with all six seat assignments for each of three matchups. The road-and-trade checkpoint plays the frozen planning bot, the road-aware weighted bot, and the trade-only checkpoint. The resumable raw report is `checkpoints/road-benchmark.json`.
+
+The road-and-trade checkpoint completed all 9,072 games.
+
+| Opponent | Wins | Win share | 95% board-seed interval |
+| --- | ---: | ---: | ---: |
+| Frozen planning bot | 921/3,024 | 30.5% | 28.7% to 32.2% |
+| Road-aware weighted bot | 808/3,024 | 26.7% | 25.0% to 28.4% |
+| Trade-only imitation checkpoint | 2,047/3,024 | 67.7% | 66.0% to 69.4% |
+
+Against the weighted bots, the previous trade-only benchmark on independent seeds measured 16.6% and 14.4%. The road inputs increased those rates by 13.8 and 12.3 percentage points. In the 24-game decision audit, roads with nonpositive teacher scores fell from 48/261 (18.4%) to 10/240 (4.2%). The weighted benchmarks still lead.
+
+## Opening settlement features
+
+For each legal opening settlement, the policy sees production by resource for the site and for its combined openings, resources the site adds to its existing production, and the cards granted by a second placement. It also sees how many nearby settlement sites a starting road could open and the best discounted production along those routes. The existing action mask enforces placement rules.
+
+```powershell
+.\.venv\Scripts\python.exe train_ppo.py imitate --trade-features --road-features --opening-features --games 160 --epochs 10 --checkpoint checkpoints/imitation-trade-road-opening.pt
+.\.venv\Scripts\python.exe diagnose_ppo.py checkpoints/imitation-trade-road-opening.pt
+.\.venv\Scripts\python.exe benchmark_ppo.py --opening-checkpoint checkpoints/imitation-trade-road-opening.pt --workers 7
+```
+
+The run used the same 32,075 expert decisions and ten epochs as the road-feature experiment. Each matchup uses seeds 900000 through 900503 and all six seat assignments. The raw report is `checkpoints/opening-benchmark.json`.
+
+The opening-feature checkpoint completed all 9,072 games.
+
+| Opponent | Wins | Win share | 95% board-seed interval |
+| --- | ---: | ---: | ---: |
+| Frozen planning bot | 1,375/3,024 | 45.5% | 43.6% to 47.3% |
+| Road-aware weighted bot | 1,171/3,024 | 38.7% | 37.1% to 40.4% |
+| Road-and-trade imitation checkpoint | 1,942/3,024 | 64.2% | 62.4% to 66.0% |
+
+The prior checkpoint won 30.5% against frozen planning and 26.7% against the road-aware weighted bot on independent seeds. The respective gains were 15.0 and 12.0 percentage points. In the small decision audit, the mean teacher opening-site score advantage dropped from 1.129 to 0.022 over 96 opening decisions per checkpoint. Both weighted benchmarks still lead.
+
+## Batched benchmark inference
+
+Use `--batch-size 12` to keep up to 12 games active per worker and score neural turns together. Each game keeps independent bot random generators and the simulator still validates every move. Batch size 1 uses serial inference. Batched runs use a separate report filename by default and record their batch size in the report.
+
+```powershell
+.\.venv\Scripts\python.exe benchmark_ppo.py --opening-checkpoint checkpoints/imitation-trade-road-opening.pt --workers 7 --batch-size 12
+```
+
+In a local timing comparison using seven configured workers and seeds 900000 through 900023, both modes completed the same 432 games across the three opening matchups. Serial inference took 97.3 seconds and batches of 12 took 76.7 seconds, a 21.2% reduction in wall time. The modes matched on each seed's win, completion, and trade counts, including the results in the original opening benchmark report. A regression test also compares individual actions and emitted events on seeded games.
+
+## Opponent hand probabilities
+
+The policy already receives expected resource counts. The belief feature experiment also gives it the chance that each rival can afford a settlement, city, or development card. For each eligible robber target, it sees the probability of drawing each resource and the expected improvement to its own build plan. All of these inputs come from that player's resource tracker and visible board.
+
+```powershell
+.\.venv\Scripts\python.exe train_ppo.py imitate --trade-features --road-features --opening-features --belief-features --games 160 --epochs 10 --checkpoint checkpoints/imitation-opponent-beliefs.pt
+.\.venv\Scripts\python.exe benchmark_ppo.py --belief-checkpoint checkpoints/imitation-opponent-beliefs.pt --workers 7 --batch-size 12
+```
+
+The training setup uses the same road-aware teacher and training seeds as the opening experiment. The benchmark uses 504 fresh seeds from 1000000 through 1000503 and all six seat assignments for each matchup. The report is `checkpoints/opponent-belief-benchmark-batch12.json`.
+
+The batched two-versus-two run completed all 9,072 games.
+
+| Opponent | Wins | Win share | 95% board-seed interval |
+| --- | ---: | ---: | ---: |
+| Frozen planning bot | 1,312/3,024 | 43.4% | 41.6% to 45.1% |
+| Road-aware weighted bot | 1,227/3,024 | 40.6% | 38.9% to 42.3% |
+| Opening imitation checkpoint | 1,539/3,024 | 50.9% | 49.2% to 52.6% |
+
+The direct comparison did not establish a win-rate gain. On independent seeds against the weighted policies, the opening checkpoint previously won 45.5% against frozen planning and 38.7% against the road-aware bot.
+
+For future policy comparisons, use `--candidate-seats 1` to evaluate one copy of the candidate against three copies of the reference. The runner rotates the candidate through four seats on each of 756 seeds by default, giving 3,024 games per matchup. The equal-strength reference is 25% in this format. The default one-versus-three seed range is separate from the earlier two-versus-two range.
+
+## Screening and promotion
+
+Use a decision audit to check the behavior being changed. For the hand-probability experiment, the robber audit compared both checkpoints on the same positions, conditioning on tiles with multiple eligible victims. Across 600 such tiles in 134 positions, estimated build progress from the candidate's victim choice averaged 0.3639 versus 0.3406 for the opening checkpoint.
+
+```powershell
+.\.venv\Scripts\python.exe diagnose_ppo.py checkpoints/imitation-opponent-beliefs.pt --robber-reference checkpoints/imitation-trade-road-opening.pt --candidate-seats 1 --seed 1110000 --seeds 6
+.\.venv\Scripts\python.exe benchmark_ppo.py --stage screen --candidate-checkpoint checkpoints/imitation-opponent-beliefs.pt --control-checkpoint checkpoints/imitation-trade-road-opening.pt --workers 7 --batch-size 12
+```
+
+The screen plays 400 games per checkpoint against frozen planning, with one candidate or control bot and three weighted bots. Both checkpoints play each of the 100 seeds in all four seats. The report pairs wins by board seed and gives an interval for the win-share difference. A screen with a positive lower 95% bound warrants the larger promotion test. Close results remain inconclusive.
+
+Use `--stage promotion` with the same checkpoints for 3,024 games per checkpoint on a separate seed range. Use `--weighted-opponent road` for another comparison against the road-aware weighted bot after a clear planning gain.
+
+The hand-probability checkpoint won 80/400 games (20.0%) in the screen. The opening checkpoint won 84/400 (21.0%) against the same opponent on the same seeds. The paired difference was -1.0 percentage point, with a 95% interval of -5.5 to +3.5 points. The screen gave no clear gain, so the opening checkpoint remains the reference and the promotion run was skipped.

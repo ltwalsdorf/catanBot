@@ -12,6 +12,7 @@ from torch.nn.utils.rnn import pad_sequence
 
 from ppo_policy import (KIND_INDEX, ActorCritic, Decision, PpoBot, action_details,
                         action_groups, state_features)
+from ppo_road import RoadFeatures
 from ppo_trade import TradeFeatures
 from run import simulate
 from simulator import SEATS
@@ -119,9 +120,13 @@ def ppo_update(model, optimizer, samples, advantages, epochs=4, batch_size=128):
 
 
 class Demonstrator(WeightedBot):
-    def __init__(self, seed, seat, *, trade_features=False):
+    def __init__(self, seed, seat, *, trade_features=False, road_features=False, opening_features=False,
+                 belief_features=False):
         super().__init__(seed, seat, ROAD_WEIGHTS)
         self.trade_features = trade_features
+        self.road_features = road_features
+        self.opening_features = opening_features
+        self.belief_features = belief_features
         self.decisions = []
 
     def choose(self, view):
@@ -133,17 +138,25 @@ class Demonstrator(WeightedBot):
         if action not in options:
             raise ValueError(f"Teacher action is outside the policy action space: {action}")
         trade = TradeFeatures(view, self.tracker, groups) if self.trade_features else None
-        self.decisions.append(Decision(state_features(view, self.tracker, trade), mask, kind,
-                                       action_details(view, options, self.tracker, trade),
+        road = RoadFeatures(view, groups) if self.road_features else None
+        state = state_features(view, self.tracker, trade, road, belief_features=self.belief_features)
+        self.decisions.append(Decision(state, mask, kind,
+                                       action_details(view, options, self.tracker, trade, road,
+                                                      opening_features=self.opening_features,
+                                                      belief_features=self.belief_features),
                                        options.index(action)))
         return action
 
 
-def demonstrations(seeds, *, trade_features=False):
+def demonstrations(seeds, *, trade_features=False, road_features=False, opening_features=False,
+                   belief_features=False):
     decisions, targets = [], []
     for n, seed in enumerate(seeds, start=1):
         teachers = [(seed + offset) % len(SEATS) for offset in (0, 1)]
-        bots = [Demonstrator(seed*4+seat, seat, trade_features=trade_features) if seat in teachers
+        bots = [Demonstrator(seed*4+seat, seat, trade_features=trade_features,
+                             road_features=road_features,
+                             opening_features=opening_features,
+                             belief_features=belief_features) if seat in teachers
                 else WeightedBot(seed*4+seat, seat, PLANNING_WEIGHTS) for seat in SEATS]
         game, _ = simulate(seed, bots=bots)
         if game.winner is None:
@@ -160,10 +173,14 @@ def demonstrations(seeds, *, trade_features=False):
 
 def imitate(args):
     torch.manual_seed(args.seed)
-    model = ActorCritic(trade_features=args.trade_features)
+    model = ActorCritic(trade_features=args.trade_features, road_features=args.road_features,
+                        opening_features=args.opening_features, belief_features=args.belief_features)
     optimizer = torch.optim.Adam(model.parameters(), lr=1e-3)
     samples, returns = demonstrations(range(args.seed, args.seed+args.games),
-                                      trade_features=args.trade_features)
+                                      trade_features=args.trade_features,
+                                      road_features=args.road_features,
+                                      opening_features=args.opening_features,
+                                      belief_features=args.belief_features)
     for epoch in range(args.epochs):
         nll = 0.0
         for indices in torch.randperm(len(samples)).split(128):
@@ -187,7 +204,10 @@ def save_checkpoint(model, checkpoint):
     checkpoint.parent.mkdir(parents=True, exist_ok=True)
     with checkpoint.open("xb") as output:
         torch.save({"version": CHECKPOINT_VERSION, "model": model.state_dict(),
-                    "trade_features": model.trade_features}, output)
+                    "trade_features": model.trade_features,
+                    "road_features": model.road_features,
+                    "opening_features": model.opening_features,
+                    "belief_features": model.belief_features}, output)
     print(f"Saved {checkpoint}")
 
 
@@ -195,7 +215,10 @@ def load_checkpoint(checkpoint):
     state = torch.load(checkpoint, map_location="cpu", weights_only=True)
     if state["version"] != CHECKPOINT_VERSION:
         raise ValueError("Unsupported PPO checkpoint version")
-    model = ActorCritic(trade_features=state.get("trade_features", False))
+    model = ActorCritic(trade_features=state.get("trade_features", False),
+                        road_features=state.get("road_features", False),
+                        opening_features=state.get("opening_features", False),
+                        belief_features=state.get("belief_features", False))
     model.load_state_dict(state["model"])
     return model
 
@@ -218,29 +241,39 @@ def train(args):
     save_checkpoint(model, args.checkpoint)
 
 
-def evaluate_seed(model, weights, reference, seed):
-    wins = trades = unfinished = 0
-    for candidate_seats in combinations(SEATS, 2):
-        bots = []
-        for seat in SEATS:
-            bot_seed = seed*4+seat
-            if seat in candidate_seats:
-                bot = PpoBot(model, bot_seed, seat)
-            elif reference is not None:
-                bot = PpoBot(reference, bot_seed, seat)
-            else:
-                bot = WeightedBot(bot_seed, seat, weights)
-            bots.append(bot)
+def evaluation_bots(model, weights, reference, seed, candidate_seats):
+    bots = []
+    for seat in SEATS:
+        bot_seed = seed*4+seat
+        if seat in candidate_seats:
+            bot = PpoBot(model, bot_seed, seat)
+        elif reference is not None:
+            bot = PpoBot(reference, bot_seed, seat)
+        else:
+            bot = WeightedBot(bot_seed, seat, weights)
+        bots.append(bot)
+    return bots
+
+
+def evaluation_result(game, candidate_seats):
+    if game.winner is None:
+        return 0, 0, 0
+    trades = sum(event.kind == "trade" and
+                 (event.data[0].maker in candidate_seats or event.data[0].target in candidate_seats)
+                 for event in game.events)
+    return int(game.winner in candidate_seats), 1, trades
+
+
+def evaluate_seed(model, weights, reference, seed, candidate_count=2):
+    wins = completed = trades = 0
+    for candidate_seats in combinations(SEATS, candidate_count):
+        bots = evaluation_bots(model, weights, reference, seed, candidate_seats)
         game, _ = simulate(seed, bots=bots, resource_observers=True)
-        if game.winner is None:
-            unfinished += 1
-            continue
-        wins += game.winner in candidate_seats
-        for event in game.events:
-            if event.kind == "trade":
-                offer = event.data[0]
-                trades += offer.maker in candidate_seats or offer.target in candidate_seats
-    return wins, len(SEATS)*(len(SEATS)-1)//2 - unfinished, trades
+        won, finished, exchanges = evaluation_result(game, candidate_seats)
+        wins += won
+        completed += finished
+        trades += exchanges
+    return wins, completed, trades
 
 
 def evaluate(args):
@@ -267,6 +300,9 @@ def main():
     imitation.add_argument("--games", type=int, default=160)
     imitation.add_argument("--epochs", type=int, default=10)
     imitation.add_argument("--trade-features", action="store_true")
+    imitation.add_argument("--road-features", action="store_true")
+    imitation.add_argument("--opening-features", action="store_true")
+    imitation.add_argument("--belief-features", action="store_true")
     imitation.add_argument("--seed", type=int, default=300000)
     imitation.add_argument("--checkpoint", type=Path, default=Path("checkpoints/imitation.pt"))
     training = commands.add_parser("train")

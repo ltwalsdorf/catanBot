@@ -1,5 +1,6 @@
 """Geometry and seeded setup for the four-player base game."""
 from dataclasses import dataclass
+from functools import lru_cache
 from itertools import combinations
 
 RESOURCES = ("wood", "brick", "sheep", "wheat", "ore")
@@ -20,6 +21,37 @@ TOUCHES = tuple(tuple(i for i, tile in enumerate(TILES) if v in tile)
 COAST = tuple(edge for edge in EDGES if sum(edge in ring for ring in RINGS) == 1)
 TILE_NEIGHBORS = tuple((i, j) for i, j in combinations(range(19), 2)
                        if set(RINGS[i]) & set(RINGS[j]))
+
+
+def settlement_site_open(buildings, vertex):
+    return buildings[vertex] is None and all(buildings[n] is None for n in NEIGHBORS[vertex])
+
+
+@lru_cache(maxsize=4096)
+def road_expansion_sites(buildings, roads, seat, edge):
+    """List newly reachable settlement sites and extra roads needed beyond this edge."""
+    connected = {vertex for n, road in enumerate(roads) if road == seat for vertex in EDGES[n]}
+    ends = EDGES[edge]
+    frontier = {v for v in ends if buildings[v] is None and v not in connected}
+    visited = set(ends)
+    sites = []
+    for distance in range(4):
+        following = set()
+        for vertex in frontier:
+            if settlement_site_open(buildings, vertex):
+                sites.append((vertex, distance))
+            for onward in INCIDENT[vertex]:
+                if roads[onward] is not None:
+                    continue
+                destination = next(v for v in EDGES[onward] if v != vertex)
+                if (destination not in visited and buildings[destination] is None
+                        and destination not in connected):
+                    following.add(destination)
+        if not following:
+            break
+        visited.update(following)
+        frontier = following
+    return tuple(sites)
 
 
 def coast_cycle():

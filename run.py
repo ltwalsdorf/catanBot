@@ -101,33 +101,47 @@ class Bot:
         return 0
 
 
-def simulate(seed, *, balanced=False, limit=20000, bots=None, resource_observers=False):
-    game = Game(seed, balanced=balanced)
-    if bots is None:
-        bots = [Bot(seed*4+seat) for seat in range(4)]
-    observers = [(seat, bot.observe) for seat, bot in enumerate(bots)
-                 if hasattr(bot, "observe")]
-    observer_seats = tuple(seat for seat, _ in observers)
-    offsets = [0]*4
-    actions = []
-    for _ in range(limit):
-        seat = game.actor
-        action = bots[seat].choose(game.view(offsets[seat]))
-        offsets[seat] = len(game.events)
-        actions.append(action)
+class Simulation:
+    def __init__(self, seed, bots, *, balanced=False, resource_observers=False):
+        self.game = Game(seed, balanced=balanced)
+        self.bots = bots
+        self.resource_observers = resource_observers
+        self.observers = [(seat, bot.observe) for seat, bot in enumerate(bots)
+                          if hasattr(bot, "observe")]
+        self.observer_seats = tuple(seat for seat, _ in self.observers)
+        self.offsets = [0]*4
+        self.actions = []
+
+    def decision(self):
+        seat = self.game.actor
+        return self.bots[seat], self.game.view(self.offsets[seat])
+
+    def advance(self, action):
+        game = self.game
         event_start = len(game.events)
+        self.offsets[game.actor] = event_start
+        self.actions.append(action)
         game.step(action)
         game.check_invariants()
-        if resource_observers:
-            views = game.resource_views(event_start, observer_seats)
-            for (_, observe), view in zip(observers, views):
+        if self.resource_observers:
+            views = game.resource_views(event_start, self.observer_seats)
+            for (_, observe), view in zip(self.observers, views):
                 observe(view)
         else:
-            for observer, observe in observers:
+            for observer, observe in self.observers:
                 observe(game.view(event_start, seat=observer))
-        if game.winner is not None:
+
+
+def simulate(seed, *, balanced=False, limit=20000, bots=None, resource_observers=False):
+    if bots is None:
+        bots = [Bot(seed*4+seat) for seat in range(4)]
+    simulation = Simulation(seed, bots, balanced=balanced, resource_observers=resource_observers)
+    for _ in range(limit):
+        bot, view = simulation.decision()
+        simulation.advance(bot.choose(view))
+        if simulation.game.winner is not None:
             break
-    return game, actions
+    return simulation.game, simulation.actions
 
 
 def freeze(value):
