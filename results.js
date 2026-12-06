@@ -91,6 +91,42 @@ const RESULTS = [
     "description": "Six variants and their unmutated parent each played 400 games against three frozen planning bots, using the same 100 boards in all four seats."
   },
   {
+    "key": "mutation-confirmation",
+    "tab": "Mutation confirmation",
+    "title": "Mutation 1 confirmation",
+    "format": "One vs. three",
+    "reference": 25,
+    "max": 40,
+    "trend": false,
+    "selected": 1,
+    "control": 0,
+    "description": "The highest-scoring screened variant and its parent each played 3,024 games against three frozen planning bots on fresh boards.",
+    "points": [
+      {
+        "label": "Opening checkpoint (parent)",
+        "short": "Parent",
+        "wins": 628,
+        "games": 3024,
+        "note": "Unmutated checkpoint evaluated on the same fresh boards.",
+        "interval": [
+          19.37,
+          22.16
+        ]
+      },
+      {
+        "label": "Mutation 1",
+        "short": "M1",
+        "wins": 629,
+        "games": 3024,
+        "note": "Paired change +0.03 pp, with a 95% interval of -0.83 to +0.90 pp. The opening checkpoint remains the reference.",
+        "interval": [
+          19.39,
+          22.21
+        ]
+      }
+    ]
+  },
+  {
     "key": "planning",
     "tab": "Frozen planning",
     "title": "Frozen planning bot",
