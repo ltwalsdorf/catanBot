@@ -1,5 +1,62 @@
 const RESULTS = [
   {
+    "key": "evolution-rounds",
+    "tab": "Evolution rounds",
+    "title": "Evolution strategy rounds",
+    "format": "One vs. three",
+    "reference": 25,
+    "max": 40,
+    "trend": true,
+    "selected": 1,
+    "points": [
+      {
+        "label": "Opening checkpoint (original)",
+        "short": "Original",
+        "wins": 79,
+        "games": 400,
+        "note": "The opening checkpoint before the three updates.",
+        "interval": [
+          15.85,
+          23.65
+        ]
+      },
+      {
+        "label": "Round 1",
+        "short": "R1",
+        "wins": 81,
+        "games": 400,
+        "note": "Update 1 followed 3,072 training games. Paired change vs. the original +0.50 pp, with a 95% interval of -1.05 to +2.05 pp. Selected for the fresh-board confirmation.",
+        "interval": [
+          16.39,
+          24.11
+        ]
+      },
+      {
+        "label": "Round 2",
+        "short": "R2",
+        "wins": 81,
+        "games": 400,
+        "note": "Update 2 followed 3,072 training games. Paired change vs. the original +0.50 pp, with a 95% interval of -1.34 to +2.34 pp.",
+        "interval": [
+          16.45,
+          24.05
+        ]
+      },
+      {
+        "label": "Round 3",
+        "short": "R3",
+        "wins": 79,
+        "games": 400,
+        "note": "Update 3 followed 3,072 training games. Paired change vs. the original +0.00 pp, with a 95% interval of -2.51 to +2.51 pp.",
+        "interval": [
+          16.18,
+          23.32
+        ]
+      }
+    ],
+    "description": "The original and all three evolved checkpoints each played 400 held-out games against three frozen planning bots, rotating all four seats on the same 100 boards."
+  },
+  {
     "key": "mutations",
     "tab": "Mutations",
     "title": "Neural network mutations",
