@@ -57,6 +57,42 @@ const RESULTS = [
     "description": "The original and all three evolved checkpoints each played 400 held-out games against three frozen planning bots, rotating all four seats on the same 100 boards."
   },
   {
+    "key": "evolution-confirmation",
+    "tab": "Evolution confirmation",
+    "title": "Round 1 vs. frozen planning",
+    "format": "One vs. three",
+    "reference": 25,
+    "max": 40,
+    "trend": false,
+    "selected": 1,
+    "control": 0,
+    "description": "Round 1 and the original each played 3,024 games against three frozen planning bots on fresh boards, rotating through all four seats.",
+    "points": [
+      {
+        "label": "Opening checkpoint (original)",
+        "short": "Original",
+        "wins": 617,
+        "games": 3024,
+        "note": "The original policy evaluated on the same fresh boards.",
+        "interval": [
+          18.99,
+          21.82
+        ]
+      },
+      {
+        "label": "Round 1",
+        "short": "R1",
+        "wins": 614,
+        "games": 3024,
+        "note": "Paired change vs. the original -0.10 pp, with a 95% interval of -0.60 to +0.40 pp. The opening checkpoint remains the reference.",
+        "interval": [
+          18.91,
+          21.7
+        ]
+      }
+    ]
+  },
+  {
     "key": "mutations",
     "tab": "Mutations",
     "title": "Neural network mutations",
