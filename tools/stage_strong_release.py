@@ -37,8 +37,14 @@ def stage(pages, report, report_url, ranking, ident, label):
     incumbent_label=by_id[incumbent]["name"]
     names=[by_id[o]["name"] for o in report["strong_opponents"]]
     artifact=pages/"models"/(ident+".json")
-    dump(artifact,{"architecture":"planning-v2","parameters":report["parameters"],"experiment":report_url})
-    bots.append({"id":ident,"name":label,"group":"Trained models","kind":"planning-v2",
+    config=report.get("candidate",{"architecture":"planning-v2","parameters":report["parameters"]})
+    kind=config["architecture"]
+    if kind not in {"planning-v2","planning-opening-v1"}:
+        raise ValueError("Unsupported release policy architecture")
+    if kind=="planning-opening-v1" and not (pages/"runtime"/"planning_opening.py").exists():
+        raise ValueError("Install the opening policy runtime before stage")
+    dump(artifact,{**config,"experiment":report_url})
+    bots.append({"id":ident,"name":label,"group":"Trained models","kind":kind,
                  "path":"./models/"+ident+".json",
                  "description":"Planning policy tuned against the incumbent and validated on fresh stronger matchups."})
     dump(catalog_path,bots)
