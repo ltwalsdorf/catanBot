@@ -1,0 +1,350 @@
+{
+  "meta": {
+    "experiment": "released trade policy ablation; diagnostic only",
+    "ruleset": "classic-knight-preroll-v1",
+    "rules": {
+      "opponents": [
+        "planning-trade-premium-31",
+        "graph-imitation",
+        "planning"
+      ],
+      "order": "board offset mod 6",
+      "focal_seats": 4,
+      "boards_per_panel": 144,
+      "panel_starts": {
+        "champion-mixed": 5211100,
+        "conservative": 5217100
+      },
+      "conservative_veto": "all three rivals veto net card losses on acceptance, confirmation or counters"
+    },
+    "pages_revision": "3498f32e1e2a17b7f0930d39f02f4035fb7f0b09",
+    "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "focal_config": {
+      "architecture": "planning-trade-premium-v1",
+      "parameters": {
+        "production": 1.3,
+        "diversity": 1.2,
+        "city_resources": 0.35,
+        "road_value": 0.95,
+        "road_reserve": 0.6,
+        "buy_value": 2.0,
+        "army": 1.05,
+        "road_award": 0.45,
+        "trade": 1.05,
+        "trade_rival": 0.35,
+        "robber": 0.5
+      },
+      "snake": {
+        "forecast": 1.25084,
+        "synergy": 0.46095,
+        "road": 0.05037,
+        "city": 1.61618,
+        "port": 0.28155,
+        "floor": 0.07579
+      },
+      "cards": {
+        "monopoly": 0,
+        "plenty": 1.55416,
+        "knight": 0.00788
+      },
+      "counteroffer": {
+        "counter": 2,
+        "risk": 0.3,
+        "urgency": 0.1,
+        "breadth": 0
+      },
+      "monopoly": {
+        "conversion": 1.45536,
+        "denial": 0.82973,
+        "surplus": 0.15845,
+        "patience": 3.91876,
+        "early": 1.62195
+      },
+      "trade_premium": {
+        "minimum": 1.08527,
+        "premium": 0.34115,
+        "opening": 2.31123,
+        "scarcity": 0.90677,
+        "protection": 1.58656
+      },
+      "experiment": "https://github.com/ltwalsdorf/catanBot/blob/42bb688ef94ea10bba83fa865a848ebfe9fa1c20/experiments/challenger-31-trade-premium.json"
+    },
+    "factor_order": [
+      "counters",
+      "opening_offers"
+    ],
+    "variants": {
+      "both-off": [
+        false,
+        false
+      ],
+      "counters-only": [
+        true,
+        false
+      ],
+      "openings-only": [
+        false,
+        true
+      ],
+      "both-on": [
+        true,
+        true
+      ]
+    }
+  },
+  "summary": {
+    "champion-mixed": {
+      "models": {
+        "both-off": {
+          "wins": 145,
+          "games": 576,
+          "rate": 0.2517361111111111,
+          "ci95": [
+            0.2181068646736386,
+            0.2853653575485836
+          ],
+          "unfinished": 0,
+          "mean_vp": 7.347222222222222
+        },
+        "counters-only": {
+          "wins": 180,
+          "games": 576,
+          "rate": 0.3125,
+          "ci95": [
+            0.27717853533110687,
+            0.34782146466889313
+          ],
+          "unfinished": 0,
+          "mean_vp": 7.682291666666667
+        },
+        "openings-only": {
+          "wins": 192,
+          "games": 576,
+          "rate": 0.3333333333333333,
+          "ci95": [
+            0.2975201308782963,
+            0.3691465357883703
+          ],
+          "unfinished": 0,
+          "mean_vp": 7.822916666666667
+        },
+        "both-on": {
+          "wins": 219,
+          "games": 576,
+          "rate": 0.3802083333333333,
+          "ci95": [
+            0.34892414942701194,
+            0.4114925172396547
+          ],
+          "unfinished": 0,
+          "mean_vp": 8.043402777777779
+        }
+      },
+      "paired_contrasts": {
+        "both-on minus both-off": {
+          "gain": 0.1284722222222222,
+          "ci95": [
+            0.08610129146893405,
+            0.17084315297551037
+          ]
+        },
+        "counters-only minus both-off": {
+          "gain": 0.06076388888888889,
+          "ci95": [
+            0.01832135573204654,
+            0.10320642204573124
+          ]
+        },
+        "openings-only minus both-off": {
+          "gain": 0.08159722222222222,
+          "ci95": [
+            0.03482022388849398,
+            0.12837422055595046
+          ]
+        },
+        "both-on minus counters-only": {
+          "gain": 0.06770833333333333,
+          "ci95": [
+            0.025549098111255483,
+            0.10986756855541117
+          ]
+        },
+        "both-on minus openings-only": {
+          "gain": 0.046875,
+          "ci95": [
+            0.005062903129168232,
+            0.08868709687083176
+          ]
+        },
+        "interaction: both-on + both-off minus single-feature variants": {
+          "gain": -0.013888888888888888,
+          "ci95": [
+            -0.07377258577480117,
+            0.045994807997023386
+          ]
+        }
+      },
+      "trades": {
+        "both-off": {
+          "premium_offered": 0,
+          "premium_countered": 0,
+          "offer_completed": 0,
+          "counter_completed": 0
+        },
+        "counters-only": {
+          "premium_offered": 0,
+          "premium_countered": 1760,
+          "offer_completed": 0,
+          "counter_completed": 1268
+        },
+        "openings-only": {
+          "premium_offered": 2182,
+          "premium_countered": 0,
+          "offer_completed": 1109,
+          "counter_completed": 0
+        },
+        "both-on": {
+          "premium_offered": 2032,
+          "premium_countered": 1725,
+          "offer_completed": 921,
+          "counter_completed": 1227
+        }
+      }
+    },
+    "conservative": {
+      "models": {
+        "both-off": {
+          "wins": 168,
+          "games": 576,
+          "rate": 0.2916666666666667,
+          "ci95": [
+            0.25618053227214954,
+            0.32715280106118383
+          ],
+          "unfinished": 0,
+          "mean_vp": 7.694444444444445
+        },
+        "counters-only": {
+          "wins": 174,
+          "games": 576,
+          "rate": 0.3020833333333333,
+          "ci95": [
+            0.2676392981482819,
+            0.3365273685183847
+          ],
+          "unfinished": 0,
+          "mean_vp": 7.717013888888889
+        },
+        "openings-only": {
+          "wins": 159,
+          "games": 576,
+          "rate": 0.2760416666666667,
+          "ci95": [
+            0.23872376917116395,
+            0.3133595641621694
+          ],
+          "unfinished": 0,
+          "mean_vp": 7.352430555555555
+        },
+        "both-on": {
+          "wins": 153,
+          "games": 576,
+          "rate": 0.265625,
+          "ci95": [
+            0.2314038372027285,
+            0.2998461627972715
+          ],
+          "unfinished": 0,
+          "mean_vp": 7.355902777777778
+        }
+      },
+      "paired_contrasts": {
+        "both-on minus both-off": {
+          "gain": -0.026041666666666668,
+          "ci95": [
+            -0.07126973401911334,
+            0.019186400685779998
+          ]
+        },
+        "counters-only minus both-off": {
+          "gain": 0.010416666666666666,
+          "ci95": [
+            -0.01641609024413815,
+            0.037249423577471484
+          ]
+        },
+        "openings-only minus both-off": {
+          "gain": -0.015625,
+          "ci95": [
+            -0.05580164699514307,
+            0.02455164699514307
+          ]
+        },
+        "both-on minus counters-only": {
+          "gain": -0.036458333333333336,
+          "ci95": [
+            -0.08044480092614768,
+            0.007528134259481012
+          ]
+        },
+        "both-on minus openings-only": {
+          "gain": -0.010416666666666666,
+          "ci95": [
+            -0.04586170535035648,
+            0.025028372017023154
+          ]
+        },
+        "interaction: both-on + both-off minus single-feature variants": {
+          "gain": -0.020833333333333332,
+          "ci95": [
+            -0.06279331491567026,
+            0.021126648249003597
+          ]
+        }
+      },
+      "trades": {
+        "both-off": {
+          "premium_offered": 0,
+          "premium_countered": 0,
+          "offer_completed": 0,
+          "counter_completed": 0
+        },
+        "counters-only": {
+          "premium_offered": 0,
+          "premium_countered": 2292,
+          "offer_completed": 0,
+          "counter_completed": 0
+        },
+        "openings-only": {
+          "premium_offered": 2721,
+          "premium_countered": 0,
+          "offer_completed": 0,
+          "counter_completed": 0
+        },
+        "both-on": {
+          "premium_offered": 2681,
+          "premium_countered": 2507,
+          "offer_completed": 0,
+          "counter_completed": 0
+        }
+      }
+    }
+  },
+  "board_results": {
+    "path": "experiments/trade-premium-path-ablation-31.boards.json.gz",
+    "sha256": "2cecd75ebafad6dd732cce39b4634c362fa504d38f56038d3a1ae22fc8a4863c",
+    "encoding": "gzip JSON",
+    "row_fields": [
+      "board_seed",
+      "wins",
+      "games",
+      "unfinished",
+      "total_final_vp",
+      "premium_offers",
+      "premium_counters",
+      "premium_offers_completed",
+      "premium_counters_completed"
+    ]
+  },
+  "verification": "Four out-of-panel exact full-action traces matched the released Trade Premium 31 with both features on and Monopoly 22 with both features off."
+}

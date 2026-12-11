@@ -27,8 +27,8 @@ def stage(pages, report, report_url, ranking, ident, label):
         raise ValueError("Planning model runtime has not been deployed")
     rank_path=pages/"opponent-ranks.json"
     ranks=json.loads(rank_path.read_text())
-    for key in ("seed","opponents","seatRotations","boards"):
-        if ranks["panel"][key]!=ranking["panel"][key]:raise ValueError("Mismatched ranking panel "+key)
+    for key in ("seed","opponents","seatRotations","boards","ruleset"):
+        if ranks["panel"].get(key)!=ranking["panel"].get(key):raise ValueError("Mismatched ranking panel "+key)
     if set(ranks["models"])!={b["id"] for b in bots if b.get("available") is not False}:
         raise ValueError("Refresh existing rankings first")
     row=ranking["models"][ident]
@@ -39,7 +39,7 @@ def stage(pages, report, report_url, ranking, ident, label):
     artifact=pages/"models"/(ident+".json")
     config=report.get("candidate",{"architecture":"planning-v2","parameters":report["parameters"]})
     kind=config["architecture"]
-    if kind not in {"planning-v2","planning-opening-v1","planning-trade-v1","planning-cards-v1","planning-synergy-v1","planning-routes-v1","planning-discard-v1","planning-robber-v1","planning-main-v1","planning-snake-v1","planning-snake-cards-v1","planning-road-finish-v1","planning-conversion-v1","planning-launch-road-v1","planning-economy-v1","planning-deck-race-v1","planning-adaptive-draft-v1","planning-endgame-v1","planning-counteroffer-v1","planning-road-defense-v1","planning-monopoly-v1","planning-knight-window-v1","planning-opening-rollouts-v1","planning-seven-risk-v1","planning-hidden-points-v1","planning-buy-rollouts-v1","planning-build-pair-v1","planning-knight-rollouts-v1","planning-choice-mix-v1","planning-trade-premium-v1"}:
+    if kind not in {"planning-v2","planning-opening-v1","planning-trade-v1","planning-cards-v1","planning-synergy-v1","planning-routes-v1","planning-discard-v1","planning-robber-v1","planning-main-v1","planning-snake-v1","planning-snake-cards-v1","planning-road-finish-v1","planning-conversion-v1","planning-launch-road-v1","planning-economy-v1","planning-deck-race-v1","planning-adaptive-draft-v1","planning-endgame-v1","planning-counteroffer-v1","planning-road-defense-v1","planning-monopoly-v1","planning-knight-window-v1","planning-opening-rollouts-v1","planning-seven-risk-v1","planning-hidden-points-v1","planning-buy-rollouts-v1","planning-build-pair-v1","planning-knight-rollouts-v1","planning-choice-mix-v1","planning-trade-premium-v1","planning-trade-adaptive-v1"}:
         raise ValueError("Unsupported release policy architecture")
     if kind=="planning-opening-v1" and not (pages/"runtime"/"planning_opening.py").exists():
         raise ValueError("Install the opening policy runtime before stage")
@@ -95,6 +95,8 @@ def stage(pages, report, report_url, ranking, ident, label):
         raise ValueError("Shared choice runtime is missing")
     if kind=="planning-trade-premium-v1" and not (pages/"runtime"/"planning_trade_premium.py").exists():
         raise ValueError("Premium trade runtime is missing")
+    if kind=="planning-trade-adaptive-v1" and not (pages/"runtime"/"planning_trade_adaptive.py").exists():
+        raise ValueError("Adaptive trade runtime is missing")
     if kind=="planning-knight-window-v1" and not (pages/"runtime"/"planning_knight_window.py").exists():
         raise ValueError("Install the Knight timing runtime before stage")
     if kind=="planning-opening-rollouts-v1" and not (pages/"runtime"/"planning_opening_rollouts.py").exists():
@@ -120,7 +122,11 @@ def stage(pages, report, report_url, ranking, ident, label):
                "description":"Every candidate and its matched control each faced "+", ".join(names)+
                              " on the same boards with four focal seats and six balanced opponent orders.",
                "trend":True,"points":[]}
+        if report.get("ruleset"):
+            group["ruleset"]=report["ruleset"]
         data.insert(0,group)
+    elif report.get("ruleset") and group.get("ruleset")!=report["ruleset"]:
+        raise ValueError("Do not mix validation rulesets in a single series")
     score=strong["summary"]["candidate"];control=strong["summary"]["incumbent"]
     gap=strong["paired"];guard=mirror["summary"]["candidate"]
     group["points"].append({"label":label,"short":label,
