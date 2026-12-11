@@ -54,9 +54,11 @@ async function evaluate(e) {
     if (files.length && !numpy) numpy=py.loadPackage('numpy').catch(e=>{numpy=null;throw e;});
     const modelPaths=Object.fromEntries(await Promise.all(files.map(async bot=>[bot.id,await modelPath(py,bot)])));
     if (files.length) await numpy;
-    return invoke(py,{op:'start',seed:e.seed>>>0,opponents:e.opponents,names:bots.map(b=>b.name),modelPaths});
+    const names=bots.map((b,i)=>bots.filter(x=>x.name===b.name).length>1?b.name+' · Seat '+(i+2):b.name);
+    return invoke(py,{op:'start',seed:e.seed>>>0,opponents:e.opponents,names,modelPaths});
   }
   if (e.op==='act') return invoke(py,{op:'act',id:e.action,args:e.args??null});
+  if (e.op==='advance') return invoke(py,{op:'advance',skip:e.skip===true});
   throw new Error('Unknown game request.');
 }
 let queue=Promise.resolve();

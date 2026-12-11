@@ -102,13 +102,22 @@ def verify_models(root):
         game=BrowserGame(103,[row["id"],"scripted","planning"],[row["name"],"Scripted","Planning"],{row["id"]:path})
         for _ in range(4):
             game.act(game.snapshot()["actions"][0]["id"],None)
+            game.advance_bots(skip=True)
         assert game.snapshot()["phase"]=="roll",row["id"]
         print("Verified:",row["id"])
 
 def bump_version(root):
     digest=hashlib.sha256()
-    for p in sorted(root.glob("*")):
-        if p.is_file() and p.name!="sw.js": digest.update(p.read_bytes())
+    candidates = [p for p in root.iterdir()
+                  if p.is_file() and p.name not in {"sw.js", "PAGES.md", ".gitattributes"}
+                  and p.suffix in {".html", ".css", ".js", ".json", ".webmanifest", ".png", ".svg"}]
+    for directory, suffixes in (
+        ("runtime", {".py"}), ("models", {".npz"}), ("vendor/pyodide", {".js", ".wasm", ".whl", ".zip", ".json"})
+    ):
+        candidates.extend(p for p in (root/directory).rglob("*") if p.is_file() and p.suffix in suffixes)
+    for p in sorted(candidates):
+        digest.update(p.relative_to(root).as_posix().encode())
+        digest.update(p.read_bytes())
     f=root/"sw.js"
     f.write_text(re.sub(r"catanBot-pwa-[a-zA-Z0-9]+","catanBot-pwa-"+digest.hexdigest()[:12],
                         f.read_text("utf-8"),count=1),"utf-8")

@@ -14,7 +14,9 @@ function show(){
     tab.setAttribute('aria-selected',String(shown)); tab.tabIndex=shown?0:-1;
     panel.hidden=!shown;
   }
-  if (active()==='play') playModule.activate();
+  const playing=active()==='play';
+  document.querySelector('meta[name=theme-color]').content=playing?'#131c2d':'#182b22';
+  if (playing) playModule.activate(); else playModule.deactivate();
 }
 for (const [key,[tab]] of Object.entries(views)) {
   tab.addEventListener('click',()=>{location.hash=key==='play'?'#/play':'#/';});

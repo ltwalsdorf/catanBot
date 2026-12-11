@@ -30,5 +30,6 @@ async function call(op,args={}) {
 export const engine={
   catalog:()=>call('catalog'),
   start:setup=>call('start',setup),
+  advance:(options={})=>call('advance',options),
   act:action=>typeof action==='string'?call('act',{action}):call('act',{action:action.id,args:action.args}),
 };

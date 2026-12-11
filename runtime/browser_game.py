@@ -1,6 +1,5 @@
 """The existing simulation engine, exposed to the browser's game worker."""
 import json
-from dataclasses import replace
 from pathlib import Path
 from math import sqrt
 
@@ -28,6 +27,16 @@ LABELS = {"settlement":"Build settlement", "city":"Upgrade to city", "road":"Bui
           "skip":"Skip free road"}
 CARDS = {"knight":"Knight", "plenty":"Year of Plenty", "roads":"Road Building",
          "monopoly":"Monopoly", "point":"Victory point"}
+
+MOVE_LABELS = {
+    "settlement": "Built a settlement", "city": "Upgraded to a city", "road": "Built a road",
+    "robber": "Moved the robber", "end": "Ended the turn", "buy": "Bought a development card",
+    "knight": "Played a Knight", "plenty": "Played Year of Plenty", "roads": "Played Road Building",
+    "monopoly": "Played Monopoly", "bank": "Traded with the bank", "offer": "Offered a trade",
+    "counter": "Made a counteroffer", "accept": "Accepted a trade", "reject": "Rejected a trade",
+    "confirm": "Completed a trade", "cancel": "Canceled a trade", "discard": "Discarded cards",
+    "skip": "Skipped a free road",
+}
 
 def cards(values):
     return dict(zip(RESOURCES, values))
@@ -63,15 +72,44 @@ class BrowserGame:
                 bots.append(cls(model, bot_seed, seat))
         self.sim = Simulation(seed, bots, resource_observers=True)
         self.game = self.sim.game
-        self.continue_bots()
+        self.last_move = None
 
-    def continue_bots(self):
-        for _ in range(512):
+    def apply(self, action):
+        """Apply an action once, then expose only its public-facing summary."""
+        seat = self.game.actor
+        self.sim.advance(action)
+        kind, args = action.kind, action.args
+        move = {"seat": seat, "kind": kind, "sequence": len(self.sim.actions),
+                "label": MOVE_LABELS.get(kind, LABELS.get(kind, kind))}
+        if kind in ("settlement", "city", "road", "robber"):
+            move["target"] = args[0]
+        if kind == "robber" and args[1] is not None:
+            move["victim"] = args[1]
+        if kind == "roll":
+            move["roll"] = self.game.previous_roll
+            move["label"] = f"Rolled {move['roll']}"
+        if kind == "discard":
+            move["label"] = f"Discarded {sum(args)} cards"
+        elif kind == "bank":
+            give, take = args
+            move["label"] = f"Traded {self.game.rate(seat, give)} {RESOURCES[give]} for 1 {RESOURCES[take]} at the bank"
+        elif kind in ("offer", "counter"):
+            target, give, take = args
+            move["label"] = f"Offered {bundle_text(give)} for {bundle_text(take)}"
+            if target is not None:
+                move["targetSeat"] = target
+        # Never serialize arbitrary action arguments, drawn cards, or stolen resources.
+        self.last_move = move
+
+    def advance_bots(self, *, skip=False):
+        """Reveal one bot decision, or finish the current non-human stretch."""
+        for _ in range(512 if skip else 1):
             if self.game.actor == 0 or self.game.winner is not None:
                 return
             bot, view = self.sim.decision()
-            self.sim.advance(bot.choose(view))
-        raise RuntimeError("Bots did not reach the next human decision")
+            self.apply(bot.choose(view))
+        if skip and self.game.actor != 0 and self.game.winner is None:
+            raise RuntimeError("Bots did not reach the next human decision")
 
     def act(self, action_id, args):
         if self.game.actor != 0 or self.game.winner is not None:
@@ -89,8 +127,9 @@ class BrowserGame:
             action = Action(action.kind, freeze(args))
         elif args is not None:
             raise ValueError("Unexpected action parameters")
-        self.sim.advance(action)
-        self.continue_bots()
+        # Validation first keeps stale or invalid human input from advancing action IDs.
+        self.game.validate(action)
+        self.apply(action)
 
     def action_info(self, i, action):
         kind, args = action.kind, action.args
@@ -151,6 +190,12 @@ class BrowserGame:
                      "largestArmy":g.army_award==seat, "longestRoad":g.road_award==seat}
             if seat == 0:
                 entry["devCards"] = [CARDS[k] for k,_ in h.development]
+                entry["devHand"] = [
+                    {"key": kind, "label": CARDS[kind],
+                     "locked": kind != "point" and (acquired_turn >= g.turn or g.played),
+                     "passive": kind == "point"}
+                    for kind, acquired_turn in h.development
+                ]
             players.append(entry)
         tiles, vertices = [], []
         for i,c in enumerate(CENTERS):
@@ -167,7 +212,8 @@ class BrowserGame:
                   "give":cards(g.offer.give),"take":cards(g.offer.take),"accepted":g.accepted}
         history=[line for e in v.events[-180:] if (line:=self.event_info(e))]
         return {"seed":self.seed,"phase":g.phase,"turn":g.turn,"activePlayer":g.active,
-                "actor":g.actor,"players":players,"board":{"tiles":tiles,"vertices":vertices,"edges":edges,"ports":ports},
+                "actor":g.actor if g.winner is None else None,"lastMove":self.last_move,
+                "players":players,"board":{"tiles":tiles,"vertices":vertices,"edges":edges,"ports":ports},
                 "actions":[self.action_info(i,a) for i,a in enumerate(v.actions)],
                 "history":history[-45:],"winner":g.winner,"dice":g.previous_roll,"offer":offer,
                 "bank":cards(g.bank),"developmentRemaining":len(g.deck)}
@@ -190,6 +236,9 @@ def run_request(raw):
     elif what["op"] == "act":
         if _current is None: raise ValueError("Start a new game first")
         _current.act(what["id"],what.get("args"))
+    elif what["op"] == "advance":
+        if _current is None: raise ValueError("Start a new game first")
+        _current.advance_bots(skip=what.get("skip") is True)
     else:
         raise ValueError("Unknown game operation")
     return json.dumps(_current.snapshot())
