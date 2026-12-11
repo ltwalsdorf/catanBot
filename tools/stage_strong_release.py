@@ -39,7 +39,7 @@ def stage(pages, report, report_url, ranking, ident, label):
     artifact=pages/"models"/(ident+".json")
     config=report.get("candidate",{"architecture":"planning-v2","parameters":report["parameters"]})
     kind=config["architecture"]
-    if kind not in {"planning-v2","planning-opening-v1","planning-trade-v1","planning-cards-v1","planning-synergy-v1","planning-routes-v1","planning-discard-v1","planning-robber-v1","planning-main-v1","planning-snake-v1","planning-snake-cards-v1","planning-road-finish-v1","planning-conversion-v1","planning-launch-road-v1","planning-economy-v1","planning-deck-race-v1","planning-adaptive-draft-v1","planning-endgame-v1","planning-counteroffer-v1","planning-road-defense-v1","planning-monopoly-v1","planning-knight-window-v1","planning-opening-rollouts-v1","planning-seven-risk-v1","planning-hidden-points-v1","planning-buy-rollouts-v1","planning-build-pair-v1","planning-knight-rollouts-v1","planning-choice-mix-v1","planning-trade-premium-v1","planning-trade-adaptive-v1","planning-trade-fallback-v1","planning-trade-retry-v1","planning-trade-followthrough-v1","planning-trade-defense-v1","planning-trade-investment-v1"}:
+    if kind not in {"planning-v2","planning-opening-v1","planning-trade-v1","planning-cards-v1","planning-synergy-v1","planning-routes-v1","planning-discard-v1","planning-robber-v1","planning-main-v1","planning-snake-v1","planning-snake-cards-v1","planning-road-finish-v1","planning-conversion-v1","planning-launch-road-v1","planning-economy-v1","planning-deck-race-v1","planning-adaptive-draft-v1","planning-endgame-v1","planning-counteroffer-v1","planning-road-defense-v1","planning-monopoly-v1","planning-knight-window-v1","planning-opening-rollouts-v1","planning-seven-risk-v1","planning-hidden-points-v1","planning-buy-rollouts-v1","planning-build-pair-v1","planning-knight-rollouts-v1","planning-choice-mix-v1","planning-trade-premium-v1","planning-trade-adaptive-v1","planning-trade-fallback-v1","planning-trade-retry-v1","planning-trade-followthrough-v1","planning-trade-defense-v1","planning-trade-investment-v1","planning-bank-conversion-v1"}:
         raise ValueError("Unsupported release policy architecture")
     if kind=="planning-opening-v1" and not (pages/"runtime"/"planning_opening.py").exists():
         raise ValueError("Install the opening policy runtime before stage")
@@ -107,6 +107,8 @@ def stage(pages, report, report_url, ranking, ident, label):
         raise ValueError("Trade defense runtime is missing")
     if kind=="planning-trade-investment-v1" and not (pages/"runtime"/"planning_trade_investment.py").exists():
         raise ValueError("Trade investment runtime is missing")
+    if kind=="planning-bank-conversion-v1" and not (pages/"runtime"/"planning_bank_conversion.py").exists():
+        raise ValueError("Bank conversion runtime is missing")
     if kind=="planning-knight-window-v1" and not (pages/"runtime"/"planning_knight_window.py").exists():
         raise ValueError("Install the Knight timing runtime before stage")
     if kind=="planning-opening-rollouts-v1" and not (pages/"runtime"/"planning_opening_rollouts.py").exists():
