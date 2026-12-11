@@ -21,6 +21,11 @@ def projected_length(buildings, roads, seat, edge):
     return longest_road(buildings, projected, seat)
 
 
+def opens_settlement_site(view, edge):
+    return any(distance == 0 for _, distance in
+               road_expansion_sites(view.buildings, view.roads, view.seat, edge))
+
+
 class RoadFeatures:
     def __init__(self, view, groups):
         self.details = {}

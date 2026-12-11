@@ -8,9 +8,11 @@ from pathlib import Path
 import torch
 
 from ppo_beliefs import robber_details
+from ppo_graph import action_nodes
 from ppo_policy import KIND_INDEX, PpoBot
 from run import simulate
 from simulator import SEATS, longest_road
+from strategy_policy import StrategicBot
 from train_ppo import ROAD_WEIGHTS, load_checkpoint
 from weighted_bot import PLANNING_WEIGHTS, WeightedBot
 
@@ -98,8 +100,10 @@ class RobberAudit:
             options, details = bot.detail_inputs(view, prepared, kind.item())
             if tuple(options) != view.actions:
                 raise ValueError("Robber audit requires identical action ordering")
-            embedding = bot.model.encoder(prepared.state)
-            logits = bot.model.detail_distribution(embedding, kind, details).logits
+            embedding, nodes = bot.model.encode(prepared.state)
+            node_indices = action_nodes(options) if nodes is not None else None
+            logits = bot.model.detail_distribution(embedding, kind, details,
+                                                   nodes=nodes, node_indices=node_indices).logits
             scores.append(sum(torch.dot(logits[indices].softmax(0), value[indices]).item()
                               for indices in targets))
         self.candidate_value += scores[0]
@@ -113,7 +117,7 @@ class RobberAudit:
                   f"reference {self.reference_value/self.tiles:.4f}")
 
 
-class AuditedBot(PpoBot):
+class AuditedBot(StrategicBot):
     def __init__(self, model, seed, seat, audit, *, robber_audit=None, reference=None):
         super().__init__(model, seed, seat)
         self.teacher = WeightedBot(seed, seat, ROAD_WEIGHTS)

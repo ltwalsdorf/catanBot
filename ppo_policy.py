@@ -1,5 +1,5 @@
 """Player-visible features, legal action masks, and the PPO actor-critic."""
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from functools import lru_cache
 
 import torch
@@ -8,6 +8,7 @@ from torch.distributions import Categorical
 
 from board import CENTERS, EDGES, POINTS, TOUCHES
 from ppo_beliefs import BELIEF_DETAIL_SIZE, BELIEF_STATE_SIZE, opponent_affordability, robber_details
+from ppo_graph import BOARD_SECTIONS, TILE_CHANNELS, GraphEncoder, action_nodes, port_features
 from ppo_opening import OPENING_DETAIL_SIZE, opening_details
 from ppo_road import ROAD_DETAIL_SIZE, ROAD_STATE_SIZE, RoadFeatures
 from ppo_trade import TRADE_DETAIL_SIZE, TRADE_STATE_SIZE, TradeFeatures
@@ -25,8 +26,9 @@ KIND_INDEX = {kind: i for i, kind in enumerate(KINDS)}
 RESOURCES = range(len(ZERO))
 SINGLE = tuple(bundle([r]) for r in RESOURCES)
 CERTAIN = torch.ones(1)
-STATE_SIZE = (len(PHASES) + 2 + 9*len(CENTERS) + 5*len(POINTS) + 4*len(EDGES)
-              + 9*8 + 4*11 + 2*len(CARDS) + 5 + 18)
+STATE_PREFIX_SIZE = len(PHASES) + 2
+GLOBAL_STATE_SIZE = STATE_PREFIX_SIZE + len(SEATS)*11 + 2*len(CARDS) + 5 + 18
+STATE_SIZE = GLOBAL_STATE_SIZE + sum(BOARD_SECTIONS[:3]) + 9*8
 DETAIL_SIZE = 3 + 4 + 2*len(ZERO) + 1
 WIDTH = 96
 
@@ -64,14 +66,14 @@ def ownership_features(buildings, roads, seat):
     return tuple(features)
 
 
-def state_features(view, tracker, trade=None, road=None, *, belief_features=False):
+def state_features(view, tracker, trade=None, road=None, *, belief_features=False, graph=False):
     state = [float(view.phase == phase) for phase in PHASES]
     state.extend((min(view.turn, 400)/400, view.development_remaining/25))
     tiles, ports = terrain_features(view.board)
     state.extend(tiles)
-    state[len(PHASES) + 2 + view.robber*9 + 8] = 1.0
+    state[STATE_PREFIX_SIZE + (view.robber + 1)*TILE_CHANNELS - 1] = 1.0
     state.extend(ownership_features(view.buildings, view.roads, view.seat))
-    state.extend(ports)
+    state.extend(port_features(view.board) if graph else ports)
     for offset in SEATS:
         seat = (view.seat+offset) % len(SEATS)
         state.extend((view.scores[seat]/10, view.hand_sizes[seat]/30,
@@ -169,6 +171,7 @@ class Decision:
     kind: int
     details: torch.Tensor
     choice: int
+    node_indices: torch.Tensor | None = field(default=None, kw_only=True)
 
 
 @dataclass
@@ -179,24 +182,32 @@ class Sample(Decision):
 
 class ActorCritic(nn.Module):
     def __init__(self, *, trade_features=False, road_features=False, opening_features=False,
-                 belief_features=False):
+                 belief_features=False, graph=False):
         super().__init__()
         self.trade_features = trade_features
         self.road_features = road_features
         self.opening_features = opening_features
         self.belief_features = belief_features
-        state_size = (STATE_SIZE + TRADE_STATE_SIZE*trade_features
-                      + ROAD_STATE_SIZE*road_features + BELIEF_STATE_SIZE*belief_features)
+        self.graph = graph
+        extra_state = (TRADE_STATE_SIZE*trade_features + ROAD_STATE_SIZE*road_features
+                       + BELIEF_STATE_SIZE*belief_features)
         detail_size = (DETAIL_SIZE + TRADE_DETAIL_SIZE*trade_features
                        + ROAD_DETAIL_SIZE*road_features + OPENING_DETAIL_SIZE*opening_features
                        + BELIEF_DETAIL_SIZE*belief_features)
-        self.encoder = nn.Sequential(nn.Linear(state_size, WIDTH), nn.Tanh(),
-                                     nn.Linear(WIDTH, WIDTH), nn.Tanh())
+        if graph:
+            self.encoder = GraphEncoder(STATE_PREFIX_SIZE, GLOBAL_STATE_SIZE + extra_state, WIDTH)
+        else:
+            self.encoder = nn.Sequential(nn.Linear(STATE_SIZE + extra_state, WIDTH), nn.Tanh(),
+                                         nn.Linear(WIDTH, WIDTH), nn.Tanh())
         self.types = nn.Linear(WIDTH, len(KINDS))
         self.value = nn.Linear(WIDTH, 1)
         self.kind_embedding = nn.Embedding(len(KINDS), WIDTH)
         self.detail = nn.Linear(detail_size, WIDTH)
         self.detail_score = nn.Linear(WIDTH, 1)
+
+    def encode(self, state):
+        encoded = self.encoder(state)
+        return encoded if self.graph else (encoded, None)
 
     def type_distribution(self, embedding, mask):
         return Categorical(logits=self.types(embedding).masked_fill(~mask, -torch.inf),
@@ -205,8 +216,11 @@ class ActorCritic(nn.Module):
     def score_details(self, context, details):
         return self.detail_score(torch.tanh(context + self.detail(details))).squeeze(-1)
 
-    def detail_distribution(self, embedding, kind, details, mask=None):
+    def detail_distribution(self, embedding, kind, details, mask=None, *, nodes=None, node_indices=None):
         context = (embedding + self.kind_embedding(kind)).unsqueeze(-2)
+        if nodes is not None:
+            indices = node_indices.unsqueeze(-1).expand(*node_indices.shape, nodes.shape[-1])
+            context = context + nodes.gather(-2, indices)
         logits = self.score_details(context, details)
         if mask is not None:
             logits = logits.masked_fill(~mask, -torch.inf)
@@ -275,7 +289,7 @@ class PpoBot:
         trade = TradeFeatures(view, self.tracker, groups) if self.model.trade_features else None
         road = RoadFeatures(view, groups) if self.model.road_features else None
         state = state_features(view, self.tracker, trade, road,
-                               belief_features=self.model.belief_features)
+                               belief_features=self.model.belief_features, graph=self.model.graph)
         return PolicyInput(groups, mask, state, trade, road)
 
     def detail_inputs(self, view, prepared, kind):
@@ -291,22 +305,28 @@ class PpoBot:
         elif action.kind == "counter":
             self.last_counter = turn
 
+    def finish_choice(self, view, action, *, prepared=None, embedding=None, nodes=None):
+        self.remember(action, view.turn)
+        return action
+
     @torch.no_grad()
     def choose(self, view):
         prepared = self.prepare(view)
         if isinstance(prepared, Action):
             return prepared
-        embedding = self.model.encoder(prepared.state)
+        embedding, nodes = self.model.encode(prepared.state)
         kinds = self.model.type_distribution(embedding, prepared.mask)
         kind = torch.multinomial(kinds.probs, 1, generator=self.rng).squeeze(0)
         options, details = self.detail_inputs(view, prepared, kind.item())
-        choices = self.model.detail_distribution(embedding, kind, details)
+        node_indices = action_nodes(options) if nodes is not None else None
+        choices = self.model.detail_distribution(embedding, kind, details,
+                                                 nodes=nodes, node_indices=node_indices)
         choice = torch.multinomial(choices.probs, 1, generator=self.rng).squeeze(0)
-        action = options[choice.item()]
-        self.remember(action, view.turn)
+        action = self.finish_choice(view, options[choice.item()], prepared=prepared,
+                                    embedding=embedding, nodes=nodes)
         if self.samples is not None:
             self.samples.append(Sample(
                 prepared.state, prepared.mask, kind.item(), details, choice.item(),
                 (kinds.log_prob(kind) + choices.log_prob(choice)).item(),
-                self.model.value(embedding).item()))
+                self.model.value(embedding).item(), node_indices=node_indices))
         return action

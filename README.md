@@ -253,3 +253,115 @@ The screen plays 400 games per checkpoint against frozen planning, with one cand
 Use `--stage promotion` with the same checkpoints for 3,024 games per checkpoint on a separate seed range. Use `--weighted-opponent road` for another comparison against the road-aware weighted bot after a clear planning gain.
 
 The hand-probability checkpoint won 80/400 games (20.0%) in the screen. The opening checkpoint won 84/400 (21.0%) against the same opponent on the same seeds. The paired difference was -1.0 percentage point, with a 95% interval of -5.5 to +3.5 points. The screen gave no clear gain, so the opening checkpoint remains the reference and the promotion run was skipped.
+
+## PPO fine-tuning against frozen planning
+
+Use `--training-opponent planning` to fine-tune with one learner against three frozen planning bots. The learner rotates seats and receives a reward of one for a win and zero otherwise. Four updates at a learning rate of `0.0001` collected 16,605 learner decisions and 45 wins across 167 training games.
+
+```powershell
+.\.venv\Scripts\python.exe train_ppo.py train --initialize-from checkpoints/imitation-trade-road-opening.pt --training-opponent planning --updates 4 --batch-actions 4096 --learning-rate 0.0001 --seed 1400000 --checkpoint checkpoints/ppo-opening-vs-planning.pt
+.\.venv\Scripts\python.exe benchmark_ppo.py --stage screen --candidate-checkpoint checkpoints/ppo-opening-vs-planning.pt --control-checkpoint checkpoints/imitation-trade-road-opening.pt --seed 1401000 --workers 7 --batch-size 12
+```
+
+On the 100 held-out seeds with four seat rotations each, the fine-tuned checkpoint won 92/400 games (23.00%) and the starting checkpoint won 93/400 (23.25%). The paired difference was -0.25 percentage points, with a 95% interval of -4.0 to +3.5 points. The opening imitation checkpoint remains the reference. The candidate skipped the promotion benchmark because the interval included zero.
+
+## Neuroevolution
+
+Generate six independent copies of the opening imitation checkpoint. Each mutation adds Gaussian noise to the parameters that control action selection, with a standard deviation of 2.5%, 5%, or 10% of each tensor's root mean square weight. There are two draws at each scale. The value head is preserved. The first mutation uses seed 1499000, and the other five use the next five seeds.
+
+```powershell
+.\.venv\Scripts\python.exe mutate_ppo.py checkpoints/imitation-trade-road-opening.pt checkpoints/neuroevolution-01 --seed 1499000
+$mutationArguments = foreach ($index in 1..6) { '--candidate-checkpoint'; "checkpoints/neuroevolution-01/mutation-$index.pt" }
+.\.venv\Scripts\python.exe benchmark_ppo.py --stage screen @mutationArguments --control-checkpoint checkpoints/imitation-trade-road-opening.pt --seed 1500000 --workers 7 --batch-size 12 --output checkpoints/neuroevolution-01/screen.json
+.\.venv\Scripts\python.exe benchmark_ppo.py --stage promotion --candidate-checkpoint checkpoints/neuroevolution-01/mutation-1.pt --control-checkpoint checkpoints/imitation-trade-road-opening.pt --seed 1510000 --workers 9 --batch-size 12 --output checkpoints/neuroevolution-01/confirmation.json
+```
+
+The screen evaluated the parent and all six variants against three frozen planning bots on the same 100 boards from all four seats. The top-scoring candidate advanced to a 3,024-game comparison on fresh boards.
+
+| Checkpoint | Noise scale | Screen wins | Change vs. parent |
+|---|---:|---:|---:|
+| Parent | | 90/400 (22.50%) | |
+| Mutation 1 | 2.5% | 96/400 (24.00%) | +1.50 pp |
+| Mutation 2 | 2.5% | 90/400 (22.50%) | 0.00 pp |
+| Mutation 3 | 5% | 90/400 (22.50%) | 0.00 pp |
+| Mutation 4 | 5% | 92/400 (23.00%) | +0.50 pp |
+| Mutation 5 | 10% | 89/400 (22.25%) | -0.25 pp |
+| Mutation 6 | 10% | 73/400 (18.25%) | -4.25 pp |
+
+Mutation 1 won 629/3,024 games (20.80%) in confirmation. The parent won 628/3,024 (20.77%). The paired change was +0.03 percentage points, with a 95% interval of -0.83 to +0.90 points. The opening imitation checkpoint remains the reference.
+
+## Evolution strategies
+
+Each update starts from the previous checkpoint and tests 12 pairs of opposite Gaussian perturbations. Noise uses 5% of the root mean square weight of each policy tensor. Each pair plays both variants against three frozen planning bots on the same 32 boards from all four seats. The update weights each direction by the difference in its two win rates, using a learning rate of `0.10`. Each round uses new board and mutation seeds and completes 3,072 training games. The value head is preserved.
+
+```powershell
+.\.venv\Scripts\python.exe evolve_ppo.py checkpoints/imitation-trade-road-opening.pt checkpoints/evolution-strategies-01 --rounds 3 --pairs 12 --seeds 32 --workers 9 --batch-size 12
+$candidates = foreach ($round in 1..3) { '--candidate-checkpoint'; "checkpoints/evolution-strategies-01/round-$round.pt" }
+.\.venv\Scripts\python.exe benchmark_ppo.py --stage screen @candidates --control-checkpoint checkpoints/imitation-trade-road-opening.pt --seed 1610000 --workers 9 --batch-size 12 --output checkpoints/evolution-strategies-01/screen.json
+.\.venv\Scripts\python.exe benchmark_ppo.py --stage promotion --candidate-checkpoint checkpoints/evolution-strategies-01/round-1.pt --control-checkpoint checkpoints/imitation-trade-road-opening.pt --seed 1620000 --workers 9 --batch-size 12 --output checkpoints/evolution-strategies-01/confirmation.json
+```
+
+The training reports record all four seat rotations and checkpoint hashes. Re-running with the same arguments resumes from the last saved block. The screen plays 400 games per checkpoint on a separate set of shared board seeds. The strongest evolved checkpoint advances to a fresh 3,024-game comparison against the original checkpoint.
+
+| Checkpoint | Screen wins | Change vs. original |
+|---|---:|---:|
+| Original | 79/400 (19.75%) | |
+| Round 1 | 81/400 (20.25%) | +0.50 pp |
+| Round 2 | 81/400 (20.25%) | +0.50 pp |
+| Round 3 | 79/400 (19.75%) | 0.00 pp |
+
+Rounds 1 and 2 tied in the screen. Round 1 advanced as the earlier checkpoint.
+
+Round 1 won 614/3,024 games (20.30%) in confirmation. The original won 617/3,024 (20.40%). The paired difference was -0.10 percentage points, with a 95% interval of -0.60 to +0.40 points. The opening imitation checkpoint remains the reference. The road-aware benchmark was skipped because the planning comparison did not show a clear gain.
+
+## Four-player mutation tournaments
+
+Each generation creates three challengers from the current checkpoint. Each challenger changes exactly three randomly selected policy weights. A probe of the most-changed action probabilities on two separate boards chooses a mutation scale of 1, 4, 16, or 64 times the initial perturbations. The parent and all three challengers play 1,000 games on 250 seeded boards, taking each seat once per board. Starting lineups vary across boards. The highest win count selects the next parent. The incumbent takes ties involving it, and the lowest challenger number breaks ties among challengers.
+
+The opening checkpoint first plays 1,000 games against three frozen planning bots. After ten generations, both the final checkpoint and the opening checkpoint play 1,000 games each against the same frozen opponents on a fresh matched board panel. A 95% interval for their win-rate difference is calculated across board seeds.
+
+```powershell
+.\.venv\Scripts\python.exe tournament_evolution.py checkpoints/imitation-trade-road-opening.pt checkpoints/tournament-evolution-01 --generations 10 --seeds 250 --workers 9 --batch-size 24
+```
+
+The output directory saves every generation's winner alongside its mutation settings and per-board results. The same command resumes saved panels.
+
+| Generation | Parent wins | Challenger 1 | Challenger 2 | Challenger 3 | Selected |
+|---:|---:|---:|---:|---:|---|
+| 1 | 239 | 265 | 247 | 249 | Challenger 1 |
+| 2 | 247 | 251 | 248 | 254 | Challenger 3 |
+| 3 | 244 | 250 | 250 | 256 | Challenger 3 |
+| 4 | 249 | 265 | 248 | 238 | Challenger 1 |
+| 5 | 262 | 235 | 243 | 260 | Parent |
+| 6 | 249 | 254 | 243 | 254 | Challenger 1 |
+| 7 | 242 | 251 | 248 | 259 | Challenger 3 |
+| 8 | 257 | 234 | 248 | 261 | Challenger 3 |
+| 9 | 263 | 237 | 256 | 244 | Parent |
+| 10 | 257 | 250 | 242 | 251 | Parent |
+
+The opening checkpoint won 213/1,000 games (21.3%) on the initial baseline panel starting at seed 1700000. On the fresh matched panel starting at seed 1720000, the opening checkpoint won 222/1,000 (22.2%) and the final checkpoint won 198/1,000 (19.8%). The paired difference was -2.40 percentage points, with a 95% interval of -4.40 to -0.40 points.
+
+## Graph policy smoke test
+
+The graph encoder passes messages between resource tiles, intersections, and road segments. The policy uses the corresponding node embedding to score settlement, city, road, and robber locations. It uses the existing legal action masks, trade features, and opponent-hand tracker.
+
+Save a randomly initialized graph checkpoint and play a seeded panel against the planning bot. This exercises inference, checkpoint loading, and trading with untrained weights.
+
+```powershell
+.\.venv\Scripts\python.exe train_ppo.py init-graph --seed 0 --checkpoint checkpoints/graph-untrained.pt
+.\.venv\Scripts\python.exe train_ppo.py evaluate --checkpoint checkpoints/graph-untrained.pt --opponent planning --seeds 1
+```
+
+## Main-turn strategy reranker
+
+The reranker compares legal builds, development-card purchases, trades, and waiting using a frozen graph encoder and a learned win-probability score. Its inputs include production and port rates for each seat, progress toward both awards, expansion sites, and the hand available after a completed trade. The simulator plays out trade responses.
+
+The collector samples one decision per board from games driven by graph imitation or frozen planning. It tests each nominated move under matched future seeds, follows its goal briefly, and then lets the frozen policies finish the game. The trainer holds out whole boards and uses scoring builds and award ownership as auxiliary prediction targets.
+
+```powershell
+.\.venv\Scripts\python.exe strategy_training.py collect --workers 8
+.\.venv\Scripts\python.exe strategy_training.py train
+.\.venv\Scripts\python.exe benchmark_ppo.py --stage promotion --weighted-opponent tournament --candidate-checkpoint checkpoints/graph-strategy.pt --candidate-checkpoint checkpoints/graph-imitation.pt --seed 1850000 --workers 8 --batch-size 12 --timing-seeds 12 --output checkpoints/graph-strategy-tournament.json
+```
+
+The first run used 23,160 continuations from 500 positions. On 756 fresh tournament boards, the reranker won 253/3,024 games (8.37%), the graph imitation checkpoint won 1,346/3,024 (44.51%), and frozen planning won 1,528/3,024 (50.53%). The reranker trailed the graph by 36.14 percentage points, with a paired 95% interval of 34.17 to 38.12 points behind. In a separate 96-game decision sample, the reranker ended the turn at 280 of 681 decisions with a city available and at 273 of 1,185 decisions with a development-card purchase available.

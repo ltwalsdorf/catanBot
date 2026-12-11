@@ -5,6 +5,7 @@ from dataclasses import replace
 from itertools import combinations
 
 from run import Bot, simulate
+from simulator import SEATS
 from weighted_bot import PLANNING_WEIGHTS, TUNED_WEIGHTS, WeightedBot, Weights
 
 ORIGINAL = Weights()
@@ -29,22 +30,29 @@ OPPONENTS = (
 )
 
 
+def tournament_bots(seed, candidate_seat, candidate):
+    """Place the candidate and assign the fixed lineup to the remaining seats."""
+    bots = []
+    opponents = iter(OPPONENTS)
+    for seat in SEATS:
+        if seat == candidate_seat:
+            bots.append(candidate)
+            continue
+        bot_seed = seed*len(SEATS) + seat
+        style = next(opponents)
+        bots.append(Bot(bot_seed) if style is None else
+                    WeightedBot(bot_seed, seat, style, use_tracker=False))
+    return bots
+
+
 def tournament(weights, seeds, *, use_tracker=True):
     decisions = []
     for seed in seeds:
         wins = []
-        for candidate_seat in range(4):
-            bots = []
-            opponents = iter(OPPONENTS)
-            for seat in range(4):
-                bot_seed = seed*4+seat
-                if seat == candidate_seat:
-                    bot = WeightedBot(bot_seed, seat, weights, use_tracker=use_tracker)
-                else:
-                    style = next(opponents)
-                    bot = (Bot(bot_seed) if style is None else
-                           WeightedBot(bot_seed, seat, style, use_tracker=False))
-                bots.append(bot)
+        for candidate_seat in SEATS:
+            candidate = WeightedBot(seed*len(SEATS) + candidate_seat, candidate_seat, weights,
+                                    use_tracker=use_tracker)
+            bots = tournament_bots(seed, candidate_seat, candidate)
             game, _ = simulate(seed, bots=bots)
             if game.winner is None:
                 raise RuntimeError(f"Unfinished game: seed {seed}, candidate seat {candidate_seat}")

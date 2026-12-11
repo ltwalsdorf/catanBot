@@ -28,19 +28,19 @@ Step 3 is complete when the tuned bot wins more often than its original version 
 
 ## Step 4 — Train a bot that beats the tuned baseline
 
-Train a small neural network with action-masked Proximal Policy Optimization (PPO) in complete four-player games with trading enabled. Give the bot the board, its own hand, the current trade offer when relevant, and the opponent-hand estimates from Step 2. Use the simulator to limit the bot to legal actions based on what it can observe, and use game outcomes to teach it which decisions improve its chances of winning.
+Start with a small graph neural network. Represent resource tiles, intersections, and road segments as connected parts of the board. Pass information between them so the policy can learn which tiles supply a settlement and which roads open new building sites. Use the representation of each relevant tile, intersection, or road segment to score candidate moves there.
 
-Train against a mix of the tuned baseline and earlier versions of the learning bot so it encounters different playing and trading styles. Evaluate the learned bot and the tuned baseline separately against the same three fixed opponents in held-out games, rotating each candidate through all four seats.
+Give the policy the acting player's hand, public game state, any current trade offer, and opponent-hand estimates from Step 2. Reuse the simulator's legal action masks and the current trade action space. Verify that the graph policy can finish full four-player games with player-to-player trading enabled.
 
-Step 4 is complete when the learned bot achieves a reliably higher win rate than the tuned baseline under the same evaluation conditions. Use the resulting policy as a benchmark for a future graph neural network experiment.
+Warm-start the graph policy on the road-aware bot's demonstrations, then fine-tune it with action-masked Proximal Policy Optimization (PPO) using wins in complete games as the reward. Train against a mix of fixed weighted bots and frozen snapshots of the learned policy. Keep the opening-feature imitation checkpoint as the existing neural reference. Step 4 is complete when a learned policy achieves a reliably higher win rate than the frozen planning bot in the evaluation in Step 5.
 
-## Step 5 — Test whether a graph neural network improves play
+## Step 5 — Compare the learned policies and select a bot
 
-Train a graph neural network that represents the board as connected tiles, intersections, and road segments. Use those connections to learn relationships such as which tiles supply a settlement and which roads open new building sites.
+Train a fully connected control using the same player-visible information, opponent-hand tracker, action space, expert demonstrations, opponent pool, PPO setup, and training budget as the graph policy. Use the existing opening-feature imitation checkpoint to measure progress from the best previously tested neural policy.
 
-Compare the graph model with the Step 4 bot using the same game information, opponent-hand tracker, PPO setup, and training budget. Evaluate both bots in held-out four-player games with trading enabled. Rotate seats and include opponents with strategies neither model encountered during training.
+Evaluate each learned policy and the frozen planning bot separately against the same three fixed opponents, including strategies absent from training. Use held-out four-player games with trading enabled and rotate each candidate through all four seats on each board seed. Report paired win-rate differences with confidence intervals across board seeds, along with training cost and decision time.
 
-Step 5 is complete when the comparison shows whether any win-rate improvement justifies the graph model's training and decision-time costs. Keep the model that best meets the project's performance goals.
+Use this comparison to decide whether the graph encoder improves play enough to justify its cost. Advance the best-performing learned policy that clears the frozen planning benchmark to Step 6.
 
 ## Step 6 — Enable the bot to play on Colonist.io
 

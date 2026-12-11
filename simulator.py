@@ -38,6 +38,15 @@ def longest_road(buildings, roads, seat):
     return max((walk(v, set()) for v in starts), default=0)
 
 
+def available_road_sites(buildings, roads, seat):
+    """Board-legal road placements, before checking the player's resources."""
+    if roads.count(seat) == 15:
+        return []
+    return [edge for edge, ends in enumerate(EDGES) if roads[edge] is None
+            and any((buildings[v] and buildings[v][0] == seat)
+                    or (buildings[v] is None and any(roads[i] == seat for i in INCIDENT[v])) for v in ends)]
+
+
 @dataclass(frozen=True)
 class Action:
     kind: str
@@ -177,12 +186,7 @@ class Game:
             self.buildings[n] is None for n in NEIGHBORS[vertex])
 
     def road_sites(self, seat):
-        if self.roads.count(seat) == 15:
-            return []
-        return [e for e, ends in enumerate(EDGES) if self.roads[e] is None
-                and any((self.buildings[v] and self.buildings[v][0] == seat)
-                        or (self.buildings[v] is None and
-                            any(self.roads[i] == seat for i in INCIDENT[v])) for v in ends)]
+        return available_road_sites(self.buildings, self.roads, seat)
 
     def rate(self, seat, resource):
         return bank_rate(self.board.ports, self.buildings, seat, resource)
