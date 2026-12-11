@@ -39,7 +39,7 @@ def stage(pages, report, report_url, ranking, ident, label):
     artifact=pages/"models"/(ident+".json")
     config=report.get("candidate",{"architecture":"planning-v2","parameters":report["parameters"]})
     kind=config["architecture"]
-    if kind not in {"planning-v2","planning-opening-v1","planning-trade-v1","planning-cards-v1","planning-synergy-v1"}:
+    if kind not in {"planning-v2","planning-opening-v1","planning-trade-v1","planning-cards-v1","planning-synergy-v1","planning-routes-v1"}:
         raise ValueError("Unsupported release policy architecture")
     if kind=="planning-opening-v1" and not (pages/"runtime"/"planning_opening.py").exists():
         raise ValueError("Install the opening policy runtime before stage")
@@ -49,6 +49,8 @@ def stage(pages, report, report_url, ranking, ident, label):
         raise ValueError("Install the development-card runtime before stage")
     if kind=="planning-synergy-v1" and not all((pages/"runtime"/(name+".py")).exists() for name in ("planning_synergy","planning_trade","planning_cards")):
         raise ValueError("Install the full combined policy runtime before stage")
+    if kind=="planning-routes-v1" and not (pages/"runtime"/"planning_routes.py").exists():
+        raise ValueError("Install the victory-route runtime before stage")
     dump(artifact,{**config,"experiment":report_url})
     bots.append({"id":ident,"name":label,"group":"Trained models","kind":kind,
                  "path":"./models/"+ident+".json",
