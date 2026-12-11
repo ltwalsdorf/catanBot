@@ -10,6 +10,63 @@ const escape = value => String(value ?? '').replace(/[&<>"']/g, char => ({
   '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;',
 })[char]);
 const count = point => fmt.format(point.wins) + ' / ' + fmt.format(point.games);
+const historyKey = 'release-history';
+const originalRuleKeys = new Set(['strong-planning-counteroffer-20','strong-planning-snake-cards-12',
+  'strong-planning-snake-11','strong-planning-outcome-01','mixed','planning-promotion','planning-screens',
+  'planning','road','neural','weighted','panel']);
+const rulesText = rules => rules === 'classic-knight-preroll-v1' ? 'Only Knight before rolling' :
+  rules === 'legacy-preroll-dev' ? 'Historical rules · other development cards could be played before rolling' :
+  typeof rules === 'string' && rules ? rules : 'Rules not recorded';
+const benchmarkRules = group => rulesText(group.ruleset ?? (originalRuleKeys.has(group.key) ? 'legacy-preroll-dev' : null));
+
+function releaseRows() {
+  const first = BENCHMARKS.find(g => g.key === 'mixed');
+  const initial = first?.points.find(p => p.label === 'Outcome Planning 01');
+  return [
+    ...(initial ? [{point:initial,group:first,index:first.points.indexOf(initial)}] : []),
+    ...BENCHMARKS.filter(g => g.key.startsWith('strong-')).flatMap(group =>
+      group.points.map((point,index) => ({point,group,index})))
+  ].sort((a,b) => (a.point.boardStart ?? Infinity) - (b.point.boardStart ?? Infinity) ||
+    BENCHMARKS.indexOf(b.group) - BENCHMARKS.indexOf(a.group) || a.index - b.index);
+}
+const releases = releaseRows();
+const graphReference = 'Graph imitation';
+
+function overview(panel, roster) {
+  const points = [...new Set([graphReference,...releases.map(d => d.point.label)])].flatMap(label => {
+    const match = roster?.find(b => b.name === label);
+    const row = panel?.models?.[match?.id];
+    const original = releases.find(d => d.point.label === label);
+    if (!row || !Number.isInteger(row.wins) || !(row.games > 0) ||
+        row.games !== panel.panel?.boards * panel.panel?.seatRotations) return [];
+    return [{label,short:original?.point.short ?? 'Graph reference',
+      wins:row.wins,games:row.games,interval:row.ci95?.map(v => 100 * v),
+      boards:panel.panel.boards,boardStart:panel.panel.seed,
+      note:label === graphReference ? 'Earlier trained reference, evaluated on this same comparison panel.' :
+        'Same comparison panel as the other points. See the release history below for its original promotion test.',
+      history:original}];
+  });
+  const comparable = points.length === releases.length + 1;
+  const names = new Map((roster ?? []).map(b => [b.id,b.name]));
+  const enemies = (panel?.panel?.opponents ?? []).map(id => names.get(id) ?? id);
+  const lineup = enemies.length > 1 && enemies.every(s => s === enemies[0])
+    ? enemies.length + ' copies of ' + enemies[0] : enemies.join(', ');
+  const latestRules = panel?.panel?.ruleset ??
+    (panel?.panel?.revision === '2714cba63f68600314a887d1e81529c246666c7f' ? 'legacy-preroll-dev' : null);
+  return comparable ? {
+    key:historyKey,tab:'Release history · all models',title:'Win rate by release',
+    format:'COMMON BENCHMARK · 1 VS. 3',trend:true,reference:panel.panel.reference * 100,
+    description:'Every point faced ' + lineup + ' on the same ' + fmt.format(panel.panel.boards) +
+      ' boards with ' + panel.panel.seatRotations + ' seat rotations (' + fmt.format(points[0].games) +
+      ' games per model). ' + rulesText(latestRules) + '.',
+    points
+  } : {
+    key:historyKey,tab:'Release history · all models',title:'Win rate by release',
+    format:'INDIVIDUAL PROMOTION TESTS',trend:false,
+    description:'These are the recorded held-out win rates for each release. The lineup, boards, or rules can change between releases, so only compare a model with the matched control shown for that test.',
+    points:releases.map(history => ({...history.point,history}))
+  };
+}
 let mounts = 0;
 
 export function mountView(root) {
@@ -35,6 +92,10 @@ export function mountView(root) {
     '<div class="cbv-legend" aria-hidden="true"></div>',
     '<p class="cbv-axis-note">Iterations are shown in experiment order. Select a point or a model below for the exact results.</p>',
     '</section><section class="cbv-card cbv-spotlight" id="' + detailId + '" aria-live="polite"></section></div>',
+    '<section class="cbv-card cbv-release" aria-labelledby="' + prefix + '-history"><header><p class="cbv-eyebrow">OLDEST → NEWEST</p>',
+    '<h2 id="' + prefix + '-history">Release history</h2>',
+    '<p>Each release and its matched control played the same opponents on the same boards. Only compare the two rates within a card; the benchmark can change between releases.</p></header>',
+    '<ol class="cbv-release-list"></ol></section>',
     '<details class="cbv-card cbv-table-card"><summary>Benchmark results table <span class="cbv-number"></span></summary>',
     '<div class="cbv-table-scroll"><table><caption class="cbv-sr"></caption>',
     '<thead><tr><th scope="col">Model / iteration</th><th scope="col">Wins / games</th>',
@@ -48,13 +109,35 @@ export function mountView(root) {
   const chartScroll = $('.cbv-chart-scroll');
   const tbody = $('tbody');
   const spotlight = $('.cbv-spotlight');
-  let group = BENCHMARKS[0];
+  let allReleases = overview();
+  let group = allReleases;
   let active = 0;
   let lastWidth;
   let observer;
 
-  chooser.innerHTML = BENCHMARKS.map(g => '<option value="' + escape(g.key) + '">' + escape(g.tab) + '</option>').join('');
+  chooser.innerHTML = [allReleases,...BENCHMARKS].map(g => '<option value="' + escape(g.key) + '">' + escape(g.tab) + '</option>').join('');
 
+  const historySection = $('.cbv-release');
+  historySection.querySelector('ol').innerHTML = releases.map(({point:p,group:g,index}, i) => {
+    const gain=p.control ? rate(p)-rate(p.control) : null;
+    const pp=gain == null ? '' : (gain >= 0 ? '+' : '−') + Math.abs(gain).toFixed(2) + ' pp';
+    const raw=g.description ?? '';
+    const matchup=raw.match(/each faced (.*?) on the same boards/i)?.[1] ??
+      (g.key === 'mixed' ? 'Scripted baseline, Expansion-focused, Dev-card-focused' : '');
+    const source=String(p.source ?? '');
+    const sourceLink=source.startsWith('https://github.com/ltwalsdorf/catanBot/') ?
+      '<a href="' + escape(source) + '">Full report</a>' : '';
+    return '<li class="cbv-release-item"><p class="cbv-release-tag">RELEASE ' + String(i+1).padStart(2,'0') +
+      (i===releases.length-1 ? ' · LATEST' : '') + '</p><h3>' + escape(p.label) + '</h3>' +
+      '<div class="cbv-release-scores"><div><strong>' + pct(rate(p)) + '</strong><span>' + count(p) + ' wins / games</span></div>' +
+      (p.control ? '<div><strong>' + pct(rate(p.control)) + '</strong><span>' + escape(p.control.label) +
+      ' · ' + count(p.control) + '</span></div>' : '') + '</div>' +
+      (pp ? '<p class="cbv-release-gain">' + pp + ' vs. matched control</p>' : '') +
+      '<p class="cbv-release-meta"><b>Opponents:</b> ' + escape(matchup || raw) + '</p>' +
+      '<p class="cbv-release-meta">' + escape(benchmarkRules(g)) + '</p>' +
+      '<div class="cbv-release-links"><button type="button" data-benchmark-key="' + escape(g.key) +
+      '" data-benchmark-index="' + index + '">Open benchmark</button>' + sourceLink + '</div></li>';
+  }).join('');
   const renderChart = () => {
     const visibleWidth = chartScroll.clientWidth || 500;
     const desired = 50 + group.points.length * 42;
@@ -158,11 +241,13 @@ export function mountView(root) {
   };
 
   const setGroup = key => {
-    group = BENCHMARKS.find(g => g.key === key) ?? BENCHMARKS[0];
+    group = key === historyKey ? allReleases : BENCHMARKS.find(g => g.key === key) ?? allReleases;
+    historySection.hidden = group.key !== historyKey;
     chooser.value = group.key;
     $('#' + headingId).textContent = group.title;
     $('.cbv-format').textContent = group.format;
-    $('.cbv-description').textContent = group.description;
+    $('.cbv-description').textContent = group.description +
+      (group.key === historyKey ? '' : ' Rules: ' + benchmarkRules(group) + '.');
     const hasControl = group.points.some(p => p.control);
     $('.cbv-legend').innerHTML = '<span><i class="cbv-key cbv-key-model"></i> Model win rate</span>' +
       (group.points.some(p => p.interval) ? '<span><i class="cbv-key cbv-key-interval"></i> 95% interval</span>' : '') +
@@ -177,6 +262,13 @@ export function mountView(root) {
     setActive(Math.min(group.selected ?? group.points.length-1, group.points.length-1),null,true);
   };
   chooser.addEventListener('change', () => setGroup(chooser.value));
+  historySection.addEventListener('click', event => {
+    const link = event.target.closest('[data-benchmark-key]');
+    if (!link) return;
+    setGroup(link.dataset.benchmarkKey);
+    setActive(Number(link.dataset.benchmarkIndex),null,true);
+    chooser.focus();
+  });
   chart.addEventListener('click', event => {
     const point = event.target.closest('[data-point]');
     if (point) setActive(Number(point.dataset.point));
@@ -199,7 +291,17 @@ export function mountView(root) {
     observer.observe(chartScroll);
   }
   setGroup(group.key);
+  let live = true;
+  Promise.all(['bots.json','opponent-ranks.json'].map(path => fetch(path).then(r => {
+    if (!r.ok) throw new Error('Could not load common benchmark data');
+    return r.json();
+  }))).then(([roster,panel]) => {
+    if (!live) return;
+    allReleases = overview(panel,roster);
+    if (group.key === historyKey) setGroup(historyKey);
+  }).catch(() => { /* Archived promotion tests still render if the common panel cannot load. */ });
   return () => {
+    live = false;
     observer?.disconnect();
     delete root.dataset.viewMounted;
     root.classList.remove('cb-view');

@@ -158,7 +158,9 @@ class BrowserGame:
                 info["detail"] = "No player to steal from"
         elif kind == "bank":
             give, take = args
-            info["detail"] = f"{self.game.rate(self.human_seat, give)} {RESOURCES[give]} → 1 {RESOURCES[take]}"
+            rate = self.game.rate(self.human_seat, give)
+            info.update(give=RESOURCES[give], take=RESOURCES[take], rate=rate)
+            info["detail"] = f"{rate} {RESOURCES[give]} → 1 {RESOURCES[take]}"
         elif kind == "monopoly":
             info["detail"] = RESOURCES[args[0]].title()
         elif kind == "plenty":

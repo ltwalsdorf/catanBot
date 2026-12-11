@@ -39,6 +39,8 @@ const formKind = (kind) => {
 const diceText = (dice) => Array.isArray(dice) ? dice.join(' + ')+' = '+dice.reduce((a,b)=>a+num(b),0) : (dice?.total ?? dice?.sum ?? dice ?? '–');
 const randomSeed = () => globalThis.crypto?.getRandomValues ? crypto.getRandomValues(new Uint32Array(1))[0] : Math.floor(Math.random()*2**32);
 const HOT = new Set([6,8]);
+const emptyBundle=()=>RESOURCES.map(()=>0);
+const totalCards=cards=>cards.reduce((sum,n)=>sum+n,0);
 
 export function mountPlay(container, engine) {
   if (!container || !engine) throw new TypeError('Play requires a container and a game engine.');
@@ -46,7 +48,7 @@ export function mountPlay(container, engine) {
   container.innerHTML = '<div class="cb-play-inner"><div data-cb="screen"></div><div class="cb-sr" role="status" aria-live="polite" data-cb="announce"></div></div>';
   const screen = container.querySelector('[data-cb=screen]');
   const announce = container.querySelector('[data-cb=announce]');
-  let mode='setup', game=null, options=[], rankingPanel=null, selections=[], pending=false, loaded=false, error='', pick='', editor=null, victimTile=null, confirmation=null, cardMenu=null, legal=[], saved=null, alive=true;
+  let mode='setup', game=null, options=[], rankingPanel=null, selections=[], pending=false, loaded=false, error='', pick='', editor=null, trade=null, victimTile=null, confirmation=null, cardMenu=null, legal=[], saved=null, alive=true;
   let tableVisible=false, botBusy=false, paused=false, beatTimer=null, boardAnchor=null, boardRatio=1.13, historyOpen=false;
   const human=()=>game?.humanSeat??0;
   const humanPlayer=()=>game?.players?.[human()];
@@ -72,6 +74,7 @@ export function mountPlay(container, engine) {
     return html+h(String(text??'').slice(cursor));
   }
   function clearOverlay(){confirmation=null;editor=null;victimTile=null;cardMenu=null;boardAnchor=null;}
+  function clearChoice(){clearOverlay();trade=null;}
   const scheduleBeat=()=>{
     clearTimeout(beatTimer);
     if(!alive||!tableVisible||mode!=='game'||paused||botBusy||!botTurn()||error)return;
@@ -150,7 +153,7 @@ export function mountPlay(container, engine) {
     const pad=unit*1.15, X=minX-pad,Y=minY-pad,W=Math.max(unit,maxX-minX)+2*pad,H=Math.max(unit,maxY-minY)+2*pad;
     boardRatio=W/H;
     const point=(v)=>coords(v).join(',');
-    const active=(type,tid)=>!waiting() && !overlayOpen() && legal.find(a=>subject(a.kind)===type&&matchTarget(a,type)===tid);
+    const active=(type,tid)=>!waiting() && !trade && !overlayOpen() && legal.find(a=>subject(a.kind)===type&&matchTarget(a,type)===tid);
     const selectedKind=confirmation?subject(confirmation.kind):victimTile!==null?'robber':null;
     const selectedTarget=confirmation?matchTarget(confirmation,selectedKind):victimTile;
     const latest=game.lastMove;
@@ -234,27 +237,108 @@ export function mountPlay(container, engine) {
       '<div class="cb-action-group"><button class="cb-action" type="button" data-pick="'+k+'" aria-pressed="'+(pick===k)+'" '+(pending?'disabled':'')+'>'+tableIcon(k,{size:18})+h(BUILDS[k]?.[0]??'Move robber')+'</button>'+
         (actions.length ? '<details class="cb-target-list"><summary>Choose a target from a list</summary><ul>'+ actions.map(a=>'<li><button type="button" data-action="'+h(a.id)+'" '+(pending?'disabled':'')+'>'+h(a.label)+' '+h(a.target!=null?'#'+(num(a.target)+1):'')+(a.detail?' · '+h(a.detail):'')+'</button></li>').join('')+'</ul></details>' : '')+'</div>').join('');
     const individual=legal.filter(a=>!subject(a.kind)||a.target==null);
-    const trades=individual.filter(a => /trade|maritime|bank/i.test(keyOf(a.kind)) && !formKind(a.kind) && keyOf(a.kind)!=='trade_response');
-    const tradeIds = new Set(trades.map(x=>idOf(x.id)));
+    const canTrade=legal.some(a=>['offer','counter','bank'].includes(keyOf(a.kind)));
     return '<div class="cb-action-grid">'+grouped+
-      individual.filter(a=>!tradeIds.has(idOf(a.id))).map(a=>'<button type="button" data-action="'+h(a.id)+'" class="cb-action '+(/^(end|pass|roll)/i.test(keyOf(a.kind)) ? 'cb-mainaction':'')+'" '+(pending?'disabled':'')+' aria-label="'+h(a.label)+'">'+tableIcon(a.kind,{size:18})+h(a.label)+(a.detail?'<small>'+h(a.detail)+'</small>':'')+'</button>').join('')+
-      '</div>'+
-      (trades.length?'<details class="cb-target-list"><summary>Bank and port trades ('+trades.length+')</summary><ul>'+trades.map(a=>'<li><button type="button" data-action="'+h(a.id)+'" '+(pending?'disabled':'')+'>'+h(a.detail??a.label)+'</button></li>').join('')+'</ul></details>':'')+
+      individual.filter(a=>!['offer','counter','bank'].includes(keyOf(a.kind))).map(a=>'<button type="button" data-action="'+h(a.id)+'" class="cb-action '+(/^(end|pass|roll)/i.test(keyOf(a.kind)) ? 'cb-mainaction':'')+'" '+(pending?'disabled':'')+' aria-label="'+h(a.label)+'">'+tableIcon(a.kind,{size:18})+h(a.label)+(a.detail?'<small>'+h(a.detail)+'</small>':'')+'</button>').join('')+
+      (canTrade?'<button type="button" class="cb-action" data-cb-cmd="trade" aria-controls="cb-trade-panel">'+tableIcon('trade',{size:18})+(legal.some(a=>keyOf(a.kind)==='counter')?'Counteroffer':'Trade')+'</button>':'')+'</div>'+
       (pick?'<p class="cb-target-hint">Select a highlighted '+({road:'edge',settlement:'intersection',city:'settlement',robber:'hex'}[pick]??'target')+' on the board.</p>':'');
   }
 
   function renderEditor() {
     if(!editor)return '';
-    const cfg=formKind(editor.kind), isDiscard=cfg==='discard', hand=humanPlayer()?.resources;
+    const hand=humanPlayer()?.resources;
     const need=editor.required ?? editor.count ?? game?.discardCount ?? Math.floor(RESOURCES.reduce((sum,k,i)=>sum+humanCount(hand,k,i),0)/2);
-    const row=(prefix,limit)=>'<div class="cb-trade-inputs">'+RESOURCES.map((key,i)=>{
+    const inputs=RESOURCES.map((key,i)=>{
       const [name]=resource(key),count=humanCount(hand,key,i);
-      return '<div><label for="cb-'+prefix+i+'">'+tableIcon(key,{size:19})+'<span>'+name+'</span></label><input id="cb-'+prefix+i+'" type="number" inputmode="numeric" min="0" max="'+(limit? count:19)+'" name="'+prefix+i+'" value="0" required></div>';
-    }).join('')+'</div>';
-    return '<form class="cb-action-editor" data-cb="editor" aria-label="'+h(editor.label)+'"><h3>'+h(editor.label)+'</h3>'+
-    (isDiscard?'<p>Choose exactly '+h(need)+' resource card'+(need===1?'':'s')+' to discard.</p>'+row('give',true):'<label for="cb-target-seat">Send to</label><select id="cb-target-seat" name="target">'+
-      (cfg==='offer'?'<option value="">All opponents</option>':'')+others().filter(i=>cfg==='counter'?i===num(editor.target??game.offer?.maker,-1):i!==num(editor.target,-1)||editor.target==null).map(i=>'<option value="'+i+'" style="color:'+seatColor(i)+'">'+h(labelOf(i))+'</option>').join('')+'</select><h4>You give</h4>'+row('give',true)+'<h4>You receive</h4>'+row('take',false))+
-      '<p class="cb-error" data-cb="formError" hidden></p><div class="cb-editor-buttons"><button class="cb-primary" type="submit">'+(isDiscard?'Discard cards':'Send trade')+'</button><button type="button" data-cb-cmd="close-editor">Cancel</button></div></form>';
+      return '<div><label for="cb-give'+i+'">'+tableIcon(key,{size:19})+'<span>'+name+'</span></label><input id="cb-give'+i+'" type="number" inputmode="numeric" min="0" max="'+count+'" name="give'+i+'" value="0" required></div>';
+    }).join('');
+    return '<form class="cb-action-editor" data-cb="editor" aria-label="'+h(editor.label)+'"><h3>'+h(editor.label)+'</h3><p>Choose exactly '+h(need)+' resource card'+(need===1?'':'s')+' to discard.</p><div class="cb-trade-inputs">'+inputs+'</div>'+
+      '<p class="cb-error" data-cb="formError" hidden></p><div class="cb-editor-buttons"><button class="cb-primary" type="submit">Discard cards</button><button type="button" data-cb-cmd="close-editor">Cancel</button></div></form>';
+  }
+
+  const bankTrades=()=>legal.filter(a=>keyOf(a.kind)==='bank'&&RESOURCES.includes(a.give)&&RESOURCES.includes(a.take)&&Number.isInteger(a.rate));
+  const playerTrade=()=>legal.find(a=>['counter','offer'].includes(keyOf(a.kind)));
+  const giveKind=()=>trade?.give.findIndex(n=>n>0)??-1;
+  const takeKind=()=>trade?.take.findIndex(n=>n>0)??-1;
+
+  function startTrade() {
+    const outgoing=playerTrade();
+    if(!outgoing&&!bankTrades().length)return;
+    clearOverlay();pick='';
+    const counter=keyOf(outgoing?.kind)==='counter';
+    trade={target:counter?String(game.offer?.maker??outgoing.target??''):outgoing?'all':'bank',
+           counter,give:emptyBundle(),take:emptyBundle()};
+    renderGame();
+    const target=screen.querySelector('#cb-trade-target:not(:disabled)')??screen.querySelector('#cb-trade-title');
+    target?.focus();
+  }
+  function bankMatch(){
+    if(trade?.target!=='bank')return null;
+    const g=giveKind(),t=takeKind();
+    if(g<0||t<0||totalCards(trade.take)!==1||totalCards(trade.give)!==trade.give[g])return null;
+    return bankTrades().find(a=>a.give===RESOURCES[g]&&a.take===RESOURCES[t]&&a.rate===trade.give[g])??null;
+  }
+  function bankAllowed(g,t) {
+    return bankTrades().some(a=>(g<0||a.give===RESOURCES[g])&&(t<0||a.take===RESOURCES[t]));
+  }
+  function mayGive(i) {
+    if(!trade||waiting()||trade.take[i]||trade.give[i]>=humanCount(humanPlayer()?.resources,RESOURCES[i],i))return false;
+    if(trade.target!=='bank')return true;
+    const g=giveKind(),t=takeKind();
+    return (g<0||g===i)&&bankAllowed(i,t)&&bankTrades().some(a=>a.give===RESOURCES[i]&&a.rate>trade.give[i]);
+  }
+  function mayTake(i) {
+    if(!trade||waiting()||trade.give[i]||trade.take[i]>=19)return false;
+    return trade.target!=='bank'||(takeKind()<0&&bankAllowed(giveKind(),i));
+  }
+  function tradeCard(key,count,{label,attr,i,disabled=false}){
+    return '<button type="button" class="cb-trade-card" '+attr+'="'+i+'" aria-label="'+h(label)+'" '+(disabled?'disabled':'')+'>'+
+           resourceCard(key,{count,label:resource(key)[0]})+'</button>';
+  }
+  function renderTrade(){
+    if(!trade)return '';
+    const bank=trade.target==='bank', g=giveKind();
+    const count=totalCards(trade.give), want=totalCards(trade.take);
+    const ready=bank?!!bankMatch():Boolean(playerTrade()&&count&&want&&(!trade.counter||present(game.offer?.maker)));
+    const rate=g<0?null:bankTrades().find(a=>a.give===RESOURCES[g])?.rate;
+    const destination=trade.counter?'<p>Countering '+nameHtml(num(trade.target,-1))+'</p>':
+      '<label for="cb-trade-target">Trade with</label><select id="cb-trade-target" data-trade-target>'+
+      (playerTrade()?'<option value="all"'+(trade.target==='all'?' selected':'')+'>All opponents</option>'+
+        others().map(i=>'<option value="'+i+'"'+(trade.target===String(i)?' selected':'')+' style="color:'+seatColor(i)+'">'+h(labelOf(i))+'</option>').join(''):'')+
+      '<option value="bank"'+(bank?' selected':'')+(bankTrades().length?'':' disabled')+'>Bank / port</option></select>';
+    const picked=(cards,side)=>cards.map((n,i)=>!n?'':tradeCard(RESOURCES[i],n,
+      {label:'Remove one '+resource(RESOURCES[i])[0]+' from '+side,attr:'data-trade-'+side+'-remove',i})).join('');
+    const hint=bank?(rate?'Bank / port rate: '+rate+' '+resource(RESOURCES[g])[0]+' for 1 card.':'Bank / port: select cards of one kind, then one card to receive.'):'Tap cards in your hand to give. Tap a selected card to remove one.';
+    return '<section class="cb-trade-panel" id="cb-trade-panel" aria-labelledby="cb-trade-title"><div class="cb-trade-head"><h3 id="cb-trade-title" tabindex="-1">'+(trade.counter?'Counteroffer':'Trade cards')+'</h3>'+destination+'</div>'+
+      '<p class="cb-trade-help">'+h(hint)+'</p><div class="cb-trade-picked"><div><h4>You give</h4><div class="cb-trade-row">'+(picked(trade.give,'give')||'<span class="cb-muted">Choose from your hand above.</span>')+'</div></div>'+
+      '<div><h4>You receive</h4><div class="cb-trade-row">'+(picked(trade.take,'take')||'<span class="cb-muted">Nothing selected yet.</span>')+'</div></div></div>'+
+      '<h4 class="cb-trade-palette-title">Choose cards to receive</h4><div class="cb-trade-row cb-trade-palette">'+RESOURCES.map((key,i)=>tradeCard(key,null,
+          {label:'Receive '+resource(key)[0],attr:'data-trade-take',i,disabled:!mayTake(i)})).join('')+'</div>'+
+      '<div class="cb-editor-buttons"><button type="button" class="cb-primary" data-cb-cmd="send-trade" '+(ready?'':'disabled')+'>'+(bank?'Trade with bank':trade.counter?'Send counteroffer':'Send trade')+'</button><button type="button" data-cb-cmd="clear-trade" '+(count||want?'':'disabled')+'>Clear cards</button><button type="button" data-cb-cmd="cancel-trade">Cancel</button></div></section>';
+  }
+  function changeTradeCard(trigger){
+    const moves=[['tradeGive','give',1],['tradeTake','take',1],['tradeGiveRemove','give',-1],['tradeTakeRemove','take',-1]];
+    const spec=moves.find(([k])=>trigger.dataset[k]!=null);
+    if(!trade||!spec||trigger.disabled||waiting())return;
+    const [k,side,delta]=spec,i=num(trigger.dataset[k],-1);
+    if(i<0||i>4||(delta>0 && !(side==='give'?mayGive(i):mayTake(i))))return;
+    trade[side][i]=Math.max(0,trade[side][i]+delta);
+    renderGame();
+    const attr=k.replace(/[A-Z]/g,x=>'-'+x.toLowerCase());
+    (screen.querySelector('[data-'+attr+'="'+i+'"]:not(:disabled)')??screen.querySelector('#cb-trade-title'))?.focus({preventScroll:true});
+  }
+  function sendTrade(){
+    if(!trade||waiting())return;
+    if(trade.target==='bank'){
+      const a=bankMatch();
+      if(a){trade=null;act(a,undefined,true);}
+      return;
+    }
+    const a=playerTrade(), give=trade.give.slice(),take=trade.take.slice();
+    const target=trade.counter?game.offer?.maker:trade.target==='all'?null:Number(trade.target);
+    if(!a||!totalCards(give)||!totalCards(take)||give.some((n,i)=>n&&take[i])||(trade.counter&&!present(target)))return;
+    trade=null;
+    act(a,[target,give,take],true);
   }
 
   function renderVictim() {
@@ -285,7 +369,10 @@ export function mountPlay(container, engine) {
     const cards=RESOURCES.map((key,i)=>{
       const count=humanCount(hand,key,i);
       if(count<=0)return '';
-      return '<div class="cb-card-pile" data-count="'+Math.min(count,4)+'">'+resourceCard(key,{count,label:resource(key)[0]})+'</div>';
+      const n=trade?trade.give[i]:0;
+      const display=resourceCard(key,{count:count-n,label:resource(key)[0]});
+      return trade?'<button class="cb-card-pile cb-hand-trade" type="button" data-trade-give="'+i+'" data-count="'+Math.min(count-n,4)+'" aria-label="Give '+h(resource(key)[0])+', '+(count-n)+' available" '+(mayGive(i)?'':'disabled')+'>'+display+'</button>':
+        '<div class="cb-card-pile" data-count="'+Math.min(count,4)+'">'+display+'</div>';
     }).join('');
     const dev=humanPlayer()?.devHand??(humanPlayer()?.devCards??[]).map(label=>({key:label.toLowerCase(),label}));
     const clickable=dev.map(c=>{
@@ -294,7 +381,7 @@ export function mountPlay(container, engine) {
         developmentCard(c.key,{label:c.label,locked:c.locked});
     }).join('');
     const handCount=RESOURCES.reduce((sum,k,i)=>sum+humanCount(hand,k,i),0);
-    return '<section class="cb-panel cb-hand-tray"><div class="cb-hand-label"><h2>Your hand</h2><span>'+handCount+' resource'+(handCount===1?'':'s')+'</span></div><div class="cb-card-row" aria-label="Resource cards">'+(cards||'<p class="cb-muted cb-empty-hand">No resource cards yet.</p>')+'</div>'+
+    return '<section class="cb-panel cb-hand-tray"><div class="cb-hand-label"><h2>Your hand</h2><span>'+handCount+' resource'+(handCount===1?'':'s')+'</span></div><div class="cb-card-row" aria-label="Resource cards">'+(cards||'<p class="cb-muted cb-empty-hand">No resource cards yet.</p>')+'</div>'+renderTrade()+
       '<div class="cb-hand-label cb-dev-label"><h2>Development cards</h2><span>'+dev.length+' card'+(dev.length===1?'':'s')+'</span></div><div class="cb-card-row" aria-label="Development cards">'+(clickable||'<p class="cb-muted cb-empty-hand">No development cards yet.</p>')+'</div></section>';
   }
 
@@ -353,7 +440,7 @@ export function mountPlay(container, engine) {
       renderReplay()+boardDeck()+'<div class="cb-board-foot"><span>Turn '+h(game.turn??'—')+'</span><span>'+h(keyOf(game.phase).replaceAll('_',' '))+'</span><span>Board '+h(game.seed??'—')+'</span></div></section>'+renderHand(hand)+'</div>'+
       '<aside class="cb-side"><section class="cb-panel cb-actions-panel"><h2>Actions</h2>'+
       renderOffer()+(error?'<p class="cb-error" role="alert">'+h(error)+'</p>':'')+
-      (overlayOpen()?'<p class="cb-muted">Confirm or cancel on the board.</p>':legal.length?actionGroups():botTurn()?'<p class="cb-muted">The bots are taking their turns.</p>':pending?'<p>Waiting for the simulator…</p>':'<p>No legal actions to take.</p>')+
+      (trade?'<p class="cb-muted">Choose cards using the trade panel in your hand.</p>':overlayOpen()?'<p class="cb-muted">Confirm or cancel on the board.</p>':legal.length?actionGroups():botTurn()?'<p class="cb-muted">The bots are taking their turns.</p>':pending?'<p>Waiting for the simulator…</p>':'<p>No legal actions to take.</p>')+
       '</section></aside></div>'+
       '<details class="cb-panel cb-history" '+(historyOpen?'open':'')+'><summary>Game history <span>'+h((game.history??[]).length)+((game.history??[]).length===1?' event':' events')+'</span></summary><ol aria-label="Latest events first">'+(history||'<li>No events yet.</li>')+'</ol></details></section>';
     if(focusCmd&&!overlayOpen())screen.querySelector('[data-cb-cmd="'+CSS.escape(focusCmd)+'"]:not(:disabled)')?.focus({preventScroll:true});
@@ -382,7 +469,7 @@ export function mountPlay(container, engine) {
       const snapshot=await engine.start({opponents:[...selections],seed:randomSeed(),humanSeat:randomSeed()&3});
       if (!alive) return;
       if (!snapshot?.board) throw new Error('The simulator did not return a game board.');
-      game=snapshot;saved=snapshot;mode='game';pick='';paused=false;historyOpen=false;clearOverlay();
+      game=snapshot;saved=snapshot;mode='game';pick='';paused=false;historyOpen=false;clearChoice();
     } catch(e) { if(alive)report(e); }
     finally{if(alive){pending=false;(mode==='setup'?renderSetup:renderGame)();scheduleBeat();}}
   }
@@ -432,17 +519,22 @@ export function mountPlay(container, engine) {
     if(name==='skip'&&botTurn()){paused=false;advanceBots(true);return;}
     if(name==='step'&&botTurn()&&paused){advanceBots(false);return;}
     if(pending||botTurn())return;
+    if(name==='trade'){startTrade();return;}
+    if(name==='send-trade'){sendTrade();return;}
+    if(name==='clear-trade'&&trade){trade.give=emptyBundle();trade.take=emptyBundle();renderGame();screen.querySelector('#cb-trade-title')?.focus({preventScroll:true});return;}
+    if(name==='cancel-trade'){trade=null;renderGame();screen.querySelector('[data-cb-cmd=trade]')?.focus({preventScroll:true});return;}
     if(name==='retry')catalog();
-    if(name==='setup'){mode='setup';saved=game;error='';clearOverlay();renderSetup();}
+    if(name==='setup'){mode='setup';saved=game;error='';clearChoice();renderSetup();}
     if(name==='return'){mode='game';game=saved;error='';renderGame();scheduleBeat();}
     if(name==='close-editor'){clearOverlay();renderGame();screen.querySelector(pick?'[data-pick="'+CSS.escape(pick)+'"]':'svg [data-action], .cb-mainaction')?.focus({preventScroll:true});}
   }
 
   function click(e) {
-    const trigger=e.target.closest('[data-action],[data-victim],[data-confirm],[data-pick],[data-card],[data-cb-cmd]');
+    const trigger=e.target.closest('[data-action],[data-victim],[data-confirm],[data-pick],[data-card],[data-cb-cmd],[data-trade-give],[data-trade-take],[data-trade-give-remove],[data-trade-take-remove]');
     if(!trigger||!container.contains(trigger))return;
     if(trigger.dataset.cbCmd){cmd(trigger.dataset.cbCmd);return;}
     if(waiting())return;
+    if(trade){changeTradeCard(trigger);return;}
     if(trigger.dataset.card){
       const k=trigger.dataset.card, choices=legal.filter(a=>keyOf(a.kind)===k);
       if(choices.length===1){act(choices[0]);return;}
@@ -460,12 +552,20 @@ export function mountPlay(container, engine) {
     if(trigger.dataset.action)act(a);
   }
   function keyboard(e) {
+    if(e.key==='Escape'&&trade){e.preventDefault();cmd('cancel-trade');return;}
     if(e.key==='Escape'&&overlayOpen()){e.preventDefault();cmd('close-editor');return;}
     if(e.target.namespaceURI!=='http://www.w3.org/2000/svg' || !e.target.hasAttribute('data-action') || !['Enter',' '].includes(e.key))return;
     e.preventDefault();click(e);
   }
 
   function change(e) {
+    if(e.target.hasAttribute('data-trade-target')&&trade&&!trade.counter){
+      const target=e.target.value;
+      const isBank=target==='bank';
+      if(isBank&&!bankTrades().length)return;
+      if(isBank!==(trade.target==='bank')){trade.give=emptyBundle();trade.take=emptyBundle();}
+      trade.target=target;renderGame();screen.querySelector('#cb-trade-target')?.focus({preventScroll:true});return;
+    }
     if(e.target.dataset.seat!=null){
       const i=num(e.target.dataset.seat);
       selections[i]=e.target.value;
@@ -480,15 +580,10 @@ export function mountPlay(container, engine) {
     if(type==='lobby'){start();return;}
     if(!editor||pending)return;
     const form=new FormData(e.target);
-    const cfg=formKind(editor.kind);
-    const bins=(p)=>RESOURCES.map((_,i)=>num(form.get(p+i)));
-    const give=bins('give'),take=bins('take');
-    const sum=(x)=>x.reduce((s,n)=>s+n,0);
+    const give=RESOURCES.map((_,i)=>num(form.get('give'+i)));
     const need=editor.required??editor.count??game.discardCount??Math.floor(RESOURCES.reduce((s,k,i)=>s+humanCount(humanPlayer()?.resources,k,i),0)/2);
-    const issue=cfg==='discard'&&sum(give)!==need ? 'Choose exactly '+need+' cards.' : cfg!=='discard'&&(!sum(give)||!sum(take)) ? 'Choose at least one card on both sides.' : cfg!=='discard'&&give.some((g,i)=>g&&take[i])?'You cannot give and receive the same resource.':'';
-    if(issue){const n=e.target.querySelector('[data-cb=formError]');n.hidden=false;n.textContent=issue;say(issue);return;}
-    const raw=form.get('target');
-    act(editor,cfg==='discard'?give:[raw==null||raw===''?null:num(raw),give,take]);
+    if(totalCards(give)!==need){const n=e.target.querySelector('[data-cb=formError]');n.hidden=false;n.textContent='Choose exactly '+need+' cards.';say(n.textContent);return;}
+    act(editor,give);
   }
 
   container.addEventListener('click',click);container.addEventListener('keydown',keyboard);container.addEventListener('change',change);container.addEventListener('submit',submit);
