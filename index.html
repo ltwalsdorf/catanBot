@@ -1,61 +1,34 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Benchmark results for each iteration of the catanBot policy.">
-  <meta name="theme-color" content="#101917">
-  <title>catanBot · Win rate by iteration</title>
-  <link rel="stylesheet" href="style.css">
-  <script src="results.js?v=evolution-strategies-01-2" defer></script>
-  <script src="dashboard.js?v=evolution-strategies-01-2" defer></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Track catanBot model benchmarks and play a four-player game against your choice of three bots.">
+<meta name="theme-color" content="#182b22">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>catanBot | Training lab</title>
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="./icon-192.png">
+<link rel="stylesheet" href="./app.css">
+<link rel="stylesheet" href="./view.css">
+<link rel="stylesheet" href="./play.css">
+<script type="module" src="./app.js"></script>
 </head>
 <body>
-  <header class="masthead">
-    <div class="shell masthead-inner">
-      <span class="brand"><span class="hex" aria-hidden="true"></span> catanBot</span>
-      <a class="repo" href="https://github.com/ltwalsdorf/catanBot">GitHub repository</a>
-    </div>
-  </header>
-  <main class="shell">
-    <h1>Win rate by iteration</h1>
-    <p class="intro">Compare training runs and see how changes to the bot affect its win rate.</p>
-
-    <nav id="views" aria-label="Benchmark view"></nav>
-
-    <section class="chart-card" aria-labelledby="chart-title">
-      <header class="chart-header">
-        <div>
-          <p id="format" class="format"></p>
-          <h2 id="chart-title"></h2>
-          <p id="description" class="description"></p>
-        </div>
-        <div id="stat" class="stat" aria-live="polite">
-          <span id="selected-label" class="stat-label"></span>
-          <strong id="rate"></strong>
-          <span id="change"></span>
-        </div>
-      </header>
-      <canvas id="chart" aria-label="Win-rate graph. The table below contains the same results." role="img"></canvas>
-      <div class="legend" id="legend">
-        <span><i class="dot"></i> Win share</span>
-        <span id="ci-legend"><i class="interval"></i> 95% interval</span>
-        <span id="ref-legend"><i class="dash"></i> <span id="ref-label"></span></span>
-      </div>
-      <p id="detail" class="detail" aria-live="polite"></p>
-    </section>
-
-    <section class="data" aria-labelledby="data-title">
-      <h2 id="data-title">Results</h2>
-      <div class="table-wrap">
-        <table>
-          <thead><tr><th scope="col">Iteration</th><th scope="col">Win share</th><th scope="col">Wins / games</th><th scope="col" id="delta-heading">Change</th></tr></thead>
-          <tbody id="rows"></tbody>
-        </table>
-      </div>
-      <p class="footnote" id="footnote">Change is measured in percentage points from the prior dot in the same trend. Intervals are shown where the benchmark recorded them.</p>
-    </section>
-    <noscript><p>Enable JavaScript to display the benchmark chart and table.</p></noscript>
-  </main>
+<header class="top"><div class="frame mast">
+  <a class="brand" href="#/" aria-label="catanBot home"><img src="./icon.svg" width="36" height="36" alt=""><span>catanBot <small>TRAINING LAB</small></span></a>
+  <div class="header-actions"><button id="install" type="button" hidden>Install app</button><a href="https://github.com/ltwalsdorf/catanBot">GitHub ↗</a></div>
+</div></header>
+<main class="frame">
+  <nav class="tabbar" role="tablist" aria-label="catanBot workspace">
+    <button id="view-tab" type="button" role="tab" aria-controls="view-panel">View <span>Model progress</span></button>
+    <button id="play-tab" type="button" role="tab" aria-controls="play">Play <span>Challenge the bots</span></button>
+  </nav>
+  <section id="view-panel" role="tabpanel" aria-labelledby="view-tab" tabindex="0"></section>
+  <section id="play" role="tabpanel" aria-labelledby="play-tab" tabindex="0" hidden></section>
+  <noscript>Enable JavaScript to view model benchmarks or play a game.</noscript>
+</main>
+<footer class="frame foot"><span>Independent Catan research project</span><a href="https://github.com/ltwalsdorf/catanBot/tree/main/training-data/graph-strategy-reranker-2026-12-09">Training data and benchmark reports</a></footer>
 </body>
 </html>
