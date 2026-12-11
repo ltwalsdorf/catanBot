@@ -1,4 +1,4 @@
-const CACHE='catanBot-pwa-eb870ca24f4c';
+const CACHE='catanBot-pwa-246f4db0c215';
 const shell=['./','./index.html','./app.css','./app.js','./view.css','./view.js','./view-data.js',
  './play.css','./play.js','./table-look.css','./table-look.js','./table-controls.css','./engine.js','./game-worker.js','./bots.json','./opponent-ranks.json','./icon.svg','./icon-192.png','./icon-512.png','./manifest.webmanifest'];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(c=>c.addAll(shell)).then(()=>self.skipWaiting())));

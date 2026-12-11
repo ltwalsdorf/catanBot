@@ -28,7 +28,7 @@ def init_worker(repo):
 def learned_constructor(bot_id):
     filename = REPO / CATALOG[bot_id]["path"]
     if filename.suffix == ".json":
-        from planning_snake_cards import policy
+        from planning_counteroffer import policy
         return policy, json.loads(filename.read_text())
     if "ppo_policy" not in sys.modules:
         from browser_tensor import install
