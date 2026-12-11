@@ -39,7 +39,7 @@ def stage(pages, report, report_url, ranking, ident, label):
     artifact=pages/"models"/(ident+".json")
     config=report.get("candidate",{"architecture":"planning-v2","parameters":report["parameters"]})
     kind=config["architecture"]
-    if kind not in {"planning-v2","planning-opening-v1","planning-trade-v1","planning-cards-v1","planning-synergy-v1","planning-routes-v1","planning-discard-v1","planning-robber-v1","planning-main-v1","planning-snake-v1","planning-snake-cards-v1","planning-road-finish-v1","planning-conversion-v1","planning-launch-road-v1","planning-economy-v1","planning-deck-race-v1","planning-adaptive-draft-v1","planning-endgame-v1","planning-counteroffer-v1","planning-road-defense-v1","planning-monopoly-v1","planning-knight-window-v1"}:
+    if kind not in {"planning-v2","planning-opening-v1","planning-trade-v1","planning-cards-v1","planning-synergy-v1","planning-routes-v1","planning-discard-v1","planning-robber-v1","planning-main-v1","planning-snake-v1","planning-snake-cards-v1","planning-road-finish-v1","planning-conversion-v1","planning-launch-road-v1","planning-economy-v1","planning-deck-race-v1","planning-adaptive-draft-v1","planning-endgame-v1","planning-counteroffer-v1","planning-road-defense-v1","planning-monopoly-v1","planning-knight-window-v1","planning-opening-rollouts-v1"}:
         raise ValueError("Unsupported release policy architecture")
     if kind=="planning-opening-v1" and not (pages/"runtime"/"planning_opening.py").exists():
         raise ValueError("Install the opening policy runtime before stage")
@@ -83,6 +83,8 @@ def stage(pages, report, report_url, ranking, ident, label):
         raise ValueError("Install the Monopoly runtime before stage")
     if kind=="planning-knight-window-v1" and not (pages/"runtime"/"planning_knight_window.py").exists():
         raise ValueError("Install the Knight timing runtime before stage")
+    if kind=="planning-opening-rollouts-v1" and not (pages/"runtime"/"planning_opening_rollouts.py").exists():
+        raise ValueError("Install the learned opening runtime before stage")
     dump(artifact,{**config,"experiment":report_url})
     bots.append({"id":ident,"name":label,"group":"Trained models","kind":kind,
                  "path":"./models/"+ident+".json",
