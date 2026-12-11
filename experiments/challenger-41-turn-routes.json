@@ -1,0 +1,724 @@
+{
+  "candidate": {
+    "architecture": "planning-turn-routes-v1",
+    "cards": {
+      "knight": 0.00788,
+      "monopoly": 0,
+      "plenty": 1.55416
+    },
+    "counteroffer": {
+      "breadth": 0,
+      "counter": 2,
+      "risk": 0.3,
+      "urgency": 0.1
+    },
+    "monopoly": {
+      "conversion": 1.45536,
+      "denial": 0.82973,
+      "early": 1.62195,
+      "patience": 3.91876,
+      "surplus": 0.15845
+    },
+    "parameters": {
+      "army": 1.05,
+      "buy_value": 2.0,
+      "city_resources": 0.35,
+      "diversity": 1.2,
+      "production": 1.3,
+      "road_award": 0.45,
+      "road_reserve": 0.6,
+      "road_value": 0.95,
+      "robber": 0.5,
+      "trade": 1.05,
+      "trade_rival": 0.35
+    },
+    "snake": {
+      "city": 1.61618,
+      "floor": 0.07579,
+      "forecast": 1.25084,
+      "port": 0.28155,
+      "road": 0.05037,
+      "synergy": 0.46095
+    },
+    "trade_defense": {
+      "immediate_threat": 0,
+      "loss": 14,
+      "opponent": 0,
+      "own_build": 0,
+      "reserve": 0
+    },
+    "trade_premium": {
+      "minimum": 1.08527,
+      "opening": 2.31123,
+      "premium": 0.34115,
+      "protection": 1.58656,
+      "scarcity": 0.90677
+    },
+    "turn_routes": {
+      "floor": 0.085,
+      "weights": [
+        -0.02359327,
+        0.01771903,
+        -0.02659704,
+        0.01988368,
+        -0.01576466,
+        0.02445622,
+        -0.06752152,
+        -0.18560229,
+        0.02435679,
+        0.03483644,
+        0.00125558,
+        0.03659569,
+        0.27116451,
+        -0.11360755,
+        0.0564578,
+        0.12258376,
+        0.0426928,
+        0.01692909,
+        -0.05191393
+      ]
+    }
+  },
+  "cards": {
+    "knight": 0.00788,
+    "monopoly": 0,
+    "plenty": 1.55416
+  },
+  "conservative": {
+    "boards": 108,
+    "paired": {
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "gain": 0.0
+    },
+    "panel_start": 6077000,
+    "summary": {
+      "candidate": {
+        "ci95": [
+          0.30428190268390004,
+          0.38553291213091473
+        ],
+        "games": 432,
+        "mean_vp": 7.604166666666667,
+        "rate": 0.3449074074074074,
+        "unfinished": 0,
+        "wins": 149
+      },
+      "incumbent": {
+        "ci95": [
+          0.30428190268390004,
+          0.38553291213091473
+        ],
+        "games": 432,
+        "mean_vp": 7.601851851851852,
+        "rate": 0.3449074074074074,
+        "unfinished": 0,
+        "wins": 149
+      }
+    }
+  },
+  "decision": "reject: same-turn route missed the champion-based screening threshold",
+  "experiment": "learned exact same-turn point routes with matched continuations",
+  "feature_names": [
+    "bias",
+    "settlement",
+    "bank",
+    "road",
+    "triple",
+    "terminal_site",
+    "new_yield",
+    "new_resource",
+    "residual_hand",
+    "reserved_cards",
+    "own_points",
+    "rival_points",
+    "early_yield",
+    "short_baseline",
+    "orig_buy",
+    "orig_end",
+    "orig_bank",
+    "same_first",
+    "port_discount"
+  ],
+  "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+  "incumbent": "planning-trade-defense-36",
+  "incumbent_architecture": "planning-trade-defense-v1",
+  "incumbent_config": {
+    "architecture": "planning-trade-defense-v1",
+    "cards": {
+      "knight": 0.00788,
+      "monopoly": 0,
+      "plenty": 1.55416
+    },
+    "counteroffer": {
+      "breadth": 0,
+      "counter": 2,
+      "risk": 0.3,
+      "urgency": 0.1
+    },
+    "experiment": "https://github.com/ltwalsdorf/catanBot/blob/c662bee1dd8cb2af411895d5643670f929849a4e/experiments/challenger-36-trade-defense.json",
+    "monopoly": {
+      "conversion": 1.45536,
+      "denial": 0.82973,
+      "early": 1.62195,
+      "patience": 3.91876,
+      "surplus": 0.15845
+    },
+    "parameters": {
+      "army": 1.05,
+      "buy_value": 2.0,
+      "city_resources": 0.35,
+      "diversity": 1.2,
+      "production": 1.3,
+      "road_award": 0.45,
+      "road_reserve": 0.6,
+      "road_value": 0.95,
+      "robber": 0.5,
+      "trade": 1.05,
+      "trade_rival": 0.35
+    },
+    "snake": {
+      "city": 1.61618,
+      "floor": 0.07579,
+      "forecast": 1.25084,
+      "port": 0.28155,
+      "road": 0.05037,
+      "synergy": 0.46095
+    },
+    "trade_defense": {
+      "immediate_threat": 0,
+      "loss": 14,
+      "opponent": 0,
+      "own_build": 0,
+      "reserve": 0
+    },
+    "trade_premium": {
+      "minimum": 1.08527,
+      "opening": 2.31123,
+      "premium": 0.34115,
+      "protection": 1.58656,
+      "scarcity": 0.90677
+    }
+  },
+  "initial": {
+    "certain-win-only": {
+      "ci95": [
+        0.31869295337870585,
+        0.49380704662129415
+      ],
+      "games": 96,
+      "mean_vp": 8.010416666666666,
+      "rate": 0.40625,
+      "unfinished": 0,
+      "wins": 39
+    },
+    "incumbent": {
+      "ci95": [
+        0.3128458262705084,
+        0.47882084039615824
+      ],
+      "games": 96,
+      "mean_vp": 8.0,
+      "rate": 0.3958333333333333,
+      "unfinished": 0,
+      "wins": 38
+    },
+    "routes-0.045-0.015": {
+      "ci95": [
+        0.3128458262705084,
+        0.47882084039615824
+      ],
+      "games": 96,
+      "mean_vp": 8.03125,
+      "rate": 0.3958333333333333,
+      "unfinished": 0,
+      "wins": 38
+    },
+    "routes-0.045-0.05": {
+      "ci95": [
+        0.3128458262705084,
+        0.47882084039615824
+      ],
+      "games": 96,
+      "mean_vp": 8.020833333333334,
+      "rate": 0.3958333333333333,
+      "unfinished": 0,
+      "wins": 38
+    },
+    "routes-0.045-0.085": {
+      "ci95": [
+        0.31869295337870585,
+        0.49380704662129415
+      ],
+      "games": 96,
+      "mean_vp": 8.010416666666666,
+      "rate": 0.40625,
+      "unfinished": 0,
+      "wins": 39
+    },
+    "routes-0.18-0.015": {
+      "ci95": [
+        0.3021022213434401,
+        0.46873111198989326
+      ],
+      "games": 96,
+      "mean_vp": 8.020833333333334,
+      "rate": 0.3854166666666667,
+      "unfinished": 0,
+      "wins": 37
+    },
+    "routes-0.18-0.05": {
+      "ci95": [
+        0.31869295337870585,
+        0.49380704662129415
+      ],
+      "games": 96,
+      "mean_vp": 8.03125,
+      "rate": 0.40625,
+      "unfinished": 0,
+      "wins": 39
+    },
+    "routes-0.18-0.085": {
+      "ci95": [
+        0.31869295337870585,
+        0.49380704662129415
+      ],
+      "games": 96,
+      "mean_vp": 8.010416666666666,
+      "rate": 0.40625,
+      "unfinished": 0,
+      "wins": 39
+    },
+    "routes-0.48-0.015": {
+      "ci95": [
+        0.29157685998564264,
+        0.45842314001435736
+      ],
+      "games": 96,
+      "mean_vp": 8.0,
+      "rate": 0.375,
+      "unfinished": 0,
+      "wins": 36
+    },
+    "routes-0.48-0.05": {
+      "ci95": [
+        0.31869295337870585,
+        0.49380704662129415
+      ],
+      "games": 96,
+      "mean_vp": 8.010416666666666,
+      "rate": 0.40625,
+      "unfinished": 0,
+      "wins": 39
+    },
+    "routes-0.48-0.085": {
+      "ci95": [
+        0.31869295337870585,
+        0.49380704662129415
+      ],
+      "games": 96,
+      "mean_vp": 8.010416666666666,
+      "rate": 0.40625,
+      "unfinished": 0,
+      "wins": 39
+    }
+  },
+  "learned_weights": {
+    "0.045": [
+      -0.02359327,
+      0.01771903,
+      -0.02659704,
+      0.01988368,
+      -0.01576466,
+      0.02445622,
+      -0.06752152,
+      -0.18560229,
+      0.02435679,
+      0.03483644,
+      0.00125558,
+      0.03659569,
+      0.27116451,
+      -0.11360755,
+      0.0564578,
+      0.12258376,
+      0.0426928,
+      0.01692909,
+      -0.05191393
+    ],
+    "0.18": [
+      -0.00803604,
+      0.00891981,
+      -0.01122006,
+      0.03804993,
+      -0.01008947,
+      0.00298924,
+      -0.02572814,
+      -0.09980681,
+      0.01346222,
+      0.02703639,
+      -0.00533889,
+      0.00914963,
+      0.10190156,
+      -0.03703893,
+      0.01599749,
+      0.09049063,
+      0.00975473,
+      0.00483589,
+      -0.04617449
+    ],
+    "0.48": [
+      -0.00386522,
+      0.00441258,
+      -0.00672591,
+      0.0375408,
+      -0.00888067,
+      -0.00157411,
+      -0.01631673,
+      -0.04916389,
+      0.00770319,
+      0.01604763,
+      -0.00457394,
+      0.00201868,
+      0.04245863,
+      -0.01683399,
+      0.0072082,
+      0.0588651,
+      0.00173129,
+      0.00066452,
+      -0.03573294
+    ]
+  },
+  "pages_revision": "d22745ce5e622ee77309cd086dff7d1b293690fc",
+  "parameters": {
+    "army": 1.05,
+    "buy_value": 2.0,
+    "city_resources": 0.35,
+    "diversity": 1.2,
+    "production": 1.3,
+    "road_award": 0.45,
+    "road_reserve": 0.6,
+    "road_value": 0.95,
+    "robber": 0.5,
+    "trade": 1.05,
+    "trade_rival": 0.35
+  },
+  "raw_board_observations": {
+    "path": "experiments/challenger-41-turn-routes.boards.json.gz",
+    "sha256_gzip": "c7bd1eabb20db80ad7f9c5aae4bd3b0d76678f32b4e80a14992c25cec45997d1",
+    "sha256_json": "5a987ccf1a71c325a72840ef252d8a883f5640f0d7c1b0d1dbd53552e333d05c"
+  },
+  "rollout_pairs": 811,
+  "rules": {
+    "conservative_boards": 108,
+    "conservative_seed": 6077000,
+    "conservative_veto": "reject or cancel net-card loss; same mixed rivals, not a promotion gate",
+    "fitness_weights": {
+      "conservative": 0.3,
+      "strong": 0.7
+    },
+    "focal_seats": 4,
+    "mirror_boards": 256,
+    "mirror_lower_ci_minimum": -0.03,
+    "mirror_seed": 6101000,
+    "opponent_order": "board offset modulo 6",
+    "paired_dice_applied_only_to_rollout_training": true,
+    "primary_lower_ci_minimum": 0,
+    "primary_minimum_gain": 0.02,
+    "rollout_boards_per_mode": 108,
+    "rollout_seeds": [
+      6071000,
+      6074000
+    ],
+    "screen_boards": 108,
+    "screen_minimum_gain": 0.015,
+    "screen_seed": 6081000,
+    "strict_train_boards": 24,
+    "strict_train_seed": 6075000,
+    "strong_boards": 756,
+    "strong_seed": 6091000,
+    "train_boards": 24,
+    "train_seed": 6072000
+  },
+  "ruleset": "classic-knight-preroll-v1",
+  "screen": {
+    "incumbent": {
+      "ci95": [
+        0.3318999894211214,
+        0.40421112168998974
+      ],
+      "games": 432,
+      "mean_vp": 7.958333333333333,
+      "rate": 0.3680555555555556,
+      "unfinished": 0,
+      "wins": 159
+    },
+    "routes-0.045-0.085": {
+      "ci95": [
+        0.33825070671038343,
+        0.41174929328961657
+      ],
+      "games": 432,
+      "mean_vp": 7.979166666666667,
+      "rate": 0.375,
+      "unfinished": 0,
+      "wins": 162
+    },
+    "routes-0.18-0.05": {
+      "ci95": [
+        0.33825070671038343,
+        0.41174929328961657
+      ],
+      "games": 432,
+      "mean_vp": 7.976851851851852,
+      "rate": 0.375,
+      "unfinished": 0,
+      "wins": 162
+    },
+    "routes-0.18-0.085": {
+      "ci95": [
+        0.33825070671038343,
+        0.41174929328961657
+      ],
+      "games": 432,
+      "mean_vp": 7.979166666666667,
+      "rate": 0.375,
+      "unfinished": 0,
+      "wins": 162
+    },
+    "routes-0.48-0.05": {
+      "ci95": [
+        0.33825070671038343,
+        0.41174929328961657
+      ],
+      "games": 432,
+      "mean_vp": 7.979166666666667,
+      "rate": 0.375,
+      "unfinished": 0,
+      "wins": 162
+    }
+  },
+  "screen_paired": {
+    "ci95": [
+      -0.0008401449923044427,
+      0.01472903388119333
+    ],
+    "gain": 0.006944444444444444
+  },
+  "selected": "routes-0.045-0.085",
+  "simulator_sha256": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+  "smoke": false,
+  "strict_initial": {
+    "certain-win-only": {
+      "ci95": [
+        0.2613102712473434,
+        0.4261897287526566
+      ],
+      "games": 96,
+      "mean_vp": 7.864583333333333,
+      "rate": 0.34375,
+      "unfinished": 0,
+      "wins": 33
+    },
+    "incumbent": {
+      "ci95": [
+        0.2613102712473434,
+        0.4261897287526566
+      ],
+      "games": 96,
+      "mean_vp": 7.875,
+      "rate": 0.34375,
+      "unfinished": 0,
+      "wins": 33
+    },
+    "routes-0.045-0.015": {
+      "ci95": [
+        0.25166666666666665,
+        0.415
+      ],
+      "games": 96,
+      "mean_vp": 7.864583333333333,
+      "rate": 0.3333333333333333,
+      "unfinished": 0,
+      "wins": 32
+    },
+    "routes-0.045-0.05": {
+      "ci95": [
+        0.2613102712473434,
+        0.4261897287526566
+      ],
+      "games": 96,
+      "mean_vp": 7.864583333333333,
+      "rate": 0.34375,
+      "unfinished": 0,
+      "wins": 33
+    },
+    "routes-0.045-0.085": {
+      "ci95": [
+        0.2613102712473434,
+        0.4261897287526566
+      ],
+      "games": 96,
+      "mean_vp": 7.864583333333333,
+      "rate": 0.34375,
+      "unfinished": 0,
+      "wins": 33
+    },
+    "routes-0.18-0.015": {
+      "ci95": [
+        0.2613102712473434,
+        0.4261897287526566
+      ],
+      "games": 96,
+      "mean_vp": 7.864583333333333,
+      "rate": 0.34375,
+      "unfinished": 0,
+      "wins": 33
+    },
+    "routes-0.18-0.05": {
+      "ci95": [
+        0.2613102712473434,
+        0.4261897287526566
+      ],
+      "games": 96,
+      "mean_vp": 7.864583333333333,
+      "rate": 0.34375,
+      "unfinished": 0,
+      "wins": 33
+    },
+    "routes-0.18-0.085": {
+      "ci95": [
+        0.2613102712473434,
+        0.4261897287526566
+      ],
+      "games": 96,
+      "mean_vp": 7.864583333333333,
+      "rate": 0.34375,
+      "unfinished": 0,
+      "wins": 33
+    },
+    "routes-0.48-0.015": {
+      "ci95": [
+        0.2613102712473434,
+        0.4261897287526566
+      ],
+      "games": 96,
+      "mean_vp": 7.864583333333333,
+      "rate": 0.34375,
+      "unfinished": 0,
+      "wins": 33
+    },
+    "routes-0.48-0.05": {
+      "ci95": [
+        0.2613102712473434,
+        0.4261897287526566
+      ],
+      "games": 96,
+      "mean_vp": 7.864583333333333,
+      "rate": 0.34375,
+      "unfinished": 0,
+      "wins": 33
+    },
+    "routes-0.48-0.085": {
+      "ci95": [
+        0.2613102712473434,
+        0.4261897287526566
+      ],
+      "games": 96,
+      "mean_vp": 7.864583333333333,
+      "rate": 0.34375,
+      "unfinished": 0,
+      "wins": 33
+    }
+  },
+  "strong_opponents": [
+    "planning-trade-defense-36",
+    "graph-imitation",
+    "planning"
+  ],
+  "trade_premium": {
+    "minimum": 1.08527,
+    "opening": 2.31123,
+    "premium": 0.34115,
+    "protection": 1.58656,
+    "scarcity": 0.90677
+  },
+  "turn_routes": {
+    "floor": 0.085,
+    "weights": [
+      -0.02359327,
+      0.01771903,
+      -0.02659704,
+      0.01988368,
+      -0.01576466,
+      0.02445622,
+      -0.06752152,
+      -0.18560229,
+      0.02435679,
+      0.03483644,
+      0.00125558,
+      0.03659569,
+      0.27116451,
+      -0.11360755,
+      0.0564578,
+      0.12258376,
+      0.0426928,
+      0.01692909,
+      -0.05191393
+    ]
+  },
+  "turn_routes_audit": {
+    "conservative": {
+      "candidate": {
+        "city": 207,
+        "completed_a_legal_route": 150,
+        "completed_explicit_route": 14,
+        "eligible_decisions": 212,
+        "explicit_bank_to_city": 6,
+        "explicit_bank_to_settlement": 8,
+        "games": 144,
+        "nine_point_decisions": 15,
+        "planned_at_nine": 14,
+        "planned_route": 14,
+        "settlement": 281,
+        "wins": 44
+      },
+      "incumbent": {
+        "city": 207,
+        "completed_a_legal_route": 147,
+        "eligible_decisions": 216,
+        "games": 144,
+        "nine_point_decisions": 19,
+        "settlement": 281,
+        "wins": 44
+      }
+    },
+    "ordinary": {
+      "candidate": {
+        "city": 226,
+        "completed_a_legal_route": 144,
+        "completed_explicit_route": 15,
+        "eligible_decisions": 202,
+        "explicit_bank_to_city": 7,
+        "explicit_bank_to_settlement": 8,
+        "games": 144,
+        "nine_point_decisions": 16,
+        "planned_at_nine": 15,
+        "planned_route": 15,
+        "settlement": 289,
+        "wins": 46
+      },
+      "incumbent": {
+        "city": 225,
+        "completed_a_legal_route": 143,
+        "eligible_decisions": 210,
+        "games": 144,
+        "nine_point_decisions": 24,
+        "settlement": 290,
+        "wins": 46
+      }
+    }
+  },
+  "wall_seconds_last_invocation": 245.06
+}
