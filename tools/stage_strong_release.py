@@ -39,7 +39,7 @@ def stage(pages, report, report_url, ranking, ident, label):
     artifact=pages/"models"/(ident+".json")
     config=report.get("candidate",{"architecture":"planning-v2","parameters":report["parameters"]})
     kind=config["architecture"]
-    if kind not in {"planning-v2","planning-opening-v1","planning-trade-v1","planning-cards-v1","planning-synergy-v1","planning-routes-v1","planning-discard-v1","planning-robber-v1","planning-main-v1","planning-snake-v1","planning-snake-cards-v1","planning-road-finish-v1","planning-conversion-v1","planning-launch-road-v1","planning-economy-v1","planning-deck-race-v1","planning-adaptive-draft-v1"}:
+    if kind not in {"planning-v2","planning-opening-v1","planning-trade-v1","planning-cards-v1","planning-synergy-v1","planning-routes-v1","planning-discard-v1","planning-robber-v1","planning-main-v1","planning-snake-v1","planning-snake-cards-v1","planning-road-finish-v1","planning-conversion-v1","planning-launch-road-v1","planning-economy-v1","planning-deck-race-v1","planning-adaptive-draft-v1","planning-endgame-v1"}:
         raise ValueError("Unsupported release policy architecture")
     if kind=="planning-opening-v1" and not (pages/"runtime"/"planning_opening.py").exists():
         raise ValueError("Install the opening policy runtime before stage")
@@ -73,6 +73,8 @@ def stage(pages, report, report_url, ranking, ident, label):
         raise ValueError("Install the development-card purchase runtime before stage")
     if kind=="planning-adaptive-draft-v1" and not (pages/"runtime"/"planning_adaptive_draft.py").exists():
         raise ValueError("Install the adaptive draft runtime before stage")
+    if kind=="planning-endgame-v1" and not all((pages/"runtime"/(name+".py")).exists() for name in ("planning_endgame","planning_main")):
+        raise ValueError("Install the endgame outcome runtime before stage")
     dump(artifact,{**config,"experiment":report_url})
     bots.append({"id":ident,"name":label,"group":"Trained models","kind":kind,
                  "path":"./models/"+ident+".json",
