@@ -7,7 +7,7 @@ export const BENCHMARKS = [
     "format": "1 vs. 3 · promotion",
     "description": "Each candidate played against a scripted bot, an expansion-focused bot and a development-focused bot. Frozen planning faced the same opponents on each matched board panel.",
     "trend": true,
-    "selected": 2,
+    "selected": 3,
     "points": [
       {
         "label": "Graph imitation",
@@ -75,6 +75,29 @@ export const BENCHMARKS = [
           "interval": [
             48.92,
             52.14
+          ]
+        }
+      },
+      {
+        "label": "Outcome Planning 01",
+        "short": "Outcome 01",
+        "note": "Released after matched held-out evaluation: +8.50 percentage points vs frozen planning (paired 95% CI +6.28 to +10.71). Also won 355/1,024 games in the separate test against three frozen planning bots.",
+        "wins": 1756,
+        "games": 3024,
+        "interval": [
+          56.31,
+          59.83
+        ],
+        "source": "https://github.com/ltwalsdorf/catanBot/blob/59c508f4df0d131df7aa4ac4b7739847bf551d4a/experiments/planning-outcome-01.json",
+        "boardStart": 2091000,
+        "boards": 756,
+        "control": {
+          "label": "Frozen planning",
+          "wins": 1499,
+          "games": 3024,
+          "interval": [
+            47.94,
+            51.2
           ]
         }
       }

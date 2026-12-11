@@ -60,6 +60,15 @@ class BrowserGame:
             if bot_id in BASELINE_BY_ID:
                 _, _, _, weights, tracked = BASELINE_BY_ID[bot_id]
                 bots.append(Bot(bot_seed) if weights is None else WeightedBot(bot_seed, seat, weights, use_tracker=tracked))
+            elif model_paths[bot_id].endswith(".json"):
+                from planning_v2 import LearnedPlanningBot, parameters
+                model_path = Path(model_paths[bot_id])
+                if model_path.stat().st_size > 8192:
+                    raise ValueError("Planning model metadata exceeds the size limit")
+                payload = json.loads(model_path.read_text(encoding="utf-8"))
+                if payload.get("architecture") != "planning-v2":
+                    raise ValueError("Planning model architecture is not supported")
+                bots.append(LearnedPlanningBot(bot_seed, seat, parameters(payload["parameters"])))
             else:
                 from browser_tensor import install
                 if not models: install()

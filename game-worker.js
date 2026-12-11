@@ -1,7 +1,7 @@
 /* catanBot inference and simulation run off the UI thread. */
 const runtimeFiles = ['board.py','simulator.py','run.py','resource_tracker.py','weighted_bot.py',
   'ppo_policy.py','ppo_beliefs.py','ppo_graph.py','ppo_opening.py','ppo_trade.py','ppo_road.py',
-  'strategy_policy.py','browser_tensor.py','browser_checkpoint.py','browser_game.py'];
+  'strategy_policy.py','planning_v2.py','browser_tensor.py','browser_checkpoint.py','browser_game.py'];
 const pyodideURL = new URL('./vendor/pyodide/',self.location.href).href;
 let init, numpy;
 async function fetchBytes(path) {
@@ -30,7 +30,7 @@ const modelCache=new Map();
 async function modelPath(py, bot) {
   if (!modelCache.has(bot.id)) {
     modelCache.set(bot.id,(async()=>{
-      const path='/models/'+encodeURIComponent(bot.id)+'.npz';
+      const path='/models/'+encodeURIComponent(bot.id)+(bot.kind==='planning-v2'?'.json':'.npz');
       const bytes=await fetchBytes(bot.path);
       py.FS.writeFile(path,new Uint8Array(bytes)); return path;
     })().catch(e=>{modelCache.delete(bot.id);throw e;}));
@@ -51,9 +51,10 @@ async function evaluate(e) {
     const bots=e.opponents.map(id=>index.get(id));
     if (bots.some(bot=>!bot||bot.available===false)) throw new Error('One of these bots is unavailable.');
     const files=bots.filter(b=>b.path);
-    if (files.length && !numpy) numpy=py.loadPackage('numpy').catch(e=>{numpy=null;throw e;});
+    const needsNumpy=files.some(bot=>bot.kind!=='planning-v2');
+    if (needsNumpy && !numpy) numpy=py.loadPackage('numpy').catch(e=>{numpy=null;throw e;});
     const modelPaths=Object.fromEntries(await Promise.all(files.map(async bot=>[bot.id,await modelPath(py,bot)])));
-    if (files.length) await numpy;
+    if (needsNumpy) await numpy;
     const names=bots.map((b,i)=>bots.filter(x=>x.name===b.name).length>1?b.name+' · Seat '+(i+2):b.name);
     return invoke(py,{op:'start',seed:e.seed>>>0,opponents:e.opponents,names,modelPaths});
   }
