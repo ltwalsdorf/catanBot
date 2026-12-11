@@ -347,5 +347,13 @@
     "kind": "planning-trade-premium-v1",
     "path": "./models/planning-trade-premium-31.json",
     "description": "Negotiates one-for-two or one-for-three when a rival is likely to pay, while protecting against point-scoring trades."
+  },
+  {
+    "id": "planning-trade-defense-36",
+    "name": "Trade Defense 36",
+    "group": "Trained models",
+    "kind": "planning-trade-defense-v1",
+    "path": "./models/planning-trade-defense-36.json",
+    "description": "Still asks for premiums, but turns down expensive trades unless they help it enough or let it win immediately."
   }
 ]
