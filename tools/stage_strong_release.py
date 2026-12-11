@@ -1,0 +1,81 @@
+"""Stage a validated planning checkpoint, matched View results and Play rank."""
+import argparse
+import json
+from pathlib import Path
+
+from stage_planning_release import diff, dump, load_js, pp
+
+
+def stage(pages, report, report_url, ranking, ident, label):
+    strong=report.get("strong")
+    mirror=report.get("mirror")
+    if report.get("decision")!="promote" or report.get("smoke") or not strong or not mirror:
+        raise ValueError("Missing qualified strong validation")
+    if (strong["boards"]<756 or mirror["boards"]<256 or strong["paired"]["gain"]<.02 or
+        strong["paired"]["ci95"][0]<=0 or mirror["paired"]["ci95"][0]<=-.03 or
+        any(x["unfinished"] for panel in (strong,mirror) for x in panel["summary"].values())):
+        raise ValueError("Qualified outcome fails required checks")
+    incumbent=report["incumbent"]
+    if incumbent not in report["strong_opponents"]:
+        raise ValueError("Incumbent did not actually play as an opponent")
+    catalog_path=pages/"bots.json"
+    bots=json.loads(catalog_path.read_text())
+    by_id={b["id"]:b for b in bots}
+    if ident in by_id or incumbent not in by_id:
+        raise ValueError("Model ID already in use or incumbent missing")
+    if not (pages/"runtime"/"planning_v2.py").exists():
+        raise ValueError("Planning model runtime has not been deployed")
+    rank_path=pages/"opponent-ranks.json"
+    ranks=json.loads(rank_path.read_text())
+    for key in ("seed","opponents","seatRotations","boards"):
+        if ranks["panel"][key]!=ranking["panel"][key]:raise ValueError("Mismatched ranking panel "+key)
+    if set(ranks["models"])!={b["id"] for b in bots if b.get("available") is not False}:
+        raise ValueError("Refresh existing rankings first")
+    row=ranking["models"][ident]
+    if row["games"]!=ranks["panel"]["boards"]*ranks["panel"]["seatRotations"]:
+        raise ValueError("New model did not finish all ranking games")
+    incumbent_label=by_id[incumbent]["name"]
+    names=[by_id[o]["name"] for o in report["strong_opponents"]]
+    artifact=pages/"models"/(ident+".json")
+    dump(artifact,{"architecture":"planning-v2","parameters":report["parameters"],"experiment":report_url})
+    bots.append({"id":ident,"name":label,"group":"Trained models","kind":"planning-v2",
+                 "path":"./models/"+ident+".json",
+                 "description":"Planning policy tuned against the incumbent and validated on fresh stronger matchups."})
+    dump(catalog_path,bots)
+    ranks["models"][ident]=row
+    sorted_rows=sorted(ranks["models"].items(),key=lambda v:(-v[1]["wins"],v[0]))
+    for idx,(key,rec) in enumerate(sorted_rows):
+        rec["order"]=idx+1
+        rec["rank"]=1+sum(other["wins"]>rec["wins"] for _,other in sorted_rows)
+    dump(rank_path,ranks)
+    view=pages/"view-data.js"
+    prefix,data,suffix=load_js(view)
+    key="strong-"+incumbent
+    group=next((g for g in data if g["key"]==key),None)
+    if group is None:
+        group={"key":key,"tab":"Strong mixed · "+incumbent_label,
+               "title":"Strong mixed tournament","format":"1 vs. 3 · held-out promotion",
+               "description":"Every candidate and its matched control each faced "+", ".join(names)+
+                             " on the same boards with four focal seats and six balanced opponent orders.",
+               "trend":True,"points":[]}
+        data.insert(0,group)
+    score=strong["summary"]["candidate"];control=strong["summary"]["incumbent"]
+    gap=strong["paired"];guard=mirror["summary"]["candidate"]
+    group["points"].append({"label":label,"short":label,
+        "note":f"{diff(gap['gain'])} percentage points against the matched incumbent control "
+               f"(paired 95% CI {diff(gap['ci95'][0])} to {diff(gap['ci95'][1])}). "
+               f"Separate mirror: {guard['wins']:,}/{guard['games']:,} wins against three copies of {incumbent_label}.",
+        "wins":score["wins"],"games":score["games"],"interval":list(map(pp,score["ci95"])),
+        "source":report_url,"boardStart":strong["panel_start"],"boards":strong["boards"],
+        "control":{"label":incumbent_label,"wins":control["wins"],"games":control["games"],
+                   "interval":list(map(pp,control["ci95"]))}})
+    group["selected"]=len(group["points"])-1
+    view.write_text(prefix+json.dumps(data,ensure_ascii=False,indent=2)+suffix)
+
+
+if __name__=="__main__":
+    p=argparse.ArgumentParser()
+    for a in ("pages","report","ranking"):p.add_argument("--"+a,type=Path,required=True)
+    for a in ("report-url","id","label"):p.add_argument("--"+a,required=True)
+    a=p.parse_args()
+    stage(a.pages,json.loads(a.report.read_text()),a.report_url,json.loads(a.ranking.read_text()),a.id,a.label)
