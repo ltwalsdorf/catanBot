@@ -1,6 +1,40 @@
 /* catanBot benchmark history. Percent intervals, raw win counts. Keep distinct lineups/formats in separate groups. */
 export const BENCHMARKS = [
   {
+    "key": "strong-planning-snake-11",
+    "tab": "Strong mixed · Snake Draft 11",
+    "title": "Strong mixed tournament",
+    "format": "1 vs. 3 · held-out promotion",
+    "description": "Every candidate and its matched control each faced Snake Draft 11, Graph imitation, Frozen planning on the same boards with four focal seats and six balanced opponent orders.",
+    "trend": true,
+    "points": [
+      {
+        "label": "Card Timing 12",
+        "short": "Card Timing 12",
+        "note": "+2.35 percentage points against the matched incumbent control (paired 95% CI +0.80 to +3.90). Separate mirror: 282/1,024 wins against three copies of Snake Draft 11.",
+        "wins": 1048,
+        "games": 3024,
+        "interval": [
+          33.04,
+          36.27
+        ],
+        "source": "https://github.com/ltwalsdorf/catanBot/blob/c1a065d79c00a6bb829c54afd5c19a3264c03733/experiments/challenger-12-snake-cards.json",
+        "boardStart": 3191000,
+        "boards": 756,
+        "control": {
+          "label": "Snake Draft 11",
+          "wins": 977,
+          "games": 3024,
+          "interval": [
+            30.88,
+            33.74
+          ]
+        }
+      }
+    ],
+    "selected": 0
+  },
+  {
     "key": "strong-planning-outcome-01",
     "tab": "Strong mixed · Outcome Planning 01",
     "title": "Strong mixed tournament",

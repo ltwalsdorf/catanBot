@@ -1,7 +1,7 @@
 /* catanBot inference and simulation run off the UI thread. */
 const runtimeFiles = ['board.py','simulator.py','run.py','resource_tracker.py','weighted_bot.py',
   'ppo_policy.py','ppo_beliefs.py','ppo_graph.py','ppo_opening.py','ppo_trade.py','ppo_road.py',
-  'strategy_policy.py','planning_v2.py','planning_snake.py','browser_tensor.py','browser_checkpoint.py','browser_game.py'];
+  'strategy_policy.py','planning_v2.py','planning_snake.py','planning_cards.py','planning_snake_cards.py','browser_tensor.py','browser_checkpoint.py','browser_game.py'];
 const pyodideURL = new URL('./vendor/pyodide/',self.location.href).href;
 let init, numpy;
 async function fetchBytes(path) {
