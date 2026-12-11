@@ -5,7 +5,7 @@ from math import sqrt
 
 from board import CENTERS, EDGES, POINTS, RESOURCES, TILES
 from run import Bot, Simulation, freeze
-from simulator import Action, longest_road
+from simulator import Action, SEATS, longest_road
 from weighted_bot import PLANNING_WEIGHTS, TUNED_WEIGHTS, WeightedBot, Weights
 
 BASELINES = [
@@ -49,17 +49,25 @@ def coords(pair):
     return round(x*sqrt(3)*16, 3), y*16
 
 class BrowserGame:
-    def __init__(self, seed, opponents, names, model_paths):
+    def __init__(self, seed, opponents, names, model_paths, human_seat=0):
+        if type(human_seat) is not int or human_seat not in SEATS:
+            raise ValueError("Human seat must be an integer from 0 through 3")
+        if len(opponents) != len(SEATS) - 1 or len(names) != len(SEATS) - 1:
+            raise ValueError("Choose a name and policy for each of the three bots")
         self.seed = seed
-        self.names = ["You", *names]
-        self.bot_ids = ["human", *opponents]
-        bots = [None]
+        self.human_seat = human_seat
+        self.names = ["You"] * len(SEATS)
+        self.bot_ids = ["human"] * len(SEATS)
+        bots = [None] * len(SEATS)
         models = {}
-        for seat, bot_id in enumerate(opponents, start=1):
-            bot_seed = seed*4 + seat
+        other_seats = (seat for seat in SEATS if seat != human_seat)
+        for seat, bot_id, name in zip(other_seats, opponents, names):
+            self.names[seat] = name
+            self.bot_ids[seat] = bot_id
+            bot_seed = seed * len(SEATS) + seat
             if bot_id in BASELINE_BY_ID:
                 _, _, _, weights, tracked = BASELINE_BY_ID[bot_id]
-                bots.append(Bot(bot_seed) if weights is None else WeightedBot(bot_seed, seat, weights, use_tracker=tracked))
+                bots[seat] = Bot(bot_seed) if weights is None else WeightedBot(bot_seed, seat, weights, use_tracker=tracked)
             elif model_paths[bot_id].endswith(".json"):
                 from planning_v2 import LearnedPlanningBot, parameters
                 model_path = Path(model_paths[bot_id])
@@ -68,7 +76,7 @@ class BrowserGame:
                 payload = json.loads(model_path.read_text(encoding="utf-8"))
                 if payload.get("architecture") != "planning-v2":
                     raise ValueError("Planning model architecture is not supported")
-                bots.append(LearnedPlanningBot(bot_seed, seat, parameters(payload["parameters"])))
+                bots[seat] = LearnedPlanningBot(bot_seed, seat, parameters(payload["parameters"]))
             else:
                 from browser_tensor import install
                 if not models: install()
@@ -78,7 +86,7 @@ class BrowserGame:
                 if bot_id not in models: models[bot_id] = load_model(Path(model_paths[bot_id]).read_bytes())
                 model = models[bot_id]
                 cls = StrategicBot if hasattr(model, "action_reranker") else PpoBot
-                bots.append(cls(model, bot_seed, seat))
+                bots[seat] = cls(model, bot_seed, seat)
         self.sim = Simulation(seed, bots, resource_observers=True)
         self.game = self.sim.game
         self.last_move = None
@@ -113,15 +121,15 @@ class BrowserGame:
     def advance_bots(self, *, skip=False):
         """Reveal one bot decision, or finish the current non-human stretch."""
         for _ in range(512 if skip else 1):
-            if self.game.actor == 0 or self.game.winner is not None:
+            if self.game.actor == self.human_seat or self.game.winner is not None:
                 return
             bot, view = self.sim.decision()
             self.apply(bot.choose(view))
-        if skip and self.game.actor != 0 and self.game.winner is None:
+        if skip and self.game.actor != self.human_seat and self.game.winner is None:
             raise RuntimeError("Bots did not reach the next human decision")
 
     def act(self, action_id, args):
-        if self.game.actor != 0 or self.game.winner is not None:
+        if self.game.actor != self.human_seat or self.game.winner is not None:
             raise ValueError("You don't have an active decision")
         legal = self.game.legal_actions()
         if type(action_id) == str and action_id.startswith(f"{len(self.sim.actions)}:"):
@@ -152,13 +160,13 @@ class BrowserGame:
                 info["detail"] = "No player to steal from"
         elif kind == "bank":
             give, take = args
-            info["detail"] = f"{self.game.rate(0, give)} {RESOURCES[give]} → 1 {RESOURCES[take]}"
+            info["detail"] = f"{self.game.rate(self.human_seat, give)} {RESOURCES[give]} → 1 {RESOURCES[take]}"
         elif kind == "monopoly":
             info["detail"] = RESOURCES[args[0]].title()
         elif kind == "plenty":
             info["detail"] = bundle_text(args)
         elif kind == "discard":
-            info["detail"] = f"Choose {sum(self.game.players[0].cards)//2} cards"
+            info["detail"] = f"Choose {sum(self.game.players[self.human_seat].cards)//2} cards"
         return info
 
     def event_info(self, event):
@@ -188,16 +196,17 @@ class BrowserGame:
 
     def snapshot(self):
         g = self.game
-        v = g.view(0, seat=0)
+        human = self.human_seat
+        v = g.view(seat=human)
         players = []
-        for seat in range(4):
+        for seat in SEATS:
             h = g.players[seat]
             entry = {"id":seat, "name":self.names[seat], "botId":self.bot_ids[seat], "vp":v.scores[seat],
-                     "resources":cards(h.cards) if seat == 0 else None, "resourceCount":v.hand_sizes[seat],
+                     "resources":cards(h.cards) if seat == human else None, "resourceCount":v.hand_sizes[seat],
                      "devCount":v.development_sizes[seat], "knights":h.knights,
                      "roads":longest_road(g.buildings,g.roads,seat),
                      "largestArmy":g.army_award==seat, "longestRoad":g.road_award==seat}
-            if seat == 0:
+            if seat == human:
                 entry["devCards"] = [CARDS[k] for k,_ in h.development]
                 entry["devHand"] = [
                     {"key": kind, "label": CARDS[kind],
@@ -220,7 +229,7 @@ class BrowserGame:
         offer = None if g.offer is None else {"maker":g.offer.maker,"target":g.offer.target,
                   "give":cards(g.offer.give),"take":cards(g.offer.take),"accepted":g.accepted}
         history=[line for e in v.events[-180:] if (line:=self.event_info(e))]
-        return {"seed":self.seed,"phase":g.phase,"turn":g.turn,"activePlayer":g.active,
+        return {"seed":self.seed,"humanSeat":human,"phase":g.phase,"turn":g.turn,"activePlayer":g.active,
                 "actor":g.actor if g.winner is None else None,"lastMove":self.last_move,
                 "players":players,"board":{"tiles":tiles,"vertices":vertices,"edges":edges,"ports":ports},
                 "actions":[self.action_info(i,a) for i,a in enumerate(v.actions)],
@@ -241,7 +250,8 @@ def run_request(raw):
         load_model(Path(what["path"]).read_bytes())
         return "true"
     if what["op"] == "start":
-        _current = BrowserGame(what["seed"], what["opponents"], what["names"], what["modelPaths"])
+        _current = BrowserGame(what["seed"], what["opponents"], what["names"],
+                               what["modelPaths"], human_seat=what.get("humanSeat", 0))
     elif what["op"] == "act":
         if _current is None: raise ValueError("Start a new game first")
         _current.act(what["id"],what.get("args"))

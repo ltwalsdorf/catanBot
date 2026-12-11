@@ -82,3 +82,14 @@ body:has(#play:not([hidden])) .foot{border-color:#354963}
  @keyframes cb-beat{from{opacity:.68;transform:translateY(2px)}to{opacity:1;transform:none}}
  @keyframes cb-piece{from{opacity:.65}to{opacity:.92}}
 }
+.cb-play .cb-rank-card{margin:20px 0 0;padding:4px 12px 7px;border:1px solid #4a6176;border-radius:9px;background:#15293c;color:#dde9f5}
+.cb-play .cb-rank-card summary{font-weight:780;color:#fae7be}
+.cb-play .cb-rank-card summary span{float:right;font-size:.75rem;font-weight:550;color:#c1cddc}
+.cb-play .cb-rank-card p{margin:0 0 7px;color:#b9cadc;font-size:.8rem;line-height:1.36}
+.cb-rank-scroll{overflow:auto;max-height:20rem}
+.cb-rank-scroll table{width:100%;font-size:.8rem;border-collapse:collapse;text-align:left}
+.cb-rank-scroll :is(th,td){padding:5px 4px;border-bottom:1px solid #3b4d64;line-height:1.25}
+.cb-rank-scroll td:nth-child(n+3){white-space:nowrap;font-variant-numeric:tabular-nums}
+.cb-rank-scroll thead{position:sticky;top:0;background:#172a40}
+.cb-play .cb-seat-unassigned{color:#efe5cc;background:#29485e}
+.cb-play .cb-you-seat{margin-top:4px;font-size:.87rem;color:#c9d7e6}

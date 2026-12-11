@@ -1,0 +1,502 @@
+{
+  "version": 1,
+  "panel": {
+    "revision": "2714cba63f68600314a887d1e81529c246666c7f",
+    "seed": 2183000000,
+    "opponents": [
+      "planning",
+      "planning",
+      "planning"
+    ],
+    "seatRotations": 4,
+    "boards": 48,
+    "reference": 0.25,
+    "intervalMethod": "Approximate 95% normal interval across board-level win shares"
+  },
+  "models": {
+    "planning-outcome-01": {
+      "rank": 1,
+      "wins": 62,
+      "games": 192,
+      "winRate": 0.3229166666666667,
+      "order": 1,
+      "ci95": [
+        0.2577382710397323,
+        0.3880950622936011
+      ]
+    },
+    "graph-ppo-pilot/final-update-05": {
+      "rank": 2,
+      "wins": 53,
+      "games": 192,
+      "winRate": 0.2760416666666667,
+      "order": 2,
+      "ci95": [
+        0.2154650640402689,
+        0.3366182692930645
+      ]
+    },
+    "graph-ppo-pilot/final-update-01": {
+      "rank": 3,
+      "wins": 51,
+      "games": 192,
+      "winRate": 0.265625,
+      "order": 3,
+      "ci95": [
+        0.19504080762201437,
+        0.33620919237798563
+      ]
+    },
+    "graph-ppo-pilot/final-update-02": {
+      "rank": 3,
+      "wins": 51,
+      "games": 192,
+      "winRate": 0.265625,
+      "order": 4,
+      "ci95": [
+        0.20475628427444836,
+        0.32649371572555164
+      ]
+    },
+    "planning": {
+      "rank": 5,
+      "wins": 48,
+      "games": 192,
+      "winRate": 0.25,
+      "order": 5
+    },
+    "graph-ppo-pilot/final": {
+      "rank": 6,
+      "wins": 47,
+      "games": 192,
+      "winRate": 0.24479166666666666,
+      "order": 6,
+      "ci95": [
+        0.19120696737178905,
+        0.29837636596154427
+      ]
+    },
+    "graph-ppo-pilot/final-update-03": {
+      "rank": 7,
+      "wins": 46,
+      "games": 192,
+      "winRate": 0.23958333333333334,
+      "order": 7,
+      "ci95": [
+        0.17279203250433123,
+        0.30637463416233546
+      ]
+    },
+    "ppo-opening-vs-planning": {
+      "rank": 7,
+      "wins": 46,
+      "games": 192,
+      "winRate": 0.23958333333333334,
+      "order": 8,
+      "ci95": [
+        0.16967777499718661,
+        0.30948889166948007
+      ]
+    },
+    "graph-ppo-pilot/final-update-06": {
+      "rank": 9,
+      "wins": 45,
+      "games": 192,
+      "winRate": 0.234375,
+      "order": 9,
+      "ci95": [
+        0.17899958375514655,
+        0.2897504162448534
+      ]
+    },
+    "graph-imitation": {
+      "rank": 10,
+      "wins": 44,
+      "games": 192,
+      "winRate": 0.22916666666666666,
+      "order": 10,
+      "ci95": [
+        0.16755573248772493,
+        0.2907776008456084
+      ]
+    },
+    "graph-ppo-pilot/final-update-04": {
+      "rank": 10,
+      "wins": 44,
+      "games": 192,
+      "winRate": 0.22916666666666666,
+      "order": 11,
+      "ci95": [
+        0.16930806160045406,
+        0.2890252717328793
+      ]
+    },
+    "evolution-strategies-01/round-3": {
+      "rank": 12,
+      "wins": 43,
+      "games": 192,
+      "winRate": 0.22395833333333334,
+      "order": 12,
+      "ci95": [
+        0.1651648798216759,
+        0.28275178684499075
+      ]
+    },
+    "graph-ppo-pilot/final-update-07": {
+      "rank": 12,
+      "wins": 43,
+      "games": 192,
+      "winRate": 0.22395833333333334,
+      "order": 13,
+      "ci95": [
+        0.17087249392167678,
+        0.27704417274498994
+      ]
+    },
+    "expansion": {
+      "rank": 14,
+      "wins": 42,
+      "games": 192,
+      "winRate": 0.21875,
+      "order": 14,
+      "ci95": [
+        0.16107978862409256,
+        0.27642021137590744
+      ]
+    },
+    "weighted": {
+      "rank": 15,
+      "wins": 41,
+      "games": 192,
+      "winRate": 0.21354166666666666,
+      "order": 15,
+      "ci95": [
+        0.15340589417412914,
+        0.27367743915920417
+      ]
+    },
+    "planning-no-tracker": {
+      "rank": 15,
+      "wins": 41,
+      "games": 192,
+      "winRate": 0.21354166666666666,
+      "order": 16,
+      "ci95": [
+        0.15705625338663412,
+        0.27002707994669917
+      ]
+    },
+    "tuned": {
+      "rank": 15,
+      "wins": 41,
+      "games": 192,
+      "winRate": 0.21354166666666666,
+      "order": 17,
+      "ci95": [
+        0.1674295330815604,
+        0.2596538002517729
+      ]
+    },
+    "evolution-strategies-01/round-2": {
+      "rank": 18,
+      "wins": 40,
+      "games": 192,
+      "winRate": 0.20833333333333334,
+      "order": 18,
+      "ci95": [
+        0.15120391284284354,
+        0.26546275382382317
+      ]
+    },
+    "evolution-strategies-01/round-1": {
+      "rank": 19,
+      "wins": 38,
+      "games": 192,
+      "winRate": 0.19791666666666666,
+      "order": 19,
+      "ci95": [
+        0.13783622536740564,
+        0.2579971079659277
+      ]
+    },
+    "neuroevolution-01/mutation-2": {
+      "rank": 19,
+      "wins": 38,
+      "games": 192,
+      "winRate": 0.19791666666666666,
+      "order": 20,
+      "ci95": [
+        0.14149016396752898,
+        0.25434316936580437
+      ]
+    },
+    "tournament-evolution-01/generation-03": {
+      "rank": 19,
+      "wins": 38,
+      "games": 192,
+      "winRate": 0.19791666666666666,
+      "order": 21,
+      "ci95": [
+        0.14340890944875578,
+        0.25242442388457753
+      ]
+    },
+    "neuroevolution-01/mutation-4": {
+      "rank": 22,
+      "wins": 37,
+      "games": 192,
+      "winRate": 0.19270833333333334,
+      "order": 22,
+      "ci95": [
+        0.12707230195160113,
+        0.25834436471506556
+      ]
+    },
+    "tournament-evolution-01/generation-01": {
+      "rank": 22,
+      "wins": 37,
+      "games": 192,
+      "winRate": 0.19270833333333334,
+      "order": 23,
+      "ci95": [
+        0.13765416949471648,
+        0.2477624971719502
+      ]
+    },
+    "tournament-evolution-01/generation-02": {
+      "rank": 22,
+      "wins": 37,
+      "games": 192,
+      "winRate": 0.19270833333333334,
+      "order": 24,
+      "ci95": [
+        0.13765416949471648,
+        0.2477624971719502
+      ]
+    },
+    "neuroevolution-01/mutation-1": {
+      "rank": 25,
+      "wins": 35,
+      "games": 192,
+      "winRate": 0.18229166666666666,
+      "order": 25,
+      "ci95": [
+        0.1282127091045545,
+        0.2363706242287788
+      ]
+    },
+    "tournament-evolution-01/generation-08": {
+      "rank": 25,
+      "wins": 35,
+      "games": 192,
+      "winRate": 0.18229166666666666,
+      "order": 26,
+      "ci95": [
+        0.13230342373748807,
+        0.23227990959584524
+      ]
+    },
+    "tournament-evolution-01/generation-09": {
+      "rank": 25,
+      "wins": 35,
+      "games": 192,
+      "winRate": 0.18229166666666666,
+      "order": 27,
+      "ci95": [
+        0.13230342373748807,
+        0.23227990959584524
+      ]
+    },
+    "tournament-evolution-01/generation-10": {
+      "rank": 25,
+      "wins": 35,
+      "games": 192,
+      "winRate": 0.18229166666666666,
+      "order": 28,
+      "ci95": [
+        0.13230342373748807,
+        0.23227990959584524
+      ]
+    },
+    "imitation-trade-road-opening": {
+      "rank": 25,
+      "wins": 35,
+      "games": 192,
+      "winRate": 0.18229166666666666,
+      "order": 29,
+      "ci95": [
+        0.12441038410604188,
+        0.24017294922729143
+      ]
+    },
+    "neuroevolution-01/mutation-5": {
+      "rank": 30,
+      "wins": 34,
+      "games": 192,
+      "winRate": 0.17708333333333334,
+      "order": 30,
+      "ci95": [
+        0.11525685003820305,
+        0.23890981662846364
+      ]
+    },
+    "neuroevolution-01/mutation-6": {
+      "rank": 30,
+      "wins": 34,
+      "games": 192,
+      "winRate": 0.17708333333333334,
+      "order": 31,
+      "ci95": [
+        0.11700289203407233,
+        0.23716377463259436
+      ]
+    },
+    "imitation-opponent-beliefs": {
+      "rank": 30,
+      "wins": 34,
+      "games": 192,
+      "winRate": 0.17708333333333334,
+      "order": 32,
+      "ci95": [
+        0.12456437497544474,
+        0.22960229169122193
+      ]
+    },
+    "tournament-evolution-01/generation-06": {
+      "rank": 33,
+      "wins": 33,
+      "games": 192,
+      "winRate": 0.171875,
+      "order": 33,
+      "ci95": [
+        0.11895649225573879,
+        0.2247935077442612
+      ]
+    },
+    "neuroevolution-01/mutation-3": {
+      "rank": 34,
+      "wins": 32,
+      "games": 192,
+      "winRate": 0.16666666666666666,
+      "order": 34,
+      "ci95": [
+        0.11143156844415855,
+        0.22190176488917476
+      ]
+    },
+    "tournament-evolution-01/generation-04": {
+      "rank": 34,
+      "wins": 32,
+      "games": 192,
+      "winRate": 0.16666666666666666,
+      "order": 35,
+      "ci95": [
+        0.11143156844415855,
+        0.22190176488917476
+      ]
+    },
+    "tournament-evolution-01/generation-05": {
+      "rank": 34,
+      "wins": 32,
+      "games": 192,
+      "winRate": 0.16666666666666666,
+      "order": 36,
+      "ci95": [
+        0.11143156844415855,
+        0.22190176488917476
+      ]
+    },
+    "tournament-evolution-01/generation-07": {
+      "rank": 34,
+      "wins": 32,
+      "games": 192,
+      "winRate": 0.16666666666666666,
+      "order": 37,
+      "ci95": [
+        0.11755096402623928,
+        0.21578236930709405
+      ]
+    },
+    "imitation-trade-road": {
+      "rank": 38,
+      "wins": 26,
+      "games": 192,
+      "winRate": 0.13541666666666666,
+      "order": 38,
+      "ci95": [
+        0.08496484433021821,
+        0.1858684890031151
+      ]
+    },
+    "scripted": {
+      "rank": 39,
+      "wins": 14,
+      "games": 192,
+      "winRate": 0.07291666666666667,
+      "order": 39,
+      "ci95": [
+        0.04042968300297435,
+        0.10540365033035899
+      ]
+    },
+    "development": {
+      "rank": 40,
+      "wins": 9,
+      "games": 192,
+      "winRate": 0.046875,
+      "order": 40,
+      "ci95": [
+        0.0189778734893145,
+        0.0747721265106855
+      ]
+    },
+    "imitation-trade": {
+      "rank": 41,
+      "wins": 7,
+      "games": 192,
+      "winRate": 0.036458333333333336,
+      "order": 41,
+      "ci95": [
+        0.011232422165109113,
+        0.06168424450155756
+      ]
+    },
+    "graph-strategy": {
+      "rank": 42,
+      "wins": 5,
+      "games": 192,
+      "winRate": 0.026041666666666668,
+      "order": 42,
+      "ci95": [
+        0.004208077020886224,
+        0.047875256312447115
+      ]
+    },
+    "ppo-warm": {
+      "rank": 43,
+      "wins": 4,
+      "games": 192,
+      "winRate": 0.020833333333333332,
+      "order": 43,
+      "ci95": [
+        0.0010790059204183813,
+        0.04058766074624828
+      ]
+    },
+    "imitation": {
+      "rank": 44,
+      "wins": 0,
+      "games": 192,
+      "winRate": 0.0,
+      "order": 44
+    },
+    "ppo-smoke": {
+      "rank": 44,
+      "wins": 0,
+      "games": 192,
+      "winRate": 0.0,
+      "order": 45
+    }
+  },
+  "scope": "full catalog"
+}

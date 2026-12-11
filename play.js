@@ -46,15 +46,18 @@ export function mountPlay(container, engine) {
   container.innerHTML = '<div class="cb-play-inner"><div data-cb="screen"></div><div class="cb-sr" role="status" aria-live="polite" data-cb="announce"></div></div>';
   const screen = container.querySelector('[data-cb=screen]');
   const announce = container.querySelector('[data-cb=announce]');
-  let mode='setup', game=null, options=[], selections=[], pending=false, loaded=false, error='', pick='', editor=null, victimTile=null, confirmation=null, cardMenu=null, legal=[], saved=null, alive=true;
+  let mode='setup', game=null, options=[], rankingPanel=null, selections=[], pending=false, loaded=false, error='', pick='', editor=null, victimTile=null, confirmation=null, cardMenu=null, legal=[], saved=null, alive=true;
   let tableVisible=false, botBusy=false, paused=false, beatTimer=null, boardAnchor=null, boardRatio=1.13, historyOpen=false;
-  const botTurn=()=>typeof engine.advance==='function'&&present(game?.actor)&&game.actor!==0&&!present(game.winner);
+  const human=()=>game?.humanSeat??0;
+  const humanPlayer=()=>game?.players?.[human()];
+  const others=()=>[0,1,2,3].filter(seat=>seat!==human());
+  const botTurn=()=>typeof engine.advance==='function'&&present(game?.actor)&&game.actor!==human()&&!present(game.winner);
   const waiting=()=>pending||botTurn();
   const overlayOpen=()=>!!(confirmation||editor||cardMenu||victimTile!==null);
 
   function say(s) { announce.textContent = s; }
   function report(e) { error = e instanceof Error ? e.message : String(e); say(error); }
-  const labelOf = (seat) => game?.players?.[seat]?.name ?? (seat===0?'You':'Bot '+seat);
+  const labelOf = (seat) => game?.players?.[seat]?.name ?? (seat===human()?'You':'Bot '+seat);
   const nameHtml = (seat,label=labelOf(seat)) => '<span class="cb-colored-name" style="'+seatStyle(seat)+'">'+h(label)+'</span>';
   function coloredLog(text) {
     text=String(text??'');
@@ -88,18 +91,42 @@ export function mountPlay(container, engine) {
     finally{botBusy=false;if(alive&&mode==='game'){renderGame();scheduleBeat();}}
   }
 
+  const percent = x=>new Intl.NumberFormat('en-US',{style:'percent',maximumFractionDigits:1}).format(x);
+  function opponentName(bot) {
+    return bot.ranking?'#'+bot.ranking.rank+' '+bot.name+' · '+percent(bot.ranking.winRate):bot.name;
+  }
+  function opponentDetails(bot) {
+    if(!bot)return '';
+    const rating=bot.ranking;
+    if(!rating)return bot.description??'';
+    return '#'+rating.rank+' · '+rating.wins+'/'+rating.games+' wins · '+(bot.description??'');
+  }
+  function renderStandings() {
+    const ranked=options.filter(o=>o.ranking&&o.available!==false);
+    if(!ranked.length)return '';
+    const meta=rankingPanel, labels=(meta?.opponents??[]).map(x=>typeof x==='string'?x:(x.name??x.id));
+    const opponentContext=labels.every(x=>x==='planning')&&labels.length===3?'three Frozen Planning bots':
+        (labels.length?labels.map(x=>x==='planning'?'Frozen Planning':x).join(', '):'the same fixed opponents');
+    const count=ranked[0].ranking.games;
+    return '<details class="cb-rank-card"><summary>Full skill rankings <span>'+ranked.length+' tested</span></summary><p>'+
+      h(count)+' games per bot against '+h(opponentContext)+'. Seats rotated on the same boards. Ties share a rank; close scores are estimates, not definitive differences.</p>'+
+      '<div class="cb-rank-scroll"><table><thead><tr><th scope="col">Rank</th><th scope="col">Opponent</th><th scope="col">Win rate</th><th scope="col">Wins</th></tr></thead><tbody>'+
+      ranked.map(o=>'<tr><td>'+h(o.ranking.rank)+'</td><th scope="row">'+h(o.name)+'</th><td>'+h(percent(o.ranking.winRate))+'</td><td>'+h(o.ranking.wins)+'/'+h(o.ranking.games)+'</td></tr>').join('')+
+      '</tbody></table></div></details>';
+  }
+
   function renderSetup() {
     const available = options.filter(x=>x.available!==false && x.id != null);
-    const groups=[...new Set(options.map(x=>x.group||'Baselines'))];
-    const descriptions = selections.map(id=>options.find(x=>idOf(x.id)===id)?.description || '');
+    const groups=[...new Set(options.map(x=>x.ranking?'Ranked opponents':'Unrated opponents'))];
+    const descriptions = selections.map(id=>opponentDetails(options.find(x=>idOf(x.id)===id)));
     const canStart=loaded && available.length && selections.length===3 && selections.every(s=>available.some(x=>idOf(x.id)===s)) && !pending;
     screen.innerHTML =
       '<section class="cb-lobby"><div class="cb-lobby-copy"><p class="cb-kicker">Play lab · Four players</p><h1>Take a seat at the board.</h1>'+
       '<p>Play a fresh board against three opponents of your choice. Try different lineups to see where each bot excels or struggles.</p>'+
-      '<ul class="cb-perks"><li>Randomized base-game map</li><li>One human · three bots</li><li>First to 10 victory points</li></ul></div>'+
-      '<form class="cb-lobby-form" data-cb="lobby"><h2>Your opponents</h2><p>Choose a policy for each seat. You can repeat the same bot.</p>'+
-      [0,1,2].map(i=>'<div class="cb-seatchoice"><span class="cb-seatmark" style="'+seatStyle(i+1)+'" aria-hidden="true">'+(i+2)+'</span><div><label class="cb-colored-name" style="'+seatStyle(i+1)+'" for="cb-seat-'+i+'">Opponent '+(i+1)+'</label><select id="cb-seat-'+i+'" name="opponent'+i+'" data-seat="'+i+'" '+(!loaded||pending?'disabled':'')+'>'+
-        (options.length ? groups.map(group=>'<optgroup label="'+h(group)+'">'+ options.filter(x=>(x.group||'Baselines')===group).map(x=>'<option value="'+h(x.id)+'" '+(selections[i]===idOf(x.id)?'selected ':'')+(x.available===false?'disabled ':'')+'>'+h(x.name)+(x.available===false?' (unavailable)':'')+'</option>').join('')+'</optgroup>').join('') : '<option>'+ (loaded?'No opponents available':'Loading opponents…')+'</option>')+
+      '<ul class="cb-perks"><li>Random board and seat</li><li>One human · three bots</li><li>First to 10 victory points</li></ul>'+renderStandings()+'</div>'+
+      '<form class="cb-lobby-form" data-cb="lobby"><h2>Your opponents</h2><p>Choose three opponents. They’re listed strongest first by benchmark win rate. Your seat is randomized when you start.</p>'+
+      [0,1,2].map(i=>'<div class="cb-seatchoice"><span class="cb-seatmark cb-seat-unassigned" aria-hidden="true">'+String.fromCharCode(65+i)+'</span><div><label for="cb-seat-'+i+'">Opponent '+(i+1)+'</label><select id="cb-seat-'+i+'" name="opponent'+i+'" data-seat="'+i+'" '+(!loaded||pending?'disabled':'')+'>'+
+        (options.length ? groups.map(group=>'<optgroup label="'+h(group)+'">'+ options.filter(x=>(x.ranking?'Ranked opponents':'Unrated opponents')===group).map(x=>'<option value="'+h(x.id)+'" '+(selections[i]===idOf(x.id)?'selected ':'')+(x.available===false?'disabled ':'')+'>'+h(opponentName(x))+(x.available===false?' (unavailable)':'')+'</option>').join('')+'</optgroup>').join('') : '<option>'+ (loaded?'No opponents available':'Loading opponents…')+'</option>')+
         '</select><small data-cb-desc="'+i+'">'+h(descriptions[i])+'</small></div></div>').join('')+
       '<div class="cb-lobby-actions"><button class="cb-primary" type="submit" '+(canStart?'':'disabled')+'>'+(pending?'Dealing board…':'Start a new game')+'</button>'+
         (saved?'<button type="button" data-cb-cmd="return">Return to game</button>':'')+
@@ -218,7 +245,7 @@ export function mountPlay(container, engine) {
 
   function renderEditor() {
     if(!editor)return '';
-    const cfg=formKind(editor.kind), isDiscard=cfg==='discard', hand=game?.players?.[0]?.resources;
+    const cfg=formKind(editor.kind), isDiscard=cfg==='discard', hand=humanPlayer()?.resources;
     const need=editor.required ?? editor.count ?? game?.discardCount ?? Math.floor(RESOURCES.reduce((sum,k,i)=>sum+humanCount(hand,k,i),0)/2);
     const row=(prefix,limit)=>'<div class="cb-trade-inputs">'+RESOURCES.map((key,i)=>{
       const [name]=resource(key),count=humanCount(hand,key,i);
@@ -226,7 +253,7 @@ export function mountPlay(container, engine) {
     }).join('')+'</div>';
     return '<form class="cb-action-editor" data-cb="editor" aria-label="'+h(editor.label)+'"><h3>'+h(editor.label)+'</h3>'+
     (isDiscard?'<p>Choose exactly '+h(need)+' resource card'+(need===1?'':'s')+' to discard.</p>'+row('give',true):'<label for="cb-target-seat">Send to</label><select id="cb-target-seat" name="target">'+
-      (cfg==='offer'?'<option value="">All opponents</option>':'')+[1,2,3].filter(i=>cfg==='counter'?i===num(editor.target??game.offer?.maker,-1):i!==num(editor.target,-1)||editor.target==null).map(i=>'<option value="'+i+'" style="color:'+seatColor(i)+'">'+h(labelOf(i))+'</option>').join('')+'</select><h4>You give</h4>'+row('give',true)+'<h4>You receive</h4>'+row('take',false))+
+      (cfg==='offer'?'<option value="">All opponents</option>':'')+others().filter(i=>cfg==='counter'?i===num(editor.target??game.offer?.maker,-1):i!==num(editor.target,-1)||editor.target==null).map(i=>'<option value="'+i+'" style="color:'+seatColor(i)+'">'+h(labelOf(i))+'</option>').join('')+'</select><h4>You give</h4>'+row('give',true)+'<h4>You receive</h4>'+row('take',false))+
       '<p class="cb-error" data-cb="formError" hidden></p><div class="cb-editor-buttons"><button class="cb-primary" type="submit">'+(isDiscard?'Discard cards':'Send trade')+'</button><button type="button" data-cb-cmd="close-editor">Cancel</button></div></form>';
   }
 
@@ -260,7 +287,7 @@ export function mountPlay(container, engine) {
       if(count<=0)return '';
       return '<div class="cb-card-pile" data-count="'+Math.min(count,4)+'">'+resourceCard(key,{count,label:resource(key)[0]})+'</div>';
     }).join('');
-    const dev=game.players?.[0]?.devHand??(game.players?.[0]?.devCards??[]).map(label=>({key:label.toLowerCase(),label}));
+    const dev=humanPlayer()?.devHand??(humanPlayer()?.devCards??[]).map(label=>({key:label.toLowerCase(),label}));
     const clickable=dev.map(c=>{
       const eligible=!waiting()&&!c.locked&&!c.passive&&legal.some(a=>keyOf(a.kind)===c.key);
       return eligible?'<button type="button" class="cb-dev-trigger" data-card="'+h(c.key)+'" aria-label="Play '+h(c.label)+'">'+developmentCard(c.key,{label:c.label,locked:c.locked})+'</button>':
@@ -273,13 +300,13 @@ export function mountPlay(container, engine) {
 
   function renderReplay() {
     const latest=game.lastMove;
-    if(!botTurn()&&(!latest||latest.seat===0))return '<div class="cb-move-strip cb-move-empty"><span>Moves will appear here as they happen.</span></div>';
+    if(!botTurn()&&(!latest||latest.seat===human()))return '<div class="cb-move-strip cb-move-empty"><span>Moves will appear here as they happen.</span></div>';
     const controls=botTurn()?'<div class="cb-replay-controls">'+
       '<button type="button" data-cb-cmd="pause">'+(paused?'Resume':'Pause')+'</button>'+
       (paused?'<button type="button" data-cb-cmd="step">Next move</button>':'')+
       '<button type="button" data-cb-cmd="skip">Skip to my turn</button></div>':'';
     let message=nameHtml(game.actor)+' <span>is thinking…</span>';
-    if(latest&&latest.seat!==0){
+    if(latest&&latest.seat!==human()){
       const peer=present(latest.victim)?' and stole from '+nameHtml(latest.victim):
         present(latest.targetSeat)?' to '+nameHtml(latest.targetSeat):'';
       message=nameHtml(latest.seat)+' <span>'+coloredLog(latest.label?.replace(/^(.)/,letter=>letter.toLowerCase()))+peer+'</span>';
@@ -294,10 +321,10 @@ export function mountPlay(container, engine) {
     return '<div class="cb-live-offer"><strong>'+nameHtml(o.maker)+' offers a trade'+(o.accepted?' · accepted':'')+'</strong><p>'+nameHtml(o.maker)+' gives '+h(describe(o.give))+' and asks for '+h(describe(o.take))+'.</p></div>';
   }
   function gameBanner() {
-    if (game.winner!=null && game.winner!==false && num(game.winner,-1)>=0) return num(game.winner,-1)===0?'You won!':labelOf(num(game.winner))+' wins';
+    if (game.winner!=null && game.winner!==false && num(game.winner,-1)>=0) return num(game.winner,-1)===human()?'You won!':labelOf(num(game.winner))+' wins';
     if (game.finished || keyOf(game.phase)==='finished' || keyOf(game.phase)==='game_over') return 'Game over';
     if (pending) return 'Resolving the turn…';
-    if (legal.length || num(game.activePlayer,-1)===0) return 'Your move';
+    if (legal.length || num(game.actor??game.activePlayer,-1)===human()) return 'Your move';
     return labelOf(game.activePlayer)+' is playing';
   }
 
@@ -308,8 +335,8 @@ export function mountPlay(container, engine) {
     const focusCmd=screen.contains(document.activeElement)?document.activeElement?.dataset?.cbCmd:null;
     legal = Array.isArray(game.actions) ? game.actions.filter(a=>a&&a.id!=null) : [];
     if (pick && !legal.some(a=>subject(a.kind)===pick)) pick='';
-    const status=gameBanner(), hand=game.players?.[0]?.resources;
-    const statusHtml=game.winner!=null&&game.winner!==0?nameHtml(game.winner)+' wins':botTurn()?nameHtml(game.actor)+(paused?' is paused':' is playing'):h(status);
+    const status=gameBanner(), hand=humanPlayer()?.resources;
+    const statusHtml=game.winner!=null&&game.winner!==human()?nameHtml(game.winner)+' wins':botTurn()?nameHtml(game.actor)+(paused?' is paused':' is playing'):h(status);
     const combinedStatus = legal.length&&game.hint&&!waiting() ? game.hint : (
       botTurn()?'Watch each move, or skip straight to your turn.':pending?'Applying your choice…':
       (keyOf(game.phase).includes('setup')?'Choose a starting spot, then confirm it on the board.':
@@ -317,10 +344,10 @@ export function mountPlay(container, engine) {
     const playerCards=(game.players??[]).map((p,i)=>{
       const details=[p.roads!=null&&h(p.roads)+' roads',p.knights!=null&&h(p.knights)+' knights'].filter(Boolean);
       const handSize=num(p.handSize??p.resourceCount??(typeof p.resources==='number'?p.resources: (Array.isArray(p.resources)?p.resources.reduce((s,b)=>s+num(b),0):0)));
-      return '<article class="cb-player '+(num(game.actor??game.activePlayer,-1)===i?'cb-player-current':'')+'" style="'+seatStyle(i)+'"><div><span class="cb-player-name">'+nameHtml(i,p.name??labelOf(i))+'</span><span class="cb-player-meta">'+(i===0?'Human':h(p.policy??p.botId?.replaceAll('-',' ')??'Bot'))+'</span></div><strong title="Victory points">'+h(p.vp??p.points??0)+' <small>VP</small></strong><span class="cb-player-stats">'+handSize+' resources'+((p.devCount!=null||p.devCards!=null)?' · '+h(p.devCount??(Array.isArray(p.devCards)?p.devCards.length:p.devCards))+' dev':'')+(details.length?' · '+details.join(' · '):'')+(p.longestRoad?' · Longest Road':'')+(p.largestArmy?' · Largest Army':'')+'</span></article>';
+      return '<article class="cb-player '+(num(game.actor??game.activePlayer,-1)===i?'cb-player-current':'')+'" style="'+seatStyle(i)+'"><div><span class="cb-player-name">'+nameHtml(i,p.name??labelOf(i))+'</span><span class="cb-player-meta">'+(i===human()?'Human':h(p.policy??p.botId?.replaceAll('-',' ')??'Bot'))+'</span></div><strong title="Victory points">'+h(p.vp??p.points??0)+' <small>VP</small></strong><span class="cb-player-stats">'+handSize+' resources'+((p.devCount!=null||p.devCards!=null)?' · '+h(p.devCount??(Array.isArray(p.devCards)?p.devCards.length:p.devCards))+' dev':'')+(details.length?' · '+details.join(' · '):'')+(p.longestRoad?' · Longest Road':'')+(p.largestArmy?' · Largest Army':'')+'</span></article>';
     }).join('');
     const history=(game.history??[]).slice(-100).reverse().map(e=>'<li><span style="'+seatStyle(e?.seat)+'" class="cb-logdot"></span><span>'+coloredLog(typeof e==='string'?e:e.text??e.message)+'</span></li>').join('');
-    screen.innerHTML = '<section class="cb-game"><header class="cb-game-head"><div><p class="cb-kicker">Play lab · Table '+h(game.seed??'—')+'</p><h1>Catan table</h1></div><div class="cb-game-top-buttons"><button type="button" data-cb-cmd="setup" '+(waiting()?'disabled':'')+'>Change lineup</button></div></header>'+
+    screen.innerHTML = '<section class="cb-game"><header class="cb-game-head"><div><p class="cb-kicker">Play lab · Table '+h(game.seed??'—')+'</p><h1>Catan table</h1><p class="cb-you-seat">You’re in '+nameHtml(human(), 'seat '+(human()+1))+'.</p></div><div class="cb-game-top-buttons"><button type="button" data-cb-cmd="setup" '+(waiting()?'disabled':'')+'>Change lineup</button></div></header>'+
       '<div class="cb-players" aria-label="Players">'+playerCards+'</div>'+
       '<div class="cb-game-layout"><div class="cb-table-main"><section class="cb-board-card" aria-label="Game board"><div class="cb-board-head"><div><strong>'+statusHtml+'</strong><p>'+h(combinedStatus)+'</p></div><div class="cb-dice" aria-label="Last dice roll">'+tableIcon('dice',{size:23})+' '+h(diceText(game.dice))+'</div></div>'+
       renderReplay()+boardDeck()+'<div class="cb-board-foot"><span>Turn '+h(game.turn??'—')+'</span><span>'+h(keyOf(game.phase).replaceAll('_',' '))+'</span><span>Board '+h(game.seed??'—')+'</span></div></section>'+renderHand(hand)+'</div>'+
@@ -330,7 +357,7 @@ export function mountPlay(container, engine) {
       '</section></aside></div>'+
       '<details class="cb-panel cb-history" '+(historyOpen?'open':'')+'><summary>Game history <span>'+h((game.history??[]).length)+((game.history??[]).length===1?' event':' events')+'</span></summary><ol aria-label="Latest events first">'+(history||'<li>No events yet.</li>')+'</ol></details></section>';
     if(focusCmd&&!overlayOpen())screen.querySelector('[data-cb-cmd="'+CSS.escape(focusCmd)+'"]:not(:disabled)')?.focus({preventScroll:true});
-    if(botTurn()&&game.lastMove&&game.lastMove.seat!==0) say(labelOf(game.lastMove.seat)+': '+game.lastMove.label);
+    if(botTurn()&&game.lastMove&&game.lastMove.seat!==human()) say(labelOf(game.lastMove.seat)+': '+game.lastMove.label);
     else say(status);
   }
 
@@ -339,7 +366,9 @@ export function mountPlay(container, engine) {
     try {
       const result=await engine.catalog();
       if(!alive)return;
-      options=Array.isArray(result)?result:(result?.opponents??result?.models??[]);
+      rankingPanel=result?.rankingPanel??null;
+      options=(Array.isArray(result)?result:(result?.opponents??result?.models??[])).slice()
+        .sort((a,b)=>(a.ranking?.rank??Infinity)-(b.ranking?.rank??Infinity)||a.name.localeCompare(b.name));
       const preferred=options.filter(x=>x.available!==false && x.id!=null);
       selections=[0,1,2].map((i)=>idOf(preferred[i%preferred.length]?.id));
     } catch(e) { if(alive){options=[];report(e);} }
@@ -350,7 +379,7 @@ export function mountPlay(container, engine) {
     if (pending || !loaded || selections.some(x=>!x)) return;
     pending=true;error='';renderSetup();say('Dealing the board…');
     try {
-      const snapshot=await engine.start({opponents:[...selections],seed:randomSeed()});
+      const snapshot=await engine.start({opponents:[...selections],seed:randomSeed(),humanSeat:randomSeed()&3});
       if (!alive) return;
       if (!snapshot?.board) throw new Error('The simulator did not return a game board.');
       game=snapshot;saved=snapshot;mode='game';pick='';paused=false;historyOpen=false;clearOverlay();
@@ -441,7 +470,7 @@ export function mountPlay(container, engine) {
       const i=num(e.target.dataset.seat);
       selections[i]=e.target.value;
       const node=screen.querySelector('[data-cb-desc="'+i+'"]');
-      if(node)node.textContent=options.find(x=>idOf(x.id)===selections[i])?.description??'';
+      if(node)node.textContent=opponentDetails(options.find(x=>idOf(x.id)===selections[i]));
     }
   }
   function submit(e) {
@@ -455,7 +484,7 @@ export function mountPlay(container, engine) {
     const bins=(p)=>RESOURCES.map((_,i)=>num(form.get(p+i)));
     const give=bins('give'),take=bins('take');
     const sum=(x)=>x.reduce((s,n)=>s+n,0);
-    const need=editor.required??editor.count??game.discardCount??Math.floor(RESOURCES.reduce((s,k,i)=>s+humanCount(game.players?.[0]?.resources,k,i),0)/2);
+    const need=editor.required??editor.count??game.discardCount??Math.floor(RESOURCES.reduce((s,k,i)=>s+humanCount(humanPlayer()?.resources,k,i),0)/2);
     const issue=cfg==='discard'&&sum(give)!==need ? 'Choose exactly '+need+' cards.' : cfg!=='discard'&&(!sum(give)||!sum(take)) ? 'Choose at least one card on both sides.' : cfg!=='discard'&&give.some((g,i)=>g&&take[i])?'You cannot give and receive the same resource.':'';
     if(issue){const n=e.target.querySelector('[data-cb=formError]');n.hidden=false;n.textContent=issue;say(issue);return;}
     const raw=form.get('target');

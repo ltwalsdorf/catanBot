@@ -43,7 +43,16 @@ function invoke(py, payload) {
   return JSON.parse(py.runPython('run_request(request_js)'));
 }
 async function evaluate(e) {
-  if (e.op==='catalog') return catalog();
+  if (e.op==='catalog') {
+    const opponents=await catalog();
+    let rankings=null;
+    try {
+      const r=await fetch(new URL('./opponent-ranks.json',self.location.href));
+      if(r.ok)rankings=await r.json();
+    } catch { /* The game is playable without ranking data. */ }
+    return {opponents:opponents.map(bot=>({...bot,ranking:rankings?.models?.[bot.id]??null})),
+            rankingPanel:rankings?.panel??null};
+  }
   const py = await boot();
   if (e.op==='start') {
     if (!Array.isArray(e.opponents)||e.opponents.length!==3||!Number.isInteger(e.seed)) throw new Error('Choose three bots and a board seed.');
@@ -56,7 +65,7 @@ async function evaluate(e) {
     const modelPaths=Object.fromEntries(await Promise.all(files.map(async bot=>[bot.id,await modelPath(py,bot)])));
     if (needsNumpy) await numpy;
     const names=bots.map((b,i)=>bots.filter(x=>x.name===b.name).length>1?b.name+' · Seat '+(i+2):b.name);
-    return invoke(py,{op:'start',seed:e.seed>>>0,opponents:e.opponents,names,modelPaths});
+    return invoke(py,{op:'start',seed:e.seed>>>0,opponents:e.opponents,names,modelPaths,humanSeat:e.humanSeat??0});
   }
   if (e.op==='act') return invoke(py,{op:'act',id:e.action,args:e.args??null});
   if (e.op==='advance') return invoke(py,{op:'advance',skip:e.skip===true});
