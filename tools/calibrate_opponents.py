@@ -28,11 +28,8 @@ def init_worker(repo):
 def learned_constructor(bot_id):
     filename = REPO / CATALOG[bot_id]["path"]
     if filename.suffix == ".json":
-        from planning_v2 import LearnedPlanningBot, parameters
-        data = json.loads(filename.read_text())
-        if data["architecture"] != "planning-v2":
-            raise ValueError(f"Unknown checkpoint architecture: {filename}")
-        return LearnedPlanningBot, parameters(data["parameters"])
+        from planning_snake import policy
+        return policy, json.loads(filename.read_text())
     if "ppo_policy" not in sys.modules:
         from browser_tensor import install
         install()

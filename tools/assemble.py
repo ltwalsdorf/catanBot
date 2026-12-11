@@ -56,7 +56,7 @@ def export_models(root, checkpoint_dir):
     checkpoint_dir = checkpoint_dir.resolve(strict=True)
     out = root / "models"
     out.mkdir(exist_ok=True)
-    catalog = [entry for entry in json.loads((root/"bots.json").read_text("utf-8")) if not entry.get("path") or entry.get("kind") == "planning-v2"]
+    catalog = [entry for entry in json.loads((root/"bots.json").read_text("utf-8")) if not entry.get("path") or entry["path"].endswith(".json")]
     exported = []
     for checkpoint in sorted(checkpoint_dir.rglob("*.pt")):
         if checkpoint.resolve().parent != checkpoint.parent.resolve() or checkpoint.is_symlink():
@@ -98,7 +98,7 @@ def verify_models(root):
     exports=[row for row in catalog if row.get("path")]
     for row in exports:
         path=str(root/row["path"])
-        if row.get("kind") != "planning-v2":
+        if not row["path"].endswith(".json"):
             load_model(Path(path).read_bytes())
         game=BrowserGame(103,[row["id"],"scripted","planning"],[row["name"],"Scripted","Planning"],{row["id"]:path})
         for _ in range(4):
