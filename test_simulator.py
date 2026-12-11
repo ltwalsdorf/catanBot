@@ -130,9 +130,26 @@ class RulesTests(unittest.TestCase):
         self.assertEqual(game.players[0].cards[3], 2)
         game.check_invariants()
 
-    def test_road_building_returns_to_pre_roll(self):
-        game = Game()
+    def test_only_knight_can_be_played_before_roll(self):
+        game = Game(dice=[6])
         game.phase = "roll"
+        game.turn = 4
+        game.buildings[0] = (0, 1)
+        game.players[0].development.extend(
+            [(kind,0) for kind in ("knight","monopoly","plenty","roads","point")])
+        self.assertEqual(game.legal_actions(), [Action("roll"), Action("knight")])
+        for action in (Action("monopoly",(4,)), Action("plenty",bundle([0,1])), Action("roads")):
+            with self.assertRaises(ValueError):
+                game.step(action)
+        game.step(Action("roll"))
+        self.assertTrue({"knight","monopoly","plenty","roads"}.issubset(
+            {action.kind for action in game.legal_actions()}))
+        self.assertNotIn("point", {action.kind for action in game.legal_actions()})
+        self.assertEqual(game.score(0, True),2)
+
+    def test_road_building_returns_to_post_roll(self):
+        game = Game()
+        game.phase = "main"
         game.turn = 4
         game.players[0].development.append(("roads", 0))
         game.buildings[0] = (0, 1)
@@ -140,7 +157,7 @@ class RulesTests(unittest.TestCase):
         game.step(game.legal_actions()[0])
         game.step(game.legal_actions()[0])
         self.assertEqual(game.roads.count(0), 2)
-        self.assertEqual(game.phase, "roll")
+        self.assertEqual(game.phase, "main")
         self.assertFalse(any(game.players[0].cards))
         game.check_invariants()
 

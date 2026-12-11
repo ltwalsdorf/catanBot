@@ -227,7 +227,8 @@ class Game:
         actions = [Action("roll" if phase == "roll" else "end")]
         if not self.played:
             for card in sorted({card for card, turn in self.players[seat].development
-                                if turn < self.turn and card != "point"}):
+                                if turn < self.turn and card != "point"
+                                and (phase != "roll" or card == "knight")}):
                 if card == "monopoly":
                     actions.extend(Action(card, (r,)) for r in range(5))
                 elif card == "plenty":
