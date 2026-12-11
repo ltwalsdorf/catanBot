@@ -1,6 +1,40 @@
 /* catanBot benchmark history. Percent intervals, raw win counts. Keep distinct lineups/formats in separate groups. */
 export const BENCHMARKS = [
   {
+    "key": "strong-planning-counteroffer-20",
+    "tab": "Strong mixed · Counteroffer 20",
+    "title": "Strong mixed tournament",
+    "format": "1 vs. 3 · held-out promotion",
+    "description": "Every candidate and its matched control each faced Counteroffer 20, Graph imitation, Frozen planning on the same boards with four focal seats and six balanced opponent orders.",
+    "trend": true,
+    "points": [
+      {
+        "label": "Monopoly 22",
+        "short": "Monopoly 22",
+        "note": "+2.28 percentage points against the matched incumbent control (paired 95% CI +1.20 to +3.37). Separate mirror: 273/1,024 wins against three copies of Counteroffer 20.",
+        "wins": 1064,
+        "games": 3024,
+        "interval": [
+          33.69,
+          36.68
+        ],
+        "source": "https://github.com/ltwalsdorf/catanBot/blob/95520ef93c5ce179186579e727fd9e84e1565ad7/experiments/challenger-22-monopoly.json",
+        "boardStart": 4191000,
+        "boards": 756,
+        "control": {
+          "label": "Counteroffer 20",
+          "wins": 995,
+          "games": 3024,
+          "interval": [
+            31.55,
+            34.25
+          ]
+        }
+      }
+    ],
+    "selected": 0
+  },
+  {
     "key": "strong-planning-snake-cards-12",
     "tab": "Strong mixed · Card Timing 12",
     "title": "Strong mixed tournament",

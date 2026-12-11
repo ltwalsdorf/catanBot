@@ -69,7 +69,7 @@ class BrowserGame:
                 _, _, _, weights, tracked = BASELINE_BY_ID[bot_id]
                 bots[seat] = Bot(bot_seed) if weights is None else WeightedBot(bot_seed, seat, weights, use_tracker=tracked)
             elif model_paths[bot_id].endswith(".json"):
-                from planning_counteroffer import policy
+                from planning_monopoly import policy
                 model_path = Path(model_paths[bot_id])
                 if model_path.stat().st_size > 8192:
                     raise ValueError("Planning model metadata exceeds the size limit")
