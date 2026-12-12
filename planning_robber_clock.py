@@ -46,7 +46,7 @@ def access(hist,rolls,hand,goals,dev):
     return point,buy
 
 
-def placement_options(bot,v,anchor,pre_roll):
+def placement_options(bot,v,anchor,pre_roll,income_access=None):
     seat=v.seat
     p=bot.robber_clock
     by_tile={}
@@ -75,6 +75,8 @@ def placement_options(bot,v,anchor,pre_roll):
     d=bool(v.development_remaining)
     def summary(tile,s,hand,rolls):
         h=draws(v.board,v.buildings,v.bank,s,tile)
+        if income_access is not None:
+            return income_access(v,s,h,rolls,hand,goals[s],d)
         claim,dev=access(h,rolls,hand,goals[s],d)
         return claim,dev
     def own(tile,victim):
