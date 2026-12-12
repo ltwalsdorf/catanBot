@@ -12,6 +12,7 @@ def main():
     p.add_argument("--report",type=Path,required=True)
     p.add_argument("--model",type=Path,required=True)
     p.add_argument("--output",type=Path,required=True)
+    p.add_argument("--seed",type=int,default=8976000)
     a=p.parse_args()
     r=json.loads(a.report.read_text())
     a.model.write_text(json.dumps(r["candidate"],sort_keys=True,separators=(",",":"))+"\n")
@@ -21,7 +22,7 @@ def main():
     def send(**what):return json.loads(bg.run_request(json.dumps(what)))
     tally=Counter();results=[]
     for human in range(4):
-        seed=8976000+human
+        seed=a.seed+human
         s=send(op="start",seed=seed,humanSeat=human,opponents=["reserve","weighted","planning"],
                names=["Joint Strategy","Weighted","Planning"],modelPaths={"reserve":str(a.model)})
         sim=bg._current.sim
