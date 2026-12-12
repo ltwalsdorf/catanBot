@@ -355,5 +355,13 @@
     "kind": "planning-trade-defense-v1",
     "path": "./models/planning-trade-defense-36.json",
     "description": "Still asks for premiums, but turns down expensive trades unless they help it enough or let it win immediately."
+  },
+  {
+    "id": "planning-winning-offer-55",
+    "name": "Winning Offer 55",
+    "group": "Trained models",
+    "kind": "planning-winning-offer-v1",
+    "path": "./models/planning-winning-offer-55.json",
+    "description": "Planning policy tuned against the incumbent and validated on fresh stronger matchups."
   }
 ]

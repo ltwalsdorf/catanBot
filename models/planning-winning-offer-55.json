@@ -1,0 +1,67 @@
+{
+  "parameters": {
+    "production": 1.3,
+    "diversity": 1.2,
+    "city_resources": 0.35,
+    "road_value": 0.95,
+    "road_reserve": 0.6,
+    "buy_value": 2.0,
+    "army": 1.05,
+    "road_award": 0.45,
+    "trade": 1.05,
+    "trade_rival": 0.35,
+    "robber": 0.5
+  },
+  "snake": {
+    "forecast": 1.25084,
+    "synergy": 0.46095,
+    "road": 0.05037,
+    "city": 1.61618,
+    "port": 0.28155,
+    "floor": 0.07579
+  },
+  "cards": {
+    "monopoly": 0,
+    "plenty": 1.55416,
+    "knight": 0.00788
+  },
+  "counteroffer": {
+    "counter": 2,
+    "risk": 0.3,
+    "urgency": 0.1,
+    "breadth": 0
+  },
+  "monopoly": {
+    "conversion": 1.45536,
+    "denial": 0.82973,
+    "surplus": 0.15845,
+    "patience": 3.91876,
+    "early": 1.62195
+  },
+  "trade_premium": {
+    "minimum": 1.08527,
+    "premium": 0.34115,
+    "opening": 2.31123,
+    "scarcity": 0.90677,
+    "protection": 1.58656
+  },
+  "trade_defense": {
+    "loss": 14,
+    "own_build": 0,
+    "opponent": 0,
+    "immediate_threat": 0,
+    "reserve": 0
+  },
+  "architecture": "planning-winning-offer-v1",
+  "commit_finish": {
+    "trade": true,
+    "knight": true,
+    "deep": true,
+    "budget": 670
+  },
+  "winning_offer": {
+    "max_pay": 3,
+    "min_close": 0.12
+  },
+  "experiment": "https://github.com/ltwalsdorf/catanBot/blob/de167f441bf6cc2fb02f46747f5971b79f1dc63a/experiments/challenger-55-winning-offer.json"
+}

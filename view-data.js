@@ -1,6 +1,41 @@
 /* catanBot benchmark history. Percent intervals, raw win counts. Keep distinct lineups/formats in separate groups. */
 export const BENCHMARKS = [
   {
+    "key": "strong-planning-trade-defense-36",
+    "tab": "Strong mixed · Trade Defense 36",
+    "title": "Strong mixed tournament",
+    "format": "1 vs. 3 · held-out promotion",
+    "description": "Every candidate and its matched control each faced Trade Defense 36, Graph imitation, Frozen planning on the same boards with four focal seats and six balanced opponent orders.",
+    "trend": true,
+    "points": [
+      {
+        "label": "Winning Offer 55",
+        "short": "Winning Offer 55",
+        "note": "+3.27 percentage points against the matched incumbent control (paired 95% CI +2.61 to +3.94). Separate mirror: 285/1,024 wins against three copies of Trade Defense 36.",
+        "wins": 1287,
+        "games": 3024,
+        "interval": [
+          41.1,
+          44.02
+        ],
+        "source": "https://github.com/ltwalsdorf/catanBot/blob/de167f441bf6cc2fb02f46747f5971b79f1dc63a/experiments/challenger-55-winning-offer.json",
+        "boardStart": 7491000,
+        "boards": 756,
+        "control": {
+          "label": "Trade Defense 36",
+          "wins": 1188,
+          "games": 3024,
+          "interval": [
+            37.91,
+            40.67
+          ]
+        }
+      }
+    ],
+    "ruleset": "classic-knight-preroll-v1",
+    "selected": 0
+  },
+  {
     "key": "strong-planning-trade-premium-31",
     "tab": "Strong mixed · Trade Premium 31",
     "title": "Strong mixed tournament",
