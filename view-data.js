@@ -1,6 +1,41 @@
 /* catanBot benchmark history. Percent intervals, raw win counts. Keep distinct lineups/formats in separate groups. */
 export const BENCHMARKS = [
   {
+    "key": "strong-planning-winning-offer-55",
+    "tab": "Strong mixed · Winning Offer 55",
+    "title": "Strong mixed tournament",
+    "format": "1 vs. 3 · held-out promotion",
+    "description": "Every candidate and its matched control each faced Winning Offer 55, Graph imitation, Frozen planning on the same boards with four focal seats and six balanced opponent orders.",
+    "trend": true,
+    "points": [
+      {
+        "label": "Robust Evolution 70",
+        "short": "Robust Evolution 70",
+        "note": "+2.35 percentage points against the matched incumbent control (paired 95% CI +0.67 to +4.03). Separate mirror: 272/1,024 wins against three copies of Winning Offer 55.",
+        "wins": 1314,
+        "games": 3024,
+        "interval": [
+          41.75,
+          45.16
+        ],
+        "source": "https://github.com/ltwalsdorf/catanBot/blob/6e03e73ffb621157887a25adedabcd7ddc8eda2a/experiments/challenger-70-robust-evolution.json",
+        "boardStart": 8991000,
+        "boards": 756,
+        "control": {
+          "label": "Winning Offer 55",
+          "wins": 1243,
+          "games": 3024,
+          "interval": [
+            39.73,
+            42.48
+          ]
+        }
+      }
+    ],
+    "ruleset": "classic-knight-preroll-v1",
+    "selected": 0
+  },
+  {
     "key": "strong-planning-trade-defense-36",
     "tab": "Strong mixed · Trade Defense 36",
     "title": "Strong mixed tournament",
