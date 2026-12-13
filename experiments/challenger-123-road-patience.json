@@ -1,0 +1,3813 @@
+{
+  "audit": {
+    "conservative": {
+      "candidate": {
+        "actions_accept": 126,
+        "actions_bank": 212,
+        "actions_buy": 229,
+        "actions_city": 74,
+        "actions_confirm": 57,
+        "actions_counter": 249,
+        "actions_discard": 72,
+        "actions_end": 902,
+        "actions_knight": 120,
+        "actions_monopoly": 19,
+        "actions_offer": 593,
+        "actions_plenty": 18,
+        "actions_reject": 393,
+        "actions_road": 372,
+        "actions_roads": 18,
+        "actions_robber": 282,
+        "actions_roll": 916,
+        "actions_settlement": 191,
+        "cards_given_2": 6,
+        "cards_given_3": 6,
+        "cards_received_1": 12,
+        "changed_first": 0,
+        "changed_paid_road": 34,
+        "direct_accepts": 4,
+        "direct_confirms": 4,
+        "direct_reject": 8,
+        "eligible_patience_menus": 157,
+        "end_vp": 351,
+        "first_bank": 4,
+        "first_city": 2,
+        "first_confirm": 4,
+        "first_road": 1,
+        "first_settlement": 1,
+        "games": 48,
+        "includes_road_building": 0,
+        "late_dev": 0,
+        "matched_public_decisions": 533,
+        "new_route_vs_52": 5,
+        "proactive_certified_quotes": 12,
+        "proof_depth_1": 2,
+        "proof_depth_2": 6,
+        "proof_depth_3": 2,
+        "proof_depth_4": 2,
+        "road_to_end": 34,
+        "verified_committed_suffix_actions": 16,
+        "verified_engine_branches": 68,
+        "verified_lines": 12,
+        "wins": 14,
+        "wins_after_direct_winning_quote": 4
+      },
+      "incumbent": {
+        "actions_accept": 116,
+        "actions_bank": 226,
+        "actions_buy": 226,
+        "actions_city": 77,
+        "actions_confirm": 56,
+        "actions_counter": 248,
+        "actions_discard": 61,
+        "actions_end": 885,
+        "actions_knight": 117,
+        "actions_monopoly": 20,
+        "actions_offer": 602,
+        "actions_plenty": 17,
+        "actions_reject": 370,
+        "actions_road": 377,
+        "actions_roads": 19,
+        "actions_robber": 277,
+        "actions_roll": 901,
+        "actions_settlement": 197,
+        "cards_given_2": 5,
+        "cards_given_3": 6,
+        "cards_received_1": 11,
+        "changed_first": 0,
+        "direct_accepts": 4,
+        "direct_confirms": 4,
+        "direct_reject": 7,
+        "end_vp": 365,
+        "first_bank": 6,
+        "first_city": 1,
+        "first_confirm": 4,
+        "first_road": 1,
+        "first_settlement": 1,
+        "games": 48,
+        "includes_road_building": 0,
+        "late_dev": 0,
+        "new_route_vs_52": 5,
+        "proactive_certified_quotes": 11,
+        "proof_depth_1": 1,
+        "proof_depth_2": 8,
+        "proof_depth_3": 2,
+        "proof_depth_4": 2,
+        "verified_committed_suffix_actions": 18,
+        "verified_lines": 13,
+        "wins": 16,
+        "wins_after_direct_winning_quote": 4
+      }
+    },
+    "fallback_only": false,
+    "ordinary": {
+      "candidate": {
+        "actions_accept": 91,
+        "actions_bank": 260,
+        "actions_buy": 268,
+        "actions_city": 58,
+        "actions_confirm": 104,
+        "actions_counter": 201,
+        "actions_discard": 62,
+        "actions_end": 903,
+        "actions_knight": 141,
+        "actions_monopoly": 22,
+        "actions_offer": 549,
+        "actions_plenty": 27,
+        "actions_reject": 388,
+        "actions_road": 389,
+        "actions_roads": 16,
+        "actions_robber": 285,
+        "actions_roll": 918,
+        "actions_settlement": 203,
+        "cards_given_2": 2,
+        "cards_given_3": 4,
+        "cards_received_1": 6,
+        "changed_first": 0,
+        "changed_paid_road": 23,
+        "direct_accepts": 2,
+        "direct_confirms": 2,
+        "direct_counter": 2,
+        "direct_reject": 2,
+        "eligible_patience_menus": 147,
+        "end_vp": 359,
+        "first_bank": 8,
+        "first_city": 1,
+        "first_confirm": 2,
+        "first_knight": 2,
+        "first_monopoly": 1,
+        "first_road": 1,
+        "first_settlement": 1,
+        "games": 48,
+        "includes_road_building": 0,
+        "late_dev": 0,
+        "matched_public_decisions": 612,
+        "new_route_vs_52": 2,
+        "proactive_certified_quotes": 6,
+        "proof_depth_1": 4,
+        "proof_depth_2": 7,
+        "proof_depth_3": 1,
+        "proof_depth_4": 4,
+        "road_to_end": 23,
+        "verified_committed_suffix_actions": 21,
+        "verified_engine_branches": 46,
+        "verified_lines": 16,
+        "wins": 17,
+        "wins_after_direct_winning_quote": 2
+      },
+      "incumbent": {
+        "actions_accept": 91,
+        "actions_bank": 274,
+        "actions_buy": 277,
+        "actions_city": 60,
+        "actions_confirm": 108,
+        "actions_counter": 199,
+        "actions_discard": 65,
+        "actions_end": 913,
+        "actions_knight": 147,
+        "actions_monopoly": 22,
+        "actions_offer": 579,
+        "actions_plenty": 28,
+        "actions_reject": 377,
+        "actions_road": 405,
+        "actions_roads": 17,
+        "actions_robber": 297,
+        "actions_roll": 930,
+        "actions_settlement": 210,
+        "cards_given_2": 2,
+        "cards_given_3": 6,
+        "cards_received_1": 8,
+        "changed_first": 0,
+        "direct_accepts": 2,
+        "direct_confirms": 2,
+        "direct_counter": 2,
+        "direct_reject": 4,
+        "end_vp": 372,
+        "first_bank": 9,
+        "first_city": 1,
+        "first_confirm": 3,
+        "first_knight": 1,
+        "first_monopoly": 1,
+        "first_settlement": 1,
+        "games": 48,
+        "includes_road_building": 0,
+        "late_dev": 0,
+        "new_route_vs_52": 3,
+        "proactive_certified_quotes": 8,
+        "proof_depth_1": 3,
+        "proof_depth_2": 6,
+        "proof_depth_3": 3,
+        "proof_depth_4": 4,
+        "verified_committed_suffix_actions": 24,
+        "verified_lines": 16,
+        "wins": 18,
+        "wins_after_direct_winning_quote": 2
+      }
+    }
+  },
+  "calibration_schedule": {
+    "mixed": [
+      14411000,
+      124,
+      false
+    ],
+    "strict": [
+      14414000,
+      88,
+      true
+    ]
+  },
+  "candidate": {
+    "architecture": "planning-road-patience-v1",
+    "cards": {
+      "knight": 0.00788,
+      "monopoly": 0,
+      "plenty": 1.55416
+    },
+    "commit_finish": {
+      "budget": 670,
+      "deep": true,
+      "knight": true,
+      "trade": true
+    },
+    "counteroffer": {
+      "breadth": 0,
+      "counter": 2,
+      "risk": 0.3,
+      "urgency": 0.1
+    },
+    "experiment": "https://github.com/ltwalsdorf/catanBot/blob/6e03e73ffb621157887a25adedabcd7ddc8eda2a/experiments/challenger-70-robust-evolution.json",
+    "monopoly": {
+      "conversion": 1.45536,
+      "denial": 0.82973,
+      "early": 1.62195,
+      "patience": 3.91876,
+      "surplus": 0.15845
+    },
+    "parameters": {
+      "army": 0.7981126,
+      "buy_value": 1.8662432,
+      "city_resources": 0.3416097,
+      "diversity": 1.2762725,
+      "production": 1.9129395,
+      "road_award": 0.4234426,
+      "road_reserve": 0.9155768,
+      "road_value": 0.9825945,
+      "robber": 0.4632402,
+      "trade": 0.8806976,
+      "trade_rival": 0.1920841
+    },
+    "road_patience": {
+      "floor": 0.12273365,
+      "kind": "reserve"
+    },
+    "snake": {
+      "city": 1.61618,
+      "floor": 0.07579,
+      "forecast": 1.25084,
+      "port": 0.28155,
+      "road": 0.05037,
+      "synergy": 0.46095
+    },
+    "trade_defense": {
+      "immediate_threat": 0,
+      "loss": 14,
+      "opponent": 0,
+      "own_build": 0,
+      "reserve": 0
+    },
+    "trade_premium": {
+      "minimum": 1.08527,
+      "opening": 2.31123,
+      "premium": 0.34115,
+      "protection": 1.58656,
+      "scarcity": 0.90677
+    },
+    "winning_offer": {
+      "max_pay": 3,
+      "min_close": 0.12
+    }
+  },
+  "conservative": {
+    "boards": 108,
+    "paired": {
+      "ci95": [
+        -0.0368580638673487,
+        0.013709915719200553
+      ],
+      "gain": -0.011574074074074073
+    },
+    "panel_start": 14431000,
+    "results": {
+      "candidate": [
+        [
+          14431000,
+          1,
+          4,
+          0,
+          28
+        ],
+        [
+          14431001,
+          1,
+          4,
+          0,
+          27
+        ],
+        [
+          14431002,
+          1,
+          4,
+          0,
+          30
+        ],
+        [
+          14431003,
+          1,
+          4,
+          0,
+          29
+        ],
+        [
+          14431004,
+          2,
+          4,
+          0,
+          31
+        ],
+        [
+          14431005,
+          1,
+          4,
+          0,
+          32
+        ],
+        [
+          14431006,
+          1,
+          4,
+          0,
+          32
+        ],
+        [
+          14431007,
+          1,
+          4,
+          0,
+          32
+        ],
+        [
+          14431008,
+          2,
+          4,
+          0,
+          31
+        ],
+        [
+          14431009,
+          1,
+          4,
+          0,
+          33
+        ],
+        [
+          14431010,
+          1,
+          4,
+          0,
+          25
+        ],
+        [
+          14431011,
+          1,
+          4,
+          0,
+          36
+        ],
+        [
+          14431012,
+          2,
+          4,
+          0,
+          30
+        ],
+        [
+          14431013,
+          1,
+          4,
+          0,
+          28
+        ],
+        [
+          14431014,
+          1,
+          4,
+          0,
+          29
+        ],
+        [
+          14431015,
+          0,
+          4,
+          0,
+          26
+        ],
+        [
+          14431016,
+          0,
+          4,
+          0,
+          27
+        ],
+        [
+          14431017,
+          0,
+          4,
+          0,
+          29
+        ],
+        [
+          14431018,
+          1,
+          4,
+          0,
+          32
+        ],
+        [
+          14431019,
+          1,
+          4,
+          0,
+          30
+        ],
+        [
+          14431020,
+          1,
+          4,
+          0,
+          26
+        ],
+        [
+          14431021,
+          2,
+          4,
+          0,
+          34
+        ],
+        [
+          14431022,
+          1,
+          4,
+          0,
+          30
+        ],
+        [
+          14431023,
+          3,
+          4,
+          0,
+          36
+        ],
+        [
+          14431024,
+          1,
+          4,
+          0,
+          26
+        ],
+        [
+          14431025,
+          1,
+          4,
+          0,
+          30
+        ],
+        [
+          14431026,
+          1,
+          4,
+          0,
+          31
+        ],
+        [
+          14431027,
+          1,
+          4,
+          0,
+          29
+        ],
+        [
+          14431028,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          14431029,
+          0,
+          4,
+          0,
+          24
+        ],
+        [
+          14431030,
+          1,
+          4,
+          0,
+          31
+        ],
+        [
+          14431031,
+          1,
+          4,
+          0,
+          33
+        ],
+        [
+          14431032,
+          0,
+          4,
+          0,
+          25
+        ],
+        [
+          14431033,
+          1,
+          4,
+          0,
+          33
+        ],
+        [
+          14431034,
+          0,
+          4,
+          0,
+          27
+        ],
+        [
+          14431035,
+          1,
+          4,
+          0,
+          28
+        ],
+        [
+          14431036,
+          1,
+          4,
+          0,
+          26
+        ],
+        [
+          14431037,
+          1,
+          4,
+          0,
+          25
+        ],
+        [
+          14431038,
+          1,
+          4,
+          0,
+          29
+        ],
+        [
+          14431039,
+          2,
+          4,
+          0,
+          30
+        ],
+        [
+          14431040,
+          1,
+          4,
+          0,
+          26
+        ],
+        [
+          14431041,
+          1,
+          4,
+          0,
+          33
+        ],
+        [
+          14431042,
+          0,
+          4,
+          0,
+          29
+        ],
+        [
+          14431043,
+          2,
+          4,
+          0,
+          30
+        ],
+        [
+          14431044,
+          1,
+          4,
+          0,
+          25
+        ],
+        [
+          14431045,
+          2,
+          4,
+          0,
+          34
+        ],
+        [
+          14431046,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          14431047,
+          1,
+          4,
+          0,
+          34
+        ],
+        [
+          14431048,
+          1,
+          4,
+          0,
+          22
+        ],
+        [
+          14431049,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          14431050,
+          1,
+          4,
+          0,
+          30
+        ],
+        [
+          14431051,
+          1,
+          4,
+          0,
+          26
+        ],
+        [
+          14431052,
+          1,
+          4,
+          0,
+          24
+        ],
+        [
+          14431053,
+          1,
+          4,
+          0,
+          23
+        ],
+        [
+          14431054,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          14431055,
+          2,
+          4,
+          0,
+          37
+        ],
+        [
+          14431056,
+          1,
+          4,
+          0,
+          22
+        ],
+        [
+          14431057,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          14431058,
+          3,
+          4,
+          0,
+          35
+        ],
+        [
+          14431059,
+          1,
+          4,
+          0,
+          24
+        ],
+        [
+          14431060,
+          2,
+          4,
+          0,
+          32
+        ],
+        [
+          14431061,
+          2,
+          4,
+          0,
+          35
+        ],
+        [
+          14431062,
+          2,
+          4,
+          0,
+          30
+        ],
+        [
+          14431063,
+          1,
+          4,
+          0,
+          30
+        ],
+        [
+          14431064,
+          2,
+          4,
+          0,
+          34
+        ],
+        [
+          14431065,
+          3,
+          4,
+          0,
+          34
+        ],
+        [
+          14431066,
+          0,
+          4,
+          0,
+          28
+        ],
+        [
+          14431067,
+          2,
+          4,
+          0,
+          30
+        ],
+        [
+          14431068,
+          1,
+          4,
+          0,
+          29
+        ],
+        [
+          14431069,
+          2,
+          4,
+          0,
+          34
+        ],
+        [
+          14431070,
+          1,
+          4,
+          0,
+          32
+        ],
+        [
+          14431071,
+          1,
+          4,
+          0,
+          29
+        ],
+        [
+          14431072,
+          2,
+          4,
+          0,
+          35
+        ],
+        [
+          14431073,
+          0,
+          4,
+          0,
+          27
+        ],
+        [
+          14431074,
+          1,
+          4,
+          0,
+          33
+        ],
+        [
+          14431075,
+          0,
+          4,
+          0,
+          27
+        ],
+        [
+          14431076,
+          0,
+          4,
+          0,
+          27
+        ],
+        [
+          14431077,
+          3,
+          4,
+          0,
+          35
+        ],
+        [
+          14431078,
+          1,
+          4,
+          0,
+          32
+        ],
+        [
+          14431079,
+          1,
+          4,
+          0,
+          21
+        ],
+        [
+          14431080,
+          1,
+          4,
+          0,
+          29
+        ],
+        [
+          14431081,
+          0,
+          4,
+          0,
+          25
+        ],
+        [
+          14431082,
+          0,
+          4,
+          0,
+          24
+        ],
+        [
+          14431083,
+          3,
+          4,
+          0,
+          39
+        ],
+        [
+          14431084,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          14431085,
+          0,
+          4,
+          0,
+          22
+        ],
+        [
+          14431086,
+          1,
+          4,
+          0,
+          29
+        ],
+        [
+          14431087,
+          1,
+          4,
+          0,
+          26
+        ],
+        [
+          14431088,
+          1,
+          4,
+          0,
+          30
+        ],
+        [
+          14431089,
+          2,
+          4,
+          0,
+          34
+        ],
+        [
+          14431090,
+          1,
+          4,
+          0,
+          26
+        ],
+        [
+          14431091,
+          1,
+          4,
+          0,
+          22
+        ],
+        [
+          14431092,
+          2,
+          4,
+          0,
+          34
+        ],
+        [
+          14431093,
+          0,
+          4,
+          0,
+          27
+        ],
+        [
+          14431094,
+          1,
+          4,
+          0,
+          31
+        ],
+        [
+          14431095,
+          1,
+          4,
+          0,
+          28
+        ],
+        [
+          14431096,
+          1,
+          4,
+          0,
+          25
+        ],
+        [
+          14431097,
+          1,
+          4,
+          0,
+          35
+        ],
+        [
+          14431098,
+          1,
+          4,
+          0,
+          32
+        ],
+        [
+          14431099,
+          1,
+          4,
+          0,
+          30
+        ],
+        [
+          14431100,
+          3,
+          4,
+          0,
+          35
+        ],
+        [
+          14431101,
+          1,
+          4,
+          0,
+          28
+        ],
+        [
+          14431102,
+          2,
+          4,
+          0,
+          36
+        ],
+        [
+          14431103,
+          1,
+          4,
+          0,
+          28
+        ],
+        [
+          14431104,
+          0,
+          4,
+          0,
+          18
+        ],
+        [
+          14431105,
+          1,
+          4,
+          0,
+          33
+        ],
+        [
+          14431106,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          14431107,
+          2,
+          4,
+          0,
+          36
+        ]
+      ],
+      "incumbent": [
+        [
+          14431000,
+          0,
+          4,
+          0,
+          26
+        ],
+        [
+          14431001,
+          1,
+          4,
+          0,
+          27
+        ],
+        [
+          14431002,
+          1,
+          4,
+          0,
+          30
+        ],
+        [
+          14431003,
+          1,
+          4,
+          0,
+          29
+        ],
+        [
+          14431004,
+          2,
+          4,
+          0,
+          31
+        ],
+        [
+          14431005,
+          1,
+          4,
+          0,
+          32
+        ],
+        [
+          14431006,
+          1,
+          4,
+          0,
+          32
+        ],
+        [
+          14431007,
+          1,
+          4,
+          0,
+          32
+        ],
+        [
+          14431008,
+          1,
+          4,
+          0,
+          30
+        ],
+        [
+          14431009,
+          1,
+          4,
+          0,
+          33
+        ],
+        [
+          14431010,
+          1,
+          4,
+          0,
+          26
+        ],
+        [
+          14431011,
+          1,
+          4,
+          0,
+          36
+        ],
+        [
+          14431012,
+          2,
+          4,
+          0,
+          31
+        ],
+        [
+          14431013,
+          1,
+          4,
+          0,
+          25
+        ],
+        [
+          14431014,
+          1,
+          4,
+          0,
+          32
+        ],
+        [
+          14431015,
+          1,
+          4,
+          0,
+          30
+        ],
+        [
+          14431016,
+          1,
+          4,
+          0,
+          33
+        ],
+        [
+          14431017,
+          1,
+          4,
+          0,
+          32
+        ],
+        [
+          14431018,
+          1,
+          4,
+          0,
+          31
+        ],
+        [
+          14431019,
+          1,
+          4,
+          0,
+          30
+        ],
+        [
+          14431020,
+          1,
+          4,
+          0,
+          26
+        ],
+        [
+          14431021,
+          3,
+          4,
+          0,
+          37
+        ],
+        [
+          14431022,
+          1,
+          4,
+          0,
+          30
+        ],
+        [
+          14431023,
+          3,
+          4,
+          0,
+          36
+        ],
+        [
+          14431024,
+          1,
+          4,
+          0,
+          28
+        ],
+        [
+          14431025,
+          1,
+          4,
+          0,
+          29
+        ],
+        [
+          14431026,
+          2,
+          4,
+          0,
+          32
+        ],
+        [
+          14431027,
+          1,
+          4,
+          0,
+          29
+        ],
+        [
+          14431028,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          14431029,
+          0,
+          4,
+          0,
+          24
+        ],
+        [
+          14431030,
+          1,
+          4,
+          0,
+          31
+        ],
+        [
+          14431031,
+          1,
+          4,
+          0,
+          33
+        ],
+        [
+          14431032,
+          1,
+          4,
+          0,
+          27
+        ],
+        [
+          14431033,
+          2,
+          4,
+          0,
+          34
+        ],
+        [
+          14431034,
+          0,
+          4,
+          0,
+          25
+        ],
+        [
+          14431035,
+          1,
+          4,
+          0,
+          28
+        ],
+        [
+          14431036,
+          1,
+          4,
+          0,
+          26
+        ],
+        [
+          14431037,
+          1,
+          4,
+          0,
+          25
+        ],
+        [
+          14431038,
+          1,
+          4,
+          0,
+          24
+        ],
+        [
+          14431039,
+          2,
+          4,
+          0,
+          30
+        ],
+        [
+          14431040,
+          2,
+          4,
+          0,
+          28
+        ],
+        [
+          14431041,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          14431042,
+          1,
+          4,
+          0,
+          30
+        ],
+        [
+          14431043,
+          1,
+          4,
+          0,
+          26
+        ],
+        [
+          14431044,
+          1,
+          4,
+          0,
+          25
+        ],
+        [
+          14431045,
+          3,
+          4,
+          0,
+          38
+        ],
+        [
+          14431046,
+          2,
+          4,
+          0,
+          34
+        ],
+        [
+          14431047,
+          2,
+          4,
+          0,
+          35
+        ],
+        [
+          14431048,
+          1,
+          4,
+          0,
+          24
+        ],
+        [
+          14431049,
+          2,
+          4,
+          0,
+          35
+        ],
+        [
+          14431050,
+          1,
+          4,
+          0,
+          30
+        ],
+        [
+          14431051,
+          0,
+          4,
+          0,
+          26
+        ],
+        [
+          14431052,
+          1,
+          4,
+          0,
+          24
+        ],
+        [
+          14431053,
+          1,
+          4,
+          0,
+          25
+        ],
+        [
+          14431054,
+          1,
+          4,
+          0,
+          31
+        ],
+        [
+          14431055,
+          2,
+          4,
+          0,
+          37
+        ],
+        [
+          14431056,
+          1,
+          4,
+          0,
+          22
+        ],
+        [
+          14431057,
+          2,
+          4,
+          0,
+          31
+        ],
+        [
+          14431058,
+          3,
+          4,
+          0,
+          35
+        ],
+        [
+          14431059,
+          1,
+          4,
+          0,
+          24
+        ],
+        [
+          14431060,
+          2,
+          4,
+          0,
+          32
+        ],
+        [
+          14431061,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          14431062,
+          2,
+          4,
+          0,
+          30
+        ],
+        [
+          14431063,
+          1,
+          4,
+          0,
+          30
+        ],
+        [
+          14431064,
+          3,
+          4,
+          0,
+          37
+        ],
+        [
+          14431065,
+          2,
+          4,
+          0,
+          29
+        ],
+        [
+          14431066,
+          0,
+          4,
+          0,
+          28
+        ],
+        [
+          14431067,
+          2,
+          4,
+          0,
+          30
+        ],
+        [
+          14431068,
+          2,
+          4,
+          0,
+          31
+        ],
+        [
+          14431069,
+          1,
+          4,
+          0,
+          32
+        ],
+        [
+          14431070,
+          1,
+          4,
+          0,
+          32
+        ],
+        [
+          14431071,
+          1,
+          4,
+          0,
+          27
+        ],
+        [
+          14431072,
+          2,
+          4,
+          0,
+          35
+        ],
+        [
+          14431073,
+          1,
+          4,
+          0,
+          31
+        ],
+        [
+          14431074,
+          1,
+          4,
+          0,
+          31
+        ],
+        [
+          14431075,
+          1,
+          4,
+          0,
+          26
+        ],
+        [
+          14431076,
+          0,
+          4,
+          0,
+          27
+        ],
+        [
+          14431077,
+          2,
+          4,
+          0,
+          34
+        ],
+        [
+          14431078,
+          1,
+          4,
+          0,
+          33
+        ],
+        [
+          14431079,
+          1,
+          4,
+          0,
+          21
+        ],
+        [
+          14431080,
+          0,
+          4,
+          0,
+          27
+        ],
+        [
+          14431081,
+          0,
+          4,
+          0,
+          25
+        ],
+        [
+          14431082,
+          0,
+          4,
+          0,
+          24
+        ],
+        [
+          14431083,
+          2,
+          4,
+          0,
+          37
+        ],
+        [
+          14431084,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          14431085,
+          0,
+          4,
+          0,
+          24
+        ],
+        [
+          14431086,
+          1,
+          4,
+          0,
+          29
+        ],
+        [
+          14431087,
+          2,
+          4,
+          0,
+          31
+        ],
+        [
+          14431088,
+          1,
+          4,
+          0,
+          30
+        ],
+        [
+          14431089,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          14431090,
+          1,
+          4,
+          0,
+          25
+        ],
+        [
+          14431091,
+          1,
+          4,
+          0,
+          22
+        ],
+        [
+          14431092,
+          1,
+          4,
+          0,
+          28
+        ],
+        [
+          14431093,
+          0,
+          4,
+          0,
+          26
+        ],
+        [
+          14431094,
+          1,
+          4,
+          0,
+          31
+        ],
+        [
+          14431095,
+          1,
+          4,
+          0,
+          31
+        ],
+        [
+          14431096,
+          1,
+          4,
+          0,
+          25
+        ],
+        [
+          14431097,
+          1,
+          4,
+          0,
+          35
+        ],
+        [
+          14431098,
+          2,
+          4,
+          0,
+          32
+        ],
+        [
+          14431099,
+          1,
+          4,
+          0,
+          31
+        ],
+        [
+          14431100,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          14431101,
+          0,
+          4,
+          0,
+          27
+        ],
+        [
+          14431102,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          14431103,
+          1,
+          4,
+          0,
+          28
+        ],
+        [
+          14431104,
+          0,
+          4,
+          0,
+          18
+        ],
+        [
+          14431105,
+          1,
+          4,
+          0,
+          31
+        ],
+        [
+          14431106,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          14431107,
+          2,
+          4,
+          0,
+          36
+        ]
+      ]
+    },
+    "summary": {
+      "candidate": {
+        "ci95": [
+          0.2651743452770889,
+          0.336677506574763
+        ],
+        "games": 432,
+        "mean_vp": 7.43287037037037,
+        "rate": 0.30092592592592593,
+        "unfinished": 0,
+        "wins": 130
+      },
+      "incumbent": {
+        "ci95": [
+          0.2783135837036107,
+          0.3466864162963893
+        ],
+        "games": 432,
+        "mean_vp": 7.44212962962963,
+        "rate": 0.3125,
+        "unfinished": 0,
+        "wins": 135
+      }
+    }
+  },
+  "decision": "reject: road patience head missed champion screen",
+  "diagnostics": {
+    "fit_matched_rate": 0.14962593516209477,
+    "hash_baseline": {
+      "boards": 20,
+      "count": 24,
+      "gain": 0.05518981455,
+      "own_vp": 0.06666666666666667,
+      "point_build_first": 0.1166666666666667,
+      "split": [
+        0.052997684625000006,
+        0.0566512345
+      ],
+      "strict_gain": -0.07688888971999999,
+      "strict_n": 10
+    },
+    "historical_head_votes_only": {
+      "boards": 22,
+      "count": 27,
+      "gain": 0.24748559591111116,
+      "own_vp": 0.23703703703703707,
+      "point_build_first": 0.22962962962962966,
+      "split": [
+        0.21381687211111108,
+        0.2699314117777778
+      ],
+      "strict_gain": 0.1441825392285714,
+      "strict_n": 14
+    },
+    "profiles": {
+      "city:0.72": {
+        "boards": 14,
+        "count": 15,
+        "eligible": false,
+        "floor": 0.10316939908902745,
+        "gain": 0.10757037023999999,
+        "own_vp": 0.09333333333333334,
+        "point_build_first": 0.10666666666666667,
+        "split": [
+          -0.003925926333333346,
+          0.1819012346222222
+        ],
+        "strict_gain": 0.14509259300000002,
+        "strict_n": 6
+      },
+      "city:1.0": {
+        "boards": 16,
+        "count": 18,
+        "eligible": true,
+        "floor": 0.08417654125660846,
+        "gain": 0.10060493824444444,
+        "own_vp": 0.08888888888888889,
+        "point_build_first": 0.1,
+        "split": [
+          0.022746913444444444,
+          0.15251028811111111
+        ],
+        "strict_gain": 0.10569444475,
+        "strict_n": 8
+      },
+      "city:1.28": {
+        "boards": 18,
+        "count": 24,
+        "eligible": false,
+        "floor": 0.06716692454413967,
+        "gain": 0.075092593,
+        "own_vp": 0.06666666666666667,
+        "point_build_first": 0.075,
+        "split": [
+          -0.02538194429166667,
+          0.14207561786111111
+        ],
+        "strict_gain": 0.04050505072727273,
+        "strict_n": 11
+      },
+      "reserve:0.72": {
+        "boards": 13,
+        "count": 14,
+        "eligible": false,
+        "floor": 0.14020262259850372,
+        "gain": 0.11399206345714286,
+        "own_vp": 0.1,
+        "point_build_first": 0.1142857142857143,
+        "split": [
+          -0.0073611112857143,
+          0.19489417995238092
+        ],
+        "strict_gain": 0.17057777856,
+        "strict_n": 5
+      },
+      "reserve:1.0": {
+        "boards": 16,
+        "count": 18,
+        "eligible": true,
+        "floor": 0.12273364902269322,
+        "gain": 0.10060493824444444,
+        "own_vp": 0.08888888888888889,
+        "point_build_first": 0.1,
+        "split": [
+          0.022746913444444444,
+          0.15251028811111111
+        ],
+        "strict_gain": 0.10569444475,
+        "strict_n": 8
+      },
+      "reserve:1.28": {
+        "boards": 16,
+        "count": 18,
+        "eligible": true,
+        "floor": 0.11076905526084788,
+        "gain": 0.10060493824444444,
+        "own_vp": 0.08888888888888889,
+        "point_build_first": 0.1,
+        "split": [
+          0.022746913444444444,
+          0.15251028811111111
+        ],
+        "strict_gain": 0.10569444475,
+        "strict_n": 8
+      },
+      "route:0.72": {
+        "boards": 12,
+        "count": 14,
+        "eligible": false,
+        "floor": 0.009317626838902852,
+        "gain": 0.0854444442,
+        "own_vp": 0.07142857142857142,
+        "point_build_first": 0.09999999999999999,
+        "split": [
+          -0.03970238121428571,
+          0.1688756611428571
+        ],
+        "strict_gain": 0.17257777856,
+        "strict_n": 5
+      },
+      "route:1.0": {
+        "boards": 20,
+        "count": 26,
+        "eligible": false,
+        "floor": -0.008599775254364062,
+        "gain": 0.08545299107692307,
+        "own_vp": 0.07692307692307693,
+        "point_build_first": 0.07692307692307693,
+        "split": [
+          -0.021143163192307694,
+          0.15651709392307692
+        ],
+        "strict_gain": 0.05474074070000001,
+        "strict_n": 12
+      },
+      "route:1.28": {
+        "boards": 23,
+        "count": 34,
+        "eligible": false,
+        "floor": -0.02773788766334164,
+        "gain": 0.06636928111764706,
+        "own_vp": 0.05882352941176472,
+        "point_build_first": 0.058823529411764705,
+        "split": [
+          0.014787581411764708,
+          0.10075708092156864
+        ],
+        "strict_gain": 0.04727777774285715,
+        "strict_n": 14
+      }
+    }
+  },
+  "experiment": "Road patience frequency calibration with passive Ch120 vote control",
+  "features": [
+    "road_slack",
+    "city_reserve",
+    "army_reserve",
+    "usable_site_quality",
+    "contest",
+    "roll_discard",
+    "funded_next_road",
+    "road_margin",
+    "city_one_card",
+    "coastal_reach"
+  ],
+  "fit_counts": {
+    "held": 134,
+    "held_boards": 53,
+    "old_yes_held": 27,
+    "old_yes_train": 60,
+    "sources": 848,
+    "tapes": 5,
+    "train": 401
+  },
+  "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+  "incumbent": "planning-robust-evolution-70",
+  "incumbent_architecture": "planning-winning-offer-v1",
+  "incumbent_config": {
+    "architecture": "planning-winning-offer-v1",
+    "cards": {
+      "knight": 0.00788,
+      "monopoly": 0,
+      "plenty": 1.55416
+    },
+    "commit_finish": {
+      "budget": 670,
+      "deep": true,
+      "knight": true,
+      "trade": true
+    },
+    "counteroffer": {
+      "breadth": 0,
+      "counter": 2,
+      "risk": 0.3,
+      "urgency": 0.1
+    },
+    "experiment": "https://github.com/ltwalsdorf/catanBot/blob/6e03e73ffb621157887a25adedabcd7ddc8eda2a/experiments/challenger-70-robust-evolution.json",
+    "monopoly": {
+      "conversion": 1.45536,
+      "denial": 0.82973,
+      "early": 1.62195,
+      "patience": 3.91876,
+      "surplus": 0.15845
+    },
+    "parameters": {
+      "army": 0.7981126,
+      "buy_value": 1.8662432,
+      "city_resources": 0.3416097,
+      "diversity": 1.2762725,
+      "production": 1.9129395,
+      "road_award": 0.4234426,
+      "road_reserve": 0.9155768,
+      "road_value": 0.9825945,
+      "robber": 0.4632402,
+      "trade": 0.8806976,
+      "trade_rival": 0.1920841
+    },
+    "snake": {
+      "city": 1.61618,
+      "floor": 0.07579,
+      "forecast": 1.25084,
+      "port": 0.28155,
+      "road": 0.05037,
+      "synergy": 0.46095
+    },
+    "trade_defense": {
+      "immediate_threat": 0,
+      "loss": 14,
+      "opponent": 0,
+      "own_build": 0,
+      "reserve": 0
+    },
+    "trade_premium": {
+      "minimum": 1.08527,
+      "opening": 2.31123,
+      "premium": 0.34115,
+      "protection": 1.58656,
+      "scarcity": 0.90677
+    },
+    "winning_offer": {
+      "max_pay": 3,
+      "min_close": 0.12
+    }
+  },
+  "incumbent_config_sha256": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+  "native_play": {
+    "candidate_actions": {
+      "accept": 6,
+      "bank": 15,
+      "buy": 21,
+      "city": 10,
+      "confirm": 8,
+      "counter": 7,
+      "discard": 2,
+      "end": 58,
+      "knight": 11,
+      "monopoly": 2,
+      "offer": 39,
+      "plenty": 2,
+      "reject": 18,
+      "road": 33,
+      "roads": 1,
+      "robber": 22,
+      "roll": 61,
+      "settlement": 18
+    },
+    "fallback_only": false,
+    "games": [
+      {
+        "human": 0,
+        "road_patience_contexts": 0,
+        "road_patience_overrides": 0,
+        "seed": 14466000,
+        "steps": 202,
+        "winner": 1
+      },
+      {
+        "human": 1,
+        "road_patience_contexts": 2,
+        "road_patience_overrides": 0,
+        "seed": 14466001,
+        "steps": 267,
+        "winner": 0
+      },
+      {
+        "human": 2,
+        "road_patience_contexts": 2,
+        "road_patience_overrides": 0,
+        "seed": 14466002,
+        "steps": 445,
+        "winner": 0
+      },
+      {
+        "human": 3,
+        "road_patience_contexts": 8,
+        "road_patience_overrides": 3,
+        "seed": 14466003,
+        "steps": 379,
+        "winner": 0
+      }
+    ],
+    "model_bytes": 1157
+  },
+  "pages_revision": "6a3296ada473b7b5745e0c215d8a3038e1d7cded",
+  "pages_tree": "280b5f8668720f7260e185833a8d4686a4a2ff4a",
+  "parameters": {
+    "army": 0.7981126,
+    "buy_value": 1.8662432,
+    "city_resources": 0.3416097,
+    "diversity": 1.2762725,
+    "production": 1.9129395,
+    "road_award": 0.4234426,
+    "road_reserve": 0.9155768,
+    "road_value": 0.9825945,
+    "robber": 0.4632402,
+    "trade": 0.8806976,
+    "trade_rival": 0.1920841
+  },
+  "qualified_profiles": {
+    "city:1.0": {
+      "floor": 0.08417654,
+      "kind": "city"
+    },
+    "reserve:1.0": {
+      "floor": 0.12273365,
+      "kind": "reserve"
+    },
+    "reserve:1.28": {
+      "floor": 0.11076906,
+      "kind": "reserve"
+    }
+  },
+  "raw_artifacts": {
+    "boards": {
+      "bytes": 1302,
+      "path": "experiments/challenger-123-road-patience.boards.json.gz",
+      "sha256": "a7ad3aca10cec25d82c4b38b10ca6d68eb7a4edf6cac7558ae12f1ed775d228e",
+      "uncompressed_sha256": "118e6bd74e53751f9994dd3d12b1f057a013078b67fc93435721339a68cd283b"
+    },
+    "paired": {
+      "bytes": 28726,
+      "path": "experiments/challenger-123-road-patience.paired.json.gz",
+      "sha256": "cd643e1f463c6a5442680702bf98060bdf6e55c5f77cef153ec177105a5dee14",
+      "uncompressed_sha256": "a8b575f582ece18f20c9b90150eeb6ede88c9a78f4115324bad129bc55fa89cb"
+    }
+  },
+  "rules": {
+    "focal_seats": 4,
+    "mirror_ci_floor": -0.03,
+    "normal_dice": true,
+    "panels": {
+      "conservative": [
+        14431000,
+        108,
+        "conservative"
+      ],
+      "mirror": [
+        14441000,
+        256,
+        "mirror"
+      ],
+      "screen": [
+        14421000,
+        108,
+        "strong"
+      ],
+      "strong": [
+        14451000,
+        756,
+        "strong"
+      ]
+    },
+    "screen_gain": 0.015,
+    "strict_opponents": "reject or cancel giving away net cards",
+    "strong_ci_floor": 0,
+    "strong_gain": 0.02
+  },
+  "ruleset": "classic-knight-preroll-v1",
+  "screen": {
+    "boards": 108,
+    "paired": {
+      "ci95": [
+        -0.02411966819647249,
+        0.02411966819647249
+      ],
+      "gain": 0.0
+    },
+    "panel_start": 14421000,
+    "results": {
+      "candidate": [
+        [
+          14421000,
+          1,
+          4,
+          0,
+          25
+        ],
+        [
+          14421001,
+          3,
+          4,
+          0,
+          35
+        ],
+        [
+          14421002,
+          1,
+          4,
+          0,
+          29
+        ],
+        [
+          14421003,
+          3,
+          4,
+          0,
+          37
+        ],
+        [
+          14421004,
+          2,
+          4,
+          0,
+          31
+        ],
+        [
+          14421005,
+          1,
+          4,
+          0,
+          32
+        ],
+        [
+          14421006,
+          3,
+          4,
+          0,
+          41
+        ],
+        [
+          14421007,
+          2,
+          4,
+          0,
+          36
+        ],
+        [
+          14421008,
+          1,
+          4,
+          0,
+          30
+        ],
+        [
+          14421009,
+          0,
+          4,
+          0,
+          27
+        ],
+        [
+          14421010,
+          0,
+          4,
+          0,
+          24
+        ],
+        [
+          14421011,
+          3,
+          4,
+          0,
+          38
+        ],
+        [
+          14421012,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          14421013,
+          1,
+          4,
+          0,
+          27
+        ],
+        [
+          14421014,
+          2,
+          4,
+          0,
+          37
+        ],
+        [
+          14421015,
+          1,
+          4,
+          0,
+          29
+        ],
+        [
+          14421016,
+          2,
+          4,
+          0,
+          36
+        ],
+        [
+          14421017,
+          2,
+          4,
+          0,
+          34
+        ],
+        [
+          14421018,
+          1,
+          4,
+          0,
+          24
+        ],
+        [
+          14421019,
+          0,
+          4,
+          0,
+          20
+        ],
+        [
+          14421020,
+          2,
+          4,
+          0,
+          36
+        ],
+        [
+          14421021,
+          3,
+          4,
+          0,
+          34
+        ],
+        [
+          14421022,
+          1,
+          4,
+          0,
+          29
+        ],
+        [
+          14421023,
+          1,
+          4,
+          0,
+          31
+        ],
+        [
+          14421024,
+          1,
+          4,
+          0,
+          32
+        ],
+        [
+          14421025,
+          1,
+          4,
+          0,
+          30
+        ],
+        [
+          14421026,
+          2,
+          4,
+          0,
+          32
+        ],
+        [
+          14421027,
+          2,
+          4,
+          0,
+          38
+        ],
+        [
+          14421028,
+          2,
+          4,
+          0,
+          34
+        ],
+        [
+          14421029,
+          1,
+          4,
+          0,
+          33
+        ],
+        [
+          14421030,
+          2,
+          4,
+          0,
+          35
+        ],
+        [
+          14421031,
+          1,
+          4,
+          0,
+          32
+        ],
+        [
+          14421032,
+          3,
+          4,
+          0,
+          38
+        ],
+        [
+          14421033,
+          1,
+          4,
+          0,
+          33
+        ],
+        [
+          14421034,
+          2,
+          4,
+          0,
+          32
+        ],
+        [
+          14421035,
+          3,
+          4,
+          0,
+          36
+        ],
+        [
+          14421036,
+          2,
+          4,
+          0,
+          30
+        ],
+        [
+          14421037,
+          1,
+          4,
+          0,
+          32
+        ],
+        [
+          14421038,
+          0,
+          4,
+          0,
+          21
+        ],
+        [
+          14421039,
+          2,
+          4,
+          0,
+          31
+        ],
+        [
+          14421040,
+          1,
+          4,
+          0,
+          27
+        ],
+        [
+          14421041,
+          1,
+          4,
+          0,
+          24
+        ],
+        [
+          14421042,
+          3,
+          4,
+          0,
+          37
+        ],
+        [
+          14421043,
+          2,
+          4,
+          0,
+          36
+        ],
+        [
+          14421044,
+          1,
+          4,
+          0,
+          31
+        ],
+        [
+          14421045,
+          3,
+          4,
+          0,
+          39
+        ],
+        [
+          14421046,
+          1,
+          4,
+          0,
+          29
+        ],
+        [
+          14421047,
+          3,
+          4,
+          0,
+          40
+        ],
+        [
+          14421048,
+          2,
+          4,
+          0,
+          34
+        ],
+        [
+          14421049,
+          0,
+          4,
+          0,
+          26
+        ],
+        [
+          14421050,
+          3,
+          4,
+          0,
+          35
+        ],
+        [
+          14421051,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          14421052,
+          1,
+          4,
+          0,
+          29
+        ],
+        [
+          14421053,
+          1,
+          4,
+          0,
+          29
+        ],
+        [
+          14421054,
+          3,
+          4,
+          0,
+          36
+        ],
+        [
+          14421055,
+          1,
+          4,
+          0,
+          31
+        ],
+        [
+          14421056,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          14421057,
+          3,
+          4,
+          0,
+          35
+        ],
+        [
+          14421058,
+          1,
+          4,
+          0,
+          26
+        ],
+        [
+          14421059,
+          3,
+          4,
+          0,
+          35
+        ],
+        [
+          14421060,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          14421061,
+          2,
+          4,
+          0,
+          35
+        ],
+        [
+          14421062,
+          2,
+          4,
+          0,
+          34
+        ],
+        [
+          14421063,
+          2,
+          4,
+          0,
+          29
+        ],
+        [
+          14421064,
+          0,
+          4,
+          0,
+          31
+        ],
+        [
+          14421065,
+          0,
+          4,
+          0,
+          27
+        ],
+        [
+          14421066,
+          3,
+          4,
+          0,
+          35
+        ],
+        [
+          14421067,
+          2,
+          4,
+          0,
+          35
+        ],
+        [
+          14421068,
+          1,
+          4,
+          0,
+          33
+        ],
+        [
+          14421069,
+          1,
+          4,
+          0,
+          31
+        ],
+        [
+          14421070,
+          1,
+          4,
+          0,
+          26
+        ],
+        [
+          14421071,
+          2,
+          4,
+          0,
+          36
+        ],
+        [
+          14421072,
+          2,
+          4,
+          0,
+          32
+        ],
+        [
+          14421073,
+          1,
+          4,
+          0,
+          32
+        ],
+        [
+          14421074,
+          2,
+          4,
+          0,
+          28
+        ],
+        [
+          14421075,
+          1,
+          4,
+          0,
+          27
+        ],
+        [
+          14421076,
+          3,
+          4,
+          0,
+          37
+        ],
+        [
+          14421077,
+          4,
+          4,
+          0,
+          40
+        ],
+        [
+          14421078,
+          1,
+          4,
+          0,
+          34
+        ],
+        [
+          14421079,
+          1,
+          4,
+          0,
+          28
+        ],
+        [
+          14421080,
+          2,
+          4,
+          0,
+          36
+        ],
+        [
+          14421081,
+          1,
+          4,
+          0,
+          31
+        ],
+        [
+          14421082,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          14421083,
+          3,
+          4,
+          0,
+          38
+        ],
+        [
+          14421084,
+          1,
+          4,
+          0,
+          24
+        ],
+        [
+          14421085,
+          2,
+          4,
+          0,
+          31
+        ],
+        [
+          14421086,
+          1,
+          4,
+          0,
+          30
+        ],
+        [
+          14421087,
+          0,
+          4,
+          0,
+          29
+        ],
+        [
+          14421088,
+          2,
+          4,
+          0,
+          30
+        ],
+        [
+          14421089,
+          2,
+          4,
+          0,
+          36
+        ],
+        [
+          14421090,
+          3,
+          4,
+          0,
+          35
+        ],
+        [
+          14421091,
+          0,
+          4,
+          0,
+          28
+        ],
+        [
+          14421092,
+          2,
+          4,
+          0,
+          31
+        ],
+        [
+          14421093,
+          2,
+          4,
+          0,
+          37
+        ],
+        [
+          14421094,
+          0,
+          4,
+          0,
+          24
+        ],
+        [
+          14421095,
+          1,
+          4,
+          0,
+          21
+        ],
+        [
+          14421096,
+          2,
+          4,
+          0,
+          37
+        ],
+        [
+          14421097,
+          3,
+          4,
+          0,
+          35
+        ],
+        [
+          14421098,
+          1,
+          4,
+          0,
+          31
+        ],
+        [
+          14421099,
+          3,
+          4,
+          0,
+          40
+        ],
+        [
+          14421100,
+          1,
+          4,
+          0,
+          26
+        ],
+        [
+          14421101,
+          3,
+          4,
+          0,
+          36
+        ],
+        [
+          14421102,
+          0,
+          4,
+          0,
+          30
+        ],
+        [
+          14421103,
+          0,
+          4,
+          0,
+          26
+        ],
+        [
+          14421104,
+          3,
+          4,
+          0,
+          39
+        ],
+        [
+          14421105,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          14421106,
+          1,
+          4,
+          0,
+          27
+        ],
+        [
+          14421107,
+          1,
+          4,
+          0,
+          27
+        ]
+      ],
+      "incumbent": [
+        [
+          14421000,
+          1,
+          4,
+          0,
+          24
+        ],
+        [
+          14421001,
+          2,
+          4,
+          0,
+          35
+        ],
+        [
+          14421002,
+          1,
+          4,
+          0,
+          29
+        ],
+        [
+          14421003,
+          3,
+          4,
+          0,
+          37
+        ],
+        [
+          14421004,
+          2,
+          4,
+          0,
+          31
+        ],
+        [
+          14421005,
+          1,
+          4,
+          0,
+          32
+        ],
+        [
+          14421006,
+          3,
+          4,
+          0,
+          41
+        ],
+        [
+          14421007,
+          2,
+          4,
+          0,
+          36
+        ],
+        [
+          14421008,
+          2,
+          4,
+          0,
+          34
+        ],
+        [
+          14421009,
+          0,
+          4,
+          0,
+          27
+        ],
+        [
+          14421010,
+          0,
+          4,
+          0,
+          24
+        ],
+        [
+          14421011,
+          3,
+          4,
+          0,
+          38
+        ],
+        [
+          14421012,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          14421013,
+          1,
+          4,
+          0,
+          27
+        ],
+        [
+          14421014,
+          2,
+          4,
+          0,
+          37
+        ],
+        [
+          14421015,
+          1,
+          4,
+          0,
+          29
+        ],
+        [
+          14421016,
+          2,
+          4,
+          0,
+          37
+        ],
+        [
+          14421017,
+          2,
+          4,
+          0,
+          34
+        ],
+        [
+          14421018,
+          1,
+          4,
+          0,
+          24
+        ],
+        [
+          14421019,
+          0,
+          4,
+          0,
+          22
+        ],
+        [
+          14421020,
+          2,
+          4,
+          0,
+          35
+        ],
+        [
+          14421021,
+          3,
+          4,
+          0,
+          34
+        ],
+        [
+          14421022,
+          1,
+          4,
+          0,
+          27
+        ],
+        [
+          14421023,
+          1,
+          4,
+          0,
+          31
+        ],
+        [
+          14421024,
+          1,
+          4,
+          0,
+          33
+        ],
+        [
+          14421025,
+          1,
+          4,
+          0,
+          30
+        ],
+        [
+          14421026,
+          2,
+          4,
+          0,
+          32
+        ],
+        [
+          14421027,
+          2,
+          4,
+          0,
+          36
+        ],
+        [
+          14421028,
+          3,
+          4,
+          0,
+          38
+        ],
+        [
+          14421029,
+          0,
+          4,
+          0,
+          32
+        ],
+        [
+          14421030,
+          2,
+          4,
+          0,
+          35
+        ],
+        [
+          14421031,
+          1,
+          4,
+          0,
+          32
+        ],
+        [
+          14421032,
+          3,
+          4,
+          0,
+          38
+        ],
+        [
+          14421033,
+          3,
+          4,
+          0,
+          37
+        ],
+        [
+          14421034,
+          2,
+          4,
+          0,
+          32
+        ],
+        [
+          14421035,
+          2,
+          4,
+          0,
+          34
+        ],
+        [
+          14421036,
+          2,
+          4,
+          0,
+          28
+        ],
+        [
+          14421037,
+          2,
+          4,
+          0,
+          30
+        ],
+        [
+          14421038,
+          0,
+          4,
+          0,
+          21
+        ],
+        [
+          14421039,
+          2,
+          4,
+          0,
+          31
+        ],
+        [
+          14421040,
+          1,
+          4,
+          0,
+          27
+        ],
+        [
+          14421041,
+          1,
+          4,
+          0,
+          25
+        ],
+        [
+          14421042,
+          2,
+          4,
+          0,
+          35
+        ],
+        [
+          14421043,
+          1,
+          4,
+          0,
+          30
+        ],
+        [
+          14421044,
+          1,
+          4,
+          0,
+          30
+        ],
+        [
+          14421045,
+          2,
+          4,
+          0,
+          38
+        ],
+        [
+          14421046,
+          1,
+          4,
+          0,
+          29
+        ],
+        [
+          14421047,
+          3,
+          4,
+          0,
+          40
+        ],
+        [
+          14421048,
+          3,
+          4,
+          0,
+          35
+        ],
+        [
+          14421049,
+          0,
+          4,
+          0,
+          27
+        ],
+        [
+          14421050,
+          3,
+          4,
+          0,
+          35
+        ],
+        [
+          14421051,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          14421052,
+          1,
+          4,
+          0,
+          29
+        ],
+        [
+          14421053,
+          1,
+          4,
+          0,
+          33
+        ],
+        [
+          14421054,
+          3,
+          4,
+          0,
+          36
+        ],
+        [
+          14421055,
+          1,
+          4,
+          0,
+          33
+        ],
+        [
+          14421056,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          14421057,
+          3,
+          4,
+          0,
+          35
+        ],
+        [
+          14421058,
+          1,
+          4,
+          0,
+          26
+        ],
+        [
+          14421059,
+          3,
+          4,
+          0,
+          35
+        ],
+        [
+          14421060,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          14421061,
+          2,
+          4,
+          0,
+          35
+        ],
+        [
+          14421062,
+          2,
+          4,
+          0,
+          35
+        ],
+        [
+          14421063,
+          2,
+          4,
+          0,
+          30
+        ],
+        [
+          14421064,
+          1,
+          4,
+          0,
+          30
+        ],
+        [
+          14421065,
+          0,
+          4,
+          0,
+          27
+        ],
+        [
+          14421066,
+          3,
+          4,
+          0,
+          35
+        ],
+        [
+          14421067,
+          2,
+          4,
+          0,
+          35
+        ],
+        [
+          14421068,
+          1,
+          4,
+          0,
+          33
+        ],
+        [
+          14421069,
+          1,
+          4,
+          0,
+          29
+        ],
+        [
+          14421070,
+          1,
+          4,
+          0,
+          26
+        ],
+        [
+          14421071,
+          2,
+          4,
+          0,
+          36
+        ],
+        [
+          14421072,
+          2,
+          4,
+          0,
+          34
+        ],
+        [
+          14421073,
+          1,
+          4,
+          0,
+          32
+        ],
+        [
+          14421074,
+          2,
+          4,
+          0,
+          28
+        ],
+        [
+          14421075,
+          1,
+          4,
+          0,
+          27
+        ],
+        [
+          14421076,
+          2,
+          4,
+          0,
+          35
+        ],
+        [
+          14421077,
+          2,
+          4,
+          0,
+          34
+        ],
+        [
+          14421078,
+          1,
+          4,
+          0,
+          34
+        ],
+        [
+          14421079,
+          1,
+          4,
+          0,
+          28
+        ],
+        [
+          14421080,
+          2,
+          4,
+          0,
+          35
+        ],
+        [
+          14421081,
+          1,
+          4,
+          0,
+          31
+        ],
+        [
+          14421082,
+          1,
+          4,
+          0,
+          30
+        ],
+        [
+          14421083,
+          3,
+          4,
+          0,
+          38
+        ],
+        [
+          14421084,
+          1,
+          4,
+          0,
+          26
+        ],
+        [
+          14421085,
+          2,
+          4,
+          0,
+          31
+        ],
+        [
+          14421086,
+          1,
+          4,
+          0,
+          30
+        ],
+        [
+          14421087,
+          0,
+          4,
+          0,
+          29
+        ],
+        [
+          14421088,
+          2,
+          4,
+          0,
+          29
+        ],
+        [
+          14421089,
+          2,
+          4,
+          0,
+          37
+        ],
+        [
+          14421090,
+          2,
+          4,
+          0,
+          34
+        ],
+        [
+          14421091,
+          2,
+          4,
+          0,
+          34
+        ],
+        [
+          14421092,
+          3,
+          4,
+          0,
+          39
+        ],
+        [
+          14421093,
+          2,
+          4,
+          0,
+          36
+        ],
+        [
+          14421094,
+          0,
+          4,
+          0,
+          24
+        ],
+        [
+          14421095,
+          1,
+          4,
+          0,
+          21
+        ],
+        [
+          14421096,
+          2,
+          4,
+          0,
+          37
+        ],
+        [
+          14421097,
+          3,
+          4,
+          0,
+          35
+        ],
+        [
+          14421098,
+          1,
+          4,
+          0,
+          31
+        ],
+        [
+          14421099,
+          3,
+          4,
+          0,
+          38
+        ],
+        [
+          14421100,
+          1,
+          4,
+          0,
+          28
+        ],
+        [
+          14421101,
+          3,
+          4,
+          0,
+          36
+        ],
+        [
+          14421102,
+          0,
+          4,
+          0,
+          27
+        ],
+        [
+          14421103,
+          0,
+          4,
+          0,
+          25
+        ],
+        [
+          14421104,
+          3,
+          4,
+          0,
+          39
+        ],
+        [
+          14421105,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          14421106,
+          2,
+          4,
+          0,
+          30
+        ],
+        [
+          14421107,
+          1,
+          4,
+          0,
+          27
+        ]
+      ]
+    },
+    "summary": {
+      "candidate": {
+        "ci95": [
+          0.3667685463694234,
+          0.45730552770465066
+        ],
+        "games": 432,
+        "mean_vp": 7.969907407407407,
+        "rate": 0.41203703703703703,
+        "unfinished": 0,
+        "wins": 178
+      },
+      "incumbent": {
+        "ci95": [
+          0.3696116764450128,
+          0.45446239762906127
+        ],
+        "games": 432,
+        "mean_vp": 7.979166666666667,
+        "rate": 0.41203703703703703,
+        "unfinished": 0,
+        "wins": 178
+      }
+    }
+  },
+  "selected": "reserve:1.0",
+  "simulator_sha256": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+  "smoke": false,
+  "strong_opponents": [
+    "planning-robust-evolution-70",
+    "graph-imitation",
+    "planning"
+  ],
+  "tests": {
+    "command": "python -m unittest discover",
+    "skipped": 1,
+    "total": 489
+  },
+  "verification": {
+    "different_first": 1633,
+    "different_own_points": 577,
+    "fit": 401,
+    "held": 134,
+    "historical_wait_vote": 87,
+    "paired_continuations": 2675,
+    "replayed_cases": 8
+  },
+  "wall_seconds_last_invocation": 175.32
+}
