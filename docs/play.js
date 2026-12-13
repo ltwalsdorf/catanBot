@@ -185,11 +185,13 @@ export function mountPlay(container, engine) {
       const robber=t.robber===true || (board.robber!=null && idOf(board.robber)===idOf(t.id??i));
       return '<g class="cb-tile'+(a?' cb-legal':'')+'"'+(a?actionAttrs(a):'')+'><title>'+h(name)+(token?' · '+h(t.number):'')+(robber?' · Robber':'')+'</title>'+
         '<polygon class="cb-tile-inset cb-terrain-'+h(key)+(marked?' cb-marked':'')+'" points="'+poly.map(point).join(' ')+'" fill="'+color+'" stroke="'+(marked?markColor('robber',tid):'#183643')+'" stroke-width="'+unit*(marked?.10:.045)+'" />'+
-        '<g class="cb-tile-art" pointer-events="none" transform="translate('+(x-unit*.29)+' '+(y-unit*(token?.72:.29))+')">'+tableIcon(key,{size:unit*.58})+'</g>'+
-        (token?'<circle cx="'+x+'" cy="'+(y+unit*.15)+'" r="'+unit*.30+'" fill="#f5ead3" stroke="#ead6b3" stroke-width="'+unit*.028+'"/>'+
-        '<text x="'+x+'" y="'+(y+unit*.13)+'" class="cb-token '+(HOT.has(num(t.number))?'cb-hot':'')+'" font-size="'+unit*.285+'">'+h(t.number)+'</text>'+
-        '<text x="'+x+'" y="'+(y+unit*.32)+'" class="cb-token '+(HOT.has(num(t.number))?'cb-hot':'')+'" font-size="'+unit*.085+'">'+('•'.repeat(dots))+'</text>':'')+
-        (robber?'<g class="cb-robber" transform="translate('+(x+unit*.36)+' '+(y-unit*.13)+') scale('+unit+')"><circle cy="-.09" r=".11"/><path d="M-.14 .20 Q-.11 -.03 0 -.03 Q.11 -.03 .14 .20 Z"/></g>':'')+
+        '<g class="cb-tile-art" pointer-events="none" transform="translate('+(x-unit*(token?.27:.29))+' '+(y-unit*(token?.74:.29))+')">'+tableIcon(key,{size:unit*(token?.54:.58)})+'</g>'+
+        (token?'<g class="cb-number-marker" pointer-events="none" aria-hidden="true" data-number="'+h(t.number)+'" transform="translate('+x+' '+y+') scale('+unit+')">'+
+        '<circle cy=".20" r=".397" fill="#fff1d4" stroke="#775d39" stroke-width=".027"/>'+
+        '<g class="cb-token '+(HOT.has(num(t.number))?'cb-hot':'')+'"><text y=".073" font-size=".43">'+h(t.number)+'</text>'+
+        Array.from({length:dots},(_,j)=>'<circle class="cb-number-dot" cx="'+((j-(dots-1)/2)*.108).toFixed(3)+'" cy=".435" r=".043"/>').join('')+
+        '</g></g>':'')+
+        (robber?'<g class="cb-robber" transform="translate('+(x+unit*.51)+' '+(y-unit*.13)+') scale('+unit+')"><circle cy="-.09" r=".11"/><path d="M-.14 .20 Q-.11 -.03 0 -.03 Q.11 -.03 .14 .20 Z"/></g>':'')+
         '</g>';
     }).join('');
     const portsShapes=ports.map(p=>{

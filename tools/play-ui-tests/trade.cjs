@@ -39,6 +39,19 @@ const demo=mountPlay(document.querySelector('#play'),{
  try{
    for(const w of [390,1280]){
      const {page,context,errors}=await pageFor(w,'main');
+     const numberTokens=await page.locator('.cb-number-marker').evaluateAll(tokens=>tokens.map(t=>{
+       const label=t.querySelector('text'),dots=[...t.querySelectorAll('.cb-number-dot')];
+       return {number:Number(t.dataset.number),dotCount:dots.length,
+         fontPx:label.getBoundingClientRect().height,dotPx:dots[0].getBoundingClientRect().width,
+         hot:t.querySelector('.cb-token').classList.contains('cb-hot'),
+         separated:label.getBoundingClientRect().bottom<dots[0].getBoundingClientRect().top};
+     }));
+     assert.equal(numberTokens.length,18);
+     for(const t of numberTokens){
+       assert.equal(t.dotCount,6-Math.abs(7-t.number));
+       assert.equal(t.hot,t.number===6||t.number===8);
+       assert.ok(t.fontPx>=12 && t.dotPx>=2 && t.separated,JSON.stringify(t));
+     }
      const hand=page.getByRole('button',{name:/Start trade with Lumber/});
      await hand.click();
      const panel=page.locator('#cb-trade-panel');
