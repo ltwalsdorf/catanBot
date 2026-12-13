@@ -1,0 +1,1011 @@
+{
+  "audit": {
+    "extractive-responsive": {
+      "change/offer/offer": 14,
+      "changed": 14,
+      "changed_target/flexible": 13,
+      "games": 48,
+      "indirect_jitter": 1,
+      "matched": 3654,
+      "proofs": 8,
+      "proofs_after_legal_accept": 2,
+      "protected_suffix": 10,
+      "sparse_exact": 1885,
+      "wins": 11
+    },
+    "selective-quiet": {
+      "change/counter/counter": 7,
+      "change/counter/reject": 4,
+      "change/offer/bank": 3,
+      "change/offer/buy": 1,
+      "change/offer/offer": 59,
+      "change/offer/road": 1,
+      "change/reject/counter": 1,
+      "changed": 76,
+      "changed_target/cautious": 40,
+      "changed_target/flexible": 4,
+      "changed_target/neutral": 32,
+      "games": 48,
+      "indirect_jitter": 1,
+      "matched": 3678,
+      "proofs": 6,
+      "proofs_after_legal_accept": 1,
+      "protected_suffix": 9,
+      "sparse_exact": 611,
+      "wins": 9
+    }
+  },
+  "candidate": null,
+  "decision": "reject: conditional trade selection did not beat both baselines and clear the natural-table floor",
+  "experiment": "Seat-targeted negotiation specialists: heterogeneous public style cues, matched always-on controls",
+  "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+  "incumbent": "planning-robust-evolution-70",
+  "incumbent_architecture": "planning-winning-offer-v1",
+  "incumbent_config": {
+    "architecture": "planning-winning-offer-v1",
+    "cards": {
+      "knight": 0.00788,
+      "monopoly": 0,
+      "plenty": 1.55416
+    },
+    "commit_finish": {
+      "budget": 670,
+      "deep": true,
+      "knight": true,
+      "trade": true
+    },
+    "counteroffer": {
+      "breadth": 0,
+      "counter": 2,
+      "risk": 0.3,
+      "urgency": 0.1
+    },
+    "experiment": "https://github.com/ltwalsdorf/catanBot/blob/6e03e73ffb621157887a25adedabcd7ddc8eda2a/experiments/challenger-70-robust-evolution.json",
+    "monopoly": {
+      "conversion": 1.45536,
+      "denial": 0.82973,
+      "early": 1.62195,
+      "patience": 3.91876,
+      "surplus": 0.15845
+    },
+    "parameters": {
+      "army": 0.7981126,
+      "buy_value": 1.8662432,
+      "city_resources": 0.3416097,
+      "diversity": 1.2762725,
+      "production": 1.9129395,
+      "road_award": 0.4234426,
+      "road_reserve": 0.9155768,
+      "road_value": 0.9825945,
+      "robber": 0.4632402,
+      "trade": 0.8806976,
+      "trade_rival": 0.1920841
+    },
+    "snake": {
+      "city": 1.61618,
+      "floor": 0.07579,
+      "forecast": 1.25084,
+      "port": 0.28155,
+      "road": 0.05037,
+      "synergy": 0.46095
+    },
+    "trade_defense": {
+      "immediate_threat": 0,
+      "loss": 14,
+      "opponent": 0,
+      "own_build": 0,
+      "reserve": 0
+    },
+    "trade_premium": {
+      "minimum": 1.08527,
+      "opening": 2.31123,
+      "premium": 0.34115,
+      "protection": 1.58656,
+      "scarcity": 0.90677
+    },
+    "winning_offer": {
+      "max_pay": 3,
+      "min_close": 0.12
+    }
+  },
+  "incumbent_config_sha256": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+  "native": {
+    "candidate_actions": {
+      "accept": 7,
+      "bank": 16,
+      "buy": 23,
+      "city": 3,
+      "confirm": 12,
+      "counter": 9,
+      "discard": 2,
+      "end": 75,
+      "knight": 11,
+      "offer": 54,
+      "plenty": 1,
+      "reject": 25,
+      "road": 39,
+      "roads": 3,
+      "robber": 24,
+      "roll": 77,
+      "settlement": 17
+    },
+    "diagnostic_only": true,
+    "games": [
+      {
+        "human": 0,
+        "seed": 14666000,
+        "steps": 428,
+        "winner": 1
+      },
+      {
+        "human": 1,
+        "seed": 14666001,
+        "steps": 420,
+        "winner": 2
+      },
+      {
+        "human": 2,
+        "seed": 14666002,
+        "steps": 319,
+        "winner": 0
+      },
+      {
+        "human": 3,
+        "seed": 14666003,
+        "steps": 420,
+        "winner": 1
+      }
+    ],
+    "model_bytes": 1176
+  },
+  "natural": {
+    "comparison": {
+      "extractive-always": {
+        "ci95": [
+          -0.03195801877470805,
+          0.042374685441374724
+        ],
+        "gain": 0.005208333333333333
+      },
+      "extractive-responsive": {
+        "ci95": [
+          -0.017304659550168456,
+          0.058971326216835124
+        ],
+        "gain": 0.020833333333333332,
+        "vs_always": {
+          "ci95": [
+            -0.021301952823894854,
+            0.052551952823894854
+          ],
+          "gain": 0.015625
+        }
+      },
+      "selective-always": {
+        "ci95": [
+          -0.05408384595822755,
+          0.03325051262489422
+        ],
+        "gain": -0.010416666666666666
+      },
+      "selective-quiet": {
+        "ci95": [
+          -0.04890190185398451,
+          0.028068568520651184
+        ],
+        "gain": -0.010416666666666666,
+        "vs_always": {
+          "ci95": [
+            -0.05053964106668088,
+            0.05053964106668088
+          ],
+          "gain": 0.0
+        }
+      }
+    },
+    "counters": {
+      "extractive-always": {},
+      "extractive-responsive": {},
+      "incumbent": {},
+      "selective-always": {},
+      "selective-quiet": {}
+    },
+    "summary": {
+      "extractive-always": {
+        "ci95": [
+          0.3878362253674057,
+          0.5079971079659277
+        ],
+        "games": 192,
+        "mean_vp": 8.036458333333334,
+        "rate": 0.4479166666666667,
+        "unfinished": 0,
+        "wins": 86
+      },
+      "extractive-responsive": {
+        "ci95": [
+          0.39996478129837904,
+          0.5271185520349544
+        ],
+        "games": 192,
+        "mean_vp": 8.098958333333334,
+        "rate": 0.4635416666666667,
+        "unfinished": 0,
+        "wins": 89
+      },
+      "incumbent": {
+        "ci95": [
+          0.3876541694947165,
+          0.49776249717195015
+        ],
+        "games": 192,
+        "mean_vp": 8.078125,
+        "rate": 0.4427083333333333,
+        "unfinished": 0,
+        "wins": 85
+      },
+      "selective-always": {
+        "ci95": [
+          0.3782127091045545,
+          0.48637062422877886
+        ],
+        "games": 192,
+        "mean_vp": 8.0,
+        "rate": 0.4322916666666667,
+        "unfinished": 0,
+        "wins": 83
+      },
+      "selective-quiet": {
+        "ci95": [
+          0.3823034237374881,
+          0.48227990959584527
+        ],
+        "games": 192,
+        "mean_vp": 8.078125,
+        "rate": 0.4322916666666667,
+        "unfinished": 0,
+        "wins": 83
+      }
+    }
+  },
+  "pages_revision": "271a26f2d43534bc7d61217c9b01124722055e7e",
+  "pages_tree": "280b5f8668720f7260e185833a8d4686a4a2ff4a",
+  "raw_data": {
+    "board_columns": [
+      "board_seed",
+      "wins",
+      "games",
+      "unfinished",
+      "focal_points_sum"
+    ],
+    "bytes": 28183,
+    "path": "experiments/challenger-125-partner-condition.boards.json.gz",
+    "raw_sha256": "8c426bda0e84b2f082761e947db011f8b3e28d73450da38a6f96420edff8465e",
+    "sha256": "fe6c46bb303116571ecd8b90a65383a681b473a154bb80cb034d22723996ede6"
+  },
+  "rules": {
+    "condition": "Two positive-price decisions; recent public refusals and completed purchases only",
+    "fit_min_vs_always": 0.006,
+    "fit_min_vs_incumbent": 0.012,
+    "mirror_lower": -0.03,
+    "natural_floor": -0.012,
+    "normal_dice": true,
+    "opponents": {
+      "mirror": [
+        "planning-robust-evolution-70",
+        "planning-robust-evolution-70",
+        "planning-robust-evolution-70"
+      ],
+      "screen": [
+        "exact planning-robust-evolution-70",
+        "graph-imitation",
+        "planning"
+      ]
+    },
+    "recent_turns": 36,
+    "schedule": {
+      "conservative": [
+        14631000,
+        108
+      ],
+      "mirror": [
+        14641000,
+        256
+      ],
+      "natural": [
+        14614000,
+        48
+      ],
+      "screen": [
+        14621000,
+        108
+      ],
+      "strong": [
+        14651000,
+        756
+      ],
+      "style_fit": [
+        14611000,
+        42
+      ],
+      "style_held": [
+        14612500,
+        54
+      ]
+    },
+    "screen": 0.015,
+    "strong": 0.02,
+    "style_labels_never_visible_to_focal": true,
+    "styles": [
+      [
+        "cautious",
+        "flexible",
+        "neutral"
+      ],
+      [
+        "cautious",
+        "neutral",
+        "flexible"
+      ],
+      [
+        "flexible",
+        "cautious",
+        "neutral"
+      ],
+      [
+        "flexible",
+        "neutral",
+        "cautious"
+      ],
+      [
+        "neutral",
+        "cautious",
+        "flexible"
+      ],
+      [
+        "neutral",
+        "flexible",
+        "cautious"
+      ]
+    ]
+  },
+  "ruleset": "classic-knight-preroll-v1",
+  "simulator_sha256": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+  "smoke": false,
+  "strong_opponents": [
+    "planning-robust-evolution-70",
+    "graph-imitation",
+    "planning"
+  ],
+  "style_fit": {
+    "comparison": {
+      "extractive-always": {
+        "ci95": [
+          -0.03714046324297346,
+          0.025235701338211552
+        ],
+        "gain": -0.005952380952380952
+      },
+      "extractive-responsive": {
+        "ci95": [
+          -0.02632326457899365,
+          0.014418502674231747
+        ],
+        "gain": -0.005952380952380952,
+        "vs_always": {
+          "ci95": [
+            -0.028923785468946805,
+            0.028923785468946805
+          ],
+          "gain": 0.0
+        }
+      },
+      "selective-always": {
+        "ci95": [
+          -0.04269949897074432,
+          0.054604260875506225
+        ],
+        "gain": 0.005952380952380952
+      },
+      "selective-quiet": {
+        "ci95": [
+          -0.025754975243686286,
+          0.0733740228627339
+        ],
+        "gain": 0.023809523809523808,
+        "vs_always": {
+          "ci95": [
+            -0.03332204180898318,
+            0.0690363275232689
+          ],
+          "gain": 0.017857142857142856
+        }
+      }
+    },
+    "counters": {
+      "extractive-always": {
+        "cautious/choices/accept": 59,
+        "cautious/choices/confirm": 60,
+        "cautious/choices/counter": 371,
+        "cautious/choices/offer": 650,
+        "cautious/choices/reject": 564,
+        "cautious/confirmed/count": 122,
+        "cautious/confirmed/net": -4,
+        "cautious/confirmed/premium_cards": 0,
+        "cautious/observed/adjusted_accept": 39,
+        "cautious/observed/adjusted_confirm": 47,
+        "cautious/observed/adjusted_counter": 287,
+        "cautious/observed/adjusted_offer": 502,
+        "cautious/observed/adjusted_reject": 457,
+        "cautious/sparse/adjusted_accept": 20,
+        "cautious/sparse/adjusted_confirm": 13,
+        "cautious/sparse/adjusted_counter": 84,
+        "cautious/sparse/adjusted_offer": 148,
+        "cautious/sparse/adjusted_reject": 107,
+        "flexible/choices/accept": 56,
+        "flexible/choices/confirm": 130,
+        "flexible/choices/counter": 340,
+        "flexible/choices/offer": 584,
+        "flexible/choices/reject": 432,
+        "flexible/confirmed/count": 352,
+        "flexible/confirmed/net": 411,
+        "flexible/confirmed/premium_cards": 414,
+        "flexible/observed/adjusted_accept": 40,
+        "flexible/observed/adjusted_confirm": 107,
+        "flexible/observed/adjusted_counter": 247,
+        "flexible/observed/adjusted_offer": 445,
+        "flexible/observed/adjusted_reject": 347,
+        "flexible/sparse/adjusted_accept": 16,
+        "flexible/sparse/adjusted_confirm": 23,
+        "flexible/sparse/adjusted_counter": 93,
+        "flexible/sparse/adjusted_offer": 139,
+        "flexible/sparse/adjusted_reject": 85,
+        "neutral/choices/accept": 58,
+        "neutral/choices/confirm": 44,
+        "neutral/choices/counter": 401,
+        "neutral/choices/offer": 676,
+        "neutral/choices/reject": 648,
+        "neutral/confirmed/count": 96,
+        "neutral/confirmed/net": 3,
+        "neutral/confirmed/premium_cards": 4,
+        "neutral/observed/adjusted_accept": 45,
+        "neutral/observed/adjusted_confirm": 31,
+        "neutral/observed/adjusted_counter": 321,
+        "neutral/observed/adjusted_offer": 540,
+        "neutral/observed/adjusted_reject": 547,
+        "neutral/sparse/adjusted_accept": 13,
+        "neutral/sparse/adjusted_confirm": 13,
+        "neutral/sparse/adjusted_counter": 80,
+        "neutral/sparse/adjusted_offer": 136,
+        "neutral/sparse/adjusted_reject": 101
+      },
+      "extractive-responsive": {
+        "cautious/choices/accept": 56,
+        "cautious/choices/confirm": 62,
+        "cautious/choices/counter": 390,
+        "cautious/choices/offer": 660,
+        "cautious/choices/reject": 579,
+        "cautious/confirmed/count": 123,
+        "cautious/confirmed/net": -3,
+        "cautious/confirmed/premium_cards": 0,
+        "flexible/choices/accept": 52,
+        "flexible/choices/confirm": 129,
+        "flexible/choices/counter": 340,
+        "flexible/choices/offer": 603,
+        "flexible/choices/reject": 441,
+        "flexible/confirmed/count": 342,
+        "flexible/confirmed/net": 390,
+        "flexible/confirmed/premium_cards": 393,
+        "flexible/observed/adjusted_accept": 23,
+        "flexible/observed/adjusted_confirm": 61,
+        "flexible/observed/adjusted_counter": 164,
+        "flexible/observed/adjusted_offer": 304,
+        "flexible/observed/adjusted_reject": 218,
+        "neutral/choices/accept": 56,
+        "neutral/choices/confirm": 50,
+        "neutral/choices/counter": 386,
+        "neutral/choices/offer": 667,
+        "neutral/choices/reject": 648,
+        "neutral/confirmed/count": 102,
+        "neutral/confirmed/net": 3,
+        "neutral/confirmed/premium_cards": 4
+      },
+      "incumbent": {
+        "cautious/choices/accept": 50,
+        "cautious/choices/confirm": 70,
+        "cautious/choices/counter": 381,
+        "cautious/choices/offer": 664,
+        "cautious/choices/reject": 585,
+        "cautious/confirmed/count": 126,
+        "cautious/confirmed/net": -3,
+        "cautious/confirmed/premium_cards": 0,
+        "flexible/choices/accept": 52,
+        "flexible/choices/confirm": 135,
+        "flexible/choices/counter": 330,
+        "flexible/choices/offer": 594,
+        "flexible/choices/reject": 437,
+        "flexible/confirmed/count": 348,
+        "flexible/confirmed/net": 392,
+        "flexible/confirmed/premium_cards": 395,
+        "neutral/choices/accept": 54,
+        "neutral/choices/confirm": 51,
+        "neutral/choices/counter": 394,
+        "neutral/choices/offer": 676,
+        "neutral/choices/reject": 649,
+        "neutral/confirmed/count": 101,
+        "neutral/confirmed/net": 4,
+        "neutral/confirmed/premium_cards": 4
+      },
+      "selective-always": {
+        "cautious/choices/accept": 49,
+        "cautious/choices/confirm": 96,
+        "cautious/choices/counter": 349,
+        "cautious/choices/offer": 634,
+        "cautious/choices/reject": 543,
+        "cautious/confirmed/count": 145,
+        "cautious/confirmed/net": -6,
+        "cautious/confirmed/premium_cards": 0,
+        "cautious/observed/adjusted_accept": 30,
+        "cautious/observed/adjusted_confirm": 73,
+        "cautious/observed/adjusted_counter": 262,
+        "cautious/observed/adjusted_offer": 460,
+        "cautious/observed/adjusted_reject": 421,
+        "cautious/sparse/adjusted_accept": 19,
+        "cautious/sparse/adjusted_confirm": 23,
+        "cautious/sparse/adjusted_counter": 87,
+        "cautious/sparse/adjusted_offer": 174,
+        "cautious/sparse/adjusted_reject": 122,
+        "flexible/choices/accept": 57,
+        "flexible/choices/confirm": 140,
+        "flexible/choices/counter": 334,
+        "flexible/choices/offer": 601,
+        "flexible/choices/reject": 418,
+        "flexible/confirmed/count": 357,
+        "flexible/confirmed/net": 363,
+        "flexible/confirmed/premium_cards": 365,
+        "flexible/observed/adjusted_accept": 38,
+        "flexible/observed/adjusted_confirm": 114,
+        "flexible/observed/adjusted_counter": 243,
+        "flexible/observed/adjusted_offer": 448,
+        "flexible/observed/adjusted_reject": 310,
+        "flexible/sparse/adjusted_accept": 19,
+        "flexible/sparse/adjusted_confirm": 26,
+        "flexible/sparse/adjusted_counter": 91,
+        "flexible/sparse/adjusted_offer": 153,
+        "flexible/sparse/adjusted_reject": 108,
+        "neutral/choices/accept": 56,
+        "neutral/choices/confirm": 82,
+        "neutral/choices/counter": 381,
+        "neutral/choices/offer": 684,
+        "neutral/choices/reject": 598,
+        "neutral/confirmed/count": 137,
+        "neutral/confirmed/net": -2,
+        "neutral/confirmed/premium_cards": 2,
+        "neutral/observed/adjusted_accept": 42,
+        "neutral/observed/adjusted_confirm": 58,
+        "neutral/observed/adjusted_counter": 299,
+        "neutral/observed/adjusted_offer": 539,
+        "neutral/observed/adjusted_reject": 480,
+        "neutral/sparse/adjusted_accept": 14,
+        "neutral/sparse/adjusted_confirm": 24,
+        "neutral/sparse/adjusted_counter": 82,
+        "neutral/sparse/adjusted_offer": 145,
+        "neutral/sparse/adjusted_reject": 118
+      },
+      "selective-quiet": {
+        "cautious/choices/accept": 49,
+        "cautious/choices/confirm": 84,
+        "cautious/choices/counter": 358,
+        "cautious/choices/offer": 627,
+        "cautious/choices/reject": 556,
+        "cautious/confirmed/count": 138,
+        "cautious/confirmed/net": -4,
+        "cautious/confirmed/premium_cards": 0,
+        "cautious/observed/adjusted_accept": 33,
+        "cautious/observed/adjusted_confirm": 67,
+        "cautious/observed/adjusted_counter": 273,
+        "cautious/observed/adjusted_offer": 462,
+        "cautious/observed/adjusted_reject": 439,
+        "flexible/choices/accept": 53,
+        "flexible/choices/confirm": 135,
+        "flexible/choices/counter": 329,
+        "flexible/choices/offer": 627,
+        "flexible/choices/reject": 451,
+        "flexible/confirmed/count": 350,
+        "flexible/confirmed/net": 398,
+        "flexible/confirmed/premium_cards": 399,
+        "flexible/observed/adjusted_accept": 5,
+        "flexible/observed/adjusted_confirm": 23,
+        "flexible/observed/adjusted_counter": 34,
+        "flexible/observed/adjusted_offer": 82,
+        "flexible/observed/adjusted_reject": 63,
+        "neutral/choices/accept": 49,
+        "neutral/choices/confirm": 68,
+        "neutral/choices/counter": 396,
+        "neutral/choices/offer": 677,
+        "neutral/choices/reject": 600,
+        "neutral/confirmed/count": 117,
+        "neutral/confirmed/net": 0,
+        "neutral/confirmed/premium_cards": 2,
+        "neutral/observed/adjusted_accept": 34,
+        "neutral/observed/adjusted_confirm": 51,
+        "neutral/observed/adjusted_counter": 314,
+        "neutral/observed/adjusted_offer": 538,
+        "neutral/observed/adjusted_reject": 483
+      }
+    },
+    "summary": {
+      "extractive-always": {
+        "ci95": [
+          0.22424502475631375,
+          0.3233740228627339
+        ],
+        "games": 168,
+        "mean_vp": 6.976190476190476,
+        "rate": 0.27380952380952384,
+        "unfinished": 0,
+        "wins": 46
+      },
+      "extractive-responsive": {
+        "ci95": [
+          0.23023297060530756,
+          0.3173860770137401
+        ],
+        "games": 168,
+        "mean_vp": 7.0,
+        "rate": 0.27380952380952384,
+        "unfinished": 0,
+        "wins": 46
+      },
+      "incumbent": {
+        "ci95": [
+          0.24167325477988816,
+          0.3178505547439214
+        ],
+        "games": 168,
+        "mean_vp": 6.994047619047619,
+        "rate": 0.27976190476190477,
+        "unfinished": 0,
+        "wins": 47
+      },
+      "selective-always": {
+        "ci95": [
+          0.23682416501041523,
+          0.3346044064181562
+        ],
+        "games": 168,
+        "mean_vp": 7.071428571428571,
+        "rate": 0.2857142857142857,
+        "unfinished": 0,
+        "wins": 48
+      },
+      "selective-quiet": {
+        "ci95": [
+          0.2520045172671492,
+          0.3551383398757079
+        ],
+        "games": 168,
+        "mean_vp": 7.113095238095238,
+        "rate": 0.30357142857142855,
+        "unfinished": 0,
+        "wins": 51
+      }
+    }
+  },
+  "style_held": {
+    "comparison": {
+      "extractive-always": {
+        "ci95": [
+          -0.06425825368539283,
+          -0.0005565611294219841
+        ],
+        "gain": -0.032407407407407406
+      },
+      "extractive-responsive": {
+        "ci95": [
+          -0.013703703703703702,
+          0.004444444444444444
+        ],
+        "gain": -0.004629629629629629,
+        "vs_always": {
+          "ci95": [
+            -0.00305694842643095,
+            0.0586125039819865
+          ],
+          "gain": 0.027777777777777776
+        }
+      },
+      "selective-always": {
+        "ci95": [
+          -0.06663016444967915,
+          0.020333868153382853
+        ],
+        "gain": -0.023148148148148147
+      },
+      "selective-quiet": {
+        "ci95": [
+          -0.03527527875747915,
+          0.04453453801673841
+        ],
+        "gain": 0.004629629629629629,
+        "vs_always": {
+          "ci95": [
+            -0.01646574079247562,
+            0.07202129634803117
+          ],
+          "gain": 0.027777777777777776
+        }
+      }
+    },
+    "counters": {
+      "extractive-always": {
+        "cautious/choices/accept": 93,
+        "cautious/choices/confirm": 62,
+        "cautious/choices/counter": 551,
+        "cautious/choices/offer": 905,
+        "cautious/choices/reject": 830,
+        "cautious/confirmed/count": 147,
+        "cautious/confirmed/net": -4,
+        "cautious/confirmed/premium_cards": 0,
+        "cautious/observed/adjusted_accept": 82,
+        "cautious/observed/adjusted_confirm": 50,
+        "cautious/observed/adjusted_counter": 449,
+        "cautious/observed/adjusted_offer": 726,
+        "cautious/observed/adjusted_reject": 681,
+        "cautious/sparse/adjusted_accept": 11,
+        "cautious/sparse/adjusted_confirm": 12,
+        "cautious/sparse/adjusted_counter": 102,
+        "cautious/sparse/adjusted_offer": 179,
+        "cautious/sparse/adjusted_reject": 149,
+        "flexible/choices/accept": 54,
+        "flexible/choices/confirm": 183,
+        "flexible/choices/counter": 474,
+        "flexible/choices/offer": 825,
+        "flexible/choices/reject": 638,
+        "flexible/confirmed/count": 481,
+        "flexible/confirmed/net": 628,
+        "flexible/confirmed/premium_cards": 630,
+        "flexible/observed/adjusted_accept": 47,
+        "flexible/observed/adjusted_confirm": 149,
+        "flexible/observed/adjusted_counter": 363,
+        "flexible/observed/adjusted_offer": 667,
+        "flexible/observed/adjusted_reject": 512,
+        "flexible/sparse/adjusted_accept": 7,
+        "flexible/sparse/adjusted_confirm": 34,
+        "flexible/sparse/adjusted_counter": 111,
+        "flexible/sparse/adjusted_offer": 158,
+        "flexible/sparse/adjusted_reject": 126,
+        "neutral/choices/accept": 83,
+        "neutral/choices/confirm": 63,
+        "neutral/choices/counter": 571,
+        "neutral/choices/offer": 897,
+        "neutral/choices/reject": 839,
+        "neutral/confirmed/count": 150,
+        "neutral/confirmed/net": 1,
+        "neutral/confirmed/premium_cards": 5,
+        "neutral/observed/adjusted_accept": 65,
+        "neutral/observed/adjusted_confirm": 47,
+        "neutral/observed/adjusted_counter": 457,
+        "neutral/observed/adjusted_offer": 736,
+        "neutral/observed/adjusted_reject": 729,
+        "neutral/sparse/adjusted_accept": 18,
+        "neutral/sparse/adjusted_confirm": 16,
+        "neutral/sparse/adjusted_counter": 114,
+        "neutral/sparse/adjusted_offer": 161,
+        "neutral/sparse/adjusted_reject": 110
+      },
+      "extractive-responsive": {
+        "cautious/choices/accept": 81,
+        "cautious/choices/confirm": 64,
+        "cautious/choices/counter": 535,
+        "cautious/choices/offer": 910,
+        "cautious/choices/reject": 827,
+        "cautious/confirmed/count": 140,
+        "cautious/confirmed/net": -6,
+        "cautious/confirmed/premium_cards": 0,
+        "flexible/choices/accept": 58,
+        "flexible/choices/confirm": 181,
+        "flexible/choices/counter": 468,
+        "flexible/choices/offer": 829,
+        "flexible/choices/reject": 618,
+        "flexible/confirmed/count": 482,
+        "flexible/confirmed/net": 622,
+        "flexible/confirmed/premium_cards": 622,
+        "flexible/observed/adjusted_accept": 30,
+        "flexible/observed/adjusted_confirm": 92,
+        "flexible/observed/adjusted_counter": 233,
+        "flexible/observed/adjusted_offer": 478,
+        "flexible/observed/adjusted_reject": 325,
+        "neutral/choices/accept": 80,
+        "neutral/choices/confirm": 79,
+        "neutral/choices/counter": 563,
+        "neutral/choices/offer": 867,
+        "neutral/choices/reject": 800,
+        "neutral/confirmed/count": 164,
+        "neutral/confirmed/net": 1,
+        "neutral/confirmed/premium_cards": 5
+      },
+      "incumbent": {
+        "cautious/choices/accept": 81,
+        "cautious/choices/confirm": 66,
+        "cautious/choices/counter": 533,
+        "cautious/choices/offer": 923,
+        "cautious/choices/reject": 836,
+        "cautious/confirmed/count": 143,
+        "cautious/confirmed/net": -6,
+        "cautious/confirmed/premium_cards": 0,
+        "flexible/choices/accept": 57,
+        "flexible/choices/confirm": 176,
+        "flexible/choices/counter": 460,
+        "flexible/choices/offer": 808,
+        "flexible/choices/reject": 628,
+        "flexible/confirmed/count": 475,
+        "flexible/confirmed/net": 602,
+        "flexible/confirmed/premium_cards": 604,
+        "neutral/choices/accept": 79,
+        "neutral/choices/confirm": 82,
+        "neutral/choices/counter": 560,
+        "neutral/choices/offer": 867,
+        "neutral/choices/reject": 796,
+        "neutral/confirmed/count": 166,
+        "neutral/confirmed/net": 1,
+        "neutral/confirmed/premium_cards": 5
+      },
+      "selective-always": {
+        "cautious/choices/accept": 80,
+        "cautious/choices/confirm": 94,
+        "cautious/choices/counter": 487,
+        "cautious/choices/offer": 883,
+        "cautious/choices/reject": 781,
+        "cautious/confirmed/count": 174,
+        "cautious/confirmed/net": -6,
+        "cautious/confirmed/premium_cards": 0,
+        "cautious/observed/adjusted_accept": 66,
+        "cautious/observed/adjusted_confirm": 70,
+        "cautious/observed/adjusted_counter": 378,
+        "cautious/observed/adjusted_offer": 683,
+        "cautious/observed/adjusted_reject": 611,
+        "cautious/sparse/adjusted_accept": 14,
+        "cautious/sparse/adjusted_confirm": 24,
+        "cautious/sparse/adjusted_counter": 109,
+        "cautious/sparse/adjusted_offer": 200,
+        "cautious/sparse/adjusted_reject": 170,
+        "flexible/choices/accept": 50,
+        "flexible/choices/confirm": 179,
+        "flexible/choices/counter": 448,
+        "flexible/choices/offer": 809,
+        "flexible/choices/reject": 601,
+        "flexible/confirmed/count": 460,
+        "flexible/confirmed/net": 556,
+        "flexible/confirmed/premium_cards": 560,
+        "flexible/observed/adjusted_accept": 41,
+        "flexible/observed/adjusted_confirm": 143,
+        "flexible/observed/adjusted_counter": 337,
+        "flexible/observed/adjusted_offer": 628,
+        "flexible/observed/adjusted_reject": 453,
+        "flexible/sparse/adjusted_accept": 9,
+        "flexible/sparse/adjusted_confirm": 36,
+        "flexible/sparse/adjusted_counter": 111,
+        "flexible/sparse/adjusted_offer": 181,
+        "flexible/sparse/adjusted_reject": 148,
+        "neutral/choices/accept": 73,
+        "neutral/choices/confirm": 119,
+        "neutral/choices/counter": 542,
+        "neutral/choices/offer": 871,
+        "neutral/choices/reject": 777,
+        "neutral/confirmed/count": 199,
+        "neutral/confirmed/net": 3,
+        "neutral/confirmed/premium_cards": 5,
+        "neutral/observed/adjusted_accept": 56,
+        "neutral/observed/adjusted_confirm": 91,
+        "neutral/observed/adjusted_counter": 418,
+        "neutral/observed/adjusted_offer": 703,
+        "neutral/observed/adjusted_reject": 659,
+        "neutral/sparse/adjusted_accept": 17,
+        "neutral/sparse/adjusted_confirm": 28,
+        "neutral/sparse/adjusted_counter": 124,
+        "neutral/sparse/adjusted_offer": 168,
+        "neutral/sparse/adjusted_reject": 118
+      },
+      "selective-quiet": {
+        "cautious/choices/accept": 77,
+        "cautious/choices/confirm": 87,
+        "cautious/choices/counter": 514,
+        "cautious/choices/offer": 867,
+        "cautious/choices/reject": 766,
+        "cautious/confirmed/count": 164,
+        "cautious/confirmed/net": -6,
+        "cautious/confirmed/premium_cards": 0,
+        "cautious/observed/adjusted_accept": 64,
+        "cautious/observed/adjusted_confirm": 78,
+        "cautious/observed/adjusted_counter": 411,
+        "cautious/observed/adjusted_offer": 682,
+        "cautious/observed/adjusted_reject": 614,
+        "flexible/choices/accept": 56,
+        "flexible/choices/confirm": 181,
+        "flexible/choices/counter": 450,
+        "flexible/choices/offer": 844,
+        "flexible/choices/reject": 627,
+        "flexible/confirmed/count": 459,
+        "flexible/confirmed/net": 557,
+        "flexible/confirmed/premium_cards": 559,
+        "flexible/observed/adjusted_accept": 10,
+        "flexible/observed/adjusted_confirm": 25,
+        "flexible/observed/adjusted_counter": 39,
+        "flexible/observed/adjusted_offer": 77,
+        "flexible/observed/adjusted_reject": 69,
+        "neutral/choices/accept": 76,
+        "neutral/choices/confirm": 109,
+        "neutral/choices/counter": 530,
+        "neutral/choices/offer": 852,
+        "neutral/choices/reject": 757,
+        "neutral/confirmed/count": 186,
+        "neutral/confirmed/net": 1,
+        "neutral/confirmed/premium_cards": 3,
+        "neutral/observed/adjusted_accept": 57,
+        "neutral/observed/adjusted_confirm": 88,
+        "neutral/observed/adjusted_counter": 409,
+        "neutral/observed/adjusted_offer": 679,
+        "neutral/observed/adjusted_reject": 646
+      }
+    },
+    "summary": {
+      "extractive-always": {
+        "ci95": [
+          0.22966613184661713,
+          0.3166301644496791
+        ],
+        "games": 216,
+        "mean_vp": 7.194444444444445,
+        "rate": 0.27314814814814814,
+        "unfinished": 0,
+        "wins": 59
+      },
+      "extractive-responsive": {
+        "ci95": [
+          0.2657380099628974,
+          0.33611384188895443
+        ],
+        "games": 216,
+        "mean_vp": 7.342592592592593,
+        "rate": 0.30092592592592593,
+        "unfinished": 0,
+        "wins": 65
+      },
+      "incumbent": {
+        "ci95": [
+          0.26968983554487597,
+          0.3414212755662352
+        ],
+        "games": 216,
+        "mean_vp": 7.37962962962963,
+        "rate": 0.3055555555555556,
+        "unfinished": 0,
+        "wins": 66
+      },
+      "selective-always": {
+        "ci95": [
+          0.23216261363028437,
+          0.33265220118453037
+        ],
+        "games": 216,
+        "mean_vp": 7.324074074074074,
+        "rate": 0.2824074074074074,
+        "unfinished": 0,
+        "wins": 61
+      },
+      "selective-quiet": {
+        "ci95": [
+          0.26935660793285726,
+          0.3510137624375131
+        ],
+        "games": 216,
+        "mean_vp": 7.388888888888889,
+        "rate": 0.3101851851851852,
+        "unfinished": 0,
+        "wins": 67
+      }
+    }
+  },
+  "wall_seconds": 187.94
+}
