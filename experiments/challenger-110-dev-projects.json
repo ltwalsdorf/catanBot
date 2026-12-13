@@ -1,0 +1,1510 @@
+{
+  "audit": {
+    "conservative": {
+      "candidate": {
+        "actions_accept": 294,
+        "actions_bank": 632,
+        "actions_buy": 663,
+        "actions_city": 189,
+        "actions_confirm": 134,
+        "actions_counter": 691,
+        "actions_discard": 161,
+        "actions_end": 2398,
+        "actions_knight": 362,
+        "actions_monopoly": 47,
+        "actions_offer": 1582,
+        "actions_plenty": 49,
+        "actions_reject": 907,
+        "actions_road": 968,
+        "actions_roads": 62,
+        "actions_robber": 779,
+        "actions_roll": 2429,
+        "actions_settlement": 491,
+        "bank_to_monopoly": 1,
+        "buy_to_monopoly": 1,
+        "cards_given_1": 4,
+        "cards_given_2": 5,
+        "cards_given_3": 7,
+        "cards_received_1": 14,
+        "cards_received_2": 2,
+        "changed": 15,
+        "changed_continue": 3,
+        "changed_first": 0,
+        "changed_proactive_quote": 0,
+        "changed_start": 12,
+        "direct_accepts": 4,
+        "direct_confirms": 4,
+        "direct_counter": 1,
+        "direct_reject": 11,
+        "end_to_monopoly": 1,
+        "end_vp": 934,
+        "first_bank": 7,
+        "first_city": 5,
+        "first_confirm": 4,
+        "first_knight": 4,
+        "first_monopoly": 2,
+        "first_road": 6,
+        "first_settlement": 2,
+        "games": 120,
+        "includes_road_building": 0,
+        "late_dev": 1,
+        "matched_public_decisions": 390,
+        "monopoly_to_bank": 1,
+        "monopoly_to_monopoly": 2,
+        "new_route_vs_52": 5,
+        "offer_to_bank": 1,
+        "plenty_to_plenty": 4,
+        "proactive_certified_quotes": 16,
+        "project_card_monopoly": 8,
+        "project_card_plenty": 4,
+        "project_follow_steps": 21,
+        "project_searches": 123,
+        "project_starts": 12,
+        "proof_depth_1": 10,
+        "proof_depth_2": 10,
+        "proof_depth_3": 6,
+        "proof_depth_4": 3,
+        "proof_depth_5": 1,
+        "road_to_bank": 1,
+        "road_to_monopoly": 2,
+        "route_length_2": 3,
+        "route_length_3": 9,
+        "settlement_to_settlement": 1,
+        "verified_committed_suffix_actions": 35,
+        "verified_complete_project": 12,
+        "verified_lines": 30,
+        "wins": 35,
+        "wins_after_direct_winning_quote": 4
+      },
+      "incumbent": {
+        "actions_accept": 293,
+        "actions_bank": 640,
+        "actions_buy": 667,
+        "actions_city": 191,
+        "actions_confirm": 137,
+        "actions_counter": 701,
+        "actions_discard": 155,
+        "actions_end": 2405,
+        "actions_knight": 363,
+        "actions_monopoly": 47,
+        "actions_offer": 1578,
+        "actions_plenty": 48,
+        "actions_reject": 918,
+        "actions_road": 973,
+        "actions_roads": 64,
+        "actions_robber": 781,
+        "actions_roll": 2439,
+        "actions_settlement": 491,
+        "cards_given_1": 3,
+        "cards_given_2": 6,
+        "cards_given_3": 7,
+        "cards_received_1": 14,
+        "cards_received_2": 2,
+        "changed_first": 0,
+        "direct_accepts": 5,
+        "direct_confirms": 5,
+        "direct_counter": 1,
+        "direct_reject": 10,
+        "end_vp": 939,
+        "first_bank": 10,
+        "first_city": 5,
+        "first_confirm": 5,
+        "first_knight": 3,
+        "first_monopoly": 2,
+        "first_road": 4,
+        "first_settlement": 3,
+        "games": 120,
+        "includes_road_building": 0,
+        "late_dev": 1,
+        "new_route_vs_52": 6,
+        "proactive_certified_quotes": 16,
+        "proof_depth_1": 9,
+        "proof_depth_2": 13,
+        "proof_depth_3": 6,
+        "proof_depth_4": 3,
+        "proof_depth_5": 1,
+        "verified_committed_suffix_actions": 38,
+        "verified_lines": 32,
+        "wins": 37,
+        "wins_after_direct_winning_quote": 5
+      }
+    },
+    "ordinary": {
+      "candidate": {
+        "actions_accept": 246,
+        "actions_bank": 638,
+        "actions_buy": 591,
+        "actions_city": 183,
+        "actions_confirm": 265,
+        "actions_counter": 559,
+        "actions_discard": 123,
+        "actions_end": 2178,
+        "actions_knight": 280,
+        "actions_monopoly": 49,
+        "actions_offer": 1397,
+        "actions_plenty": 47,
+        "actions_reject": 863,
+        "actions_road": 1004,
+        "actions_roads": 45,
+        "actions_robber": 620,
+        "actions_roll": 2223,
+        "actions_settlement": 523,
+        "bank_to_monopoly": 2,
+        "buy_to_bank": 1,
+        "buy_to_monopoly": 6,
+        "cards_given_1": 10,
+        "cards_given_2": 5,
+        "cards_given_3": 13,
+        "cards_received_1": 22,
+        "cards_received_2": 6,
+        "changed": 16,
+        "changed_continue": 4,
+        "changed_first": 0,
+        "changed_proactive_quote": 0,
+        "changed_start": 12,
+        "city_to_city": 1,
+        "direct_accepts": 10,
+        "direct_confirms": 10,
+        "direct_counter": 2,
+        "direct_reject": 16,
+        "end_vp": 960,
+        "first_bank": 12,
+        "first_city": 5,
+        "first_confirm": 10,
+        "first_knight": 4,
+        "first_monopoly": 1,
+        "first_plenty": 2,
+        "first_road": 3,
+        "first_settlement": 6,
+        "games": 120,
+        "includes_road_building": 0,
+        "late_dev": 2,
+        "matched_public_decisions": 410,
+        "monopoly_to_monopoly": 2,
+        "new_route_vs_52": 11,
+        "offer_to_bank": 2,
+        "proactive_certified_quotes": 28,
+        "project_card_monopoly": 12,
+        "project_follow_steps": 21,
+        "project_searches": 120,
+        "project_starts": 12,
+        "proof_depth_1": 12,
+        "proof_depth_2": 13,
+        "proof_depth_3": 14,
+        "proof_depth_4": 2,
+        "proof_depth_5": 2,
+        "road_to_monopoly": 1,
+        "route_length_2": 3,
+        "route_length_3": 9,
+        "settlement_to_road": 1,
+        "verified_committed_suffix_actions": 55,
+        "verified_complete_project": 12,
+        "verified_lines": 43,
+        "wins": 49,
+        "wins_after_direct_winning_quote": 10
+      },
+      "incumbent": {
+        "actions_accept": 246,
+        "actions_bank": 634,
+        "actions_buy": 601,
+        "actions_city": 177,
+        "actions_confirm": 260,
+        "actions_counter": 559,
+        "actions_discard": 119,
+        "actions_end": 2176,
+        "actions_knight": 287,
+        "actions_monopoly": 48,
+        "actions_offer": 1403,
+        "actions_plenty": 45,
+        "actions_reject": 880,
+        "actions_road": 1001,
+        "actions_roads": 47,
+        "actions_robber": 625,
+        "actions_roll": 2222,
+        "actions_settlement": 523,
+        "cards_given_1": 10,
+        "cards_given_2": 5,
+        "cards_given_3": 10,
+        "cards_received_1": 19,
+        "cards_received_2": 6,
+        "changed_first": 0,
+        "direct_accepts": 9,
+        "direct_confirms": 9,
+        "direct_counter": 2,
+        "direct_reject": 14,
+        "end_vp": 957,
+        "first_bank": 12,
+        "first_city": 7,
+        "first_confirm": 9,
+        "first_knight": 4,
+        "first_plenty": 1,
+        "first_road": 6,
+        "first_settlement": 5,
+        "games": 120,
+        "includes_road_building": 0,
+        "late_dev": 2,
+        "new_route_vs_52": 11,
+        "proactive_certified_quotes": 25,
+        "proof_depth_1": 15,
+        "proof_depth_2": 13,
+        "proof_depth_3": 13,
+        "proof_depth_4": 1,
+        "proof_depth_5": 2,
+        "verified_committed_suffix_actions": 50,
+        "verified_lines": 44,
+        "wins": 50,
+        "wins_after_direct_winning_quote": 9
+      }
+    }
+  },
+  "candidate": {
+    "architecture": "planning-dev-projects-v1",
+    "cards": {
+      "knight": 0.00788,
+      "monopoly": 0,
+      "plenty": 1.55416
+    },
+    "commit_finish": {
+      "budget": 670,
+      "deep": true,
+      "knight": true,
+      "trade": true
+    },
+    "counteroffer": {
+      "breadth": 0,
+      "counter": 2,
+      "risk": 0.3,
+      "urgency": 0.1
+    },
+    "dev_projects": {
+      "card_scope": "cards",
+      "depth": 3,
+      "hold_buy": 0.85,
+      "margin": 0.14,
+      "quality": 1.2,
+      "reserve": 0.65,
+      "width": 3
+    },
+    "experiment": "https://github.com/ltwalsdorf/catanBot/blob/6e03e73ffb621157887a25adedabcd7ddc8eda2a/experiments/challenger-70-robust-evolution.json",
+    "monopoly": {
+      "conversion": 1.45536,
+      "denial": 0.82973,
+      "early": 1.62195,
+      "patience": 3.91876,
+      "surplus": 0.15845
+    },
+    "parameters": {
+      "army": 0.7981126,
+      "buy_value": 1.8662432,
+      "city_resources": 0.3416097,
+      "diversity": 1.2762725,
+      "production": 1.9129395,
+      "road_award": 0.4234426,
+      "road_reserve": 0.9155768,
+      "road_value": 0.9825945,
+      "robber": 0.4632402,
+      "trade": 0.8806976,
+      "trade_rival": 0.1920841
+    },
+    "snake": {
+      "city": 1.61618,
+      "floor": 0.07579,
+      "forecast": 1.25084,
+      "port": 0.28155,
+      "road": 0.05037,
+      "synergy": 0.46095
+    },
+    "trade_defense": {
+      "immediate_threat": 0,
+      "loss": 14,
+      "opponent": 0,
+      "own_build": 0,
+      "reserve": 0
+    },
+    "trade_premium": {
+      "minimum": 1.08527,
+      "opening": 2.31123,
+      "premium": 0.34115,
+      "protection": 1.58656,
+      "scarcity": 0.90677
+    },
+    "winning_offer": {
+      "max_pay": 3,
+      "min_close": 0.12
+    }
+  },
+  "configs": {
+    "compact": {
+      "architecture": "planning-dev-projects-v1",
+      "cards": {
+        "knight": 0.00788,
+        "monopoly": 0,
+        "plenty": 1.55416
+      },
+      "commit_finish": {
+        "budget": 670,
+        "deep": true,
+        "knight": true,
+        "trade": true
+      },
+      "counteroffer": {
+        "breadth": 0,
+        "counter": 2,
+        "risk": 0.3,
+        "urgency": 0.1
+      },
+      "dev_projects": {
+        "card_scope": "all",
+        "depth": 4,
+        "hold_buy": 0.82,
+        "margin": 0.16,
+        "quality": 0.9,
+        "reserve": 1.1,
+        "width": 2
+      },
+      "experiment": "https://github.com/ltwalsdorf/catanBot/blob/6e03e73ffb621157887a25adedabcd7ddc8eda2a/experiments/challenger-70-robust-evolution.json",
+      "monopoly": {
+        "conversion": 1.45536,
+        "denial": 0.82973,
+        "early": 1.62195,
+        "patience": 3.91876,
+        "surplus": 0.15845
+      },
+      "parameters": {
+        "army": 0.7981126,
+        "buy_value": 1.8662432,
+        "city_resources": 0.3416097,
+        "diversity": 1.2762725,
+        "production": 1.9129395,
+        "road_award": 0.4234426,
+        "road_reserve": 0.9155768,
+        "road_value": 0.9825945,
+        "robber": 0.4632402,
+        "trade": 0.8806976,
+        "trade_rival": 0.1920841
+      },
+      "snake": {
+        "city": 1.61618,
+        "floor": 0.07579,
+        "forecast": 1.25084,
+        "port": 0.28155,
+        "road": 0.05037,
+        "synergy": 0.46095
+      },
+      "trade_defense": {
+        "immediate_threat": 0,
+        "loss": 14,
+        "opponent": 0,
+        "own_build": 0,
+        "reserve": 0
+      },
+      "trade_premium": {
+        "minimum": 1.08527,
+        "opening": 2.31123,
+        "premium": 0.34115,
+        "protection": 1.58656,
+        "scarcity": 0.90677
+      },
+      "winning_offer": {
+        "max_pay": 3,
+        "min_close": 0.12
+      }
+    },
+    "complete-projects": {
+      "architecture": "planning-dev-projects-v1",
+      "cards": {
+        "knight": 0.00788,
+        "monopoly": 0,
+        "plenty": 1.55416
+      },
+      "commit_finish": {
+        "budget": 670,
+        "deep": true,
+        "knight": true,
+        "trade": true
+      },
+      "counteroffer": {
+        "breadth": 0,
+        "counter": 2,
+        "risk": 0.3,
+        "urgency": 0.1
+      },
+      "dev_projects": {
+        "card_scope": "all",
+        "depth": 5,
+        "hold_buy": 1.0,
+        "margin": 0.22,
+        "quality": 1.0,
+        "reserve": 0.8,
+        "width": 4
+      },
+      "experiment": "https://github.com/ltwalsdorf/catanBot/blob/6e03e73ffb621157887a25adedabcd7ddc8eda2a/experiments/challenger-70-robust-evolution.json",
+      "monopoly": {
+        "conversion": 1.45536,
+        "denial": 0.82973,
+        "early": 1.62195,
+        "patience": 3.91876,
+        "surplus": 0.15845
+      },
+      "parameters": {
+        "army": 0.7981126,
+        "buy_value": 1.8662432,
+        "city_resources": 0.3416097,
+        "diversity": 1.2762725,
+        "production": 1.9129395,
+        "road_award": 0.4234426,
+        "road_reserve": 0.9155768,
+        "road_value": 0.9825945,
+        "robber": 0.4632402,
+        "trade": 0.8806976,
+        "trade_rival": 0.1920841
+      },
+      "snake": {
+        "city": 1.61618,
+        "floor": 0.07579,
+        "forecast": 1.25084,
+        "port": 0.28155,
+        "road": 0.05037,
+        "synergy": 0.46095
+      },
+      "trade_defense": {
+        "immediate_threat": 0,
+        "loss": 14,
+        "opponent": 0,
+        "own_build": 0,
+        "reserve": 0
+      },
+      "trade_premium": {
+        "minimum": 1.08527,
+        "opening": 2.31123,
+        "premium": 0.34115,
+        "protection": 1.58656,
+        "scarcity": 0.90677
+      },
+      "winning_offer": {
+        "max_pay": 3,
+        "min_close": 0.12
+      }
+    },
+    "midturn": {
+      "architecture": "planning-dev-projects-v1",
+      "cards": {
+        "knight": 0.00788,
+        "monopoly": 0,
+        "plenty": 1.55416
+      },
+      "commit_finish": {
+        "budget": 670,
+        "deep": true,
+        "knight": true,
+        "trade": true
+      },
+      "counteroffer": {
+        "breadth": 0,
+        "counter": 2,
+        "risk": 0.3,
+        "urgency": 0.1
+      },
+      "dev_projects": {
+        "card_scope": "all",
+        "depth": 4,
+        "hold_buy": 0.94,
+        "margin": 0.23,
+        "quality": 1.1,
+        "reserve": 0.9,
+        "width": 3
+      },
+      "experiment": "https://github.com/ltwalsdorf/catanBot/blob/6e03e73ffb621157887a25adedabcd7ddc8eda2a/experiments/challenger-70-robust-evolution.json",
+      "monopoly": {
+        "conversion": 1.45536,
+        "denial": 0.82973,
+        "early": 1.62195,
+        "patience": 3.91876,
+        "surplus": 0.15845
+      },
+      "parameters": {
+        "army": 0.7981126,
+        "buy_value": 1.8662432,
+        "city_resources": 0.3416097,
+        "diversity": 1.2762725,
+        "production": 1.9129395,
+        "road_award": 0.4234426,
+        "road_reserve": 0.9155768,
+        "road_value": 0.9825945,
+        "robber": 0.4632402,
+        "trade": 0.8806976,
+        "trade_rival": 0.1920841
+      },
+      "snake": {
+        "city": 1.61618,
+        "floor": 0.07579,
+        "forecast": 1.25084,
+        "port": 0.28155,
+        "road": 0.05037,
+        "synergy": 0.46095
+      },
+      "trade_defense": {
+        "immediate_threat": 0,
+        "loss": 14,
+        "opponent": 0,
+        "own_build": 0,
+        "reserve": 0
+      },
+      "trade_premium": {
+        "minimum": 1.08527,
+        "opening": 2.31123,
+        "premium": 0.34115,
+        "protection": 1.58656,
+        "scarcity": 0.90677
+      },
+      "winning_offer": {
+        "max_pay": 3,
+        "min_close": 0.12
+      }
+    },
+    "quick-profit": {
+      "architecture": "planning-dev-projects-v1",
+      "cards": {
+        "knight": 0.00788,
+        "monopoly": 0,
+        "plenty": 1.55416
+      },
+      "commit_finish": {
+        "budget": 670,
+        "deep": true,
+        "knight": true,
+        "trade": true
+      },
+      "counteroffer": {
+        "breadth": 0,
+        "counter": 2,
+        "risk": 0.3,
+        "urgency": 0.1
+      },
+      "dev_projects": {
+        "card_scope": "cards",
+        "depth": 4,
+        "hold_buy": 1.18,
+        "margin": 0.52,
+        "quality": 1.5,
+        "reserve": 1.05,
+        "width": 4
+      },
+      "experiment": "https://github.com/ltwalsdorf/catanBot/blob/6e03e73ffb621157887a25adedabcd7ddc8eda2a/experiments/challenger-70-robust-evolution.json",
+      "monopoly": {
+        "conversion": 1.45536,
+        "denial": 0.82973,
+        "early": 1.62195,
+        "patience": 3.91876,
+        "surplus": 0.15845
+      },
+      "parameters": {
+        "army": 0.7981126,
+        "buy_value": 1.8662432,
+        "city_resources": 0.3416097,
+        "diversity": 1.2762725,
+        "production": 1.9129395,
+        "road_award": 0.4234426,
+        "road_reserve": 0.9155768,
+        "road_value": 0.9825945,
+        "robber": 0.4632402,
+        "trade": 0.8806976,
+        "trade_rival": 0.1920841
+      },
+      "snake": {
+        "city": 1.61618,
+        "floor": 0.07579,
+        "forecast": 1.25084,
+        "port": 0.28155,
+        "road": 0.05037,
+        "synergy": 0.46095
+      },
+      "trade_defense": {
+        "immediate_threat": 0,
+        "loss": 14,
+        "opponent": 0,
+        "own_build": 0,
+        "reserve": 0
+      },
+      "trade_premium": {
+        "minimum": 1.08527,
+        "opening": 2.31123,
+        "premium": 0.34115,
+        "protection": 1.58656,
+        "scarcity": 0.90677
+      },
+      "winning_offer": {
+        "max_pay": 3,
+        "min_close": 0.12
+      }
+    },
+    "short-projects": {
+      "architecture": "planning-dev-projects-v1",
+      "cards": {
+        "knight": 0.00788,
+        "monopoly": 0,
+        "plenty": 1.55416
+      },
+      "commit_finish": {
+        "budget": 670,
+        "deep": true,
+        "knight": true,
+        "trade": true
+      },
+      "counteroffer": {
+        "breadth": 0,
+        "counter": 2,
+        "risk": 0.3,
+        "urgency": 0.1
+      },
+      "dev_projects": {
+        "card_scope": "cards",
+        "depth": 3,
+        "hold_buy": 0.85,
+        "margin": 0.14,
+        "quality": 1.2,
+        "reserve": 0.65,
+        "width": 3
+      },
+      "experiment": "https://github.com/ltwalsdorf/catanBot/blob/6e03e73ffb621157887a25adedabcd7ddc8eda2a/experiments/challenger-70-robust-evolution.json",
+      "monopoly": {
+        "conversion": 1.45536,
+        "denial": 0.82973,
+        "early": 1.62195,
+        "patience": 3.91876,
+        "surplus": 0.15845
+      },
+      "parameters": {
+        "army": 0.7981126,
+        "buy_value": 1.8662432,
+        "city_resources": 0.3416097,
+        "diversity": 1.2762725,
+        "production": 1.9129395,
+        "road_award": 0.4234426,
+        "road_reserve": 0.9155768,
+        "road_value": 0.9825945,
+        "robber": 0.4632402,
+        "trade": 0.8806976,
+        "trade_rival": 0.1920841
+      },
+      "snake": {
+        "city": 1.61618,
+        "floor": 0.07579,
+        "forecast": 1.25084,
+        "port": 0.28155,
+        "road": 0.05037,
+        "synergy": 0.46095
+      },
+      "trade_defense": {
+        "immediate_threat": 0,
+        "loss": 14,
+        "opponent": 0,
+        "own_build": 0,
+        "reserve": 0
+      },
+      "trade_premium": {
+        "minimum": 1.08527,
+        "opening": 2.31123,
+        "premium": 0.34115,
+        "protection": 1.58656,
+        "scarcity": 0.90677
+      },
+      "winning_offer": {
+        "max_pay": 3,
+        "min_close": 0.12
+      }
+    },
+    "wide-roads": {
+      "architecture": "planning-dev-projects-v1",
+      "cards": {
+        "knight": 0.00788,
+        "monopoly": 0,
+        "plenty": 1.55416
+      },
+      "commit_finish": {
+        "budget": 670,
+        "deep": true,
+        "knight": true,
+        "trade": true
+      },
+      "counteroffer": {
+        "breadth": 0,
+        "counter": 2,
+        "risk": 0.3,
+        "urgency": 0.1
+      },
+      "dev_projects": {
+        "card_scope": "road",
+        "depth": 5,
+        "hold_buy": 1.0,
+        "margin": 0.24,
+        "quality": 1.15,
+        "reserve": 0.65,
+        "width": 5
+      },
+      "experiment": "https://github.com/ltwalsdorf/catanBot/blob/6e03e73ffb621157887a25adedabcd7ddc8eda2a/experiments/challenger-70-robust-evolution.json",
+      "monopoly": {
+        "conversion": 1.45536,
+        "denial": 0.82973,
+        "early": 1.62195,
+        "patience": 3.91876,
+        "surplus": 0.15845
+      },
+      "parameters": {
+        "army": 0.7981126,
+        "buy_value": 1.8662432,
+        "city_resources": 0.3416097,
+        "diversity": 1.2762725,
+        "production": 1.9129395,
+        "road_award": 0.4234426,
+        "road_reserve": 0.9155768,
+        "road_value": 0.9825945,
+        "robber": 0.4632402,
+        "trade": 0.8806976,
+        "trade_rival": 0.1920841
+      },
+      "snake": {
+        "city": 1.61618,
+        "floor": 0.07579,
+        "forecast": 1.25084,
+        "port": 0.28155,
+        "road": 0.05037,
+        "synergy": 0.46095
+      },
+      "trade_defense": {
+        "immediate_threat": 0,
+        "loss": 14,
+        "opponent": 0,
+        "own_build": 0,
+        "reserve": 0
+      },
+      "trade_premium": {
+        "minimum": 1.08527,
+        "opening": 2.31123,
+        "premium": 0.34115,
+        "protection": 1.58656,
+        "scarcity": 0.90677
+      },
+      "winning_offer": {
+        "max_pay": 3,
+        "min_close": 0.12
+      }
+    }
+  },
+  "conservative": {
+    "boards": 108,
+    "paired": {
+      "ci95": [
+        -0.017426252868241843,
+        0.012796623238612213
+      ],
+      "gain": -0.0023148148148148147
+    },
+    "panel_start": 13131000,
+    "summary": {
+      "candidate": {
+        "ci95": [
+          0.30131851808470583,
+          0.3746074078412201
+        ],
+        "games": 432,
+        "mean_vp": 7.594907407407407,
+        "rate": 0.33796296296296297,
+        "unfinished": 0,
+        "wins": 146
+      },
+      "incumbent": {
+        "ci95": [
+          0.3064989637292096,
+          0.374056591826346
+        ],
+        "games": 432,
+        "mean_vp": 7.62037037037037,
+        "rate": 0.3402777777777778,
+        "unfinished": 0,
+        "wins": 147
+      }
+    }
+  },
+  "decision": "reject: development projects missed champion screen",
+  "experiment": "Bounded full-turn projects for development cards and real buildings",
+  "features": [
+    "verified_point_now",
+    "paid_production_gain",
+    "point_cost_reserve",
+    "known_card_cost",
+    "comparison_with_inherited_first_move",
+    "bounded_legal_full_turn"
+  ],
+  "fit1_mixed": {
+    "compact": {
+      "ci95": [
+        0.370033648492345,
+        0.49107746261876617
+      ],
+      "games": 144,
+      "mean_vp": 8.027777777777779,
+      "rate": 0.4305555555555556,
+      "unfinished": 0,
+      "wins": 62
+    },
+    "complete-projects": {
+      "ci95": [
+        0.370033648492345,
+        0.49107746261876617
+      ],
+      "games": 144,
+      "mean_vp": 8.006944444444445,
+      "rate": 0.4305555555555556,
+      "unfinished": 0,
+      "wins": 62
+    },
+    "incumbent": {
+      "ci95": [
+        0.38551783178927523,
+        0.5033710570996136
+      ],
+      "games": 144,
+      "mean_vp": 8.04861111111111,
+      "rate": 0.4444444444444444,
+      "unfinished": 0,
+      "wins": 64
+    },
+    "midturn": {
+      "ci95": [
+        0.3656353552160394,
+        0.4815868670061828
+      ],
+      "games": 144,
+      "mean_vp": 7.993055555555555,
+      "rate": 0.4236111111111111,
+      "unfinished": 0,
+      "wins": 61
+    },
+    "quick-profit": {
+      "ci95": [
+        0.35810046480928137,
+        0.475232868524052
+      ],
+      "games": 144,
+      "mean_vp": 7.951388888888889,
+      "rate": 0.4166666666666667,
+      "unfinished": 0,
+      "wins": 60
+    },
+    "short-projects": {
+      "ci95": [
+        0.370033648492345,
+        0.49107746261876617
+      ],
+      "games": 144,
+      "mean_vp": 7.986111111111111,
+      "rate": 0.4305555555555556,
+      "unfinished": 0,
+      "wins": 62
+    },
+    "wide-roads": {
+      "ci95": [
+        0.38551783178927523,
+        0.5033710570996136
+      ],
+      "games": 144,
+      "mean_vp": 8.04861111111111,
+      "rate": 0.4444444444444444,
+      "unfinished": 0,
+      "wins": 64
+    }
+  },
+  "fit1_ranking": {
+    "compact": {
+      "eligible": true,
+      "fitness": -0.008680555555555556,
+      "mixed": {
+        "ci95": [
+          -0.03286092809412295,
+          0.005083150316345174
+        ],
+        "gain": -0.013888888888888888
+      },
+      "strict": {
+        "ci95": [
+          -0.007405533054665094,
+          0.049072199721331755
+        ],
+        "gain": 0.020833333333333332
+      }
+    },
+    "complete-projects": {
+      "eligible": true,
+      "fitness": -0.011284722222222222,
+      "mixed": {
+        "ci95": [
+          -0.04111111111111111,
+          0.013333333333333332
+        ],
+        "gain": -0.013888888888888888
+      },
+      "strict": {
+        "ci95": [
+          -0.01,
+          0.03083333333333333
+        ],
+        "gain": 0.010416666666666666
+      }
+    },
+    "midturn": {
+      "eligible": true,
+      "fitness": -0.018229166666666668,
+      "mixed": {
+        "ci95": [
+          -0.0509188595691978,
+          0.009252192902531133
+        ],
+        "gain": -0.020833333333333332
+      },
+      "strict": {
+        "ci95": [
+          -0.01,
+          0.03083333333333333
+        ],
+        "gain": 0.010416666666666666
+      }
+    },
+    "quick-profit": {
+      "eligible": true,
+      "fitness": -0.02517361111111111,
+      "mixed": {
+        "ci95": [
+          -0.060314556587436265,
+          0.004759001031880712
+        ],
+        "gain": -0.027777777777777776
+      },
+      "strict": {
+        "ci95": [
+          -0.01,
+          0.03083333333333333
+        ],
+        "gain": 0.010416666666666666
+      }
+    },
+    "short-projects": {
+      "eligible": true,
+      "fitness": -0.008680555555555556,
+      "mixed": {
+        "ci95": [
+          -0.03286092809412295,
+          0.005083150316345174
+        ],
+        "gain": -0.013888888888888888
+      },
+      "strict": {
+        "ci95": [
+          -0.007405533054665094,
+          0.049072199721331755
+        ],
+        "gain": 0.020833333333333332
+      }
+    },
+    "wide-roads": {
+      "eligible": true,
+      "fitness": 0.0,
+      "mixed": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "gain": 0.0
+      },
+      "strict": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "gain": 0.0
+      }
+    }
+  },
+  "fit1_strict": {
+    "compact": {
+      "ci95": [
+        0.2726412536719439,
+        0.4148587463280561
+      ],
+      "games": 96,
+      "mean_vp": 7.927083333333333,
+      "rate": 0.34375,
+      "unfinished": 0,
+      "wins": 33
+    },
+    "complete-projects": {
+      "ci95": [
+        0.2571787739937077,
+        0.40948789267295893
+      ],
+      "games": 96,
+      "mean_vp": 7.885416666666667,
+      "rate": 0.3333333333333333,
+      "unfinished": 0,
+      "wins": 32
+    },
+    "incumbent": {
+      "ci95": [
+        0.24784066853697756,
+        0.3979926647963558
+      ],
+      "games": 96,
+      "mean_vp": 7.84375,
+      "rate": 0.3229166666666667,
+      "unfinished": 0,
+      "wins": 31
+    },
+    "midturn": {
+      "ci95": [
+        0.2571787739937077,
+        0.40948789267295893
+      ],
+      "games": 96,
+      "mean_vp": 7.885416666666667,
+      "rate": 0.3333333333333333,
+      "unfinished": 0,
+      "wins": 32
+    },
+    "quick-profit": {
+      "ci95": [
+        0.2571787739937077,
+        0.40948789267295893
+      ],
+      "games": 96,
+      "mean_vp": 7.885416666666667,
+      "rate": 0.3333333333333333,
+      "unfinished": 0,
+      "wins": 32
+    },
+    "short-projects": {
+      "ci95": [
+        0.2726412536719439,
+        0.4148587463280561
+      ],
+      "games": 96,
+      "mean_vp": 7.90625,
+      "rate": 0.34375,
+      "unfinished": 0,
+      "wins": 33
+    },
+    "wide-roads": {
+      "ci95": [
+        0.24784066853697756,
+        0.3979926647963558
+      ],
+      "games": 96,
+      "mean_vp": 7.84375,
+      "rate": 0.3229166666666667,
+      "unfinished": 0,
+      "wins": 31
+    }
+  },
+  "fit2_mixed": {
+    "compact": {
+      "ci95": [
+        0.35221406079741896,
+        0.47070260586924767
+      ],
+      "games": 192,
+      "mean_vp": 7.96875,
+      "rate": 0.4114583333333333,
+      "unfinished": 0,
+      "wins": 79
+    },
+    "incumbent": {
+      "ci95": [
+        0.35221406079741896,
+        0.47070260586924767
+      ],
+      "games": 192,
+      "mean_vp": 7.96875,
+      "rate": 0.4114583333333333,
+      "unfinished": 0,
+      "wins": 79
+    },
+    "short-projects": {
+      "ci95": [
+        0.35770375208887234,
+        0.47562958124446103
+      ],
+      "games": 192,
+      "mean_vp": 7.979166666666667,
+      "rate": 0.4166666666666667,
+      "unfinished": 0,
+      "wins": 80
+    },
+    "wide-roads": {
+      "ci95": [
+        0.35221406079741896,
+        0.47070260586924767
+      ],
+      "games": 192,
+      "mean_vp": 7.96875,
+      "rate": 0.4114583333333333,
+      "unfinished": 0,
+      "wins": 79
+    }
+  },
+  "fit2_ranking": {
+    "compact": {
+      "eligible": true,
+      "fitness": 0.0,
+      "mixed": {
+        "ci95": [
+          -0.014589537687297633,
+          0.014589537687297633
+        ],
+        "gain": 0.0
+      },
+      "strict": {
+        "ci95": [
+          -0.019522067285795097,
+          0.019522067285795097
+        ],
+        "gain": 0.0
+      }
+    },
+    "short-projects": {
+      "eligible": true,
+      "fitness": 0.00390625,
+      "mixed": {
+        "ci95": [
+          -0.012597976766558855,
+          0.02301464343322552
+        ],
+        "gain": 0.005208333333333333
+      },
+      "strict": {
+        "ci95": [
+          -0.02760837232113154,
+          0.02760837232113154
+        ],
+        "gain": 0.0
+      }
+    },
+    "wide-roads": {
+      "eligible": true,
+      "fitness": 0.0,
+      "mixed": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "gain": 0.0
+      },
+      "strict": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "gain": 0.0
+      }
+    }
+  },
+  "fit2_strict": {
+    "compact": {
+      "ci95": [
+        0.3043812987992563,
+        0.4178409234229659
+      ],
+      "games": 144,
+      "mean_vp": 7.548611111111111,
+      "rate": 0.3611111111111111,
+      "unfinished": 0,
+      "wins": 52
+    },
+    "incumbent": {
+      "ci95": [
+        0.3043812987992563,
+        0.4178409234229659
+      ],
+      "games": 144,
+      "mean_vp": 7.555555555555555,
+      "rate": 0.3611111111111111,
+      "unfinished": 0,
+      "wins": 52
+    },
+    "short-projects": {
+      "ci95": [
+        0.3043812987992563,
+        0.4178409234229659
+      ],
+      "games": 144,
+      "mean_vp": 7.5,
+      "rate": 0.3611111111111111,
+      "unfinished": 0,
+      "wins": 52
+    },
+    "wide-roads": {
+      "ci95": [
+        0.3043812987992563,
+        0.4178409234229659
+      ],
+      "games": 144,
+      "mean_vp": 7.555555555555555,
+      "rate": 0.3611111111111111,
+      "unfinished": 0,
+      "wins": 52
+    }
+  },
+  "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+  "incumbent": "planning-robust-evolution-70",
+  "incumbent_architecture": "planning-winning-offer-v1",
+  "incumbent_config": {
+    "architecture": "planning-winning-offer-v1",
+    "cards": {
+      "knight": 0.00788,
+      "monopoly": 0,
+      "plenty": 1.55416
+    },
+    "commit_finish": {
+      "budget": 670,
+      "deep": true,
+      "knight": true,
+      "trade": true
+    },
+    "counteroffer": {
+      "breadth": 0,
+      "counter": 2,
+      "risk": 0.3,
+      "urgency": 0.1
+    },
+    "experiment": "https://github.com/ltwalsdorf/catanBot/blob/6e03e73ffb621157887a25adedabcd7ddc8eda2a/experiments/challenger-70-robust-evolution.json",
+    "monopoly": {
+      "conversion": 1.45536,
+      "denial": 0.82973,
+      "early": 1.62195,
+      "patience": 3.91876,
+      "surplus": 0.15845
+    },
+    "parameters": {
+      "army": 0.7981126,
+      "buy_value": 1.8662432,
+      "city_resources": 0.3416097,
+      "diversity": 1.2762725,
+      "production": 1.9129395,
+      "road_award": 0.4234426,
+      "road_reserve": 0.9155768,
+      "road_value": 0.9825945,
+      "robber": 0.4632402,
+      "trade": 0.8806976,
+      "trade_rival": 0.1920841
+    },
+    "snake": {
+      "city": 1.61618,
+      "floor": 0.07579,
+      "forecast": 1.25084,
+      "port": 0.28155,
+      "road": 0.05037,
+      "synergy": 0.46095
+    },
+    "trade_defense": {
+      "immediate_threat": 0,
+      "loss": 14,
+      "opponent": 0,
+      "own_build": 0,
+      "reserve": 0
+    },
+    "trade_premium": {
+      "minimum": 1.08527,
+      "opening": 2.31123,
+      "premium": 0.34115,
+      "protection": 1.58656,
+      "scarcity": 0.90677
+    },
+    "winning_offer": {
+      "max_pay": 3,
+      "min_close": 0.12
+    }
+  },
+  "incumbent_config_sha256": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+  "native": {
+    "candidate_actions": {
+      "accept": 7,
+      "bank": 16,
+      "buy": 24,
+      "city": 6,
+      "confirm": 10,
+      "counter": 13,
+      "discard": 5,
+      "end": 68,
+      "knight": 14,
+      "monopoly": 2,
+      "offer": 44,
+      "plenty": 3,
+      "reject": 18,
+      "road": 29,
+      "roads": 1,
+      "robber": 25,
+      "roll": 70,
+      "settlement": 16
+    },
+    "games": [
+      {
+        "human": 0,
+        "project_follow_steps": 0,
+        "project_searches": 0,
+        "project_starts": 0,
+        "seed": 13166000,
+        "steps": 254,
+        "winner": 2
+      },
+      {
+        "human": 1,
+        "project_follow_steps": 2,
+        "project_searches": 5,
+        "project_starts": 1,
+        "seed": 13166001,
+        "steps": 387,
+        "winner": 0
+      },
+      {
+        "human": 2,
+        "project_follow_steps": 0,
+        "project_searches": 0,
+        "project_starts": 0,
+        "seed": 13166002,
+        "steps": 282,
+        "winner": 1
+      },
+      {
+        "human": 3,
+        "project_follow_steps": 0,
+        "project_searches": 1,
+        "project_starts": 0,
+        "seed": 13166003,
+        "steps": 455,
+        "winner": 0
+      }
+    ],
+    "model_bytes": 1219
+  },
+  "pages_revision": "1142ae22e4a73082d5d8fb1dec2ba9e00eb38fa2",
+  "pages_tree": "280b5f8668720f7260e185833a8d4686a4a2ff4a",
+  "parameters": {
+    "army": 0.7981126,
+    "buy_value": 1.8662432,
+    "city_resources": 0.3416097,
+    "diversity": 1.2762725,
+    "production": 1.9129395,
+    "road_award": 0.4234426,
+    "road_reserve": 0.9155768,
+    "road_value": 0.9825945,
+    "robber": 0.4632402,
+    "trade": 0.8806976,
+    "trade_rival": 0.1920841
+  },
+  "raw_data": {
+    "bytes": 2025,
+    "columns": [
+      "board_seed",
+      "wins",
+      "games",
+      "unfinished",
+      "focal_points_sum"
+    ],
+    "path": "experiments/challenger-110-dev-projects.boards.json.gz",
+    "sha256": "e646bf64ae1bb77ea52397aa3d72b43b0afcf5b766b9834798d48d6a2595596d"
+  },
+  "rules": {
+    "focal_seats": 4,
+    "mirror_ci_floor": -0.03,
+    "normal_dice": true,
+    "panels": {
+      "conservative": [
+        13131000,
+        108,
+        "conservative"
+      ],
+      "fit1_mixed": [
+        13111000,
+        36,
+        "strong"
+      ],
+      "fit1_strict": [
+        13114000,
+        24,
+        "conservative"
+      ],
+      "fit2_mixed": [
+        13112000,
+        48,
+        "strong"
+      ],
+      "fit2_strict": [
+        13115000,
+        36,
+        "conservative"
+      ],
+      "mirror": [
+        13141000,
+        256,
+        "mirror"
+      ],
+      "screen": [
+        13121000,
+        108,
+        "strong"
+      ],
+      "strong": [
+        13151000,
+        756,
+        "strong"
+      ]
+    },
+    "screen_gain": 0.015,
+    "strict_opponents": "reject or cancel giving away net cards",
+    "strong_ci_floor": 0,
+    "strong_gain": 0.02
+  },
+  "ruleset": "classic-knight-preroll-v1",
+  "screen": {
+    "boards": 108,
+    "paired": {
+      "ci95": [
+        -0.022031831327305684,
+        0.003513312808787165
+      ],
+      "gain": -0.009259259259259259
+    },
+    "panel_start": 13121000,
+    "summary": {
+      "candidate": {
+        "ci95": [
+          0.36460660571184683,
+          0.4363193202140791
+        ],
+        "games": 432,
+        "mean_vp": 7.858796296296297,
+        "rate": 0.40046296296296297,
+        "unfinished": 0,
+        "wins": 173
+      },
+      "incumbent": {
+        "ci95": [
+          0.3747348442050773,
+          0.4447096002393671
+        ],
+        "games": 432,
+        "mean_vp": 7.8842592592592595,
+        "rate": 0.4097222222222222,
+        "unfinished": 0,
+        "wins": 177
+      }
+    }
+  },
+  "selected": "short-projects",
+  "simulator_sha256": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+  "smoke": false,
+  "strong_opponents": [
+    "planning-robust-evolution-70",
+    "graph-imitation",
+    "planning"
+  ],
+  "wall_seconds_last_invocation": 277.93
+}
