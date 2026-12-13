@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "catanBot QA Player",
+  "description": "Read a Colonist Bots match or play a private catanBot lab match.",
+  "version": "0.3.0",
+  "permissions": ["storage", "activeTab", "scripting"],
+  "action": {"default_title": "catanBot QA Player"},
+  "background": {"service_worker": "background.js"},
+  "content_scripts": [
+    {
+      "matches": ["http://127.0.0.1/*"],
+      "include_globs": ["http://127.0.0.1:8765/*"],
+      "js": ["player.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

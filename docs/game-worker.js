@@ -3,6 +3,7 @@ const runtimeFiles = ['board.py','simulator.py','run.py','resource_tracker.py','
   'ppo_policy.py','ppo_beliefs.py','ppo_graph.py','ppo_opening.py','ppo_trade.py','ppo_road.py',
   'strategy_policy.py','planning_v2.py','planning_snake.py','planning_cards.py','planning_snake_cards.py','planning_counteroffer.py','planning_monopoly.py','planning_trade_premium.py','planning_trade_defense.py','planning_certified_finish.py','planning_extended_finish.py','planning_commit_finish.py','planning_winning_offer.py','browser_tensor.py','browser_checkpoint.py','browser_game.py'];
 const pyodideURL = new URL('./vendor/pyodide/',self.location.href).href;
+const qa = self.location.origin === 'http://127.0.0.1:8765';
 let init, numpy;
 async function fetchBytes(path) {
   const r=await fetch(new URL(path,self.location.href));
@@ -68,10 +69,16 @@ async function evaluate(e) {
     if(!Number.isInteger(humanSeat)||humanSeat<0||humanSeat>3)throw new Error('Invalid human seat.');
     const opponentSeats=[0,1,2,3].filter(s=>s!==humanSeat);
     const names=bots.map((b,i)=>bots.filter(x=>x.name===b.name).length>1?b.name+' · Seat '+(opponentSeats[i]+1):b.name);
-    return invoke(py,{op:'start',seed:e.seed>>>0,opponents:e.opponents,names,modelPaths,humanSeat});
+    return invoke(py,{op:'start',seed:e.seed>>>0,opponents:e.opponents,names,modelPaths,humanSeat,qa});
   }
   if (e.op==='act') return invoke(py,{op:'act',id:e.action,args:e.args??null});
   if (e.op==='advance') return invoke(py,{op:'advance',skip:e.skip===true});
+  if (e.op==='qa-choose' && qa) {
+    const model = {id:'graph-imitation', path:'./models/graph-imitation.npz'};
+    if (!numpy) numpy=py.loadPackage('numpy').catch(e=>{numpy=null;throw e;});
+    const [, path] = await Promise.all([numpy, modelPath(py,model)]);
+    return invoke(py,{op:e.op,revision:e.revision,modelPath:path});
+  }
   throw new Error('Unknown game request.');
 }
 let queue=Promise.resolve();

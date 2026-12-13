@@ -42,7 +42,7 @@ const HOT = new Set([6,8]);
 const emptyBundle=()=>RESOURCES.map(()=>0);
 const totalCards=cards=>cards.reduce((sum,n)=>sum+n,0);
 
-export function mountPlay(container, engine) {
+export function mountPlay(container, engine, {qa = false} = {}) {
   if (!container || !engine) throw new TypeError('Play requires a container and a game engine.');
   container.classList.add('cb-play');
   container.innerHTML = '<div class="cb-play-inner"><div data-cb="screen"></div><div class="cb-sr" role="status" aria-live="polite" data-cb="announce"></div></div>';
@@ -50,6 +50,7 @@ export function mountPlay(container, engine) {
   const announce = container.querySelector('[data-cb=announce]');
   let mode='setup', game=null, options=[], rankingPanel=null, selections=[], pending=false, loaded=false, error='', pick='', editor=null, trade=null, victimTile=null, confirmation=null, cardMenu=null, legal=[], saved=null, alive=true;
   let tableVisible=false, botBusy=false, paused=false, beatTimer=null, boardAnchor=null, boardRatio=1.13, historyOpen=false;
+  let qaMatchId;
   const human=()=>game?.humanSeat??0;
   const humanPlayer=()=>game?.players?.[human()];
   const others=()=>[0,1,2,3].filter(seat=>seat!==human());
@@ -79,7 +80,7 @@ export function mountPlay(container, engine) {
     clearTimeout(beatTimer);
     if(!alive||!tableVisible||mode!=='game'||paused||botBusy||!botTurn()||error)return;
     const fast=['end','reject','confirm','skip'].includes(game.lastMove?.kind);
-    beatTimer=setTimeout(()=>advanceBots(false),fast?295:520);
+    beatTimer=setTimeout(()=>advanceBots(qa),qa?75:fast?295:520);
   };
   async function advanceBots(skip) {
     if(!botTurn()||botBusy||pending)return;
@@ -543,6 +544,7 @@ export function mountPlay(container, engine) {
       const snapshot=await engine.start({opponents:[...selections],seed:randomSeed(),humanSeat:randomSeed()&3});
       if (!alive) return;
       if (!snapshot?.board) throw new Error('The simulator did not return a game board.');
+      if (qa) qaMatchId=crypto.randomUUID();
       game=snapshot;saved=snapshot;mode='game';pick='';paused=false;historyOpen=false;clearChoice();
     } catch(e) { if(alive)report(e); }
     finally{if(alive){pending=false;(mode==='setup'?renderSetup:renderGame)();scheduleBeat();}}
@@ -582,6 +584,40 @@ export function mountPlay(container, engine) {
       }
     }
   }
+
+  function qaState() {
+    if (!alive || !tableVisible || mode !== 'game') return {status:'none'};
+    const revision = game.lastMove?.sequence ?? 0;
+    let status = 'ready';
+    if (present(game.winner)) status = 'finished';
+    else if (error) status = 'error';
+    else if (waiting() || !legal.length) status = 'waiting';
+    return {status, matchId:qaMatchId, revision, error};
+  }
+
+  function checkQaDecision({matchId, revision}) {
+    const current = qaState();
+    if (current.status !== 'ready' || matchId !== current.matchId || revision !== current.revision) {
+      throw new Error('The board changed. Press Play to resume.');
+    }
+  }
+
+  const qaController = qa ? {
+    inspect:qaState,
+    async choose(request) {
+      checkQaDecision(request);
+      return engine.qaChoose(request.revision);
+    },
+    async submit(request) {
+      checkQaDecision(request);
+      const action = legal.find(entry => entry.id === request.action?.id);
+      if (!action) throw new Error('The selected move is no longer legal.');
+      await act(action,request.action.args,true);
+      const current = qaState();
+      if (error || current.revision !== request.revision+1) throw new Error(error || 'The move was not acknowledged.');
+      return current;
+    },
+  } : undefined;
 
   function cmd(name) {
     if(name==='pause'&&botTurn()){
@@ -668,5 +704,5 @@ export function mountPlay(container, engine) {
   container.addEventListener('click',click);container.addEventListener('keydown',keyboard);container.addEventListener('change',change);container.addEventListener('submit',submit);
   renderSetup();
   let started=false;
-  return {activate(){tableVisible=true;if(!started){started=true;catalog();}else if(mode==='game')scheduleBeat();},deactivate(){tableVisible=false;clearTimeout(beatTimer);},destroy(){alive=false;clearTimeout(beatTimer);container.removeEventListener('click',click);container.removeEventListener('keydown',keyboard);container.removeEventListener('change',change);container.removeEventListener('submit',submit);container.replaceChildren();}};
+  return {qa:qaController,activate(){tableVisible=true;if(!started){started=true;catalog();}else if(mode==='game')scheduleBeat();},deactivate(){tableVisible=false;clearTimeout(beatTimer);},destroy(){alive=false;clearTimeout(beatTimer);container.removeEventListener('click',click);container.removeEventListener('keydown',keyboard);container.removeEventListener('change',change);container.removeEventListener('submit',submit);container.replaceChildren();}};
 }

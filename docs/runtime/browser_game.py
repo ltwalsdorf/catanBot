@@ -2,6 +2,7 @@
 import json
 from pathlib import Path
 from math import sqrt
+from types import SimpleNamespace
 
 from board import CENTERS, EDGES, POINTS, RESOURCES, TILES
 from run import Bot, Simulation, freeze
@@ -38,6 +39,8 @@ MOVE_LABELS = {
     "skip": "Skipped a free road",
 }
 
+FORM_ACTIONS = {"offer", "counter", "discard"}
+
 def cards(values):
     return dict(zip(RESOURCES, values))
 
@@ -49,7 +52,7 @@ def coords(pair):
     return round(x*sqrt(3)*16, 3), y*16
 
 class BrowserGame:
-    def __init__(self, seed, opponents, names, model_paths, human_seat=0):
+    def __init__(self, seed, opponents, names, model_paths, human_seat=0, *, qa=False):
         if type(human_seat) is not int or human_seat not in SEATS:
             raise ValueError("Human seat must be an integer from 0 through 3")
         if len(opponents) != len(SEATS) - 1 or len(names) != len(SEATS) - 1:
@@ -59,6 +62,14 @@ class BrowserGame:
         self.names = ["You"] * len(SEATS)
         self.bot_ids = ["human"] * len(SEATS)
         bots = [None] * len(SEATS)
+        self.qa_tracker = None
+        self.qa_policy = None
+        self.qa_choice = None
+        self.qa_trade_turns = {"offer": -1, "counter": -1}
+        if qa:
+            from resource_tracker import ResourceTracker
+            self.qa_tracker = ResourceTracker(human_seat)
+            bots[human_seat] = SimpleNamespace(observe=self.qa_tracker.update)
         models = {}
         other_seats = (seat for seat in SEATS if seat != human_seat)
         for seat, bot_id, name in zip(other_seats, opponents, names):
@@ -92,8 +103,11 @@ class BrowserGame:
     def apply(self, action):
         """Apply an action once, then expose only its public-facing summary."""
         seat = self.game.actor
+        turn = self.game.turn
         self.sim.advance(action)
         kind, args = action.kind, action.args
+        if self.qa_tracker is not None and seat == self.human_seat and kind in self.qa_trade_turns:
+            self.qa_trade_turns[kind] = turn
         move = {"seat": seat, "kind": kind, "sequence": len(self.sim.actions),
                 "label": MOVE_LABELS.get(kind, LABELS.get(kind, kind))}
         if kind in ("settlement", "city", "road", "robber"):
@@ -137,7 +151,7 @@ class BrowserGame:
             index = -1
         if not 0 <= index < len(legal): raise ValueError("That action is no longer available")
         action = legal[index]
-        if action.kind in ("offer", "counter", "discard"):
+        if action.kind in FORM_ACTIONS:
             if type(args) != list: raise ValueError("Select the cards for this action")
             action = Action(action.kind, freeze(args))
         elif args is not None:
@@ -145,6 +159,36 @@ class BrowserGame:
         # Validation first keeps stale or invalid human input from advancing action IDs.
         self.game.validate(action)
         self.apply(action)
+
+    def qa_choose(self, revision, model_path):
+        """Score a visible decision and return an action the normal client can submit."""
+        if self.qa_tracker is None:
+            raise ValueError("This match does not support QA autoplay")
+        if (type(revision) is not int or revision != len(self.sim.actions)
+                or self.game.actor != self.human_seat or self.game.winner is not None):
+            raise ValueError("The QA decision is no longer available")
+        if self.qa_choice is not None and self.qa_choice[0] == revision:
+            return self.qa_choice[1]
+        if self.qa_policy is None:
+            from browser_tensor import install
+            install()
+            from browser_checkpoint import load_model
+            from ppo_policy import PpoBot
+            model = load_model(Path(model_path).read_bytes())
+            self.qa_policy = PpoBot(model, self.seed * len(SEATS) + self.human_seat, self.human_seat)
+            self.qa_policy.tracker = self.qa_tracker
+        self.qa_policy.last_offer = self.qa_trade_turns["offer"]
+        self.qa_policy.last_counter = self.qa_trade_turns["counter"]
+        view = self.game.view(len(self.game.events), seat=self.human_seat)
+        action = self.qa_policy.choose(view)
+        self.game.validate(action)
+        is_form = action.kind in FORM_ACTIONS
+        index = view.actions.index(Action(action.kind) if is_form else action)
+        choice = {"id": f"{revision}:{index}"}
+        if is_form:
+            choice["args"] = action.args
+        self.qa_choice = revision, choice
+        return choice
 
     def action_info(self, i, action):
         kind, args = action.kind, action.args
@@ -251,7 +295,10 @@ def run_request(raw):
         return "true"
     if what["op"] == "start":
         _current = BrowserGame(what["seed"], what["opponents"], what["names"],
-                               what["modelPaths"], human_seat=what.get("humanSeat", 0))
+                               what["modelPaths"], human_seat=what.get("humanSeat", 0), qa=what.get("qa") is True)
+    elif what["op"] == "qa-choose":
+        if _current is None: raise ValueError("Start a new game first")
+        return json.dumps(_current.qa_choose(what["revision"], what["modelPath"]))
     elif what["op"] == "act":
         if _current is None: raise ValueError("Start a new game first")
         _current.act(what["id"],what.get("args"))

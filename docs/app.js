@@ -1,12 +1,15 @@
 import {mountView} from './view.js';
 import {mountPlay} from './play.js';
 import {engine} from './engine.js';
+import {QA_ORIGIN, attachQaBridge} from './qa-bridge.js';
 const views = {
   view:[document.querySelector('#view-tab'),document.querySelector('#view-panel')],
   play:[document.querySelector('#play-tab'),document.querySelector('#play')],
 };
 mountView(views.view[1]);
-const playModule = mountPlay(views.play[1],engine);
+const qa = location.origin === QA_ORIGIN;
+const playModule = mountPlay(views.play[1],engine,{qa});
+if (qa) attachQaBridge(QA_ORIGIN,playModule.qa);
 const active = ()=>location.hash === '#/play' ? 'play' : 'view';
 function show(){
   for (const [key,[tab,panel]] of Object.entries(views)){
@@ -28,7 +31,7 @@ for (const [key,[tab]] of Object.entries(views)) {
   });
 }
 window.addEventListener('hashchange',show); show();
-if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js').catch(console.warn);
+if (!qa && 'serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js').catch(console.warn);
 let install;
 const button=document.querySelector('#install');
 window.addEventListener('beforeinstallprompt',e=>{e.preventDefault(); install=e; button.hidden=false;});
