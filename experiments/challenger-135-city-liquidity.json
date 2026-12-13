@@ -1,0 +1,1152 @@
+{
+  "arms": [
+    "reference",
+    "reserve"
+  ],
+  "audit": {
+    "audit_config": {
+      "floor": 0.02,
+      "weights": [
+        0.2,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "diagnostic_only": true,
+    "mixed": {
+      "changed": 472,
+      "changed_seat_0": 93,
+      "changed_seat_1": 135,
+      "changed_seat_2": 127,
+      "changed_seat_3": 117,
+      "checked_legal_branches": 944,
+      "games": 88,
+      "matched": 5649,
+      "protected_suffix": 41,
+      "verified_after_legal_accept": 10,
+      "verified_proofs": 23,
+      "wins": 23
+    },
+    "strict": {
+      "changed": 621,
+      "changed_seat_0": 175,
+      "changed_seat_1": 147,
+      "changed_seat_2": 122,
+      "changed_seat_3": 177,
+      "checked_legal_branches": 1242,
+      "games": 88,
+      "matched": 5692,
+      "protected_suffix": 22,
+      "verified_after_legal_accept": 4,
+      "verified_proofs": 17,
+      "wins": 19
+    }
+  },
+  "calibration_schedule": {
+    "mixed": [
+      15611000,
+      116,
+      false
+    ],
+    "strict": [
+      15614000,
+      80,
+      true
+    ]
+  },
+  "candidate": null,
+  "coverage": {
+    "opportunity_count": 420,
+    "sources": 160,
+    "with_opportunity": 124
+  },
+  "data": {
+    "branch": [
+      "winner",
+      "focal_final_points",
+      "max_rival_final_points",
+      "terminal_turn",
+      "first_actual_city_offset_or_null",
+      "first_funded_city_offset_or_null",
+      "early_points",
+      "dev_buys_through_eight_turns"
+    ],
+    "coverage": [
+      "board_seed",
+      "offset",
+      "focal",
+      "strict",
+      "unlabelled_opportunity_count"
+    ],
+    "interpretation": "One intervention, reference purchase vs immediate legal end. Fixed-board forecast scores only four rolls without a seven. The labels use actual bank and board changes, trades, sevens and dice matching, not the static forecast.",
+    "observation": [
+      "turn",
+      "hand",
+      "features",
+      "two_matched_tape_pairs_reference_then_reserve"
+    ],
+    "path": "experiments/challenger-135-city-liquidity.paired.json.gz",
+    "raw_sha256": "6442be2337335af11c5c7889219012866f727ff759c3700bff38b396f5f2bd25",
+    "sha256": "1e0d7b2c9b7233dea2f8354634e24c90aaed784ea87f82f0729923d25066570b",
+    "source": [
+      "board_seed",
+      "offset",
+      "focal",
+      "strict",
+      "observation_or_null"
+    ]
+  },
+  "decision": "reject: city liquidity failed held terminal, conversion, or exposure floor",
+  "descriptive": {
+    "fit": {
+      "boards": 156,
+      "both_gain": 5,
+      "both_loss": 11,
+      "cohorts": {
+        "all": {
+          "focal_gain": 114,
+          "focal_loss": 137,
+          "reference_buy_count": 1630,
+          "reference_city": 152,
+          "reference_city_ready": 153,
+          "reference_games": 996,
+          "reference_points": 4901,
+          "reference_wins": 396,
+          "reserve_buy_count": 1080,
+          "reserve_city": 264,
+          "reserve_city_ready": 264,
+          "reserve_games": 996,
+          "reserve_points": 4719,
+          "reserve_wins": 373,
+          "rival_swap": 124
+        },
+        "high_forecast_delta": {
+          "focal_gain": 20,
+          "focal_loss": 29,
+          "reference_buy_count": 304,
+          "reference_city": 40,
+          "reference_city_ready": 40,
+          "reference_games": 162,
+          "reference_points": 863,
+          "reference_wins": 78,
+          "reserve_buy_count": 167,
+          "reserve_city": 74,
+          "reserve_city_ready": 74,
+          "reserve_games": 162,
+          "reserve_points": 808,
+          "reserve_wins": 69,
+          "rival_swap": 15
+        },
+        "low_forecast_delta": {
+          "focal_gain": 94,
+          "focal_loss": 108,
+          "reference_buy_count": 1326,
+          "reference_city": 112,
+          "reference_city_ready": 113,
+          "reference_games": 834,
+          "reference_points": 4038,
+          "reference_wins": 318,
+          "reserve_buy_count": 913,
+          "reserve_city": 190,
+          "reserve_city_ready": 190,
+          "reserve_games": 834,
+          "reserve_points": 3911,
+          "reserve_wins": 304,
+          "rival_swap": 109
+        },
+        "mixed": {
+          "focal_gain": 69,
+          "focal_loss": 82,
+          "reference_buy_count": 976,
+          "reference_city": 92,
+          "reference_city_ready": 92,
+          "reference_games": 590,
+          "reference_points": 2984,
+          "reference_wins": 243,
+          "reserve_buy_count": 656,
+          "reserve_city": 152,
+          "reserve_city_ready": 152,
+          "reserve_games": 590,
+          "reserve_points": 2891,
+          "reserve_wins": 230,
+          "rival_swap": 54
+        },
+        "strict": {
+          "focal_gain": 45,
+          "focal_loss": 55,
+          "reference_buy_count": 654,
+          "reference_city": 60,
+          "reference_city_ready": 61,
+          "reference_games": 406,
+          "reference_points": 1917,
+          "reference_wins": 153,
+          "reserve_buy_count": 424,
+          "reserve_city": 112,
+          "reserve_city_ready": 112,
+          "reserve_games": 406,
+          "reserve_points": 1828,
+          "reserve_wins": 143,
+          "rival_swap": 70
+        }
+      },
+      "contexts": 498,
+      "opposite": 25,
+      "paired_descriptive_range": [
+        -0.052788844621513946,
+        0.006944444444444444
+      ],
+      "sources": 624
+    },
+    "held": {
+      "boards": 40,
+      "both_gain": 1,
+      "both_loss": 7,
+      "cohorts": {
+        "all": {
+          "focal_gain": 25,
+          "focal_loss": 40,
+          "reference_buy_count": 414,
+          "reference_city": 45,
+          "reference_city_ready": 45,
+          "reference_games": 252,
+          "reference_points": 1271,
+          "reference_wins": 96,
+          "reserve_buy_count": 285,
+          "reserve_city": 64,
+          "reserve_city_ready": 64,
+          "reserve_games": 252,
+          "reserve_points": 1254,
+          "reserve_wins": 81,
+          "rival_swap": 38
+        },
+        "high_forecast_delta": {
+          "focal_gain": 6,
+          "focal_loss": 6,
+          "reference_buy_count": 85,
+          "reference_city": 14,
+          "reference_city_ready": 14,
+          "reference_games": 44,
+          "reference_points": 220,
+          "reference_wins": 15,
+          "reserve_buy_count": 58,
+          "reserve_city": 16,
+          "reserve_city_ready": 16,
+          "reserve_games": 44,
+          "reserve_points": 219,
+          "reserve_wins": 15,
+          "rival_swap": 4
+        },
+        "low_forecast_delta": {
+          "focal_gain": 19,
+          "focal_loss": 34,
+          "reference_buy_count": 329,
+          "reference_city": 31,
+          "reference_city_ready": 31,
+          "reference_games": 208,
+          "reference_points": 1051,
+          "reference_wins": 81,
+          "reserve_buy_count": 227,
+          "reserve_city": 48,
+          "reserve_city_ready": 48,
+          "reserve_games": 208,
+          "reserve_points": 1035,
+          "reserve_wins": 66,
+          "rival_swap": 34
+        },
+        "mixed": {
+          "focal_gain": 14,
+          "focal_loss": 22,
+          "reference_buy_count": 236,
+          "reference_city": 26,
+          "reference_city_ready": 26,
+          "reference_games": 142,
+          "reference_points": 718,
+          "reference_wins": 56,
+          "reserve_buy_count": 165,
+          "reserve_city": 35,
+          "reserve_city_ready": 35,
+          "reserve_games": 142,
+          "reserve_points": 713,
+          "reserve_wins": 48,
+          "rival_swap": 18
+        },
+        "strict": {
+          "focal_gain": 11,
+          "focal_loss": 18,
+          "reference_buy_count": 178,
+          "reference_city": 19,
+          "reference_city_ready": 19,
+          "reference_games": 110,
+          "reference_points": 553,
+          "reference_wins": 40,
+          "reserve_buy_count": 120,
+          "reserve_city": 29,
+          "reserve_city_ready": 29,
+          "reserve_games": 110,
+          "reserve_points": 541,
+          "reserve_wins": 33,
+          "rival_swap": 20
+        }
+      },
+      "contexts": 126,
+      "opposite": 5,
+      "paired_descriptive_range": [
+        -0.13970588235294118,
+        0.011904761904761904
+      ],
+      "sources": 160
+    }
+  },
+  "experiment": "Matched elective development purchase versus holding a partly funded city, with prior unlabelled coverage",
+  "features": [
+    "bias",
+    "probability_difference",
+    "reserve_probability",
+    "postbuy_probability",
+    "own_wheat_rate",
+    "own_ore_rate",
+    "reserve_wheat",
+    "reserve_ore",
+    "safe_hand",
+    "own_points",
+    "leader_points",
+    "knights_held",
+    "army_distance",
+    "settlements",
+    "development_left",
+    "co_production",
+    "after_buy_safe",
+    "turn"
+  ],
+  "fit_counts": {
+    "branch_games": 2496,
+    "fit": 498,
+    "held": 126,
+    "sources": 784,
+    "unsupported": 160
+  },
+  "fit_diagnostics": {
+    "0.036:0.07:0.025": {
+      "activation": 7,
+      "actual_city": {
+        "reference": 7,
+        "reserve": 9
+      },
+      "actual_early_points": {
+        "reference": 64,
+        "reserve": 71
+      },
+      "boards": 7,
+      "eligible": false,
+      "strict_contexts": 3,
+      "strict_effect": 0,
+      "tape_win_gains": [
+        -1,
+        -1
+      ],
+      "wins": {
+        "reference": 8,
+        "reserve": 6
+      }
+    },
+    "0.036:0.07:0.05": {
+      "activation": 5,
+      "actual_city": {
+        "reference": 7,
+        "reserve": 8
+      },
+      "actual_early_points": {
+        "reference": 50,
+        "reserve": 54
+      },
+      "boards": 5,
+      "eligible": false,
+      "strict_contexts": 2,
+      "strict_effect": 0,
+      "tape_win_gains": [
+        0,
+        -2
+      ],
+      "wins": {
+        "reference": 5,
+        "reserve": 3
+      }
+    },
+    "0.036:0.07:0.09": {
+      "activation": 1,
+      "actual_city": {
+        "reference": 2,
+        "reserve": 2
+      },
+      "actual_early_points": {
+        "reference": 10,
+        "reserve": 11
+      },
+      "boards": 1,
+      "eligible": false,
+      "strict_contexts": 0,
+      "strict_effect": 0,
+      "tape_win_gains": [
+        -1,
+        -1
+      ],
+      "wins": {
+        "reference": 2,
+        "reserve": 0
+      }
+    },
+    "0.036:0.24:0.025": {
+      "activation": 1,
+      "actual_city": {
+        "reference": 2,
+        "reserve": 2
+      },
+      "actual_early_points": {
+        "reference": 10,
+        "reserve": 11
+      },
+      "boards": 1,
+      "eligible": false,
+      "strict_contexts": 0,
+      "strict_effect": 0,
+      "tape_win_gains": [
+        -1,
+        -1
+      ],
+      "wins": {
+        "reference": 2,
+        "reserve": 0
+      }
+    },
+    "0.036:0.24:0.05": {
+      "activation": 0,
+      "actual_city": {
+        "reference": 0,
+        "reserve": 0
+      },
+      "actual_early_points": {
+        "reference": 0,
+        "reserve": 0
+      },
+      "boards": 0,
+      "eligible": false,
+      "strict_contexts": 0,
+      "strict_effect": 0,
+      "tape_win_gains": [
+        0,
+        0
+      ],
+      "wins": {
+        "reference": 0,
+        "reserve": 0
+      }
+    },
+    "0.036:0.24:0.09": {
+      "activation": 0,
+      "actual_city": {
+        "reference": 0,
+        "reserve": 0
+      },
+      "actual_early_points": {
+        "reference": 0,
+        "reserve": 0
+      },
+      "boards": 0,
+      "eligible": false,
+      "strict_contexts": 0,
+      "strict_effect": 0,
+      "tape_win_gains": [
+        0,
+        0
+      ],
+      "wins": {
+        "reference": 0,
+        "reserve": 0
+      }
+    },
+    "0.036:0.6:0.025": {
+      "activation": 0,
+      "actual_city": {
+        "reference": 0,
+        "reserve": 0
+      },
+      "actual_early_points": {
+        "reference": 0,
+        "reserve": 0
+      },
+      "boards": 0,
+      "eligible": false,
+      "strict_contexts": 0,
+      "strict_effect": 0,
+      "tape_win_gains": [
+        0,
+        0
+      ],
+      "wins": {
+        "reference": 0,
+        "reserve": 0
+      }
+    },
+    "0.036:0.6:0.05": {
+      "activation": 0,
+      "actual_city": {
+        "reference": 0,
+        "reserve": 0
+      },
+      "actual_early_points": {
+        "reference": 0,
+        "reserve": 0
+      },
+      "boards": 0,
+      "eligible": false,
+      "strict_contexts": 0,
+      "strict_effect": 0,
+      "tape_win_gains": [
+        0,
+        0
+      ],
+      "wins": {
+        "reference": 0,
+        "reserve": 0
+      }
+    },
+    "0.036:0.6:0.09": {
+      "activation": 0,
+      "actual_city": {
+        "reference": 0,
+        "reserve": 0
+      },
+      "actual_early_points": {
+        "reference": 0,
+        "reserve": 0
+      },
+      "boards": 0,
+      "eligible": false,
+      "strict_contexts": 0,
+      "strict_effect": 0,
+      "tape_win_gains": [
+        0,
+        0
+      ],
+      "wins": {
+        "reference": 0,
+        "reserve": 0
+      }
+    },
+    "0.075:0.07:0.025": {
+      "activation": 8,
+      "actual_city": {
+        "reference": 8,
+        "reserve": 10
+      },
+      "actual_early_points": {
+        "reference": 73,
+        "reserve": 78
+      },
+      "boards": 8,
+      "eligible": false,
+      "strict_contexts": 4,
+      "strict_effect": 0,
+      "tape_win_gains": [
+        -1,
+        -1
+      ],
+      "wins": {
+        "reference": 10,
+        "reserve": 8
+      }
+    },
+    "0.075:0.07:0.05": {
+      "activation": 5,
+      "actual_city": {
+        "reference": 7,
+        "reserve": 8
+      },
+      "actual_early_points": {
+        "reference": 50,
+        "reserve": 54
+      },
+      "boards": 5,
+      "eligible": false,
+      "strict_contexts": 2,
+      "strict_effect": 0,
+      "tape_win_gains": [
+        0,
+        -2
+      ],
+      "wins": {
+        "reference": 5,
+        "reserve": 3
+      }
+    },
+    "0.075:0.07:0.09": {
+      "activation": 2,
+      "actual_city": {
+        "reference": 4,
+        "reserve": 4
+      },
+      "actual_early_points": {
+        "reference": 18,
+        "reserve": 19
+      },
+      "boards": 2,
+      "eligible": false,
+      "strict_contexts": 0,
+      "strict_effect": 0,
+      "tape_win_gains": [
+        -1,
+        -1
+      ],
+      "wins": {
+        "reference": 2,
+        "reserve": 0
+      }
+    },
+    "0.075:0.24:0.025": {
+      "activation": 2,
+      "actual_city": {
+        "reference": 4,
+        "reserve": 4
+      },
+      "actual_early_points": {
+        "reference": 18,
+        "reserve": 19
+      },
+      "boards": 2,
+      "eligible": false,
+      "strict_contexts": 0,
+      "strict_effect": 0,
+      "tape_win_gains": [
+        -1,
+        -1
+      ],
+      "wins": {
+        "reference": 2,
+        "reserve": 0
+      }
+    },
+    "0.075:0.24:0.05": {
+      "activation": 1,
+      "actual_city": {
+        "reference": 2,
+        "reserve": 2
+      },
+      "actual_early_points": {
+        "reference": 10,
+        "reserve": 11
+      },
+      "boards": 1,
+      "eligible": false,
+      "strict_contexts": 0,
+      "strict_effect": 0,
+      "tape_win_gains": [
+        -1,
+        -1
+      ],
+      "wins": {
+        "reference": 2,
+        "reserve": 0
+      }
+    },
+    "0.075:0.24:0.09": {
+      "activation": 0,
+      "actual_city": {
+        "reference": 0,
+        "reserve": 0
+      },
+      "actual_early_points": {
+        "reference": 0,
+        "reserve": 0
+      },
+      "boards": 0,
+      "eligible": false,
+      "strict_contexts": 0,
+      "strict_effect": 0,
+      "tape_win_gains": [
+        0,
+        0
+      ],
+      "wins": {
+        "reference": 0,
+        "reserve": 0
+      }
+    },
+    "0.075:0.6:0.025": {
+      "activation": 0,
+      "actual_city": {
+        "reference": 0,
+        "reserve": 0
+      },
+      "actual_early_points": {
+        "reference": 0,
+        "reserve": 0
+      },
+      "boards": 0,
+      "eligible": false,
+      "strict_contexts": 0,
+      "strict_effect": 0,
+      "tape_win_gains": [
+        0,
+        0
+      ],
+      "wins": {
+        "reference": 0,
+        "reserve": 0
+      }
+    },
+    "0.075:0.6:0.05": {
+      "activation": 0,
+      "actual_city": {
+        "reference": 0,
+        "reserve": 0
+      },
+      "actual_early_points": {
+        "reference": 0,
+        "reserve": 0
+      },
+      "boards": 0,
+      "eligible": false,
+      "strict_contexts": 0,
+      "strict_effect": 0,
+      "tape_win_gains": [
+        0,
+        0
+      ],
+      "wins": {
+        "reference": 0,
+        "reserve": 0
+      }
+    },
+    "0.075:0.6:0.09": {
+      "activation": 0,
+      "actual_city": {
+        "reference": 0,
+        "reserve": 0
+      },
+      "actual_early_points": {
+        "reference": 0,
+        "reserve": 0
+      },
+      "boards": 0,
+      "eligible": false,
+      "strict_contexts": 0,
+      "strict_effect": 0,
+      "tape_win_gains": [
+        0,
+        0
+      ],
+      "wins": {
+        "reference": 0,
+        "reserve": 0
+      }
+    },
+    "0.0:0.07:0.025": {
+      "activation": 7,
+      "actual_city": {
+        "reference": 7,
+        "reserve": 9
+      },
+      "actual_early_points": {
+        "reference": 64,
+        "reserve": 71
+      },
+      "boards": 7,
+      "eligible": false,
+      "strict_contexts": 3,
+      "strict_effect": 0,
+      "tape_win_gains": [
+        -1,
+        -1
+      ],
+      "wins": {
+        "reference": 8,
+        "reserve": 6
+      }
+    },
+    "0.0:0.07:0.05": {
+      "activation": 3,
+      "actual_city": {
+        "reference": 6,
+        "reserve": 6
+      },
+      "actual_early_points": {
+        "reference": 35,
+        "reserve": 37
+      },
+      "boards": 3,
+      "eligible": false,
+      "strict_contexts": 1,
+      "strict_effect": 1,
+      "tape_win_gains": [
+        0,
+        -1
+      ],
+      "wins": {
+        "reference": 3,
+        "reserve": 2
+      }
+    },
+    "0.0:0.07:0.09": {
+      "activation": 1,
+      "actual_city": {
+        "reference": 2,
+        "reserve": 2
+      },
+      "actual_early_points": {
+        "reference": 10,
+        "reserve": 11
+      },
+      "boards": 1,
+      "eligible": false,
+      "strict_contexts": 0,
+      "strict_effect": 0,
+      "tape_win_gains": [
+        -1,
+        -1
+      ],
+      "wins": {
+        "reference": 2,
+        "reserve": 0
+      }
+    },
+    "0.0:0.24:0.025": {
+      "activation": 1,
+      "actual_city": {
+        "reference": 2,
+        "reserve": 2
+      },
+      "actual_early_points": {
+        "reference": 10,
+        "reserve": 11
+      },
+      "boards": 1,
+      "eligible": false,
+      "strict_contexts": 0,
+      "strict_effect": 0,
+      "tape_win_gains": [
+        -1,
+        -1
+      ],
+      "wins": {
+        "reference": 2,
+        "reserve": 0
+      }
+    },
+    "0.0:0.24:0.05": {
+      "activation": 0,
+      "actual_city": {
+        "reference": 0,
+        "reserve": 0
+      },
+      "actual_early_points": {
+        "reference": 0,
+        "reserve": 0
+      },
+      "boards": 0,
+      "eligible": false,
+      "strict_contexts": 0,
+      "strict_effect": 0,
+      "tape_win_gains": [
+        0,
+        0
+      ],
+      "wins": {
+        "reference": 0,
+        "reserve": 0
+      }
+    },
+    "0.0:0.24:0.09": {
+      "activation": 0,
+      "actual_city": {
+        "reference": 0,
+        "reserve": 0
+      },
+      "actual_early_points": {
+        "reference": 0,
+        "reserve": 0
+      },
+      "boards": 0,
+      "eligible": false,
+      "strict_contexts": 0,
+      "strict_effect": 0,
+      "tape_win_gains": [
+        0,
+        0
+      ],
+      "wins": {
+        "reference": 0,
+        "reserve": 0
+      }
+    },
+    "0.0:0.6:0.025": {
+      "activation": 0,
+      "actual_city": {
+        "reference": 0,
+        "reserve": 0
+      },
+      "actual_early_points": {
+        "reference": 0,
+        "reserve": 0
+      },
+      "boards": 0,
+      "eligible": false,
+      "strict_contexts": 0,
+      "strict_effect": 0,
+      "tape_win_gains": [
+        0,
+        0
+      ],
+      "wins": {
+        "reference": 0,
+        "reserve": 0
+      }
+    },
+    "0.0:0.6:0.05": {
+      "activation": 0,
+      "actual_city": {
+        "reference": 0,
+        "reserve": 0
+      },
+      "actual_early_points": {
+        "reference": 0,
+        "reserve": 0
+      },
+      "boards": 0,
+      "eligible": false,
+      "strict_contexts": 0,
+      "strict_effect": 0,
+      "tape_win_gains": [
+        0,
+        0
+      ],
+      "wins": {
+        "reference": 0,
+        "reserve": 0
+      }
+    },
+    "0.0:0.6:0.09": {
+      "activation": 0,
+      "actual_city": {
+        "reference": 0,
+        "reserve": 0
+      },
+      "actual_early_points": {
+        "reference": 0,
+        "reserve": 0
+      },
+      "boards": 0,
+      "eligible": false,
+      "strict_contexts": 0,
+      "strict_effect": 0,
+      "tape_win_gains": [
+        0,
+        0
+      ],
+      "wins": {
+        "reference": 0,
+        "reserve": 0
+      }
+    }
+  },
+  "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+  "incumbent": "planning-robust-evolution-70",
+  "incumbent_architecture": "planning-winning-offer-v1",
+  "incumbent_config": {
+    "architecture": "planning-winning-offer-v1",
+    "cards": {
+      "knight": 0.00788,
+      "monopoly": 0,
+      "plenty": 1.55416
+    },
+    "commit_finish": {
+      "budget": 670,
+      "deep": true,
+      "knight": true,
+      "trade": true
+    },
+    "counteroffer": {
+      "breadth": 0,
+      "counter": 2,
+      "risk": 0.3,
+      "urgency": 0.1
+    },
+    "experiment": "https://github.com/ltwalsdorf/catanBot/blob/6e03e73ffb621157887a25adedabcd7ddc8eda2a/experiments/challenger-70-robust-evolution.json",
+    "monopoly": {
+      "conversion": 1.45536,
+      "denial": 0.82973,
+      "early": 1.62195,
+      "patience": 3.91876,
+      "surplus": 0.15845
+    },
+    "parameters": {
+      "army": 0.7981126,
+      "buy_value": 1.8662432,
+      "city_resources": 0.3416097,
+      "diversity": 1.2762725,
+      "production": 1.9129395,
+      "road_award": 0.4234426,
+      "road_reserve": 0.9155768,
+      "road_value": 0.9825945,
+      "robber": 0.4632402,
+      "trade": 0.8806976,
+      "trade_rival": 0.1920841
+    },
+    "snake": {
+      "city": 1.61618,
+      "floor": 0.07579,
+      "forecast": 1.25084,
+      "port": 0.28155,
+      "road": 0.05037,
+      "synergy": 0.46095
+    },
+    "trade_defense": {
+      "immediate_threat": 0,
+      "loss": 14,
+      "opponent": 0,
+      "own_build": 0,
+      "reserve": 0
+    },
+    "trade_premium": {
+      "minimum": 1.08527,
+      "opening": 2.31123,
+      "premium": 0.34115,
+      "protection": 1.58656,
+      "scarcity": 0.90677
+    },
+    "winning_offer": {
+      "max_pay": 3,
+      "min_close": 0.12
+    }
+  },
+  "incumbent_config_sha256": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+  "native": {
+    "candidate_actions": {
+      "accept": 15,
+      "bank": 35,
+      "buy": 8,
+      "city": 20,
+      "confirm": 25,
+      "counter": 20,
+      "discard": 19,
+      "end": 146,
+      "knight": 3,
+      "offer": 80,
+      "plenty": 1,
+      "reject": 64,
+      "road": 65,
+      "robber": 31,
+      "roll": 151,
+      "settlement": 37,
+      "verified_override": 60
+    },
+    "diagnostic_only": true,
+    "games": [
+      {
+        "human": 0,
+        "seed": 15666000,
+        "steps": 315,
+        "winner": 1
+      },
+      {
+        "human": 1,
+        "seed": 15666001,
+        "steps": 417,
+        "winner": 2
+      },
+      {
+        "human": 2,
+        "seed": 15666002,
+        "steps": 455,
+        "winner": 1
+      },
+      {
+        "human": 3,
+        "seed": 15666003,
+        "steps": 503,
+        "winner": 3
+      },
+      {
+        "human": 0,
+        "seed": 15666004,
+        "steps": 349,
+        "winner": 1
+      },
+      {
+        "human": 1,
+        "seed": 15666005,
+        "steps": 287,
+        "winner": 0
+      },
+      {
+        "human": 2,
+        "seed": 15666006,
+        "steps": 370,
+        "winner": 0
+      },
+      {
+        "human": 3,
+        "seed": 15666007,
+        "steps": 400,
+        "winner": 0
+      }
+    ],
+    "model_bytes": 1220
+  },
+  "pages_revision": "88264cb04d7c5fa906e11c63d832539a80bcacfe",
+  "pages_tree": "280b5f8668720f7260e185833a8d4686a4a2ff4a",
+  "rules": {
+    "focal_seats": 4,
+    "mirror_ci_floor": -0.03,
+    "normal_dice": true,
+    "panels": {
+      "conservative": [
+        15631000,
+        108,
+        "conservative"
+      ],
+      "mirror": [
+        15641000,
+        256,
+        "mirror"
+      ],
+      "screen": [
+        15621000,
+        108,
+        "strong"
+      ],
+      "strong": [
+        15651000,
+        756,
+        "strong"
+      ]
+    },
+    "screen_gain": 0.015,
+    "strict_opponents": "reject or cancel giving away net cards",
+    "strong_ci_floor": 0,
+    "strong_gain": 0.02
+  },
+  "ruleset": "classic-knight-preroll-v1",
+  "simulator_sha256": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+  "smoke": false,
+  "strong_opponents": [
+    "planning-robust-evolution-70",
+    "graph-imitation",
+    "planning"
+  ],
+  "wall_seconds_last_invocation": 169.18
+}
