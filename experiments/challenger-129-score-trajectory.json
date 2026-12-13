@@ -1,0 +1,1097 @@
+{
+  "audit": {
+    "audit_profile": "trajectory",
+    "mixed": {
+      "after_history": 61,
+      "certified_after_legal_accept": 16,
+      "change/bank/buy": 1,
+      "change/bank/road": 4,
+      "change/buy/monopoly": 1,
+      "change/buy/offer": 1,
+      "change/buy/road": 1,
+      "change/city/city": 3,
+      "change/end/road": 3,
+      "change/offer/buy": 1,
+      "change/offer/road": 5,
+      "change/road/bank": 3,
+      "change/road/buy": 3,
+      "change/road/end": 15,
+      "change/road/offer": 2,
+      "change/robber/robber": 15,
+      "change/settlement/settlement": 5,
+      "changed": 63,
+      "games": 96,
+      "matched": 6110,
+      "proofs": 35,
+      "protected_suffix": 48,
+      "wins": 39
+    },
+    "strict": {
+      "after_history": 78,
+      "certified_after_legal_accept": 8,
+      "change/bank/road": 1,
+      "change/city/city": 8,
+      "change/end/road": 5,
+      "change/monopoly/buy": 1,
+      "change/offer/buy": 3,
+      "change/offer/road": 3,
+      "change/road/bank": 5,
+      "change/road/buy": 1,
+      "change/road/end": 27,
+      "change/road/offer": 11,
+      "change/robber/robber": 13,
+      "change/settlement/settlement": 1,
+      "changed": 79,
+      "games": 96,
+      "matched": 6132,
+      "proofs": 28,
+      "protected_suffix": 41,
+      "wins": 29
+    }
+  },
+  "candidate": null,
+  "decision": "reject: no trajectory policy cleared the independent fit criteria",
+  "experiment": "Whole-game trajectory schedules from public score history, with static and snapshot controls",
+  "fingerprints": {
+    "constant": "1b4022e9b49f3a1da110e9e29e687a25e836676cdfbe3243f060b5892ee5f7e0",
+    "snapshot": "3d99793ce5698d4854445ce991d40e99471135c2231d1df81b44c644a284cce7",
+    "tempo-only": "6d0582a898f6701de3956269334c9de4612d7f47bc478a0e13a5667faad6c929",
+    "trajectory": "7be6d29996b0e3522157a7460a0f3d8da66c6dc5a977304ef92874d3d8e7dd3b",
+    "trajectory-denial": "db87b977b5b1bcdd87f6b653b96f51d0079f6d013ee6283122efe97fb4c4257d",
+    "trajectory-growth": "37214ab4cff80ad585540df5f5dd2a5d752897011413e31e11f498d03026dc7d",
+    "trajectory-light": "3e16ad6d221b32d873112bbcda4b5d23b91d577086ed16462a8a6d36b19e328a"
+  },
+  "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+  "incumbent": "planning-robust-evolution-70",
+  "incumbent_architecture": "planning-winning-offer-v1",
+  "incumbent_config": {
+    "architecture": "planning-winning-offer-v1",
+    "cards": {
+      "knight": 0.00788,
+      "monopoly": 0,
+      "plenty": 1.55416
+    },
+    "commit_finish": {
+      "budget": 670,
+      "deep": true,
+      "knight": true,
+      "trade": true
+    },
+    "counteroffer": {
+      "breadth": 0,
+      "counter": 2,
+      "risk": 0.3,
+      "urgency": 0.1
+    },
+    "experiment": "https://github.com/ltwalsdorf/catanBot/blob/6e03e73ffb621157887a25adedabcd7ddc8eda2a/experiments/challenger-70-robust-evolution.json",
+    "monopoly": {
+      "conversion": 1.45536,
+      "denial": 0.82973,
+      "early": 1.62195,
+      "patience": 3.91876,
+      "surplus": 0.15845
+    },
+    "parameters": {
+      "army": 0.7981126,
+      "buy_value": 1.8662432,
+      "city_resources": 0.3416097,
+      "diversity": 1.2762725,
+      "production": 1.9129395,
+      "road_award": 0.4234426,
+      "road_reserve": 0.9155768,
+      "road_value": 0.9825945,
+      "robber": 0.4632402,
+      "trade": 0.8806976,
+      "trade_rival": 0.1920841
+    },
+    "snake": {
+      "city": 1.61618,
+      "floor": 0.07579,
+      "forecast": 1.25084,
+      "port": 0.28155,
+      "road": 0.05037,
+      "synergy": 0.46095
+    },
+    "trade_defense": {
+      "immediate_threat": 0,
+      "loss": 14,
+      "opponent": 0,
+      "own_build": 0,
+      "reserve": 0
+    },
+    "trade_premium": {
+      "minimum": 1.08527,
+      "opening": 2.31123,
+      "premium": 0.34115,
+      "protection": 1.58656,
+      "scarcity": 0.90677
+    },
+    "winning_offer": {
+      "max_pay": 3,
+      "min_close": 0.12
+    }
+  },
+  "incumbent_config_sha256": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+  "native": {
+    "candidate_actions": {
+      "accept": 5,
+      "bank": 13,
+      "buy": 18,
+      "city": 6,
+      "confirm": 11,
+      "counter": 6,
+      "discard": 5,
+      "end": 71,
+      "knight": 10,
+      "offer": 44,
+      "plenty": 1,
+      "reject": 22,
+      "road": 32,
+      "roads": 3,
+      "robber": 20,
+      "roll": 73,
+      "settlement": 20
+    },
+    "diagnostic_only": true,
+    "games": [
+      {
+        "human": 0,
+        "seed": 15066000,
+        "steps": 636,
+        "winner": 0
+      },
+      {
+        "human": 1,
+        "seed": 15066001,
+        "steps": 183,
+        "winner": 0
+      },
+      {
+        "human": 2,
+        "seed": 15066002,
+        "steps": 472,
+        "winner": 3
+      },
+      {
+        "human": 3,
+        "seed": 15066003,
+        "steps": 147,
+        "winner": 0
+      }
+    ],
+    "model_bytes": 1198
+  },
+  "pages_revision": "c5c69da7301d5cfb60dd5cfd59ecd62dc75e6dfc",
+  "pages_tree": "280b5f8668720f7260e185833a8d4686a4a2ff4a",
+  "probe_mirror": {
+    "summary": {
+      "constant": {
+        "ci95": [
+          0.16777777777777775,
+          0.27666666666666667
+        ],
+        "games": 72,
+        "mean_vp": 6.861111111111111,
+        "rate": 0.2222222222222222,
+        "unfinished": 0,
+        "wins": 16
+      },
+      "incumbent": {
+        "ci95": [
+          0.25,
+          0.25
+        ],
+        "games": 72,
+        "mean_vp": 6.972222222222222,
+        "rate": 0.25,
+        "unfinished": 0,
+        "wins": 18
+      },
+      "snapshot": {
+        "ci95": [
+          0.23666666666666666,
+          0.2911111111111111
+        ],
+        "games": 72,
+        "mean_vp": 7.041666666666667,
+        "rate": 0.2638888888888889,
+        "unfinished": 0,
+        "wins": 19
+      },
+      "tempo-only": {
+        "ci95": [
+          0.12732563811822623,
+          0.23378547299288488
+        ],
+        "games": 72,
+        "mean_vp": 6.708333333333333,
+        "rate": 0.18055555555555555,
+        "unfinished": 0,
+        "wins": 13
+      },
+      "trajectory": {
+        "ci95": [
+          0.16777777777777775,
+          0.27666666666666667
+        ],
+        "games": 72,
+        "mean_vp": 6.888888888888889,
+        "rate": 0.2222222222222222,
+        "unfinished": 0,
+        "wins": 16
+      },
+      "trajectory-denial": {
+        "ci95": [
+          0.19397712885344712,
+          0.3060228711465529
+        ],
+        "games": 72,
+        "mean_vp": 7.097222222222222,
+        "rate": 0.25,
+        "unfinished": 0,
+        "wins": 18
+      },
+      "trajectory-growth": {
+        "ci95": [
+          0.16404336486202437,
+          0.2526233018046423
+        ],
+        "games": 72,
+        "mean_vp": 6.805555555555555,
+        "rate": 0.20833333333333334,
+        "unfinished": 0,
+        "wins": 15
+      },
+      "trajectory-light": {
+        "ci95": [
+          0.18487364145785362,
+          0.2595708029865908
+        ],
+        "games": 72,
+        "mean_vp": 6.916666666666667,
+        "rate": 0.2222222222222222,
+        "unfinished": 0,
+        "wins": 16
+      }
+    }
+  },
+  "probe_mixed": {
+    "summary": {
+      "constant": {
+        "ci95": [
+          0.2962691697390308,
+          0.47039749692763594
+        ],
+        "games": 120,
+        "mean_vp": 7.8,
+        "rate": 0.38333333333333336,
+        "unfinished": 0,
+        "wins": 46
+      },
+      "incumbent": {
+        "ci95": [
+          0.37654488272845577,
+          0.5067884506048775
+        ],
+        "games": 120,
+        "mean_vp": 8.066666666666666,
+        "rate": 0.44166666666666665,
+        "unfinished": 0,
+        "wins": 53
+      },
+      "snapshot": {
+        "ci95": [
+          0.37147154200739746,
+          0.49519512465926924
+        ],
+        "games": 120,
+        "mean_vp": 8.041666666666666,
+        "rate": 0.43333333333333335,
+        "unfinished": 0,
+        "wins": 52
+      },
+      "tempo-only": {
+        "ci95": [
+          0.3915379116901516,
+          0.525128754976515
+        ],
+        "games": 120,
+        "mean_vp": 8.041666666666666,
+        "rate": 0.4583333333333333,
+        "unfinished": 0,
+        "wins": 55
+      },
+      "trajectory": {
+        "ci95": [
+          0.37243660985401106,
+          0.5108967234793222
+        ],
+        "games": 120,
+        "mean_vp": 7.991666666666666,
+        "rate": 0.44166666666666665,
+        "unfinished": 0,
+        "wins": 53
+      },
+      "trajectory-denial": {
+        "ci95": [
+          0.37243660985401106,
+          0.5108967234793222
+        ],
+        "games": 120,
+        "mean_vp": 8.025,
+        "rate": 0.44166666666666665,
+        "unfinished": 0,
+        "wins": 53
+      },
+      "trajectory-growth": {
+        "ci95": [
+          0.40711173818726815,
+          0.5428882618127318
+        ],
+        "games": 120,
+        "mean_vp": 8.108333333333333,
+        "rate": 0.475,
+        "unfinished": 0,
+        "wins": 57
+      },
+      "trajectory-light": {
+        "ci95": [
+          0.3621790539360651,
+          0.4878209460639349
+        ],
+        "games": 120,
+        "mean_vp": 8.016666666666667,
+        "rate": 0.425,
+        "unfinished": 0,
+        "wins": 51
+      }
+    }
+  },
+  "probe_rank": {
+    "constant": {
+      "eligible": true,
+      "fitness": -0.053685555555555556,
+      "mirror": {
+        "control_wins": 18,
+        "gain": -0.027777777777777776,
+        "games": 72,
+        "unfinished": 0,
+        "vp": -0.1111111111111111,
+        "wins": 16
+      },
+      "mixed": {
+        "control_wins": 53,
+        "gain": -0.058333333333333334,
+        "games": 120,
+        "unfinished": 0,
+        "vp": -0.26666666666666666,
+        "wins": 46
+      },
+      "strict": {
+        "control_wins": 20,
+        "gain": 0.013888888888888888,
+        "games": 72,
+        "unfinished": 0,
+        "vp": 0.08333333333333333,
+        "wins": 21
+      }
+    },
+    "snapshot": {
+      "eligible": true,
+      "fitness": 0.0012188888888888891,
+      "mirror": {
+        "control_wins": 18,
+        "gain": 0.013888888888888888,
+        "games": 72,
+        "unfinished": 0,
+        "vp": 0.06944444444444445,
+        "wins": 19
+      },
+      "mixed": {
+        "control_wins": 53,
+        "gain": -0.008333333333333333,
+        "games": 120,
+        "unfinished": 0,
+        "vp": -0.025,
+        "wins": 52
+      },
+      "strict": {
+        "control_wins": 20,
+        "gain": 0.027777777777777776,
+        "games": 72,
+        "unfinished": 0,
+        "vp": -0.013888888888888888,
+        "wins": 22
+      }
+    },
+    "tempo-only": {
+      "eligible": true,
+      "fitness": -0.013281111111111113,
+      "mirror": {
+        "control_wins": 18,
+        "gain": -0.06944444444444445,
+        "games": 72,
+        "unfinished": 0,
+        "vp": -0.2638888888888889,
+        "wins": 13
+      },
+      "mixed": {
+        "control_wins": 53,
+        "gain": 0.016666666666666666,
+        "games": 120,
+        "unfinished": 0,
+        "vp": -0.025,
+        "wins": 55
+      },
+      "strict": {
+        "control_wins": 20,
+        "gain": 0.041666666666666664,
+        "games": 72,
+        "unfinished": 0,
+        "vp": 0.1111111111111111,
+        "wins": 23
+      }
+    },
+    "trajectory": {
+      "eligible": true,
+      "fitness": -0.010215555555555556,
+      "mirror": {
+        "control_wins": 18,
+        "gain": -0.027777777777777776,
+        "games": 72,
+        "unfinished": 0,
+        "vp": -0.08333333333333333,
+        "wins": 16
+      },
+      "mixed": {
+        "control_wins": 53,
+        "gain": 0.0,
+        "games": 120,
+        "unfinished": 0,
+        "vp": -0.075,
+        "wins": 53
+      },
+      "strict": {
+        "control_wins": 20,
+        "gain": 0.013888888888888888,
+        "games": 72,
+        "unfinished": 0,
+        "vp": 0.0,
+        "wins": 21
+      }
+    },
+    "trajectory-denial": {
+      "eligible": true,
+      "fitness": 8.888888888888892e-05,
+      "mirror": {
+        "control_wins": 18,
+        "gain": 0.0,
+        "games": 72,
+        "unfinished": 0,
+        "vp": 0.125,
+        "wins": 18
+      },
+      "mixed": {
+        "control_wins": 53,
+        "gain": 0.0,
+        "games": 120,
+        "unfinished": 0,
+        "vp": -0.041666666666666664,
+        "wins": 53
+      },
+      "strict": {
+        "control_wins": 20,
+        "gain": 0.0,
+        "games": 72,
+        "unfinished": 0,
+        "vp": 0.05555555555555555,
+        "wins": 20
+      }
+    },
+    "trajectory-growth": {
+      "eligible": true,
+      "fitness": 0.0066500000000000005,
+      "mirror": {
+        "control_wins": 18,
+        "gain": -0.041666666666666664,
+        "games": 72,
+        "unfinished": 0,
+        "vp": -0.16666666666666666,
+        "wins": 15
+      },
+      "mixed": {
+        "control_wins": 53,
+        "gain": 0.03333333333333333,
+        "games": 120,
+        "unfinished": 0,
+        "vp": 0.041666666666666664,
+        "wins": 57
+      },
+      "strict": {
+        "control_wins": 20,
+        "gain": 0.027777777777777776,
+        "games": 72,
+        "unfinished": 0,
+        "vp": -0.05555555555555555,
+        "wins": 22
+      }
+    },
+    "trajectory-light": {
+      "eligible": true,
+      "fitness": -0.019984444444444444,
+      "mirror": {
+        "control_wins": 18,
+        "gain": -0.027777777777777776,
+        "games": 72,
+        "unfinished": 0,
+        "vp": -0.05555555555555555,
+        "wins": 16
+      },
+      "mixed": {
+        "control_wins": 53,
+        "gain": -0.016666666666666666,
+        "games": 120,
+        "unfinished": 0,
+        "vp": -0.05,
+        "wins": 51
+      },
+      "strict": {
+        "control_wins": 20,
+        "gain": 0.013888888888888888,
+        "games": 72,
+        "unfinished": 0,
+        "vp": 0.041666666666666664,
+        "wins": 21
+      }
+    }
+  },
+  "probe_strict": {
+    "summary": {
+      "constant": {
+        "ci95": [
+          0.21000000000000002,
+          0.37333333333333335
+        ],
+        "games": 72,
+        "mean_vp": 7.5,
+        "rate": 0.2916666666666667,
+        "unfinished": 0,
+        "wins": 21
+      },
+      "incumbent": {
+        "ci95": [
+          0.18164598431759765,
+          0.3739095712379579
+        ],
+        "games": 72,
+        "mean_vp": 7.416666666666667,
+        "rate": 0.2777777777777778,
+        "unfinished": 0,
+        "wins": 20
+      },
+      "snapshot": {
+        "ci95": [
+          0.21218410364463408,
+          0.3989270074664771
+        ],
+        "games": 72,
+        "mean_vp": 7.402777777777778,
+        "rate": 0.3055555555555556,
+        "unfinished": 0,
+        "wins": 22
+      },
+      "tempo-only": {
+        "ci95": [
+          0.23260397434184882,
+          0.40628491454704
+        ],
+        "games": 72,
+        "mean_vp": 7.527777777777778,
+        "rate": 0.3194444444444444,
+        "unfinished": 0,
+        "wins": 23
+      },
+      "trajectory": {
+        "ci95": [
+          0.2008992413963855,
+          0.3824340919369479
+        ],
+        "games": 72,
+        "mean_vp": 7.416666666666667,
+        "rate": 0.2916666666666667,
+        "unfinished": 0,
+        "wins": 21
+      },
+      "trajectory-denial": {
+        "ci95": [
+          0.18164598431759765,
+          0.3739095712379579
+        ],
+        "games": 72,
+        "mean_vp": 7.472222222222222,
+        "rate": 0.2777777777777778,
+        "unfinished": 0,
+        "wins": 20
+      },
+      "trajectory-growth": {
+        "ci95": [
+          0.21218410364463408,
+          0.3989270074664771
+        ],
+        "games": 72,
+        "mean_vp": 7.361111111111111,
+        "rate": 0.3055555555555556,
+        "unfinished": 0,
+        "wins": 22
+      },
+      "trajectory-light": {
+        "ci95": [
+          0.19263128644349736,
+          0.390702046889836
+        ],
+        "games": 72,
+        "mean_vp": 7.458333333333333,
+        "rate": 0.2916666666666667,
+        "unfinished": 0,
+        "wins": 21
+      }
+    }
+  },
+  "raw_data": {
+    "board_columns": [
+      "board_seed",
+      "wins",
+      "games",
+      "unfinished",
+      "focal_points_sum"
+    ],
+    "bytes": 2406,
+    "path": "experiments/challenger-129-score-trajectory.boards.json.gz",
+    "raw_sha256": "0d066dc131952d31be61ed1d7cf51ed16dd665a0f294978d19e74c2f3db7dc03",
+    "sha256": "472196a62aad0d07058bf6a475b893e2fd53f334a9bb9b1800e118040152db21"
+  },
+  "rules": {
+    "lower_fit": -0.025,
+    "mirror_lower": -0.03,
+    "mixed_fit": 0.012,
+    "normal_dice": true,
+    "panels": {
+      "conservative": [
+        15031000,
+        108,
+        "conservative"
+      ],
+      "mirror": [
+        15041000,
+        256,
+        "mirror"
+      ],
+      "probe_mirror": [
+        15013000,
+        18,
+        "mirror"
+      ],
+      "probe_mixed": [
+        15011000,
+        30,
+        "strong"
+      ],
+      "probe_strict": [
+        15012000,
+        18,
+        "conservative"
+      ],
+      "screen": [
+        15021000,
+        108,
+        "strong"
+      ],
+      "select_mirror": [
+        15017000,
+        28,
+        "mirror"
+      ],
+      "select_mixed": [
+        15015000,
+        48,
+        "strong"
+      ],
+      "select_strict": [
+        15016000,
+        30,
+        "conservative"
+      ],
+      "strong": [
+        15051000,
+        756,
+        "strong"
+      ]
+    },
+    "pooled_fit": 0.013,
+    "profiles": {
+      "constant": [
+        "constant",
+        0.95,
+        0.88,
+        0.58,
+        0.82,
+        1.0
+      ],
+      "snapshot": [
+        "snapshot",
+        0.95,
+        0.88,
+        0.58,
+        0.82,
+        1.0
+      ],
+      "tempo-only": [
+        "tempo-only",
+        0.95,
+        0.88,
+        0.58,
+        0.82,
+        1.0
+      ],
+      "trajectory": [
+        "trajectory",
+        0.95,
+        0.88,
+        0.58,
+        0.82,
+        1.0
+      ],
+      "trajectory-denial": [
+        "trajectory",
+        0.5,
+        0.9,
+        0.36,
+        1.45,
+        1.1
+      ],
+      "trajectory-growth": [
+        "trajectory",
+        1.48,
+        0.35,
+        0.93,
+        0.82,
+        1.0
+      ],
+      "trajectory-light": [
+        "trajectory",
+        0.95,
+        0.88,
+        0.58,
+        0.82,
+        0.56
+      ]
+    },
+    "screen": 0.015,
+    "strong": 0.02,
+    "weights": [
+      0.6,
+      0.2,
+      0.2
+    ]
+  },
+  "ruleset": "classic-knight-preroll-v1",
+  "select_mirror": {
+    "summary": {
+      "constant": {
+        "ci95": [
+          0.20649151126468923,
+          0.32922277444959647
+        ],
+        "games": 112,
+        "mean_vp": 7.098214285714286,
+        "rate": 0.26785714285714285,
+        "unfinished": 0,
+        "wins": 30
+      },
+      "incumbent": {
+        "ci95": [
+          0.25,
+          0.25
+        ],
+        "games": 112,
+        "mean_vp": 7.071428571428571,
+        "rate": 0.25,
+        "unfinished": 0,
+        "wins": 28
+      },
+      "snapshot": {
+        "ci95": [
+          0.18771422905026985,
+          0.2944286280925873
+        ],
+        "games": 112,
+        "mean_vp": 7.0,
+        "rate": 0.24107142857142858,
+        "unfinished": 0,
+        "wins": 27
+      },
+      "trajectory": {
+        "ci95": [
+          0.18901299295126497,
+          0.27527272133444936
+        ],
+        "games": 112,
+        "mean_vp": 7.008928571428571,
+        "rate": 0.23214285714285715,
+        "unfinished": 0,
+        "wins": 26
+      },
+      "trajectory-growth": {
+        "ci95": [
+          0.20557137190741273,
+          0.3122857709497302
+        ],
+        "games": 112,
+        "mean_vp": 7.035714285714286,
+        "rate": 0.25892857142857145,
+        "unfinished": 0,
+        "wins": 29
+      }
+    }
+  },
+  "select_mixed": {
+    "summary": {
+      "constant": {
+        "ci95": [
+          0.34074860205246055,
+          0.4821680646142061
+        ],
+        "games": 192,
+        "mean_vp": 8.114583333333334,
+        "rate": 0.4114583333333333,
+        "unfinished": 0,
+        "wins": 79
+      },
+      "incumbent": {
+        "ci95": [
+          0.3578736340384557,
+          0.46504303262821095
+        ],
+        "games": 192,
+        "mean_vp": 8.0625,
+        "rate": 0.4114583333333333,
+        "unfinished": 0,
+        "wins": 79
+      },
+      "snapshot": {
+        "ci95": [
+          0.3456458891781721,
+          0.4460207774884945
+        ],
+        "games": 192,
+        "mean_vp": 8.036458333333334,
+        "rate": 0.3958333333333333,
+        "unfinished": 0,
+        "wins": 76
+      },
+      "trajectory": {
+        "ci95": [
+          0.3266119776264843,
+          0.4233880223735157
+        ],
+        "games": 192,
+        "mean_vp": 7.78125,
+        "rate": 0.375,
+        "unfinished": 0,
+        "wins": 72
+      },
+      "trajectory-growth": {
+        "ci95": [
+          0.3349648443302182,
+          0.43586848900311514
+        ],
+        "games": 192,
+        "mean_vp": 7.854166666666667,
+        "rate": 0.3854166666666667,
+        "unfinished": 0,
+        "wins": 74
+      }
+    }
+  },
+  "select_rank": {
+    "constant": {
+      "eligible": false,
+      "fitness": 0.011130952380952382,
+      "mirror": {
+        "control_wins": 28,
+        "gain": 0.017857142857142856,
+        "games": 112,
+        "unfinished": 0,
+        "vp": 0.026785714285714284,
+        "wins": 30
+      },
+      "mixed": {
+        "control_wins": 79,
+        "gain": 0.0,
+        "games": 192,
+        "unfinished": 0,
+        "vp": 0.052083333333333336,
+        "wins": 79
+      },
+      "strict": {
+        "control_wins": 37,
+        "gain": 0.03333333333333333,
+        "games": 120,
+        "unfinished": 0,
+        "vp": 0.375,
+        "wins": 41
+      }
+    },
+    "snapshot": {
+      "eligible": false,
+      "fitness": -0.017079583333333332,
+      "mirror": {
+        "control_wins": 28,
+        "gain": -0.008928571428571428,
+        "games": 112,
+        "unfinished": 0,
+        "vp": -0.07142857142857142,
+        "wins": 27
+      },
+      "mixed": {
+        "control_wins": 79,
+        "gain": -0.015625,
+        "games": 192,
+        "unfinished": 0,
+        "vp": -0.026041666666666668,
+        "wins": 76
+      },
+      "strict": {
+        "control_wins": 37,
+        "gain": -0.008333333333333333,
+        "games": 120,
+        "unfinished": 0,
+        "vp": -0.06666666666666667,
+        "wins": 36
+      }
+    },
+    "trajectory": {
+      "eligible": false,
+      "fitness": -0.02741101190476191,
+      "mirror": {
+        "control_wins": 28,
+        "gain": -0.017857142857142856,
+        "games": 112,
+        "unfinished": 0,
+        "vp": -0.0625,
+        "wins": 26
+      },
+      "mixed": {
+        "control_wins": 79,
+        "gain": -0.036458333333333336,
+        "games": 192,
+        "unfinished": 0,
+        "vp": -0.28125,
+        "wins": 72
+      },
+      "strict": {
+        "control_wins": 37,
+        "gain": 0.041666666666666664,
+        "games": 120,
+        "unfinished": 0,
+        "vp": 0.16666666666666666,
+        "wins": 42
+      }
+    },
+    "trajectory-growth": {
+      "eligible": false,
+      "fitness": -0.012793511904761905,
+      "mirror": {
+        "control_wins": 28,
+        "gain": 0.008928571428571428,
+        "games": 112,
+        "unfinished": 0,
+        "vp": -0.03571428571428571,
+        "wins": 29
+      },
+      "mixed": {
+        "control_wins": 79,
+        "gain": -0.026041666666666668,
+        "games": 192,
+        "unfinished": 0,
+        "vp": -0.20833333333333334,
+        "wins": 74
+      },
+      "strict": {
+        "control_wins": 37,
+        "gain": 0.041666666666666664,
+        "games": 120,
+        "unfinished": 0,
+        "vp": 0.175,
+        "wins": 42
+      }
+    }
+  },
+  "select_strict": {
+    "summary": {
+      "constant": {
+        "ci95": [
+          0.2732385294591858,
+          0.41009480387414754
+        ],
+        "games": 120,
+        "mean_vp": 7.641666666666667,
+        "rate": 0.3416666666666667,
+        "unfinished": 0,
+        "wins": 41
+      },
+      "incumbent": {
+        "ci95": [
+          0.2315433026505648,
+          0.3851233640161019
+        ],
+        "games": 120,
+        "mean_vp": 7.266666666666667,
+        "rate": 0.30833333333333335,
+        "unfinished": 0,
+        "wins": 37
+      },
+      "snapshot": {
+        "ci95": [
+          0.22796967433023813,
+          0.37203032566976185
+        ],
+        "games": 120,
+        "mean_vp": 7.2,
+        "rate": 0.3,
+        "unfinished": 0,
+        "wins": 36
+      },
+      "trajectory": {
+        "ci95": [
+          0.28110294202434216,
+          0.4188970579756578
+        ],
+        "games": 120,
+        "mean_vp": 7.433333333333334,
+        "rate": 0.35,
+        "unfinished": 0,
+        "wins": 42
+      },
+      "trajectory-growth": {
+        "ci95": [
+          0.27720742743459564,
+          0.4227925725654043
+        ],
+        "games": 120,
+        "mean_vp": 7.441666666666666,
+        "rate": 0.35,
+        "unfinished": 0,
+        "wins": 42
+      }
+    }
+  },
+  "simulator_sha256": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+  "smoke": false,
+  "strong_opponents": [
+    "planning-robust-evolution-70",
+    "graph-imitation",
+    "planning"
+  ],
+  "wall_seconds": 274.02
+}
