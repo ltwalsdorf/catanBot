@@ -1,0 +1,30 @@
+{
+  "architecture": "planning-snake-cards-v1",
+  "parameters": {
+    "production": 1.3,
+    "diversity": 1.2,
+    "city_resources": 0.35,
+    "road_value": 0.95,
+    "road_reserve": 0.6,
+    "buy_value": 2.0,
+    "army": 1.05,
+    "road_award": 0.45,
+    "trade": 1.05,
+    "trade_rival": 0.35,
+    "robber": 0.5
+  },
+  "snake": {
+    "forecast": 1.25084,
+    "synergy": 0.46095,
+    "road": 0.05037,
+    "city": 1.61618,
+    "port": 0.28155,
+    "floor": 0.07579
+  },
+  "cards": {
+    "monopoly": 0,
+    "plenty": 1.55416,
+    "knight": 0.00788
+  },
+  "experiment": "https://github.com/ltwalsdorf/catanBot/blob/c1a065d79c00a6bb829c54afd5c19a3264c03733/experiments/challenger-12-snake-cards.json"
+}

@@ -2,6 +2,12 @@
 
 See [MISSION.md](MISSION.md) for the project milestones.
 
+## Live site and training
+
+The public [View and Play site](https://ltwalsdorf.github.io/catanBot/) is served by GitHub Pages from `main`, folder `/docs`. The site has its own [release and calibration notes](docs/PAGES.md). Changes to training code and reports belong on `main` outside `docs/`; write new experiments to [`experiments/`](experiments/). A training commit does not add a bot to the live catalog. Only validated releases change the site models, View history, or Play rankings.
+
+The original dashboard files are kept in [`legacy-dashboard/`](legacy-dashboard/) for reference.
+
 ## Four-player simulator
 
 Run from the repository root with Python 3.12. The simulator uses the standard library.
