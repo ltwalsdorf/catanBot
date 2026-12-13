@@ -1,0 +1,1373 @@
+{
+  "action_kinds": [
+    "city",
+    "settlement",
+    "road",
+    "bank",
+    "buy",
+    "end"
+  ],
+  "audit": {
+    "audit_config": {
+      "table": {
+        "engine:bank:buy:city": 0.045,
+        "engine:bank:end:buy": 0.045,
+        "engine:buy:end:bank": 0.045,
+        "engine:buy:end:buy": 0.045,
+        "engine:city:end:buy": 0.045,
+        "engine:road:end:road": 0.045,
+        "engine:road:end:settlement": 0.045,
+        "engine:settlement:end:buy": 0.045,
+        "engine:trade:buy:city": 0.045,
+        "opening:bank:buy:city": 0.045,
+        "opening:bank:end:buy": 0.045,
+        "opening:buy:end:bank": 0.045,
+        "opening:buy:end:buy": 0.045,
+        "opening:city:end:buy": 0.045,
+        "opening:road:end:road": 0.045,
+        "opening:road:end:settlement": 0.045,
+        "opening:settlement:end:buy": 0.045,
+        "opening:trade:buy:city": 0.045,
+        "race:bank:buy:city": 0.045,
+        "race:bank:end:buy": 0.045,
+        "race:buy:end:bank": 0.045,
+        "race:buy:end:buy": 0.045,
+        "race:city:end:buy": 0.045,
+        "race:road:end:road": 0.045,
+        "race:road:end:settlement": 0.045,
+        "race:settlement:end:buy": 0.045,
+        "race:trade:buy:city": 0.045
+      }
+    },
+    "diagnostic_only": true,
+    "mixed": {
+      "changed": 16,
+      "changed_seat_0": 2,
+      "changed_seat_1": 7,
+      "changed_seat_2": 2,
+      "changed_seat_3": 5,
+      "checked_legal_branches": 32,
+      "games": 96,
+      "matched": 3395,
+      "protected_suffix": 37,
+      "verified_after_legal_accept": 12,
+      "verified_history": 8760,
+      "verified_proofs": 34,
+      "wins": 37
+    },
+    "strict": {
+      "changed": 30,
+      "changed_seat_0": 6,
+      "changed_seat_1": 6,
+      "changed_seat_2": 10,
+      "changed_seat_3": 8,
+      "checked_legal_branches": 60,
+      "games": 96,
+      "matched": 3631,
+      "protected_suffix": 46,
+      "verified_after_legal_accept": 17,
+      "verified_history": 10162,
+      "verified_proofs": 33,
+      "wins": 37
+    }
+  },
+  "calibration_schedule": {
+    "mixed": [
+      15311000,
+      112,
+      false
+    ],
+    "strict": [
+      15314000,
+      80,
+      true
+    ]
+  },
+  "candidate": null,
+  "data": {
+    "alternative_columns": [
+      "kind",
+      "args",
+      "reference_score_gap",
+      "branches"
+    ],
+    "branch_columns": [
+      "winner",
+      "focal_points",
+      "max_rival_points",
+      "terminal_turn",
+      "early_point_gain",
+      "subsequent_own_actions_this_turn"
+    ],
+    "fit_dice": "Two uninterrupted seed-matched dice streams with independent seeded per-game random streams; draw, steals and subsequent other actions can diverge.",
+    "observation_columns": [
+      "turn",
+      "stage",
+      "previous_action",
+      "scores",
+      "reference_kind",
+      "reference_args",
+      "reference_branches",
+      "alternatives"
+    ],
+    "path": "experiments/challenger-132-turn-continuations.paired.json.gz",
+    "raw_sha256": "159f9d59d09e4a1ac3545cedf187aa096debce710976d7a8a55af65fa1934237",
+    "sha256": "66a82fe073a022335dbfcdb809ab42dcd57765bb084352a14303d586cb05e527",
+    "source_columns": [
+      "board_seed",
+      "offset",
+      "focal",
+      "strict",
+      "observation_or_null"
+    ]
+  },
+  "decision": "reject: ordered continuation table failed held terminal performance or exposure",
+  "descriptive": {
+    "fit": {
+      "alternate": 467,
+      "boards": 153,
+      "changed_winner": 438,
+      "descriptive_cluster_range": [
+        -0.04755043227665706,
+        0.01171303074670571
+      ],
+      "early_point_delta": -275,
+      "incumbent": 492,
+      "most_sampled_ordered_transitions": [
+        [
+          "bank:buy:end",
+          {
+            "alternate": 40,
+            "changed_winner": 43,
+            "early_point_delta": -15,
+            "incumbent": 50,
+            "pairs": 132
+          }
+        ],
+        [
+          "bank:road:end",
+          {
+            "alternate": 19,
+            "changed_winner": 16,
+            "early_point_delta": 5,
+            "incumbent": 17,
+            "pairs": 78
+          }
+        ],
+        [
+          "development:bank:end",
+          {
+            "alternate": 21,
+            "changed_winner": 28,
+            "early_point_delta": -9,
+            "incumbent": 21,
+            "pairs": 72
+          }
+        ],
+        [
+          "development:buy:end",
+          {
+            "alternate": 23,
+            "changed_winner": 25,
+            "early_point_delta": -25,
+            "incumbent": 21,
+            "pairs": 62
+          }
+        ],
+        [
+          "bank:settlement:end",
+          {
+            "alternate": 9,
+            "changed_winner": 19,
+            "early_point_delta": -19,
+            "incumbent": 11,
+            "pairs": 44
+          }
+        ],
+        [
+          "bank:settlement:road",
+          {
+            "alternate": 16,
+            "changed_winner": 13,
+            "early_point_delta": -30,
+            "incumbent": 11,
+            "pairs": 42
+          }
+        ],
+        [
+          "road:road:end",
+          {
+            "alternate": 5,
+            "changed_winner": 11,
+            "early_point_delta": 0,
+            "incumbent": 8,
+            "pairs": 36
+          }
+        ],
+        [
+          "development:city:end",
+          {
+            "alternate": 19,
+            "changed_winner": 16,
+            "early_point_delta": -17,
+            "incumbent": 16,
+            "pairs": 36
+          }
+        ],
+        [
+          "buy:bank:end",
+          {
+            "alternate": 7,
+            "changed_winner": 8,
+            "early_point_delta": -2,
+            "incumbent": 12,
+            "pairs": 32
+          }
+        ],
+        [
+          "development:road:end",
+          {
+            "alternate": 10,
+            "changed_winner": 13,
+            "early_point_delta": -7,
+            "incumbent": 12,
+            "pairs": 32
+          }
+        ],
+        [
+          "development:settlement:road",
+          {
+            "alternate": 9,
+            "changed_winner": 10,
+            "early_point_delta": -2,
+            "incumbent": 12,
+            "pairs": 32
+          }
+        ],
+        [
+          "development:settlement:end",
+          {
+            "alternate": 13,
+            "changed_winner": 12,
+            "early_point_delta": -1,
+            "incumbent": 12,
+            "pairs": 32
+          }
+        ],
+        [
+          "bank:buy:bank",
+          {
+            "alternate": 17,
+            "changed_winner": 8,
+            "early_point_delta": -6,
+            "incumbent": 18,
+            "pairs": 32
+          }
+        ],
+        [
+          "trade:buy:end",
+          {
+            "alternate": 9,
+            "changed_winner": 9,
+            "early_point_delta": -3,
+            "incumbent": 10,
+            "pairs": 30
+          }
+        ],
+        [
+          "trade:settlement:road",
+          {
+            "alternate": 11,
+            "changed_winner": 9,
+            "early_point_delta": -21,
+            "incumbent": 17,
+            "pairs": 30
+          }
+        ],
+        [
+          "trade:settlement:end",
+          {
+            "alternate": 13,
+            "changed_winner": 13,
+            "early_point_delta": -13,
+            "incumbent": 17,
+            "pairs": 30
+          }
+        ],
+        [
+          "road:bank:end",
+          {
+            "alternate": 11,
+            "changed_winner": 7,
+            "early_point_delta": 2,
+            "incumbent": 8,
+            "pairs": 28
+          }
+        ],
+        [
+          "trade:road:end",
+          {
+            "alternate": 6,
+            "changed_winner": 3,
+            "early_point_delta": -2,
+            "incumbent": 7,
+            "pairs": 24
+          }
+        ],
+        [
+          "development:buy:bank",
+          {
+            "alternate": 12,
+            "changed_winner": 9,
+            "early_point_delta": -11,
+            "incumbent": 8,
+            "pairs": 24
+          }
+        ],
+        [
+          "development:city:buy",
+          {
+            "alternate": 11,
+            "changed_winner": 6,
+            "early_point_delta": -6,
+            "incumbent": 12,
+            "pairs": 24
+          }
+        ],
+        [
+          "road:end:bank",
+          {
+            "alternate": 7,
+            "changed_winner": 9,
+            "early_point_delta": -5,
+            "incumbent": 6,
+            "pairs": 22
+          }
+        ],
+        [
+          "buy:end:bank",
+          {
+            "alternate": 8,
+            "changed_winner": 4,
+            "early_point_delta": -2,
+            "incumbent": 9,
+            "pairs": 22
+          }
+        ],
+        [
+          "buy:road:end",
+          {
+            "alternate": 5,
+            "changed_winner": 4,
+            "early_point_delta": -3,
+            "incumbent": 4,
+            "pairs": 20
+          }
+        ],
+        [
+          "city:bank:end",
+          {
+            "alternate": 8,
+            "changed_winner": 8,
+            "early_point_delta": -3,
+            "incumbent": 9,
+            "pairs": 20
+          }
+        ]
+      ],
+      "pairs": 1370,
+      "source_coverage": {
+        "sources": 612,
+        "supported": 473
+      }
+    },
+    "held": {
+      "alternate": 138,
+      "boards": 39,
+      "changed_winner": 109,
+      "descriptive_cluster_range": [
+        -0.05339805825242718,
+        0.05813953488372093
+      ],
+      "early_point_delta": -70,
+      "incumbent": 137,
+      "most_sampled_ordered_transitions": [
+        [
+          "bank:buy:end",
+          {
+            "alternate": 17,
+            "changed_winner": 12,
+            "early_point_delta": -4,
+            "incumbent": 16,
+            "pairs": 34
+          }
+        ],
+        [
+          "bank:road:end",
+          {
+            "alternate": 6,
+            "changed_winner": 5,
+            "early_point_delta": 4,
+            "incumbent": 4,
+            "pairs": 32
+          }
+        ],
+        [
+          "trade:buy:end",
+          {
+            "alternate": 7,
+            "changed_winner": 11,
+            "early_point_delta": -2,
+            "incumbent": 6,
+            "pairs": 24
+          }
+        ],
+        [
+          "bank:settlement:road",
+          {
+            "alternate": 5,
+            "changed_winner": 5,
+            "early_point_delta": -12,
+            "incumbent": 5,
+            "pairs": 22
+          }
+        ],
+        [
+          "bank:settlement:end",
+          {
+            "alternate": 6,
+            "changed_winner": 6,
+            "early_point_delta": -7,
+            "incumbent": 5,
+            "pairs": 22
+          }
+        ],
+        [
+          "trade:settlement:road",
+          {
+            "alternate": 5,
+            "changed_winner": 5,
+            "early_point_delta": -8,
+            "incumbent": 7,
+            "pairs": 16
+          }
+        ],
+        [
+          "trade:settlement:end",
+          {
+            "alternate": 4,
+            "changed_winner": 4,
+            "early_point_delta": -3,
+            "incumbent": 7,
+            "pairs": 16
+          }
+        ],
+        [
+          "development:bank:end",
+          {
+            "alternate": 4,
+            "changed_winner": 7,
+            "early_point_delta": -7,
+            "incumbent": 6,
+            "pairs": 16
+          }
+        ],
+        [
+          "development:road:end",
+          {
+            "alternate": 9,
+            "changed_winner": 3,
+            "early_point_delta": -1,
+            "incumbent": 8,
+            "pairs": 12
+          }
+        ],
+        [
+          "development:buy:end",
+          {
+            "alternate": 1,
+            "changed_winner": 4,
+            "early_point_delta": 2,
+            "incumbent": 2,
+            "pairs": 12
+          }
+        ],
+        [
+          "bank:settlement:buy",
+          {
+            "alternate": 3,
+            "changed_winner": 3,
+            "early_point_delta": 1,
+            "incumbent": 4,
+            "pairs": 12
+          }
+        ],
+        [
+          "road:road:end",
+          {
+            "alternate": 3,
+            "changed_winner": 2,
+            "early_point_delta": 1,
+            "incumbent": 2,
+            "pairs": 12
+          }
+        ],
+        [
+          "development:settlement:road",
+          {
+            "alternate": 5,
+            "changed_winner": 2,
+            "early_point_delta": -2,
+            "incumbent": 5,
+            "pairs": 12
+          }
+        ],
+        [
+          "development:settlement:end",
+          {
+            "alternate": 5,
+            "changed_winner": 2,
+            "early_point_delta": -1,
+            "incumbent": 5,
+            "pairs": 12
+          }
+        ],
+        [
+          "bank:buy:bank",
+          {
+            "alternate": 3,
+            "changed_winner": 3,
+            "early_point_delta": -1,
+            "incumbent": 4,
+            "pairs": 10
+          }
+        ],
+        [
+          "development:settlement:buy",
+          {
+            "alternate": 4,
+            "changed_winner": 2,
+            "early_point_delta": -1,
+            "incumbent": 5,
+            "pairs": 10
+          }
+        ],
+        [
+          "bank:city:end",
+          {
+            "alternate": 4,
+            "changed_winner": 3,
+            "early_point_delta": -1,
+            "incumbent": 5,
+            "pairs": 6
+          }
+        ],
+        [
+          "trade:settlement:bank",
+          {
+            "alternate": 3,
+            "changed_winner": 0,
+            "early_point_delta": -4,
+            "incumbent": 3,
+            "pairs": 6
+          }
+        ],
+        [
+          "road:end:bank",
+          {
+            "alternate": 1,
+            "changed_winner": 1,
+            "early_point_delta": 0,
+            "incumbent": 1,
+            "pairs": 6
+          }
+        ],
+        [
+          "city:bank:end",
+          {
+            "alternate": 5,
+            "changed_winner": 1,
+            "early_point_delta": -1,
+            "incumbent": 6,
+            "pairs": 6
+          }
+        ],
+        [
+          "development:city:end",
+          {
+            "alternate": 0,
+            "changed_winner": 4,
+            "early_point_delta": 0,
+            "incumbent": 2,
+            "pairs": 6
+          }
+        ],
+        [
+          "road:bank:end",
+          {
+            "alternate": 2,
+            "changed_winner": 1,
+            "early_point_delta": -6,
+            "incumbent": 3,
+            "pairs": 6
+          }
+        ],
+        [
+          "bank:city:buy",
+          {
+            "alternate": 4,
+            "changed_winner": 1,
+            "early_point_delta": 0,
+            "incumbent": 3,
+            "pairs": 4
+          }
+        ],
+        [
+          "development:road:bank",
+          {
+            "alternate": 3,
+            "changed_winner": 0,
+            "early_point_delta": 1,
+            "incumbent": 3,
+            "pairs": 4
+          }
+        ]
+      ],
+      "pairs": 402,
+      "source_coverage": {
+        "sources": 156,
+        "supported": 128
+      }
+    }
+  },
+  "experiment": "Observed prior own action and paired terminal continuation choices",
+  "fit_counts": {
+    "branch_games": 2974,
+    "changed_winner": 547,
+    "distinct_transitions": 189,
+    "held": 128,
+    "pair_tapes": 1772,
+    "sources": 768,
+    "train": 473,
+    "unsupported": 167
+  },
+  "fit_diagnostics": {
+    "history:18:0.025": {
+      "activation": 17,
+      "boards": 13,
+      "keys": {
+        "engine:bank:settlement:road": 5,
+        "engine:development:city:end": 1,
+        "engine:development:settlement:road": 2,
+        "opening:development:city:end": 2,
+        "race:bank:buy:bank": 3,
+        "race:development:bank:end": 3,
+        "race:settlement:bank:end": 1
+      },
+      "margin": -0.7941176470588235,
+      "strict_count": 11,
+      "strict_win": 0.0,
+      "table_size": 13,
+      "tapes": [
+        -0.058823529411764705,
+        -0.058823529411764705
+      ],
+      "win_gain": -0.058823529411764705
+    },
+    "history:18:0.055": {
+      "activation": 8,
+      "boards": 7,
+      "keys": {
+        "engine:bank:settlement:road": 5,
+        "engine:development:city:end": 1,
+        "opening:development:city:end": 2
+      },
+      "margin": -0.9375,
+      "strict_count": 5,
+      "strict_win": 0.1,
+      "table_size": 3,
+      "tapes": [
+        0.0,
+        -0.125
+      ],
+      "win_gain": -0.0625
+    },
+    "history:18:0.095": {
+      "activation": 0,
+      "boards": 0,
+      "keys": {},
+      "margin": 0.0,
+      "strict_count": 0,
+      "strict_win": 0.0,
+      "table_size": 0,
+      "tapes": [
+        0.0,
+        0.0
+      ],
+      "win_gain": 0.0
+    },
+    "history:36:0.025": {
+      "activation": 4,
+      "boards": 4,
+      "keys": {
+        "engine:development:city:end": 1,
+        "opening:development:city:end": 2,
+        "race:settlement:bank:end": 1
+      },
+      "margin": -2.125,
+      "strict_count": 1,
+      "strict_win": 0.0,
+      "table_size": 4,
+      "tapes": [
+        -0.25,
+        -0.25
+      ],
+      "win_gain": -0.25
+    },
+    "history:36:0.055": {
+      "activation": 0,
+      "boards": 0,
+      "keys": {},
+      "margin": 0.0,
+      "strict_count": 0,
+      "strict_win": 0.0,
+      "table_size": 0,
+      "tapes": [
+        0.0,
+        0.0
+      ],
+      "win_gain": 0.0
+    },
+    "history:36:0.095": {
+      "activation": 0,
+      "boards": 0,
+      "keys": {},
+      "margin": 0.0,
+      "strict_count": 0,
+      "strict_win": 0.0,
+      "table_size": 0,
+      "tapes": [
+        0.0,
+        0.0
+      ],
+      "win_gain": 0.0
+    },
+    "history:6:0.025": {
+      "activation": 24,
+      "boards": 19,
+      "keys": {
+        "engine:bank:settlement:road": 5,
+        "engine:development:city:buy": 1,
+        "engine:development:settlement:road": 2,
+        "engine:road:bank:end": 1,
+        "engine:trade:settlement:end": 4,
+        "opening:development:buy:end": 2,
+        "opening:development:city:end": 2,
+        "race:bank:buy:bank": 3,
+        "race:development:bank:end": 3,
+        "race:settlement:bank:end": 1
+      },
+      "margin": -0.6458333333333334,
+      "strict_count": 12,
+      "strict_win": 0.0,
+      "table_size": 19,
+      "tapes": [
+        -0.041666666666666664,
+        -0.08333333333333333
+      ],
+      "win_gain": -0.0625
+    },
+    "history:6:0.055": {
+      "activation": 17,
+      "boards": 13,
+      "keys": {
+        "engine:bank:settlement:road": 5,
+        "engine:development:city:buy": 1,
+        "engine:development:settlement:road": 2,
+        "engine:road:bank:end": 1,
+        "opening:development:buy:end": 2,
+        "opening:development:city:end": 2,
+        "race:development:bank:end": 3,
+        "race:settlement:bank:end": 1
+      },
+      "margin": -0.6176470588235294,
+      "strict_count": 10,
+      "strict_win": 0.05,
+      "table_size": 11,
+      "tapes": [
+        0.0,
+        -0.11764705882352941
+      ],
+      "win_gain": -0.058823529411764705
+    },
+    "history:6:0.095": {
+      "activation": 10,
+      "boards": 9,
+      "keys": {
+        "engine:bank:settlement:road": 5,
+        "opening:development:buy:end": 2,
+        "opening:development:city:end": 2,
+        "race:settlement:bank:end": 1
+      },
+      "margin": -0.95,
+      "strict_count": 5,
+      "strict_win": 0.1,
+      "table_size": 5,
+      "tapes": [
+        0.0,
+        -0.1
+      ],
+      "win_gain": -0.05
+    },
+    "no-history:18:0.025": {
+      "activation": 22,
+      "boards": 18,
+      "keys": {
+        "engine:bank:city:end": 1,
+        "engine:bank:settlement:road": 5,
+        "engine:development:city:end": 1,
+        "engine:development:settlement:road": 2,
+        "engine:trade:settlement:road": 4,
+        "opening:bank:city:end": 2,
+        "opening:development:city:end": 2,
+        "opening:trade:city:end": 1,
+        "race:bank:buy:bank": 3,
+        "race:development:buy:bank": 1
+      },
+      "margin": -0.5,
+      "strict_count": 11,
+      "strict_win": 0.045454545454545456,
+      "table_size": 49,
+      "tapes": [
+        0.0,
+        0.0
+      ],
+      "win_gain": 0.0
+    },
+    "no-history:18:0.055": {
+      "activation": 7,
+      "boards": 7,
+      "keys": {
+        "engine:bank:city:end": 1,
+        "engine:development:city:end": 1,
+        "opening:bank:city:end": 2,
+        "opening:development:city:end": 2,
+        "opening:trade:city:end": 1
+      },
+      "margin": -1.4285714285714286,
+      "strict_count": 2,
+      "strict_win": 0.0,
+      "table_size": 14,
+      "tapes": [
+        -0.2857142857142857,
+        0.0
+      ],
+      "win_gain": -0.14285714285714285
+    },
+    "no-history:18:0.095": {
+      "activation": 0,
+      "boards": 0,
+      "keys": {},
+      "margin": 0.0,
+      "strict_count": 0,
+      "strict_win": 0.0,
+      "table_size": 0,
+      "tapes": [
+        0.0,
+        0.0
+      ],
+      "win_gain": 0.0
+    },
+    "no-history:36:0.025": {
+      "activation": 7,
+      "boards": 7,
+      "keys": {
+        "engine:bank:city:end": 1,
+        "engine:development:city:end": 1,
+        "opening:bank:city:end": 2,
+        "opening:development:city:end": 2,
+        "opening:trade:city:end": 1
+      },
+      "margin": -1.4285714285714286,
+      "strict_count": 2,
+      "strict_win": 0.0,
+      "table_size": 21,
+      "tapes": [
+        -0.2857142857142857,
+        0.0
+      ],
+      "win_gain": -0.14285714285714285
+    },
+    "no-history:36:0.055": {
+      "activation": 0,
+      "boards": 0,
+      "keys": {},
+      "margin": 0.0,
+      "strict_count": 0,
+      "strict_win": 0.0,
+      "table_size": 0,
+      "tapes": [
+        0.0,
+        0.0
+      ],
+      "win_gain": 0.0
+    },
+    "no-history:36:0.095": {
+      "activation": 0,
+      "boards": 0,
+      "keys": {},
+      "margin": 0.0,
+      "strict_count": 0,
+      "strict_win": 0.0,
+      "table_size": 0,
+      "tapes": [
+        0.0,
+        0.0
+      ],
+      "win_gain": 0.0
+    },
+    "no-history:6:0.025": {
+      "activation": 32,
+      "boards": 25,
+      "keys": {
+        "engine:bank:city:end": 1,
+        "engine:bank:settlement:road": 5,
+        "engine:development:city:end": 1,
+        "engine:development:road:bank": 1,
+        "engine:development:settlement:road": 2,
+        "engine:trade:settlement:road": 4,
+        "opening:bank:city:end": 2,
+        "opening:development:city:end": 2,
+        "opening:trade:city:end": 1,
+        "race:bank:bank:end": 1,
+        "race:bank:buy:bank": 3,
+        "race:buy:bank:end": 1,
+        "race:city:bank:end": 1,
+        "race:development:bank:end": 3,
+        "race:development:buy:bank": 1,
+        "race:road:bank:end": 2,
+        "race:settlement:bank:end": 1
+      },
+      "margin": -0.5625,
+      "strict_count": 17,
+      "strict_win": 0.0,
+      "table_size": 70,
+      "tapes": [
+        0.0,
+        -0.03125
+      ],
+      "win_gain": -0.015625
+    },
+    "no-history:6:0.055": {
+      "activation": 18,
+      "boards": 14,
+      "keys": {
+        "engine:bank:city:end": 1,
+        "engine:bank:settlement:road": 5,
+        "engine:development:city:end": 1,
+        "engine:development:settlement:road": 2,
+        "engine:trade:settlement:road": 4,
+        "opening:bank:city:end": 2,
+        "opening:development:city:end": 2,
+        "opening:trade:city:end": 1
+      },
+      "margin": -0.5,
+      "strict_count": 8,
+      "strict_win": 0.0625,
+      "table_size": 35,
+      "tapes": [
+        0.0,
+        0.0
+      ],
+      "win_gain": 0.0
+    },
+    "no-history:6:0.095": {
+      "activation": 5,
+      "boards": 5,
+      "keys": {
+        "opening:bank:city:end": 2,
+        "opening:development:city:end": 2,
+        "opening:trade:city:end": 1
+      },
+      "margin": -1.7,
+      "strict_count": 0,
+      "strict_win": 0.0,
+      "table_size": 7,
+      "tapes": [
+        -0.2,
+        -0.2
+      ],
+      "win_gain": -0.2
+    }
+  },
+  "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+  "incumbent": "planning-robust-evolution-70",
+  "incumbent_architecture": "planning-winning-offer-v1",
+  "incumbent_config": {
+    "architecture": "planning-winning-offer-v1",
+    "cards": {
+      "knight": 0.00788,
+      "monopoly": 0,
+      "plenty": 1.55416
+    },
+    "commit_finish": {
+      "budget": 670,
+      "deep": true,
+      "knight": true,
+      "trade": true
+    },
+    "counteroffer": {
+      "breadth": 0,
+      "counter": 2,
+      "risk": 0.3,
+      "urgency": 0.1
+    },
+    "experiment": "https://github.com/ltwalsdorf/catanBot/blob/6e03e73ffb621157887a25adedabcd7ddc8eda2a/experiments/challenger-70-robust-evolution.json",
+    "monopoly": {
+      "conversion": 1.45536,
+      "denial": 0.82973,
+      "early": 1.62195,
+      "patience": 3.91876,
+      "surplus": 0.15845
+    },
+    "parameters": {
+      "army": 0.7981126,
+      "buy_value": 1.8662432,
+      "city_resources": 0.3416097,
+      "diversity": 1.2762725,
+      "production": 1.9129395,
+      "road_award": 0.4234426,
+      "road_reserve": 0.9155768,
+      "road_value": 0.9825945,
+      "robber": 0.4632402,
+      "trade": 0.8806976,
+      "trade_rival": 0.1920841
+    },
+    "snake": {
+      "city": 1.61618,
+      "floor": 0.07579,
+      "forecast": 1.25084,
+      "port": 0.28155,
+      "road": 0.05037,
+      "synergy": 0.46095
+    },
+    "trade_defense": {
+      "immediate_threat": 0,
+      "loss": 14,
+      "opponent": 0,
+      "own_build": 0,
+      "reserve": 0
+    },
+    "trade_premium": {
+      "minimum": 1.08527,
+      "opening": 2.31123,
+      "premium": 0.34115,
+      "protection": 1.58656,
+      "scarcity": 0.90677
+    },
+    "winning_offer": {
+      "max_pay": 3,
+      "min_close": 0.12
+    }
+  },
+  "incumbent_config_sha256": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+  "native": {
+    "candidate_actions": {
+      "accept": 7,
+      "bank": 25,
+      "buy": 27,
+      "city": 6,
+      "confirm": 9,
+      "counter": 9,
+      "discard": 2,
+      "end": 59,
+      "knight": 13,
+      "monopoly": 1,
+      "offer": 40,
+      "plenty": 2,
+      "reject": 19,
+      "road": 28,
+      "roads": 2,
+      "robber": 22,
+      "roll": 60,
+      "settlement": 12,
+      "verified_override": 2
+    },
+    "diagnostic_only": true,
+    "games": [
+      {
+        "human": 0,
+        "seed": 15366000,
+        "steps": 339,
+        "winner": 3
+      },
+      {
+        "human": 1,
+        "seed": 15366001,
+        "steps": 304,
+        "winner": 3
+      },
+      {
+        "human": 2,
+        "seed": 15366002,
+        "steps": 356,
+        "winner": 3
+      },
+      {
+        "human": 3,
+        "seed": 15366003,
+        "steps": 325,
+        "winner": 0
+      }
+    ],
+    "model_bytes": 1931
+  },
+  "pages_revision": "732e4f8e4b7f3c735c773bd95f565e8de2659a6a",
+  "pages_tree": "280b5f8668720f7260e185833a8d4686a4a2ff4a",
+  "prior_actions": [
+    "city",
+    "settlement",
+    "road",
+    "bank",
+    "buy",
+    "trade",
+    "development"
+  ],
+  "qualified_profiles": [],
+  "rules": {
+    "focal_seats": 4,
+    "mirror_ci_floor": -0.03,
+    "normal_dice": true,
+    "panels": {
+      "conservative": [
+        15331000,
+        108,
+        "conservative"
+      ],
+      "mirror": [
+        15341000,
+        256,
+        "mirror"
+      ],
+      "screen": [
+        15321000,
+        108,
+        "strong"
+      ],
+      "strong": [
+        15351000,
+        756,
+        "strong"
+      ]
+    },
+    "screen_gain": 0.015,
+    "strict_opponents": "reject or cancel giving away net cards",
+    "strong_ci_floor": 0,
+    "strong_gain": 0.02
+  },
+  "ruleset": "classic-knight-preroll-v1",
+  "simulator_sha256": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+  "smoke": false,
+  "stages": [
+    "opening",
+    "engine",
+    "race"
+  ],
+  "strong_opponents": [
+    "planning-robust-evolution-70",
+    "graph-imitation",
+    "planning"
+  ],
+  "support": {
+    "engine:bank:bank:buy": 1,
+    "engine:bank:bank:end": 4,
+    "engine:bank:buy:bank": 10,
+    "engine:bank:buy:end": 41,
+    "engine:bank:buy:road": 1,
+    "engine:bank:city:bank": 3,
+    "engine:bank:city:buy": 2,
+    "engine:bank:city:end": 4,
+    "engine:bank:end:bank": 3,
+    "engine:bank:end:road": 1,
+    "engine:bank:road:bank": 4,
+    "engine:bank:road:end": 27,
+    "engine:bank:settlement:bank": 3,
+    "engine:bank:settlement:buy": 6,
+    "engine:bank:settlement:end": 13,
+    "engine:bank:settlement:road": 12,
+    "engine:buy:bank:end": 7,
+    "engine:buy:buy:end": 4,
+    "engine:buy:end:bank": 2,
+    "engine:buy:road:bank": 2,
+    "engine:buy:road:end": 4,
+    "engine:city:bank:end": 7,
+    "engine:city:buy:end": 4,
+    "engine:city:end:bank": 2,
+    "engine:city:end:road": 1,
+    "engine:city:road:end": 5,
+    "engine:development:bank:buy": 4,
+    "engine:development:bank:end": 22,
+    "engine:development:bank:road": 1,
+    "engine:development:buy:bank": 5,
+    "engine:development:buy:end": 17,
+    "engine:development:buy:road": 5,
+    "engine:development:city:bank": 3,
+    "engine:development:city:buy": 7,
+    "engine:development:city:end": 8,
+    "engine:development:end:bank": 3,
+    "engine:development:end:road": 2,
+    "engine:development:road:bank": 3,
+    "engine:development:road:end": 10,
+    "engine:development:settlement:bank": 1,
+    "engine:development:settlement:buy": 5,
+    "engine:development:settlement:end": 6,
+    "engine:development:settlement:road": 6,
+    "engine:road:bank:end": 5,
+    "engine:road:bank:road": 1,
+    "engine:road:buy:bank": 1,
+    "engine:road:buy:end": 4,
+    "engine:road:end:bank": 6,
+    "engine:road:road:bank": 4,
+    "engine:road:road:end": 9,
+    "engine:road:settlement:end": 2,
+    "engine:road:settlement:road": 2,
+    "engine:settlement:bank:end": 5,
+    "engine:settlement:bank:road": 1,
+    "engine:settlement:buy:bank": 1,
+    "engine:settlement:buy:end": 2,
+    "engine:settlement:end:road": 2,
+    "engine:settlement:road:bank": 1,
+    "engine:settlement:road:end": 4,
+    "engine:trade:bank:buy": 1,
+    "engine:trade:bank:end": 2,
+    "engine:trade:buy:bank": 4,
+    "engine:trade:buy:end": 13,
+    "engine:trade:road:bank": 1,
+    "engine:trade:road:end": 5,
+    "engine:trade:settlement:bank": 4,
+    "engine:trade:settlement:buy": 4,
+    "engine:trade:settlement:end": 8,
+    "engine:trade:settlement:road": 8,
+    "opening:bank:buy:end": 14,
+    "opening:bank:city:bank": 1,
+    "opening:bank:city:buy": 3,
+    "opening:bank:city:end": 5,
+    "opening:bank:road:bank": 1,
+    "opening:bank:road:end": 13,
+    "opening:bank:settlement:buy": 2,
+    "opening:bank:settlement:end": 4,
+    "opening:bank:settlement:road": 4,
+    "opening:buy:bank:end": 4,
+    "opening:buy:buy:end": 3,
+    "opening:buy:end:bank": 6,
+    "opening:buy:road:bank": 1,
+    "opening:buy:road:end": 2,
+    "opening:city:bank:end": 1,
+    "opening:city:buy:end": 1,
+    "opening:city:end:bank": 1,
+    "opening:city:road:end": 1,
+    "opening:development:bank:end": 5,
+    "opening:development:buy:bank": 4,
+    "opening:development:buy:end": 10,
+    "opening:development:city:bank": 3,
+    "opening:development:city:buy": 4,
+    "opening:development:city:end": 9,
+    "opening:development:city:road": 1,
+    "opening:development:city:settlement": 1,
+    "opening:development:end:bank": 2,
+    "opening:development:road:buy": 1,
+    "opening:development:road:end": 7,
+    "opening:development:settlement:buy": 2,
+    "opening:development:settlement:end": 3,
+    "opening:development:settlement:road": 3,
+    "opening:road:bank:end": 2,
+    "opening:road:buy:end": 2,
+    "opening:road:end:bank": 3,
+    "opening:road:road:end": 4,
+    "opening:settlement:bank:end": 2,
+    "opening:settlement:end:bank": 1,
+    "opening:settlement:road:end": 2,
+    "opening:trade:buy:bank": 1,
+    "opening:trade:buy:end": 9,
+    "opening:trade:city:buy": 2,
+    "opening:trade:city:end": 2,
+    "opening:trade:end:bank": 2,
+    "opening:trade:road:end": 5,
+    "opening:trade:settlement:bank": 1,
+    "opening:trade:settlement:buy": 3,
+    "opening:trade:settlement:end": 8,
+    "opening:trade:settlement:road": 8,
+    "race:bank:bank:end": 1,
+    "race:bank:bank:road": 1,
+    "race:bank:buy:bank": 11,
+    "race:bank:buy:end": 28,
+    "race:bank:buy:road": 3,
+    "race:bank:city:bank": 3,
+    "race:bank:city:buy": 1,
+    "race:bank:city:end": 3,
+    "race:bank:city:road": 1,
+    "race:bank:end:bank": 1,
+    "race:bank:end:road": 2,
+    "race:bank:road:bank": 1,
+    "race:bank:road:end": 15,
+    "race:bank:settlement:bank": 3,
+    "race:bank:settlement:buy": 4,
+    "race:bank:settlement:end": 16,
+    "race:bank:settlement:road": 16,
+    "race:buy:bank:end": 6,
+    "race:buy:buy:bank": 1,
+    "race:buy:buy:end": 3,
+    "race:buy:end:bank": 4,
+    "race:buy:end:road": 2,
+    "race:buy:road:bank": 1,
+    "race:buy:road:end": 6,
+    "race:city:bank:end": 5,
+    "race:city:end:road": 2,
+    "race:development:bank:buy": 1,
+    "race:development:bank:end": 17,
+    "race:development:bank:road": 2,
+    "race:development:buy:bank": 4,
+    "race:development:buy:end": 10,
+    "race:development:buy:road": 2,
+    "race:development:city:bank": 4,
+    "race:development:city:buy": 2,
+    "race:development:city:end": 4,
+    "race:development:end:bank": 2,
+    "race:development:end:road": 2,
+    "race:development:road:bank": 2,
+    "race:development:road:end": 5,
+    "race:development:settlement:bank": 7,
+    "race:development:settlement:buy": 6,
+    "race:development:settlement:end": 13,
+    "race:development:settlement:road": 13,
+    "race:road:bank:buy": 2,
+    "race:road:bank:end": 10,
+    "race:road:end:bank": 5,
+    "race:road:end:road": 1,
+    "race:road:road:bank": 4,
+    "race:road:road:end": 11,
+    "race:road:settlement:end": 3,
+    "race:road:settlement:road": 3,
+    "race:settlement:bank:end": 5,
+    "race:settlement:buy:end": 1,
+    "race:settlement:end:bank": 2,
+    "race:settlement:end:road": 1,
+    "race:settlement:settlement:bank": 1,
+    "race:settlement:settlement:buy": 1,
+    "race:settlement:settlement:end": 1,
+    "race:settlement:settlement:road": 1,
+    "race:trade:bank:buy": 1,
+    "race:trade:bank:end": 3,
+    "race:trade:bank:road": 1,
+    "race:trade:buy:bank": 1,
+    "race:trade:buy:end": 5,
+    "race:trade:buy:road": 2,
+    "race:trade:road:bank": 2,
+    "race:trade:road:end": 4,
+    "race:trade:settlement:bank": 2,
+    "race:trade:settlement:buy": 3,
+    "race:trade:settlement:end": 7,
+    "race:trade:settlement:road": 7
+  },
+  "wall_seconds_last_invocation": 161.63
+}
