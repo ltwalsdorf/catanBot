@@ -1,0 +1,557 @@
+{
+  "arms": [
+    "reference",
+    "conversion",
+    "maritime"
+  ],
+  "audit": {
+    "audit_config": {
+      "floor": 0.02,
+      "weights": [
+        0.2,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "diagnostic_only": true,
+    "mixed": {
+      "changed": 1,
+      "changed_seat_2": 1,
+      "checked_legal_branches": 2,
+      "funded_after_possible_confirmation": 1,
+      "games": 88,
+      "matched": 5898,
+      "protected_suffix": 38,
+      "verified_after_legal_accept": 12,
+      "verified_proofs": 29,
+      "wins": 35
+    },
+    "strict": {
+      "changed": 3,
+      "changed_seat_0": 2,
+      "changed_seat_3": 1,
+      "checked_legal_branches": 6,
+      "funded_after_possible_confirmation": 3,
+      "games": 88,
+      "matched": 6444,
+      "protected_suffix": 30,
+      "verified_after_legal_accept": 13,
+      "verified_proofs": 26,
+      "wins": 35
+    }
+  },
+  "calibration_schedule": {
+    "mixed": [
+      15511000,
+      110,
+      false
+    ],
+    "strict": [
+      15514000,
+      78,
+      true
+    ]
+  },
+  "candidate": null,
+  "data": {
+    "arm": [
+      "move_kind",
+      "args",
+      "two_matched_outcomes"
+    ],
+    "branch": [
+      "winner",
+      "focal_final_points",
+      "max_rival_final_points",
+      "terminal_turn",
+      "actual_confirmed_partner_outgoing_incoming_or_null",
+      "actual_net_cards",
+      "exact_goal_spent_same_turn",
+      "negotiation_action_kinds",
+      "exact_goal_legal_same_turn"
+    ],
+    "fit_dice": "Two seed-matched dice streams; other random events can diverge.",
+    "interpretation": "One intervention at the existing invitation slot. Maritime condition uses the same slot and disallows a new own offer that turn. These are not full-policy win rates.",
+    "observation": [
+      "turn",
+      "fixed_own_exact_action",
+      "hand",
+      "scores",
+      "features",
+      "arms"
+    ],
+    "path": "experiments/challenger-134-goal-quote.paired.json.gz",
+    "raw_sha256": "c92607f922c27d004b5e81cf7bb31f3af0754403f6d263ed3299cb38f048761d",
+    "sha256": "b45ba8142ced8c34439674d9631982df74fb02c9b291d9c37fa862cc434ef6dd",
+    "source": [
+      "board_seed",
+      "offset",
+      "focal",
+      "strict",
+      "observation_or_null"
+    ]
+  },
+  "decision": "reject: same-price conversion quote failed held terminal, conversion, or exposure floor",
+  "descriptive": {
+    "fit": {
+      "boards": 6,
+      "both_gain": 0,
+      "both_loss": 0,
+      "cohorts": {
+        "all": {
+          "conversion_confirmed": 0,
+          "conversion_countered": 0,
+          "conversion_exact_goal_legal": 0,
+          "conversion_exact_goal_spent": 0,
+          "conversion_games": 12,
+          "conversion_net": 0,
+          "conversion_rival_swap": 1,
+          "conversion_wins": 4,
+          "maritime_confirmed": 0,
+          "maritime_countered": 0,
+          "maritime_exact_goal_legal": 2,
+          "maritime_exact_goal_spent": 2,
+          "maritime_games": 2,
+          "maritime_net": 0,
+          "maritime_wins": 1,
+          "reference_confirmed": 2,
+          "reference_countered": 2,
+          "reference_exact_goal_legal": 0,
+          "reference_exact_goal_spent": 0,
+          "reference_games": 12,
+          "reference_net": 0,
+          "reference_wins": 4
+        },
+        "bank_matched": {
+          "conversion_confirmed": 0,
+          "conversion_countered": 0,
+          "conversion_exact_goal_legal": 0,
+          "conversion_exact_goal_spent": 0,
+          "conversion_games": 2,
+          "conversion_net": 0,
+          "conversion_wins": 1,
+          "maritime_confirmed": 0,
+          "maritime_countered": 0,
+          "maritime_exact_goal_legal": 2,
+          "maritime_exact_goal_spent": 2,
+          "maritime_games": 2,
+          "maritime_net": 0,
+          "maritime_wins": 1,
+          "reference_confirmed": 0,
+          "reference_countered": 2,
+          "reference_exact_goal_legal": 0,
+          "reference_exact_goal_spent": 0,
+          "reference_games": 2,
+          "reference_net": 0,
+          "reference_wins": 1
+        },
+        "buy": {
+          "conversion_confirmed": 0,
+          "conversion_countered": 0,
+          "conversion_exact_goal_legal": 0,
+          "conversion_exact_goal_spent": 0,
+          "conversion_games": 6,
+          "conversion_net": 0,
+          "conversion_rival_swap": 1,
+          "conversion_wins": 2,
+          "maritime_confirmed": 0,
+          "maritime_countered": 0,
+          "maritime_exact_goal_legal": 2,
+          "maritime_exact_goal_spent": 2,
+          "maritime_games": 2,
+          "maritime_net": 0,
+          "maritime_wins": 1,
+          "reference_confirmed": 2,
+          "reference_countered": 2,
+          "reference_exact_goal_legal": 0,
+          "reference_exact_goal_spent": 0,
+          "reference_games": 6,
+          "reference_net": 0,
+          "reference_wins": 2
+        },
+        "city": {
+          "conversion_confirmed": 0,
+          "conversion_countered": 0,
+          "conversion_exact_goal_legal": 0,
+          "conversion_exact_goal_spent": 0,
+          "conversion_games": 6,
+          "conversion_net": 0,
+          "conversion_wins": 2,
+          "reference_confirmed": 0,
+          "reference_countered": 0,
+          "reference_exact_goal_legal": 0,
+          "reference_exact_goal_spent": 0,
+          "reference_games": 6,
+          "reference_net": 0,
+          "reference_wins": 2
+        },
+        "mixed": {
+          "conversion_confirmed": 0,
+          "conversion_countered": 0,
+          "conversion_exact_goal_legal": 0,
+          "conversion_exact_goal_spent": 0,
+          "conversion_games": 6,
+          "conversion_net": 0,
+          "conversion_wins": 2,
+          "maritime_confirmed": 0,
+          "maritime_countered": 0,
+          "maritime_exact_goal_legal": 2,
+          "maritime_exact_goal_spent": 2,
+          "maritime_games": 2,
+          "maritime_net": 0,
+          "maritime_wins": 1,
+          "reference_confirmed": 0,
+          "reference_countered": 2,
+          "reference_exact_goal_legal": 0,
+          "reference_exact_goal_spent": 0,
+          "reference_games": 6,
+          "reference_net": 0,
+          "reference_wins": 2
+        },
+        "strict": {
+          "conversion_confirmed": 0,
+          "conversion_countered": 0,
+          "conversion_exact_goal_legal": 0,
+          "conversion_exact_goal_spent": 0,
+          "conversion_games": 6,
+          "conversion_net": 0,
+          "conversion_rival_swap": 1,
+          "conversion_wins": 2,
+          "reference_confirmed": 2,
+          "reference_countered": 0,
+          "reference_exact_goal_legal": 0,
+          "reference_exact_goal_spent": 0,
+          "reference_games": 6,
+          "reference_net": 0,
+          "reference_wins": 2
+        }
+      },
+      "contexts": 6,
+      "descriptive_conversion_lower_upper": [
+        0.0,
+        0.0
+      ],
+      "maritime_contexts": 1,
+      "opposed_tapes": 0,
+      "sources": 600
+    },
+    "held": {
+      "boards": 2,
+      "both_gain": 0,
+      "both_loss": 0,
+      "cohorts": {
+        "all": {
+          "conversion_confirmed": 2,
+          "conversion_countered": 0,
+          "conversion_exact_goal_legal": 2,
+          "conversion_exact_goal_spent": 2,
+          "conversion_focal_loss": 1,
+          "conversion_games": 4,
+          "conversion_net": 0,
+          "conversion_wins": 1,
+          "reference_confirmed": 4,
+          "reference_countered": 0,
+          "reference_exact_goal_legal": 0,
+          "reference_exact_goal_spent": 0,
+          "reference_games": 4,
+          "reference_net": 0,
+          "reference_wins": 2
+        },
+        "buy": {
+          "conversion_confirmed": 2,
+          "conversion_countered": 0,
+          "conversion_exact_goal_legal": 2,
+          "conversion_exact_goal_spent": 2,
+          "conversion_focal_loss": 1,
+          "conversion_games": 4,
+          "conversion_net": 0,
+          "conversion_wins": 1,
+          "reference_confirmed": 4,
+          "reference_countered": 0,
+          "reference_exact_goal_legal": 0,
+          "reference_exact_goal_spent": 0,
+          "reference_games": 4,
+          "reference_net": 0,
+          "reference_wins": 2
+        },
+        "mixed": {
+          "conversion_confirmed": 2,
+          "conversion_countered": 0,
+          "conversion_exact_goal_legal": 2,
+          "conversion_exact_goal_spent": 2,
+          "conversion_focal_loss": 1,
+          "conversion_games": 4,
+          "conversion_net": 0,
+          "conversion_wins": 1,
+          "reference_confirmed": 4,
+          "reference_countered": 0,
+          "reference_exact_goal_legal": 0,
+          "reference_exact_goal_spent": 0,
+          "reference_games": 4,
+          "reference_net": 0,
+          "reference_wins": 2
+        }
+      },
+      "contexts": 2,
+      "descriptive_conversion_lower_upper": [
+        -0.5,
+        0.0
+      ],
+      "opposed_tapes": 0,
+      "sources": 152
+    }
+  },
+  "experiment": "Matched same-recipient same-price request swap for a fixed legal objective, with optional maritime control",
+  "features": [
+    "bias",
+    "new_affordable",
+    "affordable_delta",
+    "new_appetite",
+    "appetite_delta",
+    "rival_point_delta",
+    "own_retained_reserve",
+    "city",
+    "settlement",
+    "development",
+    "bank_available",
+    "bank_cost",
+    "own_points",
+    "rival_points",
+    "incoming_count"
+  ],
+  "fit_counts": {
+    "branch_games": 34,
+    "fit": 6,
+    "held": 2,
+    "maritime_positions": 1,
+    "sources": 752,
+    "unsupported": 744
+  },
+  "fit_diagnostics": {
+    "status": "insufficient_contexts"
+  },
+  "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+  "incumbent": "planning-robust-evolution-70",
+  "incumbent_architecture": "planning-winning-offer-v1",
+  "incumbent_config": {
+    "architecture": "planning-winning-offer-v1",
+    "cards": {
+      "knight": 0.00788,
+      "monopoly": 0,
+      "plenty": 1.55416
+    },
+    "commit_finish": {
+      "budget": 670,
+      "deep": true,
+      "knight": true,
+      "trade": true
+    },
+    "counteroffer": {
+      "breadth": 0,
+      "counter": 2,
+      "risk": 0.3,
+      "urgency": 0.1
+    },
+    "experiment": "https://github.com/ltwalsdorf/catanBot/blob/6e03e73ffb621157887a25adedabcd7ddc8eda2a/experiments/challenger-70-robust-evolution.json",
+    "monopoly": {
+      "conversion": 1.45536,
+      "denial": 0.82973,
+      "early": 1.62195,
+      "patience": 3.91876,
+      "surplus": 0.15845
+    },
+    "parameters": {
+      "army": 0.7981126,
+      "buy_value": 1.8662432,
+      "city_resources": 0.3416097,
+      "diversity": 1.2762725,
+      "production": 1.9129395,
+      "road_award": 0.4234426,
+      "road_reserve": 0.9155768,
+      "road_value": 0.9825945,
+      "robber": 0.4632402,
+      "trade": 0.8806976,
+      "trade_rival": 0.1920841
+    },
+    "snake": {
+      "city": 1.61618,
+      "floor": 0.07579,
+      "forecast": 1.25084,
+      "port": 0.28155,
+      "road": 0.05037,
+      "synergy": 0.46095
+    },
+    "trade_defense": {
+      "immediate_threat": 0,
+      "loss": 14,
+      "opponent": 0,
+      "own_build": 0,
+      "reserve": 0
+    },
+    "trade_premium": {
+      "minimum": 1.08527,
+      "opening": 2.31123,
+      "premium": 0.34115,
+      "protection": 1.58656,
+      "scarcity": 0.90677
+    },
+    "winning_offer": {
+      "max_pay": 3,
+      "min_close": 0.12
+    }
+  },
+  "incumbent_config_sha256": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+  "native": {
+    "candidate_actions": {
+      "accept": 21,
+      "bank": 33,
+      "buy": 50,
+      "city": 20,
+      "confirm": 33,
+      "counter": 31,
+      "discard": 17,
+      "end": 213,
+      "knight": 21,
+      "monopoly": 3,
+      "offer": 134,
+      "plenty": 3,
+      "reject": 79,
+      "road": 90,
+      "roads": 11,
+      "robber": 58,
+      "roll": 218,
+      "settlement": 50,
+      "verified_override": 1
+    },
+    "diagnostic_only": true,
+    "games": [
+      {
+        "human": 0,
+        "seed": 15566000,
+        "steps": 480,
+        "winner": 3
+      },
+      {
+        "human": 1,
+        "seed": 15566001,
+        "steps": 374,
+        "winner": 0
+      },
+      {
+        "human": 2,
+        "seed": 15566002,
+        "steps": 428,
+        "winner": 3
+      },
+      {
+        "human": 3,
+        "seed": 15566003,
+        "steps": 261,
+        "winner": 3
+      },
+      {
+        "human": 0,
+        "seed": 15566004,
+        "steps": 343,
+        "winner": 2
+      },
+      {
+        "human": 1,
+        "seed": 15566005,
+        "steps": 412,
+        "winner": 0
+      },
+      {
+        "human": 2,
+        "seed": 15566006,
+        "steps": 281,
+        "winner": 1
+      },
+      {
+        "human": 3,
+        "seed": 15566007,
+        "steps": 471,
+        "winner": 2
+      },
+      {
+        "human": 0,
+        "seed": 15566008,
+        "steps": 332,
+        "winner": 1
+      },
+      {
+        "human": 1,
+        "seed": 15566009,
+        "steps": 466,
+        "winner": 2
+      },
+      {
+        "human": 2,
+        "seed": 15566010,
+        "steps": 330,
+        "winner": 0
+      },
+      {
+        "human": 3,
+        "seed": 15566011,
+        "steps": 321,
+        "winner": 0
+      }
+    ],
+    "model_bytes": 1200
+  },
+  "pages_revision": "6dad05f6cfe8b4dde7b65d7795a1feec419f0fac",
+  "pages_tree": "280b5f8668720f7260e185833a8d4686a4a2ff4a",
+  "rules": {
+    "focal_seats": 4,
+    "mirror_ci_floor": -0.03,
+    "normal_dice": true,
+    "panels": {
+      "conservative": [
+        15531000,
+        108,
+        "conservative"
+      ],
+      "mirror": [
+        15541000,
+        256,
+        "mirror"
+      ],
+      "screen": [
+        15521000,
+        108,
+        "strong"
+      ],
+      "strong": [
+        15551000,
+        756,
+        "strong"
+      ]
+    },
+    "screen_gain": 0.015,
+    "strict_opponents": "reject or cancel giving away net cards",
+    "strong_ci_floor": 0,
+    "strong_gain": 0.02
+  },
+  "ruleset": "classic-knight-preroll-v1",
+  "simulator_sha256": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+  "smoke": false,
+  "strong_opponents": [
+    "planning-robust-evolution-70",
+    "graph-imitation",
+    "planning"
+  ],
+  "wall_seconds_last_invocation": 52.03
+}
