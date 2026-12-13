@@ -1,0 +1,1191 @@
+{
+  "arms": [
+    "reference",
+    "recipient",
+    "price",
+    "joint"
+  ],
+  "audit": {
+    "audit_config": {
+      "floor": 0.02,
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.2,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "diagnostic_only": true,
+    "mixed": {
+      "changed": 178,
+      "changed_seat_0": 43,
+      "changed_seat_1": 50,
+      "changed_seat_2": 47,
+      "changed_seat_3": 38,
+      "checked_legal_branches": 712,
+      "games": 84,
+      "matched": 5289,
+      "protected_suffix": 43,
+      "verified_after_legal_accept": 11,
+      "verified_proofs": 43,
+      "wins": 45
+    },
+    "strict": {
+      "changed": 236,
+      "changed_seat_0": 48,
+      "changed_seat_1": 64,
+      "changed_seat_2": 69,
+      "changed_seat_3": 55,
+      "checked_legal_branches": 944,
+      "games": 84,
+      "matched": 5728,
+      "protected_suffix": 36,
+      "verified_after_legal_accept": 13,
+      "verified_proofs": 26,
+      "wins": 29
+    }
+  },
+  "calibration_schedule": {
+    "mixed": [
+      15411000,
+      100,
+      false
+    ],
+    "strict": [
+      15414000,
+      68,
+      true
+    ]
+  },
+  "candidate": null,
+  "data": {
+    "arm": [
+      "target_give_and_take",
+      "feature_delta_vs_reference",
+      "two_matched_branch_outcomes"
+    ],
+    "branch": [
+      "winner",
+      "focal_final_points",
+      "max_rival_final_points",
+      "terminal_turn",
+      "actual_confirmed_partner_outgoing_incoming_or_null",
+      "actual_net_cards",
+      "goal_action_spent_after_confirmation_same_turn",
+      "negotiation_action_kinds"
+    ],
+    "fit_dice": "Two matched random dice streams. Later choices, thefts and development draws can diverge.",
+    "interpretation": "Single initial quote interventions, each with independent ordinary behavior thereafter; not whole-policy win rates.",
+    "observation": [
+      "turn",
+      "fixed_own_objective",
+      "hand",
+      "scores",
+      "all_four_arms"
+    ],
+    "path": "experiments/challenger-133-joint-quote.paired.json.gz",
+    "raw_sha256": "e570dcecaae5ed52209e89f923ead199e582440a1a042f3611c3751ed1b214f9",
+    "sha256": "017ba5128bf12964c39774b11da5a03fdcc7265b8f1c0d66b6c67928f3231464",
+    "source": [
+      "board_seed",
+      "offset",
+      "focal",
+      "strict",
+      "observation_or_null"
+    ]
+  },
+  "decision": "reject: joint recipient-price quote failed held terminal, conversion, or exposure floor",
+  "descriptive": {
+    "fit": {
+      "boards": 134,
+      "cohorts": {
+        "all": {
+          "both_tapes_gain": 2,
+          "both_tapes_lose": 4,
+          "contexts": 398,
+          "joint_confirmed": 14,
+          "joint_countered": 132,
+          "joint_focal_gain": 59,
+          "joint_focal_loss": 54,
+          "joint_funded_and_spent": 4,
+          "joint_net": 6,
+          "joint_rival_swap": 74,
+          "joint_wins": 288,
+          "price_confirmed": 16,
+          "price_countered": 164,
+          "price_focal_gain": 14,
+          "price_focal_loss": 18,
+          "price_funded_and_spent": 10,
+          "price_net": 16,
+          "price_rival_swap": 20,
+          "price_wins": 279,
+          "recipient_confirmed": 54,
+          "recipient_countered": 86,
+          "recipient_focal_gain": 59,
+          "recipient_focal_loss": 59,
+          "recipient_funded_and_spent": 22,
+          "recipient_net": 10,
+          "recipient_rival_swap": 78,
+          "recipient_wins": 283,
+          "reference_confirmed": 122,
+          "reference_countered": 106,
+          "reference_funded_and_spent": 78,
+          "reference_net": 24,
+          "reference_wins": 283,
+          "tapes_disagree": 8,
+          "win_interaction_sum": 9
+        },
+        "mixed": {
+          "contexts": 228,
+          "joint_confirmed": 10,
+          "joint_countered": 82,
+          "joint_focal_gain": 34,
+          "joint_focal_loss": 26,
+          "joint_funded_and_spent": 4,
+          "joint_net": 6,
+          "joint_rival_swap": 42,
+          "joint_wins": 183,
+          "price_confirmed": 14,
+          "price_countered": 88,
+          "price_focal_gain": 9,
+          "price_focal_loss": 9,
+          "price_funded_and_spent": 10,
+          "price_net": 16,
+          "price_rival_swap": 9,
+          "price_wins": 175,
+          "recipient_confirmed": 40,
+          "recipient_countered": 54,
+          "recipient_focal_gain": 35,
+          "recipient_focal_loss": 30,
+          "recipient_funded_and_spent": 20,
+          "recipient_net": 10,
+          "recipient_rival_swap": 46,
+          "recipient_wins": 180,
+          "reference_confirmed": 78,
+          "reference_countered": 58,
+          "reference_funded_and_spent": 56,
+          "reference_net": 24,
+          "reference_wins": 175
+        },
+        "strict": {
+          "contexts": 170,
+          "joint_confirmed": 4,
+          "joint_countered": 50,
+          "joint_focal_gain": 25,
+          "joint_focal_loss": 28,
+          "joint_funded_and_spent": 0,
+          "joint_net": 0,
+          "joint_rival_swap": 32,
+          "joint_wins": 105,
+          "price_confirmed": 2,
+          "price_countered": 76,
+          "price_focal_gain": 5,
+          "price_focal_loss": 9,
+          "price_funded_and_spent": 0,
+          "price_net": 0,
+          "price_rival_swap": 11,
+          "price_wins": 104,
+          "recipient_confirmed": 14,
+          "recipient_countered": 32,
+          "recipient_focal_gain": 24,
+          "recipient_focal_loss": 29,
+          "recipient_funded_and_spent": 2,
+          "recipient_net": 0,
+          "recipient_rival_swap": 32,
+          "recipient_wins": 103,
+          "reference_confirmed": 44,
+          "reference_countered": 48,
+          "reference_funded_and_spent": 22,
+          "reference_net": 0,
+          "reference_wins": 108
+        }
+      },
+      "contexts": 398,
+      "joint_vs_reference_descriptive_cluster_range": [
+        -0.017326732673267328,
+        0.029792746113989636
+      ],
+      "sources": 536
+    },
+    "held": {
+      "boards": 34,
+      "cohorts": {
+        "all": {
+          "both_tapes_gain": 0,
+          "both_tapes_lose": 0,
+          "contexts": 105,
+          "joint_confirmed": 4,
+          "joint_countered": 36,
+          "joint_focal_gain": 17,
+          "joint_focal_loss": 16,
+          "joint_funded_and_spent": 0,
+          "joint_net": 2,
+          "joint_rival_swap": 14,
+          "joint_wins": 78,
+          "price_confirmed": 4,
+          "price_countered": 54,
+          "price_focal_gain": 6,
+          "price_focal_loss": 8,
+          "price_funded_and_spent": 0,
+          "price_net": 0,
+          "price_rival_swap": 3,
+          "price_wins": 75,
+          "recipient_confirmed": 16,
+          "recipient_countered": 24,
+          "recipient_focal_gain": 16,
+          "recipient_focal_loss": 17,
+          "recipient_funded_and_spent": 12,
+          "recipient_net": 0,
+          "recipient_rival_swap": 15,
+          "recipient_wins": 76,
+          "reference_confirmed": 46,
+          "reference_countered": 30,
+          "reference_funded_and_spent": 26,
+          "reference_net": 4,
+          "reference_wins": 77,
+          "tapes_disagree": 4,
+          "win_interaction_sum": 4
+        },
+        "mixed": {
+          "contexts": 61,
+          "joint_confirmed": 4,
+          "joint_countered": 18,
+          "joint_focal_gain": 14,
+          "joint_focal_loss": 9,
+          "joint_funded_and_spent": 0,
+          "joint_net": 2,
+          "joint_rival_swap": 6,
+          "joint_wins": 51,
+          "price_confirmed": 4,
+          "price_countered": 38,
+          "price_focal_gain": 4,
+          "price_focal_loss": 5,
+          "price_funded_and_spent": 0,
+          "price_net": 0,
+          "price_rival_swap": 2,
+          "price_wins": 45,
+          "recipient_confirmed": 6,
+          "recipient_countered": 10,
+          "recipient_focal_gain": 13,
+          "recipient_focal_loss": 10,
+          "recipient_funded_and_spent": 2,
+          "recipient_net": 0,
+          "recipient_rival_swap": 7,
+          "recipient_wins": 49,
+          "reference_confirmed": 30,
+          "reference_countered": 18,
+          "reference_funded_and_spent": 14,
+          "reference_net": 4,
+          "reference_wins": 46
+        },
+        "strict": {
+          "contexts": 44,
+          "joint_confirmed": 0,
+          "joint_countered": 18,
+          "joint_focal_gain": 3,
+          "joint_focal_loss": 7,
+          "joint_funded_and_spent": 0,
+          "joint_net": 0,
+          "joint_rival_swap": 8,
+          "joint_wins": 27,
+          "price_confirmed": 0,
+          "price_countered": 16,
+          "price_focal_gain": 2,
+          "price_focal_loss": 3,
+          "price_funded_and_spent": 0,
+          "price_net": 0,
+          "price_rival_swap": 1,
+          "price_wins": 30,
+          "recipient_confirmed": 10,
+          "recipient_countered": 14,
+          "recipient_focal_gain": 3,
+          "recipient_focal_loss": 7,
+          "recipient_funded_and_spent": 10,
+          "recipient_net": 0,
+          "recipient_rival_swap": 8,
+          "recipient_wins": 27,
+          "reference_confirmed": 16,
+          "reference_countered": 12,
+          "reference_funded_and_spent": 12,
+          "reference_net": 0,
+          "reference_wins": 31
+        }
+      },
+      "contexts": 105,
+      "joint_vs_reference_descriptive_cluster_range": [
+        -0.037383177570093455,
+        0.04854368932038835
+      ],
+      "sources": 136
+    }
+  },
+  "experiment": "Matched recipient and one-extra-card price rectangle with paired terminal outcomes",
+  "features": [
+    "payable",
+    "rival_improves",
+    "rival_point_ready",
+    "own_goal_value",
+    "net_cards_when_payable",
+    "rival_strength",
+    "one_extra",
+    "new_partner",
+    "extra_x_partner",
+    "initial_affordability_gap_x_extra",
+    "partner_goal_cost_x_extra",
+    "pressure_x_rival_progress",
+    "close_weighted_own_value"
+  ],
+  "fit_counts": {
+    "branch_games": 4024,
+    "fit": 398,
+    "held": 105,
+    "sources": 672,
+    "unsupported": 169
+  },
+  "fit_diagnostics": {
+    "0.024:0.075:0.025": {
+      "activation": 16,
+      "actual_goal_spent": {
+        "joint": 0,
+        "price": 0,
+        "recipient": 0,
+        "reference": 6
+      },
+      "boards": 14,
+      "closures": {
+        "joint": 0,
+        "price": 0,
+        "recipient": 0,
+        "reference": 10
+      },
+      "eligible": false,
+      "realized_net_cards": {
+        "joint": 0,
+        "price": 0,
+        "recipient": 0,
+        "reference": 2
+      },
+      "strict_contexts": 8,
+      "strict_delta": 0,
+      "tape_gains": [
+        1,
+        -1
+      ],
+      "trials": 32,
+      "wins": {
+        "joint": 10,
+        "price": 10,
+        "recipient": 10,
+        "reference": 10
+      }
+    },
+    "0.024:0.075:0.06": {
+      "activation": 1,
+      "actual_goal_spent": {
+        "joint": 0,
+        "price": 0,
+        "recipient": 0,
+        "reference": 0
+      },
+      "boards": 1,
+      "closures": {
+        "joint": 0,
+        "price": 0,
+        "recipient": 0,
+        "reference": 0
+      },
+      "eligible": false,
+      "realized_net_cards": {
+        "joint": 0,
+        "price": 0,
+        "recipient": 0,
+        "reference": 0
+      },
+      "strict_contexts": 1,
+      "strict_delta": 0,
+      "tape_gains": [
+        0,
+        0
+      ],
+      "trials": 2,
+      "wins": {
+        "joint": 0,
+        "price": 0,
+        "recipient": 0,
+        "reference": 0
+      }
+    },
+    "0.024:0.075:0.1": {
+      "activation": 1,
+      "actual_goal_spent": {
+        "joint": 0,
+        "price": 0,
+        "recipient": 0,
+        "reference": 0
+      },
+      "boards": 1,
+      "closures": {
+        "joint": 0,
+        "price": 0,
+        "recipient": 0,
+        "reference": 0
+      },
+      "eligible": false,
+      "realized_net_cards": {
+        "joint": 0,
+        "price": 0,
+        "recipient": 0,
+        "reference": 0
+      },
+      "strict_contexts": 1,
+      "strict_delta": 0,
+      "tape_gains": [
+        0,
+        0
+      ],
+      "trials": 2,
+      "wins": {
+        "joint": 0,
+        "price": 0,
+        "recipient": 0,
+        "reference": 0
+      }
+    },
+    "0.024:0.26:0.025": {
+      "activation": 16,
+      "actual_goal_spent": {
+        "joint": 0,
+        "price": 0,
+        "recipient": 0,
+        "reference": 6
+      },
+      "boards": 14,
+      "closures": {
+        "joint": 0,
+        "price": 0,
+        "recipient": 0,
+        "reference": 10
+      },
+      "eligible": false,
+      "realized_net_cards": {
+        "joint": 0,
+        "price": 0,
+        "recipient": 0,
+        "reference": 2
+      },
+      "strict_contexts": 8,
+      "strict_delta": 0,
+      "tape_gains": [
+        1,
+        -1
+      ],
+      "trials": 32,
+      "wins": {
+        "joint": 10,
+        "price": 10,
+        "recipient": 10,
+        "reference": 10
+      }
+    },
+    "0.024:0.26:0.06": {
+      "activation": 1,
+      "actual_goal_spent": {
+        "joint": 0,
+        "price": 0,
+        "recipient": 0,
+        "reference": 0
+      },
+      "boards": 1,
+      "closures": {
+        "joint": 0,
+        "price": 0,
+        "recipient": 0,
+        "reference": 0
+      },
+      "eligible": false,
+      "realized_net_cards": {
+        "joint": 0,
+        "price": 0,
+        "recipient": 0,
+        "reference": 0
+      },
+      "strict_contexts": 1,
+      "strict_delta": 0,
+      "tape_gains": [
+        0,
+        0
+      ],
+      "trials": 2,
+      "wins": {
+        "joint": 0,
+        "price": 0,
+        "recipient": 0,
+        "reference": 0
+      }
+    },
+    "0.024:0.26:0.1": {
+      "activation": 0,
+      "actual_goal_spent": {
+        "joint": 0,
+        "price": 0,
+        "recipient": 0,
+        "reference": 0
+      },
+      "boards": 0,
+      "closures": {
+        "joint": 0,
+        "price": 0,
+        "recipient": 0,
+        "reference": 0
+      },
+      "eligible": false,
+      "realized_net_cards": {
+        "joint": 0,
+        "price": 0,
+        "recipient": 0,
+        "reference": 0
+      },
+      "strict_contexts": 0,
+      "strict_delta": 0,
+      "tape_gains": [
+        0,
+        0
+      ],
+      "trials": 0,
+      "wins": {
+        "joint": 0,
+        "price": 0,
+        "recipient": 0,
+        "reference": 0
+      }
+    },
+    "0.056:0.075:0.025": {
+      "activation": 15,
+      "actual_goal_spent": {
+        "joint": 0,
+        "price": 0,
+        "recipient": 0,
+        "reference": 6
+      },
+      "boards": 13,
+      "closures": {
+        "joint": 0,
+        "price": 0,
+        "recipient": 0,
+        "reference": 10
+      },
+      "eligible": false,
+      "realized_net_cards": {
+        "joint": 0,
+        "price": 0,
+        "recipient": 0,
+        "reference": 2
+      },
+      "strict_contexts": 7,
+      "strict_delta": 1,
+      "tape_gains": [
+        1,
+        0
+      ],
+      "trials": 30,
+      "wins": {
+        "joint": 9,
+        "price": 8,
+        "recipient": 9,
+        "reference": 8
+      }
+    },
+    "0.056:0.075:0.06": {
+      "activation": 1,
+      "actual_goal_spent": {
+        "joint": 0,
+        "price": 0,
+        "recipient": 0,
+        "reference": 0
+      },
+      "boards": 1,
+      "closures": {
+        "joint": 0,
+        "price": 0,
+        "recipient": 0,
+        "reference": 0
+      },
+      "eligible": false,
+      "realized_net_cards": {
+        "joint": 0,
+        "price": 0,
+        "recipient": 0,
+        "reference": 0
+      },
+      "strict_contexts": 1,
+      "strict_delta": 0,
+      "tape_gains": [
+        0,
+        0
+      ],
+      "trials": 2,
+      "wins": {
+        "joint": 0,
+        "price": 0,
+        "recipient": 0,
+        "reference": 0
+      }
+    },
+    "0.056:0.075:0.1": {
+      "activation": 0,
+      "actual_goal_spent": {
+        "joint": 0,
+        "price": 0,
+        "recipient": 0,
+        "reference": 0
+      },
+      "boards": 0,
+      "closures": {
+        "joint": 0,
+        "price": 0,
+        "recipient": 0,
+        "reference": 0
+      },
+      "eligible": false,
+      "realized_net_cards": {
+        "joint": 0,
+        "price": 0,
+        "recipient": 0,
+        "reference": 0
+      },
+      "strict_contexts": 0,
+      "strict_delta": 0,
+      "tape_gains": [
+        0,
+        0
+      ],
+      "trials": 0,
+      "wins": {
+        "joint": 0,
+        "price": 0,
+        "recipient": 0,
+        "reference": 0
+      }
+    },
+    "0.056:0.26:0.025": {
+      "activation": 15,
+      "actual_goal_spent": {
+        "joint": 0,
+        "price": 0,
+        "recipient": 0,
+        "reference": 6
+      },
+      "boards": 13,
+      "closures": {
+        "joint": 0,
+        "price": 0,
+        "recipient": 0,
+        "reference": 10
+      },
+      "eligible": false,
+      "realized_net_cards": {
+        "joint": 0,
+        "price": 0,
+        "recipient": 0,
+        "reference": 2
+      },
+      "strict_contexts": 7,
+      "strict_delta": 1,
+      "tape_gains": [
+        1,
+        0
+      ],
+      "trials": 30,
+      "wins": {
+        "joint": 9,
+        "price": 8,
+        "recipient": 9,
+        "reference": 8
+      }
+    },
+    "0.056:0.26:0.06": {
+      "activation": 0,
+      "actual_goal_spent": {
+        "joint": 0,
+        "price": 0,
+        "recipient": 0,
+        "reference": 0
+      },
+      "boards": 0,
+      "closures": {
+        "joint": 0,
+        "price": 0,
+        "recipient": 0,
+        "reference": 0
+      },
+      "eligible": false,
+      "realized_net_cards": {
+        "joint": 0,
+        "price": 0,
+        "recipient": 0,
+        "reference": 0
+      },
+      "strict_contexts": 0,
+      "strict_delta": 0,
+      "tape_gains": [
+        0,
+        0
+      ],
+      "trials": 0,
+      "wins": {
+        "joint": 0,
+        "price": 0,
+        "recipient": 0,
+        "reference": 0
+      }
+    },
+    "0.056:0.26:0.1": {
+      "activation": 0,
+      "actual_goal_spent": {
+        "joint": 0,
+        "price": 0,
+        "recipient": 0,
+        "reference": 0
+      },
+      "boards": 0,
+      "closures": {
+        "joint": 0,
+        "price": 0,
+        "recipient": 0,
+        "reference": 0
+      },
+      "eligible": false,
+      "realized_net_cards": {
+        "joint": 0,
+        "price": 0,
+        "recipient": 0,
+        "reference": 0
+      },
+      "strict_contexts": 0,
+      "strict_delta": 0,
+      "tape_gains": [
+        0,
+        0
+      ],
+      "trials": 0,
+      "wins": {
+        "joint": 0,
+        "price": 0,
+        "recipient": 0,
+        "reference": 0
+      }
+    },
+    "0.0:0.075:0.025": {
+      "activation": 17,
+      "actual_goal_spent": {
+        "joint": 0,
+        "price": 0,
+        "recipient": 2,
+        "reference": 6
+      },
+      "boards": 14,
+      "closures": {
+        "joint": 0,
+        "price": 0,
+        "recipient": 2,
+        "reference": 10
+      },
+      "eligible": false,
+      "realized_net_cards": {
+        "joint": 0,
+        "price": 0,
+        "recipient": 0,
+        "reference": 2
+      },
+      "strict_contexts": 8,
+      "strict_delta": 0,
+      "tape_gains": [
+        1,
+        0
+      ],
+      "trials": 34,
+      "wins": {
+        "joint": 12,
+        "price": 11,
+        "recipient": 12,
+        "reference": 11
+      }
+    },
+    "0.0:0.075:0.06": {
+      "activation": 1,
+      "actual_goal_spent": {
+        "joint": 0,
+        "price": 0,
+        "recipient": 0,
+        "reference": 0
+      },
+      "boards": 1,
+      "closures": {
+        "joint": 0,
+        "price": 0,
+        "recipient": 0,
+        "reference": 0
+      },
+      "eligible": false,
+      "realized_net_cards": {
+        "joint": 0,
+        "price": 0,
+        "recipient": 0,
+        "reference": 0
+      },
+      "strict_contexts": 1,
+      "strict_delta": 0,
+      "tape_gains": [
+        0,
+        0
+      ],
+      "trials": 2,
+      "wins": {
+        "joint": 0,
+        "price": 0,
+        "recipient": 0,
+        "reference": 0
+      }
+    },
+    "0.0:0.075:0.1": {
+      "activation": 1,
+      "actual_goal_spent": {
+        "joint": 0,
+        "price": 0,
+        "recipient": 0,
+        "reference": 0
+      },
+      "boards": 1,
+      "closures": {
+        "joint": 0,
+        "price": 0,
+        "recipient": 0,
+        "reference": 0
+      },
+      "eligible": false,
+      "realized_net_cards": {
+        "joint": 0,
+        "price": 0,
+        "recipient": 0,
+        "reference": 0
+      },
+      "strict_contexts": 1,
+      "strict_delta": 0,
+      "tape_gains": [
+        0,
+        0
+      ],
+      "trials": 2,
+      "wins": {
+        "joint": 0,
+        "price": 0,
+        "recipient": 0,
+        "reference": 0
+      }
+    },
+    "0.0:0.26:0.025": {
+      "activation": 16,
+      "actual_goal_spent": {
+        "joint": 0,
+        "price": 0,
+        "recipient": 0,
+        "reference": 6
+      },
+      "boards": 14,
+      "closures": {
+        "joint": 0,
+        "price": 0,
+        "recipient": 0,
+        "reference": 10
+      },
+      "eligible": false,
+      "realized_net_cards": {
+        "joint": 0,
+        "price": 0,
+        "recipient": 0,
+        "reference": 2
+      },
+      "strict_contexts": 8,
+      "strict_delta": 0,
+      "tape_gains": [
+        1,
+        -1
+      ],
+      "trials": 32,
+      "wins": {
+        "joint": 10,
+        "price": 10,
+        "recipient": 10,
+        "reference": 10
+      }
+    },
+    "0.0:0.26:0.06": {
+      "activation": 1,
+      "actual_goal_spent": {
+        "joint": 0,
+        "price": 0,
+        "recipient": 0,
+        "reference": 0
+      },
+      "boards": 1,
+      "closures": {
+        "joint": 0,
+        "price": 0,
+        "recipient": 0,
+        "reference": 0
+      },
+      "eligible": false,
+      "realized_net_cards": {
+        "joint": 0,
+        "price": 0,
+        "recipient": 0,
+        "reference": 0
+      },
+      "strict_contexts": 1,
+      "strict_delta": 0,
+      "tape_gains": [
+        0,
+        0
+      ],
+      "trials": 2,
+      "wins": {
+        "joint": 0,
+        "price": 0,
+        "recipient": 0,
+        "reference": 0
+      }
+    },
+    "0.0:0.26:0.1": {
+      "activation": 0,
+      "actual_goal_spent": {
+        "joint": 0,
+        "price": 0,
+        "recipient": 0,
+        "reference": 0
+      },
+      "boards": 0,
+      "closures": {
+        "joint": 0,
+        "price": 0,
+        "recipient": 0,
+        "reference": 0
+      },
+      "eligible": false,
+      "realized_net_cards": {
+        "joint": 0,
+        "price": 0,
+        "recipient": 0,
+        "reference": 0
+      },
+      "strict_contexts": 0,
+      "strict_delta": 0,
+      "tape_gains": [
+        0,
+        0
+      ],
+      "trials": 0,
+      "wins": {
+        "joint": 0,
+        "price": 0,
+        "recipient": 0,
+        "reference": 0
+      }
+    }
+  },
+  "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+  "incumbent": "planning-robust-evolution-70",
+  "incumbent_architecture": "planning-winning-offer-v1",
+  "incumbent_config": {
+    "architecture": "planning-winning-offer-v1",
+    "cards": {
+      "knight": 0.00788,
+      "monopoly": 0,
+      "plenty": 1.55416
+    },
+    "commit_finish": {
+      "budget": 670,
+      "deep": true,
+      "knight": true,
+      "trade": true
+    },
+    "counteroffer": {
+      "breadth": 0,
+      "counter": 2,
+      "risk": 0.3,
+      "urgency": 0.1
+    },
+    "experiment": "https://github.com/ltwalsdorf/catanBot/blob/6e03e73ffb621157887a25adedabcd7ddc8eda2a/experiments/challenger-70-robust-evolution.json",
+    "monopoly": {
+      "conversion": 1.45536,
+      "denial": 0.82973,
+      "early": 1.62195,
+      "patience": 3.91876,
+      "surplus": 0.15845
+    },
+    "parameters": {
+      "army": 0.7981126,
+      "buy_value": 1.8662432,
+      "city_resources": 0.3416097,
+      "diversity": 1.2762725,
+      "production": 1.9129395,
+      "road_award": 0.4234426,
+      "road_reserve": 0.9155768,
+      "road_value": 0.9825945,
+      "robber": 0.4632402,
+      "trade": 0.8806976,
+      "trade_rival": 0.1920841
+    },
+    "snake": {
+      "city": 1.61618,
+      "floor": 0.07579,
+      "forecast": 1.25084,
+      "port": 0.28155,
+      "road": 0.05037,
+      "synergy": 0.46095
+    },
+    "trade_defense": {
+      "immediate_threat": 0,
+      "loss": 14,
+      "opponent": 0,
+      "own_build": 0,
+      "reserve": 0
+    },
+    "trade_premium": {
+      "minimum": 1.08527,
+      "opening": 2.31123,
+      "premium": 0.34115,
+      "protection": 1.58656,
+      "scarcity": 0.90677
+    },
+    "winning_offer": {
+      "max_pay": 3,
+      "min_close": 0.12
+    }
+  },
+  "incumbent_config_sha256": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+  "native": {
+    "candidate_actions": {
+      "accept": 14,
+      "bank": 30,
+      "buy": 36,
+      "city": 16,
+      "confirm": 15,
+      "counter": 25,
+      "discard": 8,
+      "end": 133,
+      "knight": 21,
+      "offer": 103,
+      "plenty": 3,
+      "reject": 33,
+      "road": 64,
+      "roads": 4,
+      "robber": 40,
+      "roll": 137,
+      "settlement": 32,
+      "verified_override": 18
+    },
+    "diagnostic_only": true,
+    "games": [
+      {
+        "human": 0,
+        "seed": 15466000,
+        "steps": 314,
+        "winner": 1
+      },
+      {
+        "human": 1,
+        "seed": 15466001,
+        "steps": 304,
+        "winner": 0
+      },
+      {
+        "human": 2,
+        "seed": 15466002,
+        "steps": 497,
+        "winner": 3
+      },
+      {
+        "human": 3,
+        "seed": 15466003,
+        "steps": 389,
+        "winner": 2
+      },
+      {
+        "human": 0,
+        "seed": 15466004,
+        "steps": 357,
+        "winner": 1
+      },
+      {
+        "human": 1,
+        "seed": 15466005,
+        "steps": 379,
+        "winner": 0
+      },
+      {
+        "human": 2,
+        "seed": 15466006,
+        "steps": 348,
+        "winner": 0
+      },
+      {
+        "human": 3,
+        "seed": 15466007,
+        "steps": 281,
+        "winner": 0
+      }
+    ],
+    "model_bytes": 1194
+  },
+  "pages_revision": "fd5345a91b6499ab4514fbb87abbccbff4c6ceb9",
+  "pages_tree": "280b5f8668720f7260e185833a8d4686a4a2ff4a",
+  "rules": {
+    "focal_seats": 4,
+    "mirror_ci_floor": -0.03,
+    "normal_dice": true,
+    "panels": {
+      "conservative": [
+        15431000,
+        108,
+        "conservative"
+      ],
+      "mirror": [
+        15441000,
+        256,
+        "mirror"
+      ],
+      "screen": [
+        15421000,
+        108,
+        "strong"
+      ],
+      "strong": [
+        15451000,
+        756,
+        "strong"
+      ]
+    },
+    "screen_gain": 0.015,
+    "strict_opponents": "reject or cancel giving away net cards",
+    "strong_ci_floor": 0,
+    "strong_gain": 0.02
+  },
+  "ruleset": "classic-knight-preroll-v1",
+  "simulator_sha256": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+  "smoke": false,
+  "strong_opponents": [
+    "planning-robust-evolution-70",
+    "graph-imitation",
+    "planning"
+  ],
+  "wall_seconds_last_invocation": 189.83
+}
