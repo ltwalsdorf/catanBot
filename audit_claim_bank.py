@@ -68,6 +68,7 @@ def main():
     p=ArgumentParser(description=__doc__)
     for k in ("pages","report","output"):p.add_argument("--"+k,type=Path,required=True)
     p.add_argument("--boards",type=int,default=38)
+    p.add_argument("--seed",type=int,default=14861000)
     a=p.parse_args()
     r=json.loads(a.report.read_text());c=r["incumbent_config"]
     roster={x["id"]:x for x in json.loads((a.pages/"bots.json").read_text())}
@@ -77,7 +78,7 @@ def main():
     o={"diagnostic_only":fallback}
     with ProcessPoolExecutor(max_workers=5,initializer=init,initargs=(str(a.pages/"runtime"),c,graph)) as pool:
         for strict in (False,True):
-            n=Counter();jobs=((14861000+500*strict+i,s,strict,cfg) for i in range(a.boards) for s in range(4))
+            n=Counter();jobs=((a.seed+500*strict+i,s,strict,cfg) for i in range(a.boards) for s in range(4))
             for row in pool.map(check,jobs,chunksize=2):n.update(row)
             o["strict" if strict else "mixed"]=dict(n)
     a.output.write_text(json.dumps(o,indent=2)+"\n")
