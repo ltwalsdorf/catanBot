@@ -1,7 +1,8 @@
-const CACHE='catanBot-pwa-1368a21a94f7';
+// Bypass the HTTP cache when a new shell is installed, so a warm PWA cannot mix generations.
+const CACHE='catanBot-pwa-8ad37eb4b398';
 const shell=['./','./index.html','./app.css','./app.js','./view.css','./view.js','./view-data.js',
- './play.css','./play.js','./table-look.css','./table-look.js','./table-controls.css','./engine.js','./game-worker.js','./bots.json','./opponent-ranks.json','./icon.svg','./icon-192.png','./icon-512.png','./manifest.webmanifest'];
-self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(c=>c.addAll(shell)).then(()=>self.skipWaiting())));
+ './play.css','./play.js','./table-look.css','./table-look.js','./table-controls.css','./resource-icons.svg','./engine.js','./game-worker.js','./bots.json','./opponent-ranks.json','./icon.svg','./icon-192.png','./icon-512.png','./manifest.webmanifest'];
+self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(c=>c.addAll(shell.map(url=>new Request(url,{cache:'reload'})))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>
  Promise.all(keys.filter(k=>k.startsWith('catanBot-pwa-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',event=>{

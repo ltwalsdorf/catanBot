@@ -83,16 +83,17 @@ export const seatStyle = seat => {
   return '--seat:'+s.color+';--seat-ink:'+s.ink+';--seat-stroke:'+s.stroke+';--seat-glow:'+s.glow;
 };
 
+const resourceArt = new Set(["wood","brick","sheep","wheat","ore","desert","port"]);
 export function tableIcon(name, {size=24, x, y, label, className=''}={}) {
   const k=resolve(name);
   const n=Number.isFinite(Number(size))?Math.max(0,Math.min(Number(size),4096)):24;
   const xy = ['x','y'].map((key,i)=>{
     const v = [x,y][i]; return v == null || !Number.isFinite(Number(v)) ? '' : ' '+key+'="'+Number(v)+'"';
   }).join('');
-  const classes='ct-icon ct-icon--'+(Object.hasOwn(glyphs,k)?k:'generic')+(className?' '+className:'');
+  const classes='ct-icon ct-icon--'+(resourceArt.has(k)||Object.hasOwn(glyphs,k)?k:'generic')+(className?' '+className:'');
   return '<svg class="'+H(classes)+'" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="'+n+'" height="'+n+'"'+xy+
     (label?' role="img" aria-label="'+H(label)+'"':' aria-hidden="true"')+' focusable="false">'+
-    (Object.hasOwn(glyphs,k)?glyphs[k]:glyphs.generic)+'</svg>';
+    (resourceArt.has(k)?'<use href="./resource-icons.svg#'+k+'" width="48" height="48"/>' : Object.hasOwn(glyphs,k)?glyphs[k]:glyphs.generic)+'</svg>';
 }
 function card(kind, key, {count, label, locked=false, compact=false}={}) {
   const family=kind==='resource'?resourceNames:developmentNames;

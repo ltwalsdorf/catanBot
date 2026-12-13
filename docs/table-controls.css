@@ -21,9 +21,7 @@ body:has(#play:not([hidden])) .foot{border-color:#354963}
 .cb-play .cb-board-svg .cb-terrain-desert{fill:#ba9465}
 .cb-play .cb-tile-art{color:#f4eacacc;filter:drop-shadow(0 .6px .5px #101a29aa)}
 .cb-play .cb-tile-art :is(.ct-icon--wheat,.ct-icon--sheep){color:#fff5d0}
-.cb-play .cb-board-svg .cb-port rect{fill:#204364;stroke:#98b1ce;stroke-width:.5}
 .cb-play .cb-board-svg .cb-port{color:#e9dbaa}
-.cb-play .cb-board-svg .cb-port text{fill:#f5eccd}
 .cb-play .cb-marked-piece{filter:drop-shadow(0 0 1.2px #171a29);opacity:.92}
 .cb-play .cb-board-svg .cb-marked{paint-order:fill stroke}
 .cb-table-main{display:grid;gap:12px;min-width:0}
@@ -110,3 +108,54 @@ body:has(#play:not([hidden])) .foot{border-color:#354963}
 .cb-trade-card:disabled,.cb-hand-trade:disabled{opacity:.38;cursor:not-allowed}
 .cb-trade-card:focus-visible,.cb-hand-trade:focus-visible{outline:2px solid #ffe4a4;outline-offset:2px}
 @media(max-width:390px){.cb-trade-panel{padding:8px}.cb-trade-picked{gap:6px}.cb-trade-row{gap:4px}}
+
+/* The trade palette and two draft rows sit above the inventory, not in a separate form. */
+.cb-hand-tray{position:relative}
+.cb-hand-tray:has(.cb-trade-panel){z-index:5}
+.cb-hand-trade-hint{margin:4px 0 0;font-size:.8rem;color:#c6d8ed}
+.cb-hand-trade:not(:disabled):hover>.ct-card{filter:brightness(1.14);outline:1px solid #ffe4a5}
+.cb-hand-trade .cb-hand-rate{position:absolute;z-index:1;left:2px;bottom:3px;padding:1px 3px;border-radius:4px;
+  font-size:.63rem;line-height:1.1;font-weight:800;color:#132238;background:#fff4da;pointer-events:none}
+.cb-trade-panel{position:absolute;z-index:4;inset-inline-start:0;bottom:calc(100% + 4px);width:min(100%,430px);margin:0;
+  padding:8px 10px;border:1px solid #7189a7;border-radius:12px;background:#182c46;box-shadow:0 8px 32px #050e1dd9}
+.cb-trade-mode-picker{display:flex;gap:4px}
+.cb-play .cb-trade-mode{min-height:35px;padding:4px 8px;border-radius:7px;font-size:.76rem}
+.cb-play .cb-trade-mode[aria-pressed=true]{background:#294967;color:#fff0c8;border-color:#ebcc86}
+.cb-trade-panel .cb-trade-palette-title{margin:6px 0 4px;font-size:.78rem;color:#d4e3f2}
+.cb-trade-panel .cb-trade-palette{padding:0 0 6px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px}
+.cb-trade-palette .cb-trade-card{width:100%;max-width:59px}
+.cb-trade-palette .cb-trade-card[aria-pressed=true]>.ct-card{outline:2px solid #fee39c}
+.cb-trade-panel .cb-trade-picked{display:grid;grid-template-columns:1fr;gap:2px}
+.cb-trade-panel .cb-trade-picked>div{display:grid;grid-template-columns:95px minmax(0,1fr);align-items:center;padding:3px 0;min-height:42px;border-color:#395575}
+.cb-trade-panel .cb-trade-picked h4{font-size:.76rem;margin:0}
+.cb-trade-picked .cb-trade-card{width:40px;min-height:40px}
+.cb-trade-picked .ct-card-label{display:none}
+.cb-trade-picked .ct-card .ct-card-art{min-height:32px}
+.cb-trade-picked .ct-card-art .ct-icon{width:26px;height:26px}
+.cb-trade-in{color:#9ee5b9}.cb-trade-out{color:#ffb7a3}
+.cb-trade-subhead{display:flex;flex-wrap:wrap;gap:3px 9px;align-items:center}
+.cb-trade-subhead p{margin:3px 0;font-size:.76rem;line-height:1.22;color:#c4d8ed}
+.cb-trade-destination{display:flex;align-items:center;gap:6px;font-size:.76rem}
+.cb-trade-destination select{min-height:36px;margin:0;max-width:170px}
+.cb-play .cb-trade-fill{min-height:37px;padding:3px 5px;font-size:.72rem}
+.cb-trade-panel .cb-editor-buttons{margin-top:4px}
+.cb-trade-panel .cb-editor-buttons button{min-height:42px;padding:4px 7px;font-size:.77rem}
+.cb-play .cb-board-svg .cb-port-badge{fill:#172d49;stroke:#9ab9dc;stroke-width:.034}
+.cb-play .cb-board-svg .cb-port>path{stroke:#b0c3cf}
+.cb-play .cb-board-svg .cb-port text{fill:#fff4d8;stroke:none;font-weight:900;font-variant-numeric:tabular-nums}
+.cb-play .cb-board-svg .cb-port-owned .cb-port-badge{stroke:#ffcf74;stroke-width:.052}
+.cb-play .cb-board-svg .cb-port-usable{cursor:pointer}
+.cb-play .cb-board-svg .cb-port-usable:is(:hover,:focus-visible) .cb-port-badge{fill:#2a4c70;stroke:#ffe4aa;stroke-width:.07}
+.cb-play .cb-board-svg .cb-port:focus-visible{outline:none}
+@media(max-width:540px){
+  .cb-trade-panel{padding:7px 8px}
+  .cb-trade-panel .cb-trade-picked>div{grid-template-columns:87px minmax(0,1fr)}
+  .cb-trade-panel .cb-trade-palette{gap:4px}
+}
+.cb-trade-destination{white-space:nowrap}
+@media(max-width:540px){
+  .cb-trade-panel .cb-trade-palette .ct-card{aspect-ratio:1.05}
+  .cb-trade-panel .cb-trade-palette .ct-card-art .ct-icon{width:26px;height:26px}
+  .cb-trade-picked .ct-card{aspect-ratio:1}
+  .cb-trade-panel .cb-trade-picked>div{min-height:40px}
+}
