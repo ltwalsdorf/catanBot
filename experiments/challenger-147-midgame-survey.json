@@ -1,0 +1,628 @@
+{
+  "branch_games": 1252,
+  "decision": "no decision family replicated across both opponent regimes",
+  "design": "Random reservoir sample per assigned direction, at most one per source game; exposures count first eligible direction per turn; only exact ordinary atomic legal moves; no source-state offer placeholders; fitted direction selected on fit only",
+  "directions": [
+    [
+      "end",
+      "bank"
+    ],
+    [
+      "end",
+      "buy"
+    ],
+    [
+      "buy",
+      "end"
+    ],
+    [
+      "buy",
+      "bank"
+    ],
+    [
+      "road",
+      "end"
+    ],
+    [
+      "bank",
+      "end"
+    ],
+    [
+      "city",
+      "buy"
+    ],
+    [
+      "settlement",
+      "buy"
+    ]
+  ],
+  "experiment": "Midgame intervention opportunity survey, not a promotable policy",
+  "fit_lead": null,
+  "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+  "gzip_sha256": "dc66ce568e1b70d7c3e6ef160e60b4ceb1c92fcc18d344ebc02a9f39c73da82d",
+  "incumbent": "planning-robust-evolution-70",
+  "incumbent_config_sha256": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+  "paired_dice": "Two independent matched IID dice tapes per case; terminal outcomes with frozen continuations; board-cluster descriptive CI",
+  "panels": {
+    "fit_mixed": [
+      16810000,
+      36,
+      false
+    ],
+    "fit_strict": [
+      16811000,
+      36,
+      true
+    ],
+    "held_mixed": [
+      16814000,
+      36,
+      false
+    ],
+    "held_strict": [
+      16815000,
+      36,
+      true
+    ]
+  },
+  "per_direction": {
+    "fit_mixed": {
+      "bank:end": {
+        "alternate_wins": 18,
+        "boards": 15,
+        "cases": 15,
+        "ci95": [
+          -0.09563820714895625,
+          0.09563820714895625
+        ],
+        "exposed": 374,
+        "gain": 0.0,
+        "near_point_build_delta": 1,
+        "reference_wins": 18,
+        "tape_net_wins": [
+          1,
+          -1
+        ]
+      },
+      "buy:bank": {
+        "alternate_wins": 8,
+        "boards": 10,
+        "cases": 10,
+        "ci95": [
+          -0.3213497128553237,
+          0.22134971285532373
+        ],
+        "exposed": 140,
+        "gain": -0.05,
+        "near_point_build_delta": 3,
+        "reference_wins": 9,
+        "tape_net_wins": [
+          0,
+          -1
+        ]
+      },
+      "buy:end": {
+        "alternate_wins": 14,
+        "boards": 17,
+        "cases": 17,
+        "ci95": [
+          -0.11884245626780315,
+          0.11884245626780315
+        ],
+        "exposed": 432,
+        "gain": 0.0,
+        "near_point_build_delta": 6,
+        "reference_wins": 14,
+        "tape_net_wins": [
+          -1,
+          1
+        ]
+      },
+      "city:buy": {
+        "alternate_wins": 5,
+        "boards": 4,
+        "cases": 4,
+        "ci95": [
+          -0.40008332465458574,
+          0.40008332465458574
+        ],
+        "exposed": 64,
+        "gain": 0.0,
+        "near_point_build_delta": -4,
+        "reference_wins": 5,
+        "tape_net_wins": [
+          0,
+          0
+        ]
+      },
+      "end:bank": {
+        "alternate_wins": 2,
+        "boards": 5,
+        "cases": 5,
+        "ci95": [
+          -0.4666824239038463,
+          0.2666824239038462
+        ],
+        "exposed": 137,
+        "gain": -0.1,
+        "near_point_build_delta": -2,
+        "reference_wins": 3,
+        "tape_net_wins": [
+          -2,
+          1
+        ]
+      },
+      "end:buy": {
+        "alternate_wins": 0,
+        "boards": 0,
+        "cases": 0,
+        "ci95": [
+          -1.0,
+          1.0
+        ],
+        "exposed": 0,
+        "gain": 0.0,
+        "near_point_build_delta": 0,
+        "reference_wins": 0,
+        "tape_net_wins": [
+          0,
+          0
+        ]
+      },
+      "road:end": {
+        "alternate_wins": 15,
+        "boards": 17,
+        "cases": 17,
+        "ci95": [
+          -0.10267424061931538,
+          0.1614977700310801
+        ],
+        "exposed": 420,
+        "gain": 0.029411764705882353,
+        "near_point_build_delta": 6,
+        "reference_wins": 14,
+        "tape_net_wins": [
+          0,
+          1
+        ]
+      },
+      "settlement:buy": {
+        "alternate_wins": 8,
+        "boards": 7,
+        "cases": 7,
+        "ci95": [
+          -0.06857142857142859,
+          0.21142857142857144
+        ],
+        "exposed": 99,
+        "gain": 0.07142857142857142,
+        "near_point_build_delta": -15,
+        "reference_wins": 7,
+        "tape_net_wins": [
+          1,
+          0
+        ]
+      }
+    },
+    "fit_strict": {
+      "bank:end": {
+        "alternate_wins": 12,
+        "boards": 13,
+        "cases": 13,
+        "ci95": [
+          -0.23457815796019277,
+          0.003808927190961986
+        ],
+        "exposed": 389,
+        "gain": -0.11538461538461539,
+        "near_point_build_delta": -2,
+        "reference_wins": 15,
+        "tape_net_wins": [
+          0,
+          -3
+        ]
+      },
+      "buy:bank": {
+        "alternate_wins": 3,
+        "boards": 8,
+        "cases": 8,
+        "ci95": [
+          -0.11999999999999997,
+          0.37
+        ],
+        "exposed": 120,
+        "gain": 0.125,
+        "near_point_build_delta": 3,
+        "reference_wins": 1,
+        "tape_net_wins": [
+          1,
+          1
+        ]
+      },
+      "buy:end": {
+        "alternate_wins": 6,
+        "boards": 14,
+        "cases": 14,
+        "ci95": [
+          -0.2731900452229812,
+          0.13033290236583836
+        ],
+        "exposed": 383,
+        "gain": -0.07142857142857142,
+        "near_point_build_delta": -4,
+        "reference_wins": 8,
+        "tape_net_wins": [
+          -2,
+          0
+        ]
+      },
+      "city:buy": {
+        "alternate_wins": 4,
+        "boards": 5,
+        "cases": 5,
+        "ci95": [
+          -0.6198064213930023,
+          0.6198064213930023
+        ],
+        "exposed": 47,
+        "gain": 0,
+        "near_point_build_delta": -4,
+        "reference_wins": 4,
+        "tape_net_wins": [
+          0,
+          0
+        ]
+      },
+      "end:bank": {
+        "alternate_wins": 6,
+        "boards": 11,
+        "cases": 11,
+        "ci95": [
+          -0.5333100501194784,
+          0.07876459557402385
+        ],
+        "exposed": 155,
+        "gain": -0.22727272727272727,
+        "near_point_build_delta": -1,
+        "reference_wins": 11,
+        "tape_net_wins": [
+          -2,
+          -3
+        ]
+      },
+      "end:buy": {
+        "alternate_wins": 0,
+        "boards": 0,
+        "cases": 0,
+        "ci95": [
+          -1.0,
+          1.0
+        ],
+        "exposed": 0,
+        "gain": 0.0,
+        "near_point_build_delta": 0,
+        "reference_wins": 0,
+        "tape_net_wins": [
+          0,
+          0
+        ]
+      },
+      "road:end": {
+        "alternate_wins": 9,
+        "boards": 13,
+        "cases": 13,
+        "ci95": [
+          -0.3124448640837303,
+          0.08167563331449948
+        ],
+        "exposed": 406,
+        "gain": -0.11538461538461539,
+        "near_point_build_delta": 0,
+        "reference_wins": 12,
+        "tape_net_wins": [
+          -2,
+          -1
+        ]
+      },
+      "settlement:buy": {
+        "alternate_wins": 7,
+        "boards": 8,
+        "cases": 8,
+        "ci95": [
+          -0.18520259177452134,
+          0.18520259177452134
+        ],
+        "exposed": 74,
+        "gain": 0.0,
+        "near_point_build_delta": -11,
+        "reference_wins": 7,
+        "tape_net_wins": [
+          0,
+          0
+        ]
+      }
+    },
+    "held_mixed": {
+      "bank:end": {
+        "alternate_wins": 12,
+        "boards": 17,
+        "cases": 17,
+        "ci95": [
+          -0.23938715753040418,
+          0.06291656929511007
+        ],
+        "exposed": 469,
+        "gain": -0.08823529411764706,
+        "near_point_build_delta": 0,
+        "reference_wins": 15,
+        "tape_net_wins": [
+          0,
+          -3
+        ]
+      },
+      "buy:bank": {
+        "alternate_wins": 9,
+        "boards": 11,
+        "cases": 11,
+        "ci95": [
+          -0.3810315107227085,
+          0.017395147086344875
+        ],
+        "exposed": 145,
+        "gain": -0.18181818181818182,
+        "near_point_build_delta": 7,
+        "reference_wins": 13,
+        "tape_net_wins": [
+          -1,
+          -3
+        ]
+      },
+      "buy:end": {
+        "alternate_wins": 12,
+        "boards": 17,
+        "cases": 17,
+        "ci95": [
+          -0.23938715753040418,
+          0.06291656929511007
+        ],
+        "exposed": 491,
+        "gain": -0.08823529411764706,
+        "near_point_build_delta": 12,
+        "reference_wins": 15,
+        "tape_net_wins": [
+          -1,
+          -2
+        ]
+      },
+      "city:buy": {
+        "alternate_wins": 5,
+        "boards": 8,
+        "cases": 8,
+        "ci95": [
+          -0.3516474537325203,
+          0.22664745373252032
+        ],
+        "exposed": 66,
+        "gain": -0.0625,
+        "near_point_build_delta": -5,
+        "reference_wins": 6,
+        "tape_net_wins": [
+          0,
+          -1
+        ]
+      },
+      "end:bank": {
+        "alternate_wins": 5,
+        "boards": 8,
+        "cases": 8,
+        "ci95": [
+          -0.2853901493234544,
+          0.035390149323454384
+        ],
+        "exposed": 156,
+        "gain": -0.125,
+        "near_point_build_delta": 0,
+        "reference_wins": 7,
+        "tape_net_wins": [
+          -2,
+          0
+        ]
+      },
+      "end:buy": {
+        "alternate_wins": 0,
+        "boards": 0,
+        "cases": 0,
+        "ci95": [
+          -1.0,
+          1.0
+        ],
+        "exposed": 0,
+        "gain": 0.0,
+        "near_point_build_delta": 0,
+        "reference_wins": 0,
+        "tape_net_wins": [
+          0,
+          0
+        ]
+      },
+      "road:end": {
+        "alternate_wins": 17,
+        "boards": 17,
+        "cases": 17,
+        "ci95": [
+          -0.20149272114528577,
+          0.08384566232175637
+        ],
+        "exposed": 440,
+        "gain": -0.058823529411764705,
+        "near_point_build_delta": 0,
+        "reference_wins": 19,
+        "tape_net_wins": [
+          0,
+          -2
+        ]
+      },
+      "settlement:buy": {
+        "alternate_wins": 10,
+        "boards": 10,
+        "cases": 10,
+        "ci95": [
+          -0.1259153836997271,
+          0.22591538369972713
+        ],
+        "exposed": 84,
+        "gain": 0.05,
+        "near_point_build_delta": -13,
+        "reference_wins": 9,
+        "tape_net_wins": [
+          1,
+          0
+        ]
+      }
+    },
+    "held_strict": {
+      "bank:end": {
+        "alternate_wins": 15,
+        "boards": 15,
+        "cases": 15,
+        "ci95": [
+          -0.044735317597829866,
+          0.3114019842644965
+        ],
+        "exposed": 450,
+        "gain": 0.13333333333333333,
+        "near_point_build_delta": 7,
+        "reference_wins": 11,
+        "tape_net_wins": [
+          1,
+          3
+        ]
+      },
+      "buy:bank": {
+        "alternate_wins": 10,
+        "boards": 9,
+        "cases": 9,
+        "ci95": [
+          -0.3586893930874123,
+          0.2475782819763012
+        ],
+        "exposed": 127,
+        "gain": -0.05555555555555555,
+        "near_point_build_delta": -2,
+        "reference_wins": 11,
+        "tape_net_wins": [
+          1,
+          -2
+        ]
+      },
+      "buy:end": {
+        "alternate_wins": 5,
+        "boards": 14,
+        "cases": 14,
+        "ci95": [
+          -0.16002778519783398,
+          0.08859921376926255
+        ],
+        "exposed": 443,
+        "gain": -0.03571428571428571,
+        "near_point_build_delta": 1,
+        "reference_wins": 6,
+        "tape_net_wins": [
+          -2,
+          1
+        ]
+      },
+      "city:buy": {
+        "alternate_wins": 6,
+        "boards": 5,
+        "cases": 5,
+        "ci95": [
+          -0.692,
+          0.09199999999999997
+        ],
+        "exposed": 60,
+        "gain": -0.3,
+        "near_point_build_delta": -3,
+        "reference_wins": 9,
+        "tape_net_wins": [
+          -2,
+          -1
+        ]
+      },
+      "end:bank": {
+        "alternate_wins": 7,
+        "boards": 12,
+        "cases": 12,
+        "ci95": [
+          -0.33824512854572986,
+          0.08824512854572986
+        ],
+        "exposed": 167,
+        "gain": -0.125,
+        "near_point_build_delta": -1,
+        "reference_wins": 10,
+        "tape_net_wins": [
+          0,
+          -3
+        ]
+      },
+      "end:buy": {
+        "alternate_wins": 0,
+        "boards": 0,
+        "cases": 0,
+        "ci95": [
+          -1.0,
+          1.0
+        ],
+        "exposed": 0,
+        "gain": 0.0,
+        "near_point_build_delta": 0,
+        "reference_wins": 0,
+        "tape_net_wins": [
+          0,
+          0
+        ]
+      },
+      "road:end": {
+        "alternate_wins": 13,
+        "boards": 17,
+        "cases": 17,
+        "ci95": [
+          -0.161634078970041,
+          0.2792811377935704
+        ],
+        "exposed": 354,
+        "gain": 0.058823529411764705,
+        "near_point_build_delta": 8,
+        "reference_wins": 11,
+        "tape_net_wins": [
+          2,
+          0
+        ]
+      },
+      "settlement:buy": {
+        "alternate_wins": 4,
+        "boards": 6,
+        "cases": 6,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "exposed": 73,
+        "gain": 0,
+        "near_point_build_delta": -5,
+        "reference_wins": 4,
+        "tape_net_wins": [
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "raw_name": "challenger-147-midgame-survey.boards.json.gz",
+  "replicated": false,
+  "revision": "cbdcc4e8501145dc0b60c04500771757bfca7593",
+  "ruleset": "classic-knight-preroll-v1",
+  "simulator_sha256": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+  "source_games": 576
+}
