@@ -1,0 +1,221 @@
+{
+  "audit": {},
+  "boards_archive": {
+    "status": "not run: sparse opportunity pilot"
+  },
+  "candidate": null,
+  "causal_fit": {
+    "minimum": {
+      "fit": 15,
+      "held": 8
+    },
+    "samples": {
+      "fit": 0,
+      "held": 0
+    }
+  },
+  "causal_strata": {},
+  "decision": "reject: insufficient contested-defer opportunities",
+  "experiment": 176,
+  "feature_width": 20,
+  "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+  "incumbent": "planning-robust-evolution-70",
+  "incumbent_config": {
+    "architecture": "planning-winning-offer-v1",
+    "cards": {
+      "knight": 0.00788,
+      "monopoly": 0,
+      "plenty": 1.55416
+    },
+    "commit_finish": {
+      "budget": 670,
+      "deep": true,
+      "knight": true,
+      "trade": true
+    },
+    "counteroffer": {
+      "breadth": 0,
+      "counter": 2,
+      "risk": 0.3,
+      "urgency": 0.1
+    },
+    "experiment": "https://github.com/ltwalsdorf/catanBot/blob/6e03e73ffb621157887a25adedabcd7ddc8eda2a/experiments/challenger-70-robust-evolution.json",
+    "monopoly": {
+      "conversion": 1.45536,
+      "denial": 0.82973,
+      "early": 1.62195,
+      "patience": 3.91876,
+      "surplus": 0.15845
+    },
+    "parameters": {
+      "army": 0.7981126,
+      "buy_value": 1.8662432,
+      "city_resources": 0.3416097,
+      "diversity": 1.2762725,
+      "production": 1.9129395,
+      "road_award": 0.4234426,
+      "road_reserve": 0.9155768,
+      "road_value": 0.9825945,
+      "robber": 0.4632402,
+      "trade": 0.8806976,
+      "trade_rival": 0.1920841
+    },
+    "snake": {
+      "city": 1.61618,
+      "floor": 0.07579,
+      "forecast": 1.25084,
+      "port": 0.28155,
+      "road": 0.05037,
+      "synergy": 0.46095
+    },
+    "trade_defense": {
+      "immediate_threat": 0,
+      "loss": 14,
+      "opponent": 0,
+      "own_build": 0,
+      "reserve": 0
+    },
+    "trade_premium": {
+      "minimum": 1.08527,
+      "opening": 2.31123,
+      "premium": 0.34115,
+      "protection": 1.58656,
+      "scarcity": 0.90677
+    },
+    "winning_offer": {
+      "max_pay": 3,
+      "min_close": 0.12
+    }
+  },
+  "incumbent_config_sha256": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+  "margins": [
+    0.04,
+    0.09
+  ],
+  "native": {
+    "status": "not run: no fitted model"
+  },
+  "objective": "Learn the terminal value of promptly securing contested settlements.",
+  "opportunity_counts": {
+    "fit": {
+      "contested_action:city": 2,
+      "contested_action:plenty": 2,
+      "contested_action:settlement": 74,
+      "contested_legal": 78,
+      "legal_action:city": 5,
+      "legal_action:knight": 1,
+      "legal_action:plenty": 3,
+      "legal_action:road": 5,
+      "legal_action:settlement": 313,
+      "legal_settlement": 327,
+      "ordinary_contested": 68,
+      "ordinary_contested_action:city": 2,
+      "ordinary_contested_action:plenty": 2,
+      "ordinary_contested_action:settlement": 64
+    },
+    "held": {
+      "contested_action:city": 1,
+      "contested_action:roads": 1,
+      "contested_action:settlement": 51,
+      "contested_legal": 53,
+      "legal_action:city": 4,
+      "legal_action:road": 1,
+      "legal_action:roads": 2,
+      "legal_action:settlement": 252,
+      "legal_settlement": 259,
+      "ordinary_contested": 49,
+      "ordinary_contested_action:city": 1,
+      "ordinary_contested_action:roads": 1,
+      "ordinary_contested_action:settlement": 47
+    }
+  },
+  "pages_revision": "f092e303ccf1c7c2f165e82592a75f312b46fc29",
+  "pages_tree": "280b5f8668720f7260e185833a8d4686a4a2ff4a",
+  "panels": {
+    "conservative": [
+      19571000,
+      108,
+      "conservative"
+    ],
+    "fit_mixed": [
+      19551000,
+      24,
+      "strong"
+    ],
+    "fit_strict": [
+      19552000,
+      18,
+      "conservative"
+    ],
+    "mirror": [
+      19581000,
+      256,
+      "mirror"
+    ],
+    "screen": [
+      19561000,
+      108,
+      "strong"
+    ],
+    "strong": [
+      19591000,
+      756,
+      "strong"
+    ]
+  },
+  "row_schema": {
+    "source_outcome": [
+      "secured",
+      "rival_claim",
+      "vacant",
+      "focal_points",
+      "rival_points",
+      "won",
+      "rival_won",
+      "terminal_turn"
+    ],
+    "source_tape": [
+      "tape_seed",
+      "incumbent_action",
+      "immediate_settlement"
+    ],
+    "tournament_row": [
+      "seed",
+      "wins",
+      "seat_rotations",
+      "unfinished",
+      "extra_score_total"
+    ]
+  },
+  "ruleset": "classic-knight-preroll-v1",
+  "scope": "Compare committing immediately to a legal contested settlement with the champion's actual road, bank, buy, or end action. The baseline continuation can still place that settlement later in the same turn; a change is a change of timing, not necessarily a new site choice. A rival contest needs an existing adjacent road and distance-rule legality; rival affordability is tracked from seat-visible public evidence. First-lap rival point and terminal rival win outcomes always refer to the same rival in both arms. A rival claim includes a blocking adjacent settlement. The fitted head sees no future dice tape; ordinary whole-game panels use the normal RNG.",
+  "simulator_sha256": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+  "source_archives": {
+    "fit": {
+      "bytes": 1239,
+      "path": "experiments/challenger-176-site-commitment-source-fit.json.gz",
+      "sha256": "68e02c510f415a28aca4e6dd2353d183d1d9bec12c3ac3e51d116337d3515971",
+      "source_games": 168
+    },
+    "held": {
+      "bytes": 954,
+      "path": "experiments/challenger-176-site-commitment-source-held.json.gz",
+      "sha256": "859c40d292949a40127def2cb4ede0696652c8922f0716b1bcb96218d056109f",
+      "source_games": 120
+    }
+  },
+  "strong_opponents": [
+    "planning-robust-evolution-70",
+    "graph-imitation",
+    "planning"
+  ],
+  "tape_masks": [
+    1451863509,
+    292562883
+  ],
+  "tests": {
+    "seconds": 42.7,
+    "skipped": 1,
+    "tests": 690
+  }
+}
