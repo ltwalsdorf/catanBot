@@ -1,0 +1,2167 @@
+{
+  "audit": {
+    "mirror": {
+      "counts": {
+        "bank->bank": 20,
+        "cert_or_winning_quote_unchanged": 32,
+        "city->city": 3,
+        "dense_score_choice_differences": 49,
+        "edited": 65,
+        "eligible_state": 869,
+        "road->bank": 12,
+        "road->road": 24,
+        "settlement->settlement": 6
+      },
+      "coverage": {
+        "0:0": 2,
+        "0:2": 2,
+        "0:3": 2,
+        "0:4": 4,
+        "0:5": 4,
+        "1:0": 2,
+        "1:4": 6,
+        "1:5": 4,
+        "2:0": 5,
+        "2:2": 1,
+        "2:3": 6,
+        "2:4": 5,
+        "2:5": 3,
+        "3:0": 3,
+        "3:1": 2,
+        "3:2": 6,
+        "3:3": 6,
+        "3:4": 1,
+        "3:5": 1
+      },
+      "games": [
+        {
+          "bank": 538,
+          "buys": 445,
+          "cards_given": 284,
+          "cards_received": 284,
+          "cities": 115,
+          "confirmed": 276,
+          "confirmed_as_maker": 138,
+          "equal": 268,
+          "negative": 4,
+          "net_cards": 0,
+          "positive": 4,
+          "roads": 827,
+          "settlements": 396,
+          "won": 24
+        },
+        {
+          "bank": 539,
+          "buys": 453,
+          "cards_given": 264,
+          "cards_received": 268,
+          "cities": 118,
+          "confirmed": 259,
+          "confirmed_as_maker": 134,
+          "equal": 251,
+          "negative": 3,
+          "net_cards": 4,
+          "positive": 5,
+          "roads": 798,
+          "settlements": 402,
+          "won": 24
+        }
+      ],
+      "planned_games_per_seat_order": 4
+    },
+    "mixed": {
+      "counts": {
+        "bank->bank": 16,
+        "bank->road": 1,
+        "cert_or_winning_quote_unchanged": 41,
+        "dense_score_choice_differences": 28,
+        "edited": 41,
+        "eligible_state": 730,
+        "road->bank": 5,
+        "road->road": 16,
+        "settlement->settlement": 3
+      },
+      "coverage": {
+        "0:1": 4,
+        "0:2": 3,
+        "0:3": 1,
+        "1:0": 3,
+        "1:1": 1,
+        "1:3": 3,
+        "1:4": 1,
+        "1:5": 1,
+        "2:0": 2,
+        "2:1": 1,
+        "2:2": 4,
+        "2:4": 1,
+        "2:5": 1,
+        "3:0": 3,
+        "3:1": 3,
+        "3:2": 4,
+        "3:4": 3,
+        "3:5": 2
+      },
+      "games": [
+        {
+          "bank": 464,
+          "buys": 540,
+          "cards_given": 586,
+          "cards_received": 1041,
+          "cities": 152,
+          "confirmed": 580,
+          "confirmed_as_maker": 392,
+          "equal": 286,
+          "negative": 3,
+          "net_cards": 455,
+          "positive": 291,
+          "roads": 755,
+          "settlements": 389,
+          "won": 38
+        },
+        {
+          "bank": 461,
+          "buys": 539,
+          "cards_given": 582,
+          "cards_received": 1030,
+          "cities": 152,
+          "confirmed": 576,
+          "confirmed_as_maker": 386,
+          "equal": 288,
+          "negative": 3,
+          "net_cards": 448,
+          "positive": 285,
+          "roads": 730,
+          "settlements": 396,
+          "won": 38
+        }
+      ],
+      "planned_games_per_seat_order": 4
+    },
+    "strict": {
+      "counts": {
+        "bank->bank": 14,
+        "bank->road": 1,
+        "cert_or_winning_quote_unchanged": 33,
+        "city->city": 1,
+        "dense_score_choice_differences": 41,
+        "edited": 58,
+        "eligible_state": 805,
+        "road->bank": 13,
+        "road->road": 25,
+        "settlement->settlement": 4
+      },
+      "coverage": {
+        "0:0": 2,
+        "0:1": 3,
+        "0:2": 3,
+        "0:5": 2,
+        "1:0": 5,
+        "1:1": 2,
+        "1:2": 2,
+        "1:3": 5,
+        "1:4": 3,
+        "1:5": 1,
+        "2:0": 4,
+        "2:1": 2,
+        "2:2": 2,
+        "2:3": 1,
+        "2:4": 1,
+        "2:5": 4,
+        "3:0": 3,
+        "3:1": 2,
+        "3:2": 3,
+        "3:3": 1,
+        "3:4": 5,
+        "3:5": 2
+      },
+      "games": [
+        {
+          "bank": 459,
+          "buys": 464,
+          "cards_given": 335,
+          "cards_received": 328,
+          "cities": 117,
+          "confirmed": 328,
+          "confirmed_as_maker": 101,
+          "equal": 324,
+          "negative": 4,
+          "net_cards": -7,
+          "positive": 0,
+          "roads": 822,
+          "settlements": 405,
+          "won": 28
+        },
+        {
+          "bank": 496,
+          "buys": 474,
+          "cards_given": 349,
+          "cards_received": 345,
+          "cities": 125,
+          "confirmed": 345,
+          "confirmed_as_maker": 104,
+          "equal": 343,
+          "negative": 2,
+          "net_cards": -4,
+          "positive": 0,
+          "roads": 809,
+          "settlements": 410,
+          "won": 29
+        }
+      ],
+      "planned_games_per_seat_order": 4
+    }
+  },
+  "audit_full_games": 576,
+  "boards": {
+    "file": "challenger-153-dense-value.boards.json.gz",
+    "format": "gzip JSON, [seed, wins, games, unfinished, sum_vp], pilot and audit raw rows at corresponding keys",
+    "sha256": "d55d4c9010096e72e5f9f22fc26adf5e6e60f31f20be16ffae3914533ed00bd8"
+  },
+  "calibration": {
+    "dense_beats_both": true,
+    "feature_names": [
+      "bias",
+      "turn",
+      "self_points",
+      "lead",
+      "other_mean_points",
+      "lead_x_turn",
+      "lead_square_signed",
+      "self_points_turn",
+      "hand_mass",
+      "over_seven",
+      "town_cost",
+      "city_cost",
+      "deck_cost",
+      "income",
+      "income_advantage",
+      "income_health",
+      "road_supply_rate",
+      "city_supply_rate",
+      "road_count",
+      "site_open",
+      "ports",
+      "knight_count",
+      "development_stock",
+      "concealed_cards",
+      "robber_on_income",
+      "town_cost_x_open",
+      "hand_x_income",
+      "lead_x_income",
+      "expected_late_hand",
+      "ready_point",
+      "port_x_rate",
+      "own_road_award",
+      "rival_road_award"
+    ],
+    "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "heads": {
+      "dense": {
+        "all": {
+          "actual": 0.38194444444444453,
+          "brier": 0.17761462348936533,
+          "logloss": 0.5293430296685284,
+          "prediction": 0.4183891482576218
+        },
+        "mixed": {
+          "actual": 0.4027777777777778,
+          "brier": 0.1694106857937454,
+          "logloss": 0.5064664170741275,
+          "prediction": 0.43941650893414635
+        },
+        "strict": {
+          "actual": 0.3611111111111111,
+          "brier": 0.18581856118498516,
+          "logloss": 0.5522196422629291,
+          "prediction": 0.397361787581097
+        },
+        "weights": [
+          -1.97254835,
+          -0.450320703,
+          0.284396826,
+          1.151814737,
+          -0.269390372,
+          2.283172118,
+          1.141481536,
+          -0.198471047,
+          0.204201349,
+          0.03196358,
+          0.232618644,
+          0.239652712,
+          0.319858453,
+          0.132112435,
+          1.739876529,
+          0.129935838,
+          0.76296087,
+          0.601668711,
+          0.488330054,
+          0.050377738,
+          0.216984962,
+          0.4919945,
+          0.41529204,
+          2.130350046,
+          1.369807445,
+          0.232618644,
+          0.420464388,
+          1.086617491,
+          -0.511139838,
+          0.114480567,
+          0.205396393,
+          -0.411154072,
+          0.10911615
+        ]
+      },
+      "score": {
+        "all": {
+          "actual": 0.38194444444444453,
+          "brier": 0.20275184644632685,
+          "logloss": 0.5882136403722465,
+          "prediction": 0.4100899080177097
+        },
+        "mixed": {
+          "actual": 0.4027777777777778,
+          "brier": 0.1994947199737733,
+          "logloss": 0.5817472952692234,
+          "prediction": 0.4212708082060066
+        },
+        "strict": {
+          "actual": 0.3611111111111111,
+          "brier": 0.20600897291888035,
+          "logloss": 0.5946799854752695,
+          "prediction": 0.3989090078294127
+        },
+        "weights": [
+          -0.575970654,
+          -0.408340678,
+          0.606694616,
+          2.26451007,
+          -0.165459174,
+          2.991100485,
+          1.832639035,
+          0.227586246,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "shuffled": {
+        "all": {
+          "actual": 0.38194444444444453,
+          "brier": 0.23591283764717483,
+          "logloss": 0.664828078162049,
+          "prediction": 0.3869979945839317
+        },
+        "mixed": {
+          "actual": 0.4027777777777778,
+          "brier": 0.24325564133039793,
+          "logloss": 0.6801217273593944,
+          "prediction": 0.38857552451505434
+        },
+        "strict": {
+          "actual": 0.3611111111111111,
+          "brier": 0.22857003396395154,
+          "logloss": 0.6495344289647034,
+          "prediction": 0.38542046465280877
+        },
+        "weights": [
+          -0.662283092,
+          0.104321305,
+          0.066917391,
+          -0.066692386,
+          -0.180125898,
+          -0.81870684,
+          0.276356295,
+          0.068382532,
+          0.043598615,
+          -0.146015219,
+          -0.047545817,
+          -0.059028258,
+          0.221191743,
+          -0.004929727,
+          0.045324597,
+          0.152025995,
+          -0.807769163,
+          0.614940741,
+          -0.312542033,
+          -0.065777245,
+          -0.141485842,
+          0.30631101,
+          0.049812262,
+          0.07628059,
+          0.542216621,
+          -0.047545817,
+          -0.071603215,
+          0.074940405,
+          0.125308901,
+          -0.016034006,
+          0.002387797,
+          -0.058766559,
+          0.035962649
+        ]
+      }
+    },
+    "held_games": 144,
+    "held_snapshots": 1506,
+    "incumbent": "planning-robust-evolution-70",
+    "incumbent_sha256": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "source_boards_per_regime": 90,
+    "source_seeds": [
+      17407000,
+      17408000
+    ],
+    "train_games": 576,
+    "train_snapshots": 5586
+  },
+  "candidate": {
+    "architecture": "planning-dense-value-v1",
+    "cards": {
+      "knight": 0.00788,
+      "monopoly": 0,
+      "plenty": 1.55416
+    },
+    "commit_finish": {
+      "budget": 670,
+      "deep": true,
+      "knight": true,
+      "trade": true
+    },
+    "counteroffer": {
+      "breadth": 0,
+      "counter": 2,
+      "risk": 0.3,
+      "urgency": 0.1
+    },
+    "dense_value": {
+      "margin": 0.07,
+      "mix": 13.0,
+      "weights": [
+        -1.97254835,
+        -0.450320703,
+        0.284396826,
+        1.151814737,
+        -0.269390372,
+        2.283172118,
+        1.141481536,
+        -0.198471047,
+        0.204201349,
+        0.03196358,
+        0.232618644,
+        0.239652712,
+        0.319858453,
+        0.132112435,
+        1.739876529,
+        0.129935838,
+        0.76296087,
+        0.601668711,
+        0.488330054,
+        0.050377738,
+        0.216984962,
+        0.4919945,
+        0.41529204,
+        2.130350046,
+        1.369807445,
+        0.232618644,
+        0.420464388,
+        1.086617491,
+        -0.511139838,
+        0.114480567,
+        0.205396393,
+        -0.411154072,
+        0.10911615
+      ]
+    },
+    "monopoly": {
+      "conversion": 1.45536,
+      "denial": 0.82973,
+      "early": 1.62195,
+      "patience": 3.91876,
+      "surplus": 0.15845
+    },
+    "parameters": {
+      "army": 0.7981126,
+      "buy_value": 1.8662432,
+      "city_resources": 0.3416097,
+      "diversity": 1.2762725,
+      "production": 1.9129395,
+      "road_award": 0.4234426,
+      "road_reserve": 0.9155768,
+      "road_value": 0.9825945,
+      "robber": 0.4632402,
+      "trade": 0.8806976,
+      "trade_rival": 0.1920841
+    },
+    "snake": {
+      "city": 1.61618,
+      "floor": 0.07579,
+      "forecast": 1.25084,
+      "port": 0.28155,
+      "road": 0.05037,
+      "synergy": 0.46095
+    },
+    "trade_defense": {
+      "immediate_threat": 0,
+      "loss": 14,
+      "opponent": 0,
+      "own_build": 0,
+      "reserve": 0
+    },
+    "trade_premium": {
+      "minimum": 1.08527,
+      "opening": 2.31123,
+      "premium": 0.34115,
+      "protection": 1.58656,
+      "scarcity": 0.90677
+    },
+    "winning_offer": {
+      "max_pay": 3,
+      "min_close": 0.12
+    }
+  },
+  "code_sha256": {
+    "audit_dense_value.py": "95c306feebfe70abea57ee7c16875d593895a5cb2f5987d145a7a2d8bea9896c",
+    "fit_dense_value.py": "714a48738f2f1ca6c314606ba152165634fd8763e21d66ec3ff481662dd24f2c",
+    "planning_dense_value.py": "0529aa0055845d1a0db7532ad5833c43c7b6a63b5c1b758f45449d3bb84e58d4",
+    "preflight_dense_value.py": "ec4e7e1caa63e08e55b531a94da2c20159c502170d88228473a25ada753a2fbe",
+    "test_dense_value.py": "dddeafcae89835cbb61499e9659ec6a0cdb024939fe02d19b38219346184de96",
+    "tools/smoke_dense_value_native.py": "9af364df924e9f2a8258e3dc627aa249776797533b9a1188e7c3d49048bfbdc5",
+    "train_dense_value.py": "c91d2732a45f73bb5db1384c7fbfd5062737af6789dc9cc6e577c42a77e8ea93"
+  },
+  "conservative": {
+    "boards": 108,
+    "paired": {
+      "ci95": [
+        -0.021140454076282345,
+        0.030399713335541603
+      ],
+      "gain": 0.004629629629629629
+    },
+    "panel_start": 17431000,
+    "summary": {
+      "candidate": {
+        "ci95": [
+          0.3182341191762778,
+          0.3947288437866851
+        ],
+        "games": 432,
+        "mean_vp": 7.673611111111111,
+        "rate": 0.35648148148148145,
+        "unfinished": 0,
+        "wins": 154
+      },
+      "incumbent": {
+        "ci95": [
+          0.3142435966789976,
+          0.3894601070247061
+        ],
+        "games": 432,
+        "mean_vp": 7.641203703703703,
+        "rate": 0.35185185185185186,
+        "unfinished": 0,
+        "wins": 152
+      }
+    }
+  },
+  "decision": "reject: dense value missed champion screening",
+  "dense_training_states": {
+    "action_families": [
+      "city",
+      "settlement",
+      "road",
+      "bank"
+    ],
+    "feature_names": [
+      "bias",
+      "turn",
+      "self_points",
+      "lead",
+      "other_mean_points",
+      "lead_x_turn",
+      "lead_square_signed",
+      "self_points_turn",
+      "hand_mass",
+      "over_seven",
+      "town_cost",
+      "city_cost",
+      "deck_cost",
+      "income",
+      "income_advantage",
+      "income_health",
+      "road_supply_rate",
+      "city_supply_rate",
+      "road_count",
+      "site_open",
+      "ports",
+      "knight_count",
+      "development_stock",
+      "concealed_cards",
+      "robber_on_income",
+      "town_cost_x_open",
+      "hand_x_income",
+      "lead_x_income",
+      "expected_late_hand",
+      "ready_point",
+      "port_x_rate",
+      "own_road_award",
+      "rival_road_award"
+    ],
+    "features": "int32 [feature, frame] divided by 10000000",
+    "file": "challenger-153-dense-value.states.npz",
+    "frame_fields": [
+      "game_row",
+      "turn",
+      "action_family_index"
+    ],
+    "game_fields": [
+      "strict_flag",
+      "seed",
+      "focal",
+      "won",
+      "terminal_vp"
+    ],
+    "sha256": "20c4ccff07cb688d9f4d115ccc1f7b8703e8ee3a2bfe50b12588377217a78d83"
+  },
+  "diagnostic_candidate": {
+    "architecture": "planning-dense-value-v1",
+    "cards": {
+      "knight": 0.00788,
+      "monopoly": 0,
+      "plenty": 1.55416
+    },
+    "commit_finish": {
+      "budget": 670,
+      "deep": true,
+      "knight": true,
+      "trade": true
+    },
+    "counteroffer": {
+      "breadth": 0,
+      "counter": 2,
+      "risk": 0.3,
+      "urgency": 0.1
+    },
+    "dense_value": {
+      "margin": 0.07,
+      "mix": 13.0,
+      "weights": [
+        -1.97254835,
+        -0.450320703,
+        0.284396826,
+        1.151814737,
+        -0.269390372,
+        2.283172118,
+        1.141481536,
+        -0.198471047,
+        0.204201349,
+        0.03196358,
+        0.232618644,
+        0.239652712,
+        0.319858453,
+        0.132112435,
+        1.739876529,
+        0.129935838,
+        0.76296087,
+        0.601668711,
+        0.488330054,
+        0.050377738,
+        0.216984962,
+        0.4919945,
+        0.41529204,
+        2.130350046,
+        1.369807445,
+        0.232618644,
+        0.420464388,
+        1.086617491,
+        -0.511139838,
+        0.114480567,
+        0.205396393,
+        -0.411154072,
+        0.10911615
+      ]
+    },
+    "monopoly": {
+      "conversion": 1.45536,
+      "denial": 0.82973,
+      "early": 1.62195,
+      "patience": 3.91876,
+      "surplus": 0.15845
+    },
+    "parameters": {
+      "army": 0.7981126,
+      "buy_value": 1.8662432,
+      "city_resources": 0.3416097,
+      "diversity": 1.2762725,
+      "production": 1.9129395,
+      "road_award": 0.4234426,
+      "road_reserve": 0.9155768,
+      "road_value": 0.9825945,
+      "robber": 0.4632402,
+      "trade": 0.8806976,
+      "trade_rival": 0.1920841
+    },
+    "snake": {
+      "city": 1.61618,
+      "floor": 0.07579,
+      "forecast": 1.25084,
+      "port": 0.28155,
+      "road": 0.05037,
+      "synergy": 0.46095
+    },
+    "trade_defense": {
+      "immediate_threat": 0,
+      "loss": 14,
+      "opponent": 0,
+      "own_build": 0,
+      "reserve": 0
+    },
+    "trade_premium": {
+      "minimum": 1.08527,
+      "opening": 2.31123,
+      "premium": 0.34115,
+      "protection": 1.58656,
+      "scarcity": 0.90677
+    },
+    "winning_offer": {
+      "max_pay": 3,
+      "min_close": 0.12
+    }
+  },
+  "diagnostic_label": "dense-strong",
+  "evaluated_games": 4968,
+  "experiment": "Plain logistic position evaluation from dense observed actual afterstates, with matched score and shuffled controls",
+  "fit_configs": {
+    "dense-light": {
+      "architecture": "planning-dense-value-v1",
+      "cards": {
+        "knight": 0.00788,
+        "monopoly": 0,
+        "plenty": 1.55416
+      },
+      "commit_finish": {
+        "budget": 670,
+        "deep": true,
+        "knight": true,
+        "trade": true
+      },
+      "counteroffer": {
+        "breadth": 0,
+        "counter": 2,
+        "risk": 0.3,
+        "urgency": 0.1
+      },
+      "dense_value": {
+        "margin": 0.04,
+        "mix": 6.0,
+        "weights": [
+          -1.97254835,
+          -0.450320703,
+          0.284396826,
+          1.151814737,
+          -0.269390372,
+          2.283172118,
+          1.141481536,
+          -0.198471047,
+          0.204201349,
+          0.03196358,
+          0.232618644,
+          0.239652712,
+          0.319858453,
+          0.132112435,
+          1.739876529,
+          0.129935838,
+          0.76296087,
+          0.601668711,
+          0.488330054,
+          0.050377738,
+          0.216984962,
+          0.4919945,
+          0.41529204,
+          2.130350046,
+          1.369807445,
+          0.232618644,
+          0.420464388,
+          1.086617491,
+          -0.511139838,
+          0.114480567,
+          0.205396393,
+          -0.411154072,
+          0.10911615
+        ]
+      },
+      "monopoly": {
+        "conversion": 1.45536,
+        "denial": 0.82973,
+        "early": 1.62195,
+        "patience": 3.91876,
+        "surplus": 0.15845
+      },
+      "parameters": {
+        "army": 0.7981126,
+        "buy_value": 1.8662432,
+        "city_resources": 0.3416097,
+        "diversity": 1.2762725,
+        "production": 1.9129395,
+        "road_award": 0.4234426,
+        "road_reserve": 0.9155768,
+        "road_value": 0.9825945,
+        "robber": 0.4632402,
+        "trade": 0.8806976,
+        "trade_rival": 0.1920841
+      },
+      "snake": {
+        "city": 1.61618,
+        "floor": 0.07579,
+        "forecast": 1.25084,
+        "port": 0.28155,
+        "road": 0.05037,
+        "synergy": 0.46095
+      },
+      "trade_defense": {
+        "immediate_threat": 0,
+        "loss": 14,
+        "opponent": 0,
+        "own_build": 0,
+        "reserve": 0
+      },
+      "trade_premium": {
+        "minimum": 1.08527,
+        "opening": 2.31123,
+        "premium": 0.34115,
+        "protection": 1.58656,
+        "scarcity": 0.90677
+      },
+      "winning_offer": {
+        "max_pay": 3,
+        "min_close": 0.12
+      }
+    },
+    "dense-strong": {
+      "architecture": "planning-dense-value-v1",
+      "cards": {
+        "knight": 0.00788,
+        "monopoly": 0,
+        "plenty": 1.55416
+      },
+      "commit_finish": {
+        "budget": 670,
+        "deep": true,
+        "knight": true,
+        "trade": true
+      },
+      "counteroffer": {
+        "breadth": 0,
+        "counter": 2,
+        "risk": 0.3,
+        "urgency": 0.1
+      },
+      "dense_value": {
+        "margin": 0.07,
+        "mix": 13.0,
+        "weights": [
+          -1.97254835,
+          -0.450320703,
+          0.284396826,
+          1.151814737,
+          -0.269390372,
+          2.283172118,
+          1.141481536,
+          -0.198471047,
+          0.204201349,
+          0.03196358,
+          0.232618644,
+          0.239652712,
+          0.319858453,
+          0.132112435,
+          1.739876529,
+          0.129935838,
+          0.76296087,
+          0.601668711,
+          0.488330054,
+          0.050377738,
+          0.216984962,
+          0.4919945,
+          0.41529204,
+          2.130350046,
+          1.369807445,
+          0.232618644,
+          0.420464388,
+          1.086617491,
+          -0.511139838,
+          0.114480567,
+          0.205396393,
+          -0.411154072,
+          0.10911615
+        ]
+      },
+      "monopoly": {
+        "conversion": 1.45536,
+        "denial": 0.82973,
+        "early": 1.62195,
+        "patience": 3.91876,
+        "surplus": 0.15845
+      },
+      "parameters": {
+        "army": 0.7981126,
+        "buy_value": 1.8662432,
+        "city_resources": 0.3416097,
+        "diversity": 1.2762725,
+        "production": 1.9129395,
+        "road_award": 0.4234426,
+        "road_reserve": 0.9155768,
+        "road_value": 0.9825945,
+        "robber": 0.4632402,
+        "trade": 0.8806976,
+        "trade_rival": 0.1920841
+      },
+      "snake": {
+        "city": 1.61618,
+        "floor": 0.07579,
+        "forecast": 1.25084,
+        "port": 0.28155,
+        "road": 0.05037,
+        "synergy": 0.46095
+      },
+      "trade_defense": {
+        "immediate_threat": 0,
+        "loss": 14,
+        "opponent": 0,
+        "own_build": 0,
+        "reserve": 0
+      },
+      "trade_premium": {
+        "minimum": 1.08527,
+        "opening": 2.31123,
+        "premium": 0.34115,
+        "protection": 1.58656,
+        "scarcity": 0.90677
+      },
+      "winning_offer": {
+        "max_pay": 3,
+        "min_close": 0.12
+      }
+    },
+    "score-only": {
+      "architecture": "planning-dense-value-v1",
+      "cards": {
+        "knight": 0.00788,
+        "monopoly": 0,
+        "plenty": 1.55416
+      },
+      "commit_finish": {
+        "budget": 670,
+        "deep": true,
+        "knight": true,
+        "trade": true
+      },
+      "counteroffer": {
+        "breadth": 0,
+        "counter": 2,
+        "risk": 0.3,
+        "urgency": 0.1
+      },
+      "dense_value": {
+        "margin": 0.07,
+        "mix": 13.0,
+        "weights": [
+          -0.575970654,
+          -0.408340678,
+          0.606694616,
+          2.26451007,
+          -0.165459174,
+          2.991100485,
+          1.832639035,
+          0.227586246,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "monopoly": {
+        "conversion": 1.45536,
+        "denial": 0.82973,
+        "early": 1.62195,
+        "patience": 3.91876,
+        "surplus": 0.15845
+      },
+      "parameters": {
+        "army": 0.7981126,
+        "buy_value": 1.8662432,
+        "city_resources": 0.3416097,
+        "diversity": 1.2762725,
+        "production": 1.9129395,
+        "road_award": 0.4234426,
+        "road_reserve": 0.9155768,
+        "road_value": 0.9825945,
+        "robber": 0.4632402,
+        "trade": 0.8806976,
+        "trade_rival": 0.1920841
+      },
+      "snake": {
+        "city": 1.61618,
+        "floor": 0.07579,
+        "forecast": 1.25084,
+        "port": 0.28155,
+        "road": 0.05037,
+        "synergy": 0.46095
+      },
+      "trade_defense": {
+        "immediate_threat": 0,
+        "loss": 14,
+        "opponent": 0,
+        "own_build": 0,
+        "reserve": 0
+      },
+      "trade_premium": {
+        "minimum": 1.08527,
+        "opening": 2.31123,
+        "premium": 0.34115,
+        "protection": 1.58656,
+        "scarcity": 0.90677
+      },
+      "winning_offer": {
+        "max_pay": 3,
+        "min_close": 0.12
+      }
+    },
+    "shuffled": {
+      "architecture": "planning-dense-value-v1",
+      "cards": {
+        "knight": 0.00788,
+        "monopoly": 0,
+        "plenty": 1.55416
+      },
+      "commit_finish": {
+        "budget": 670,
+        "deep": true,
+        "knight": true,
+        "trade": true
+      },
+      "counteroffer": {
+        "breadth": 0,
+        "counter": 2,
+        "risk": 0.3,
+        "urgency": 0.1
+      },
+      "dense_value": {
+        "margin": 0.07,
+        "mix": 13.0,
+        "weights": [
+          -0.662283092,
+          0.104321305,
+          0.066917391,
+          -0.066692386,
+          -0.180125898,
+          -0.81870684,
+          0.276356295,
+          0.068382532,
+          0.043598615,
+          -0.146015219,
+          -0.047545817,
+          -0.059028258,
+          0.221191743,
+          -0.004929727,
+          0.045324597,
+          0.152025995,
+          -0.807769163,
+          0.614940741,
+          -0.312542033,
+          -0.065777245,
+          -0.141485842,
+          0.30631101,
+          0.049812262,
+          0.07628059,
+          0.542216621,
+          -0.047545817,
+          -0.071603215,
+          0.074940405,
+          0.125308901,
+          -0.016034006,
+          0.002387797,
+          -0.058766559,
+          0.035962649
+        ]
+      },
+      "monopoly": {
+        "conversion": 1.45536,
+        "denial": 0.82973,
+        "early": 1.62195,
+        "patience": 3.91876,
+        "surplus": 0.15845
+      },
+      "parameters": {
+        "army": 0.7981126,
+        "buy_value": 1.8662432,
+        "city_resources": 0.3416097,
+        "diversity": 1.2762725,
+        "production": 1.9129395,
+        "road_award": 0.4234426,
+        "road_reserve": 0.9155768,
+        "road_value": 0.9825945,
+        "robber": 0.4632402,
+        "trade": 0.8806976,
+        "trade_rival": 0.1920841
+      },
+      "snake": {
+        "city": 1.61618,
+        "floor": 0.07579,
+        "forecast": 1.25084,
+        "port": 0.28155,
+        "road": 0.05037,
+        "synergy": 0.46095
+      },
+      "trade_defense": {
+        "immediate_threat": 0,
+        "loss": 14,
+        "opponent": 0,
+        "own_build": 0,
+        "reserve": 0
+      },
+      "trade_premium": {
+        "minimum": 1.08527,
+        "opening": 2.31123,
+        "premium": 0.34115,
+        "protection": 1.58656,
+        "scarcity": 0.90677
+      },
+      "winning_offer": {
+        "max_pay": 3,
+        "min_close": 0.12
+      }
+    }
+  },
+  "fit_mixed": {
+    "dense-light": {
+      "ci95": [
+        0.3585323254210195,
+        0.5025787856900916
+      ],
+      "games": 144,
+      "mean_vp": 7.965277777777778,
+      "rate": 0.4305555555555556,
+      "unfinished": 0,
+      "wins": 62
+    },
+    "dense-strong": {
+      "ci95": [
+        0.3893124025305045,
+        0.5273542641361622
+      ],
+      "games": 144,
+      "mean_vp": 8.034722222222221,
+      "rate": 0.4583333333333333,
+      "unfinished": 0,
+      "wins": 66
+    },
+    "incumbent": {
+      "ci95": [
+        0.35649537819446725,
+        0.49072684402775496
+      ],
+      "games": 144,
+      "mean_vp": 7.902777777777778,
+      "rate": 0.4236111111111111,
+      "unfinished": 0,
+      "wins": 61
+    },
+    "score-only": {
+      "ci95": [
+        0.36610419402296024,
+        0.5088958059770398
+      ],
+      "games": 144,
+      "mean_vp": 7.965277777777778,
+      "rate": 0.4375,
+      "unfinished": 0,
+      "wins": 63
+    },
+    "shuffled": {
+      "ci95": [
+        0.3510387759746385,
+        0.4961834462475837
+      ],
+      "games": 144,
+      "mean_vp": 7.840277777777778,
+      "rate": 0.4236111111111111,
+      "unfinished": 0,
+      "wins": 61
+    }
+  },
+  "fit_scores": {
+    "dense-light": {
+      "eligible": true,
+      "fitness": 0.0031249999999999997,
+      "gains": {
+        "mixed": 0.006944444444444444,
+        "strict": -0.008333333333333333
+      }
+    },
+    "dense-strong": {
+      "eligible": true,
+      "fitness": 0.030208333333333334,
+      "gains": {
+        "mixed": 0.034722222222222224,
+        "strict": 0.016666666666666666
+      }
+    },
+    "score-only": {
+      "eligible": true,
+      "fitness": 0.010416666666666666,
+      "gains": {
+        "mixed": 0.013888888888888888,
+        "strict": 0.0
+      }
+    },
+    "shuffled": {
+      "eligible": false,
+      "fitness": -0.0020833333333333333,
+      "gains": {
+        "mixed": 0.0,
+        "strict": -0.008333333333333333
+      }
+    }
+  },
+  "fit_strict": {
+    "dense-light": {
+      "ci95": [
+        0.2504938984833562,
+        0.3828394348499771
+      ],
+      "games": 120,
+      "mean_vp": 7.491666666666666,
+      "rate": 0.31666666666666665,
+      "unfinished": 0,
+      "wins": 38
+    },
+    "dense-strong": {
+      "ci95": [
+        0.2732385294591858,
+        0.41009480387414754
+      ],
+      "games": 120,
+      "mean_vp": 7.575,
+      "rate": 0.3416666666666667,
+      "unfinished": 0,
+      "wins": 41
+    },
+    "incumbent": {
+      "ci95": [
+        0.25792969891705925,
+        0.3920703010829408
+      ],
+      "games": 120,
+      "mean_vp": 7.408333333333333,
+      "rate": 0.325,
+      "unfinished": 0,
+      "wins": 39
+    },
+    "score-only": {
+      "ci95": [
+        0.2539339792140799,
+        0.3960660207859201
+      ],
+      "games": 120,
+      "mean_vp": 7.441666666666666,
+      "rate": 0.325,
+      "unfinished": 0,
+      "wins": 39
+    },
+    "shuffled": {
+      "ci95": [
+        0.2464470876873631,
+        0.3868862456459702
+      ],
+      "games": 120,
+      "mean_vp": 7.466666666666667,
+      "rate": 0.31666666666666665,
+      "unfinished": 0,
+      "wins": 38
+    }
+  },
+  "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+  "incumbent": "planning-robust-evolution-70",
+  "incumbent_architecture": "planning-winning-offer-v1",
+  "incumbent_config": {
+    "architecture": "planning-winning-offer-v1",
+    "cards": {
+      "knight": 0.00788,
+      "monopoly": 0,
+      "plenty": 1.55416
+    },
+    "commit_finish": {
+      "budget": 670,
+      "deep": true,
+      "knight": true,
+      "trade": true
+    },
+    "counteroffer": {
+      "breadth": 0,
+      "counter": 2,
+      "risk": 0.3,
+      "urgency": 0.1
+    },
+    "experiment": "https://github.com/ltwalsdorf/catanBot/blob/6e03e73ffb621157887a25adedabcd7ddc8eda2a/experiments/challenger-70-robust-evolution.json",
+    "monopoly": {
+      "conversion": 1.45536,
+      "denial": 0.82973,
+      "early": 1.62195,
+      "patience": 3.91876,
+      "surplus": 0.15845
+    },
+    "parameters": {
+      "army": 0.7981126,
+      "buy_value": 1.8662432,
+      "city_resources": 0.3416097,
+      "diversity": 1.2762725,
+      "production": 1.9129395,
+      "road_award": 0.4234426,
+      "road_reserve": 0.9155768,
+      "road_value": 0.9825945,
+      "robber": 0.4632402,
+      "trade": 0.8806976,
+      "trade_rival": 0.1920841
+    },
+    "snake": {
+      "city": 1.61618,
+      "floor": 0.07579,
+      "forecast": 1.25084,
+      "port": 0.28155,
+      "road": 0.05037,
+      "synergy": 0.46095
+    },
+    "trade_defense": {
+      "immediate_threat": 0,
+      "loss": 14,
+      "opponent": 0,
+      "own_build": 0,
+      "reserve": 0
+    },
+    "trade_premium": {
+      "minimum": 1.08527,
+      "opening": 2.31123,
+      "premium": 0.34115,
+      "protection": 1.58656,
+      "scarcity": 0.90677
+    },
+    "winning_offer": {
+      "max_pay": 3,
+      "min_close": 0.12
+    }
+  },
+  "incumbent_config_sha256": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+  "native_play": {
+    "candidate_actions": {
+      "accept": 29,
+      "bank": 50,
+      "buy": 76,
+      "city": 23,
+      "confirm": 40,
+      "counter": 25,
+      "discard": 6,
+      "end": 212,
+      "knight": 41,
+      "monopoly": 4,
+      "offer": 154,
+      "plenty": 5,
+      "productive_edit": 7,
+      "productive_menu": 70,
+      "reject": 71,
+      "road": 92,
+      "roads": 8,
+      "robber": 74,
+      "roll": 220,
+      "settlement": 54
+    },
+    "diagnostic_only": true,
+    "games": [
+      {
+        "human": 0,
+        "seed": 17466000,
+        "steps": 360,
+        "winner": 2
+      },
+      {
+        "human": 1,
+        "seed": 17466001,
+        "steps": 431,
+        "winner": 0
+      },
+      {
+        "human": 2,
+        "seed": 17466002,
+        "steps": 422,
+        "winner": 3
+      },
+      {
+        "human": 3,
+        "seed": 17466003,
+        "steps": 301,
+        "winner": 0
+      },
+      {
+        "human": 0,
+        "seed": 17466004,
+        "steps": 186,
+        "winner": 1
+      },
+      {
+        "human": 1,
+        "seed": 17466005,
+        "steps": 528,
+        "winner": 3
+      },
+      {
+        "human": 2,
+        "seed": 17466006,
+        "steps": 453,
+        "winner": 1
+      },
+      {
+        "human": 3,
+        "seed": 17466007,
+        "steps": 288,
+        "winner": 0
+      },
+      {
+        "human": 0,
+        "seed": 17466008,
+        "steps": 372,
+        "winner": 1
+      },
+      {
+        "human": 1,
+        "seed": 17466009,
+        "steps": 273,
+        "winner": 0
+      },
+      {
+        "human": 2,
+        "seed": 17466010,
+        "steps": 453,
+        "winner": 0
+      },
+      {
+        "human": 3,
+        "seed": 17466011,
+        "steps": 470,
+        "winner": 0
+      }
+    ],
+    "model_bytes": 1401
+  },
+  "notes": [
+    "Dense calibration fits actual binary terminal wins from observed deterministic afterstates. Training and calibration rows never share a board, and each contributing game has equal total weight.",
+    "The score-only control retains the first eight features; the shuffled head retains identical capacity and permutes the outcome labels by whole games within regime.",
+    "Calibrated state value is not a causal action-value estimate. Compare only exact legal deterministic successor menus with ordinary whole-game validation on new seeds. Do not change offers, End, stochastic development purchases, or certificates.",
+    "Promotion eligibility requires a passed dense-vs-controls calibration and a passed independent coverage preflight, then positive balanced held fitting against both controls, and the normal release gates."
+  ],
+  "pages_revision": "9cf32eb6d8eae8c797a56612a238587393a3a5b6",
+  "pages_tree": "280b5f8668720f7260e185833a8d4686a4a2ff4a",
+  "parameters": {
+    "army": 0.7981126,
+    "buy_value": 1.8662432,
+    "city_resources": 0.3416097,
+    "diversity": 1.2762725,
+    "production": 1.9129395,
+    "road_award": 0.4234426,
+    "road_reserve": 0.9155768,
+    "road_value": 0.9825945,
+    "robber": 0.4632402,
+    "trade": 0.8806976,
+    "trade_rival": 0.1920841
+  },
+  "pilot": {
+    "ok": true,
+    "stats": {
+      "mixed": {
+        "counts": {
+          "bank->bank": 8,
+          "changed": 16,
+          "examined": 223,
+          "has_choice": 223,
+          "road->bank": 1,
+          "road->road": 7
+        },
+        "edited_cells": 13
+      },
+      "strict": {
+        "counts": {
+          "bank->bank": 3,
+          "changed": 20,
+          "examined": 231,
+          "has_choice": 231,
+          "road->road": 17
+        },
+        "edited_cells": 12
+      }
+    }
+  },
+  "pilot_ok": true,
+  "rules": {
+    "arms": {
+      "dense-light": [
+        "dense",
+        6.0,
+        0.04
+      ],
+      "dense-strong": [
+        "dense",
+        13.0,
+        0.07
+      ],
+      "score-only": [
+        "score",
+        13.0,
+        0.07
+      ],
+      "shuffled": [
+        "shuffled",
+        13.0,
+        0.07
+      ]
+    },
+    "fit_weights": [
+      0.75,
+      0.25
+    ],
+    "focal_seats": 4,
+    "mirror_lower_ci_minimum": -0.03,
+    "normal_dice": true,
+    "panels": {
+      "conservative": [
+        17431000,
+        108,
+        "conservative"
+      ],
+      "fit_mixed": [
+        17411000,
+        36,
+        "strong"
+      ],
+      "fit_strict": [
+        17412000,
+        30,
+        "conservative"
+      ],
+      "mirror": [
+        17441000,
+        256,
+        "mirror"
+      ],
+      "screen": [
+        17421000,
+        108,
+        "strong"
+      ],
+      "selection_mirror": [
+        17416000,
+        30,
+        "mirror"
+      ],
+      "selection_mixed": [
+        17414000,
+        60,
+        "strong"
+      ],
+      "selection_strict": [
+        17415000,
+        30,
+        "conservative"
+      ],
+      "strong": [
+        17451000,
+        756,
+        "strong"
+      ]
+    },
+    "primary_lower_ci_minimum": 0,
+    "primary_minimum_gain": 0.02,
+    "screen_minimum_gain": 0.015,
+    "selection_min_regime": -0.04,
+    "selection_weights": [
+      0.65,
+      0.2,
+      0.15
+    ],
+    "shortlist_size": 3
+  },
+  "ruleset": "classic-knight-preroll-v1",
+  "screen": {
+    "boards": 108,
+    "paired": {
+      "ci95": [
+        -0.02882851747607682,
+        0.02882851747607682
+      ],
+      "gain": 0.0
+    },
+    "panel_start": 17421000,
+    "summary": {
+      "candidate": {
+        "ci95": [
+          0.379333777611481,
+          0.4586291853514819
+        ],
+        "games": 432,
+        "mean_vp": 7.981481481481482,
+        "rate": 0.41898148148148145,
+        "unfinished": 0,
+        "wins": 181
+      },
+      "incumbent": {
+        "ci95": [
+          0.38622037084337624,
+          0.4517425921195867
+        ],
+        "games": 432,
+        "mean_vp": 8.006944444444445,
+        "rate": 0.41898148148148145,
+        "unfinished": 0,
+        "wins": 181
+      }
+    }
+  },
+  "selected": "dense-strong",
+  "selection_fit": {
+    "dense-strong": {
+      "eligible": true,
+      "fitness": 0.03770833333333333,
+      "gains": {
+        "mirror": 0.008333333333333333,
+        "mixed": 0.04583333333333333,
+        "strict": 0.03333333333333333
+      }
+    },
+    "score-only": {
+      "eligible": true,
+      "fitness": 0.012291666666666668,
+      "gains": {
+        "mirror": 0.016666666666666666,
+        "mixed": 0.0125,
+        "strict": 0.008333333333333333
+      }
+    },
+    "shuffled": {
+      "eligible": true,
+      "fitness": 0.016666666666666666,
+      "gains": {
+        "mirror": -0.008333333333333333,
+        "mixed": 0.025,
+        "strict": 0.008333333333333333
+      }
+    }
+  },
+  "selection_mirror": {
+    "dense-strong": {
+      "ci95": [
+        0.20858804340823794,
+        0.3080786232584288
+      ],
+      "games": 120,
+      "mean_vp": 7.116666666666666,
+      "rate": 0.25833333333333336,
+      "unfinished": 0,
+      "wins": 31
+    },
+    "incumbent": {
+      "ci95": [
+        0.25,
+        0.25
+      ],
+      "games": 120,
+      "mean_vp": 7.158333333333333,
+      "rate": 0.25,
+      "unfinished": 0,
+      "wins": 30
+    },
+    "score-only": {
+      "ci95": [
+        0.22007247006356895,
+        0.3132608632697644
+      ],
+      "games": 120,
+      "mean_vp": 7.216666666666667,
+      "rate": 0.26666666666666666,
+      "unfinished": 0,
+      "wins": 32
+    },
+    "shuffled": {
+      "ci95": [
+        0.19192137674157125,
+        0.2914119565917621
+      ],
+      "games": 120,
+      "mean_vp": 6.941666666666666,
+      "rate": 0.24166666666666667,
+      "unfinished": 0,
+      "wins": 29
+    }
+  },
+  "selection_mixed": {
+    "dense-strong": {
+      "ci95": [
+        0.4005875565121685,
+        0.49107911015449823
+      ],
+      "games": 240,
+      "mean_vp": 8.133333333333333,
+      "rate": 0.44583333333333336,
+      "unfinished": 0,
+      "wins": 107
+    },
+    "incumbent": {
+      "ci95": [
+        0.3561112088489491,
+        0.44388879115105095
+      ],
+      "games": 240,
+      "mean_vp": 8.054166666666667,
+      "rate": 0.4,
+      "unfinished": 0,
+      "wins": 96
+    },
+    "score-only": {
+      "ci95": [
+        0.36919460374696045,
+        0.4558053962530395
+      ],
+      "games": 240,
+      "mean_vp": 8.041666666666666,
+      "rate": 0.4125,
+      "unfinished": 0,
+      "wins": 99
+    },
+    "shuffled": {
+      "ci95": [
+        0.37655683626150793,
+        0.47344316373849205
+      ],
+      "games": 240,
+      "mean_vp": 8.029166666666667,
+      "rate": 0.425,
+      "unfinished": 0,
+      "wins": 102
+    }
+  },
+  "selection_pool": {
+    "dense-strong": {
+      "architecture": "planning-dense-value-v1",
+      "cards": {
+        "knight": 0.00788,
+        "monopoly": 0,
+        "plenty": 1.55416
+      },
+      "commit_finish": {
+        "budget": 670,
+        "deep": true,
+        "knight": true,
+        "trade": true
+      },
+      "counteroffer": {
+        "breadth": 0,
+        "counter": 2,
+        "risk": 0.3,
+        "urgency": 0.1
+      },
+      "dense_value": {
+        "margin": 0.07,
+        "mix": 13.0,
+        "weights": [
+          -1.97254835,
+          -0.450320703,
+          0.284396826,
+          1.151814737,
+          -0.269390372,
+          2.283172118,
+          1.141481536,
+          -0.198471047,
+          0.204201349,
+          0.03196358,
+          0.232618644,
+          0.239652712,
+          0.319858453,
+          0.132112435,
+          1.739876529,
+          0.129935838,
+          0.76296087,
+          0.601668711,
+          0.488330054,
+          0.050377738,
+          0.216984962,
+          0.4919945,
+          0.41529204,
+          2.130350046,
+          1.369807445,
+          0.232618644,
+          0.420464388,
+          1.086617491,
+          -0.511139838,
+          0.114480567,
+          0.205396393,
+          -0.411154072,
+          0.10911615
+        ]
+      },
+      "monopoly": {
+        "conversion": 1.45536,
+        "denial": 0.82973,
+        "early": 1.62195,
+        "patience": 3.91876,
+        "surplus": 0.15845
+      },
+      "parameters": {
+        "army": 0.7981126,
+        "buy_value": 1.8662432,
+        "city_resources": 0.3416097,
+        "diversity": 1.2762725,
+        "production": 1.9129395,
+        "road_award": 0.4234426,
+        "road_reserve": 0.9155768,
+        "road_value": 0.9825945,
+        "robber": 0.4632402,
+        "trade": 0.8806976,
+        "trade_rival": 0.1920841
+      },
+      "snake": {
+        "city": 1.61618,
+        "floor": 0.07579,
+        "forecast": 1.25084,
+        "port": 0.28155,
+        "road": 0.05037,
+        "synergy": 0.46095
+      },
+      "trade_defense": {
+        "immediate_threat": 0,
+        "loss": 14,
+        "opponent": 0,
+        "own_build": 0,
+        "reserve": 0
+      },
+      "trade_premium": {
+        "minimum": 1.08527,
+        "opening": 2.31123,
+        "premium": 0.34115,
+        "protection": 1.58656,
+        "scarcity": 0.90677
+      },
+      "winning_offer": {
+        "max_pay": 3,
+        "min_close": 0.12
+      }
+    },
+    "score-only": {
+      "architecture": "planning-dense-value-v1",
+      "cards": {
+        "knight": 0.00788,
+        "monopoly": 0,
+        "plenty": 1.55416
+      },
+      "commit_finish": {
+        "budget": 670,
+        "deep": true,
+        "knight": true,
+        "trade": true
+      },
+      "counteroffer": {
+        "breadth": 0,
+        "counter": 2,
+        "risk": 0.3,
+        "urgency": 0.1
+      },
+      "dense_value": {
+        "margin": 0.07,
+        "mix": 13.0,
+        "weights": [
+          -0.575970654,
+          -0.408340678,
+          0.606694616,
+          2.26451007,
+          -0.165459174,
+          2.991100485,
+          1.832639035,
+          0.227586246,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "monopoly": {
+        "conversion": 1.45536,
+        "denial": 0.82973,
+        "early": 1.62195,
+        "patience": 3.91876,
+        "surplus": 0.15845
+      },
+      "parameters": {
+        "army": 0.7981126,
+        "buy_value": 1.8662432,
+        "city_resources": 0.3416097,
+        "diversity": 1.2762725,
+        "production": 1.9129395,
+        "road_award": 0.4234426,
+        "road_reserve": 0.9155768,
+        "road_value": 0.9825945,
+        "robber": 0.4632402,
+        "trade": 0.8806976,
+        "trade_rival": 0.1920841
+      },
+      "snake": {
+        "city": 1.61618,
+        "floor": 0.07579,
+        "forecast": 1.25084,
+        "port": 0.28155,
+        "road": 0.05037,
+        "synergy": 0.46095
+      },
+      "trade_defense": {
+        "immediate_threat": 0,
+        "loss": 14,
+        "opponent": 0,
+        "own_build": 0,
+        "reserve": 0
+      },
+      "trade_premium": {
+        "minimum": 1.08527,
+        "opening": 2.31123,
+        "premium": 0.34115,
+        "protection": 1.58656,
+        "scarcity": 0.90677
+      },
+      "winning_offer": {
+        "max_pay": 3,
+        "min_close": 0.12
+      }
+    },
+    "shuffled": {
+      "architecture": "planning-dense-value-v1",
+      "cards": {
+        "knight": 0.00788,
+        "monopoly": 0,
+        "plenty": 1.55416
+      },
+      "commit_finish": {
+        "budget": 670,
+        "deep": true,
+        "knight": true,
+        "trade": true
+      },
+      "counteroffer": {
+        "breadth": 0,
+        "counter": 2,
+        "risk": 0.3,
+        "urgency": 0.1
+      },
+      "dense_value": {
+        "margin": 0.07,
+        "mix": 13.0,
+        "weights": [
+          -0.662283092,
+          0.104321305,
+          0.066917391,
+          -0.066692386,
+          -0.180125898,
+          -0.81870684,
+          0.276356295,
+          0.068382532,
+          0.043598615,
+          -0.146015219,
+          -0.047545817,
+          -0.059028258,
+          0.221191743,
+          -0.004929727,
+          0.045324597,
+          0.152025995,
+          -0.807769163,
+          0.614940741,
+          -0.312542033,
+          -0.065777245,
+          -0.141485842,
+          0.30631101,
+          0.049812262,
+          0.07628059,
+          0.542216621,
+          -0.047545817,
+          -0.071603215,
+          0.074940405,
+          0.125308901,
+          -0.016034006,
+          0.002387797,
+          -0.058766559,
+          0.035962649
+        ]
+      },
+      "monopoly": {
+        "conversion": 1.45536,
+        "denial": 0.82973,
+        "early": 1.62195,
+        "patience": 3.91876,
+        "surplus": 0.15845
+      },
+      "parameters": {
+        "army": 0.7981126,
+        "buy_value": 1.8662432,
+        "city_resources": 0.3416097,
+        "diversity": 1.2762725,
+        "production": 1.9129395,
+        "road_award": 0.4234426,
+        "road_reserve": 0.9155768,
+        "road_value": 0.9825945,
+        "robber": 0.4632402,
+        "trade": 0.8806976,
+        "trade_rival": 0.1920841
+      },
+      "snake": {
+        "city": 1.61618,
+        "floor": 0.07579,
+        "forecast": 1.25084,
+        "port": 0.28155,
+        "road": 0.05037,
+        "synergy": 0.46095
+      },
+      "trade_defense": {
+        "immediate_threat": 0,
+        "loss": 14,
+        "opponent": 0,
+        "own_build": 0,
+        "reserve": 0
+      },
+      "trade_premium": {
+        "minimum": 1.08527,
+        "opening": 2.31123,
+        "premium": 0.34115,
+        "protection": 1.58656,
+        "scarcity": 0.90677
+      },
+      "winning_offer": {
+        "max_pay": 3,
+        "min_close": 0.12
+      }
+    }
+  },
+  "selection_strict": {
+    "dense-strong": {
+      "ci95": [
+        0.26998333506908284,
+        0.4300166649309171
+      ],
+      "games": 120,
+      "mean_vp": 7.608333333333333,
+      "rate": 0.35,
+      "unfinished": 0,
+      "wins": 42
+    },
+    "incumbent": {
+      "ci95": [
+        0.23898335238356166,
+        0.39434998094977164
+      ],
+      "games": 120,
+      "mean_vp": 7.541666666666667,
+      "rate": 0.31666666666666665,
+      "unfinished": 0,
+      "wins": 38
+    },
+    "score-only": {
+      "ci95": [
+        0.2539339792140799,
+        0.3960660207859201
+      ],
+      "games": 120,
+      "mean_vp": 7.533333333333333,
+      "rate": 0.325,
+      "unfinished": 0,
+      "wins": 39
+    },
+    "shuffled": {
+      "ci95": [
+        0.2501512636490546,
+        0.3998487363509454
+      ],
+      "games": 120,
+      "mean_vp": 7.491666666666666,
+      "rate": 0.325,
+      "unfinished": 0,
+      "wins": 39
+    }
+  },
+  "shortlist": [
+    "dense-strong",
+    "score-only",
+    "shuffled"
+  ],
+  "simulator_sha256": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+  "strong_opponents": [
+    "planning-robust-evolution-70",
+    "graph-imitation",
+    "planning"
+  ],
+  "unit_tests": {
+    "run": 601,
+    "skipped": 1
+  },
+  "wall_seconds_last_invocation": 530.54
+}
