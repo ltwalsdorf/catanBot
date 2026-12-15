@@ -1,0 +1,517 @@
+{
+  "board_coverage": {
+    "fit_mixed": 17,
+    "fit_strict": 19,
+    "held_mixed": 31,
+    "held_strict": 34
+  },
+  "coverage": {
+    "fit_mixed": {
+      "early_endings": 19,
+      "positions": 24,
+      "tapes": 72
+    },
+    "fit_strict": {
+      "early_endings": 17,
+      "positions": 33,
+      "tapes": 99
+    },
+    "held_mixed": {
+      "early_endings": 27,
+      "positions": 46,
+      "tapes": 138
+    },
+    "held_strict": {
+      "early_endings": 16,
+      "positions": 58,
+      "tapes": 174
+    }
+  },
+  "decision": "insufficient held evidence for co-leader scoring policy",
+  "design": "Against the pinned strong lineup in four rotations, sample the first eligible robber action within each seeded seat-game with at least two rivals tied for top rival score (5+). Randomly choose a same-victim tile within 2.4 incumbent score units, then fork three paired independent dice tapes. Compare public-book, static resource-funding changes from clockwise single leader versus pooled co-leaders. Fit nonnegative slopes on disjoint fresh fit sets; held cases are compared by board, against each other and zero delta. Preserve all legal actions, win checks and hidden information boundaries.",
+  "diagnostic_only": true,
+  "endpoint_counts": {
+    "fit_mixed": {
+      "paid": {
+        "any_coleader": {
+          "alternative": 16,
+          "anchor": 15,
+          "down": 2,
+          "opportunities": 72,
+          "paired": 72,
+          "up": 3
+        },
+        "clockwise": {
+          "alternative": 7,
+          "anchor": 8,
+          "down": 1,
+          "opportunities": 72,
+          "paired": 72,
+          "up": 0
+        },
+        "other_coleaders": {
+          "alternative": 10,
+          "anchor": 8,
+          "down": 1,
+          "opportunities": 75,
+          "paired": 75,
+          "up": 3
+        },
+        "own": {
+          "alternative": 14,
+          "anchor": 13,
+          "censored": 2,
+          "down": 1,
+          "opportunities": 72,
+          "paired": 70,
+          "up": 2
+        }
+      },
+      "ready": {
+        "any_coleader": {
+          "alternative": 4,
+          "anchor": 5,
+          "down": 1,
+          "opportunities": 72,
+          "paired": 72,
+          "up": 0
+        },
+        "clockwise": {
+          "alternative": 0,
+          "anchor": 0,
+          "down": 0,
+          "opportunities": 72,
+          "paired": 72,
+          "up": 0
+        },
+        "other_coleaders": {
+          "alternative": 4,
+          "anchor": 5,
+          "down": 1,
+          "opportunities": 75,
+          "paired": 75,
+          "up": 0
+        },
+        "own": {
+          "alternative": 3,
+          "anchor": 3,
+          "censored": 2,
+          "down": 0,
+          "opportunities": 72,
+          "paired": 70,
+          "up": 0
+        }
+      }
+    },
+    "fit_strict": {
+      "paid": {
+        "any_coleader": {
+          "alternative": 23,
+          "anchor": 24,
+          "censored": 6,
+          "down": 6,
+          "opportunities": 99,
+          "paired": 93,
+          "up": 5
+        },
+        "clockwise": {
+          "alternative": 6,
+          "anchor": 3,
+          "censored": 5,
+          "down": 0,
+          "opportunities": 99,
+          "paired": 94,
+          "up": 3
+        },
+        "other_coleaders": {
+          "alternative": 19,
+          "anchor": 21,
+          "censored": 8,
+          "down": 6,
+          "opportunities": 111,
+          "paired": 103,
+          "up": 4
+        },
+        "own": {
+          "alternative": 30,
+          "anchor": 29,
+          "censored": 8,
+          "down": 0,
+          "opportunities": 99,
+          "paired": 91,
+          "up": 1
+        }
+      },
+      "ready": {
+        "any_coleader": {
+          "alternative": 8,
+          "anchor": 12,
+          "censored": 6,
+          "down": 5,
+          "opportunities": 99,
+          "paired": 93,
+          "up": 1
+        },
+        "clockwise": {
+          "alternative": 3,
+          "anchor": 0,
+          "censored": 5,
+          "down": 0,
+          "opportunities": 99,
+          "paired": 94,
+          "up": 3
+        },
+        "other_coleaders": {
+          "alternative": 7,
+          "anchor": 12,
+          "censored": 8,
+          "down": 5,
+          "opportunities": 111,
+          "paired": 103,
+          "up": 0
+        },
+        "own": {
+          "alternative": 15,
+          "anchor": 15,
+          "censored": 8,
+          "down": 0,
+          "opportunities": 99,
+          "paired": 91,
+          "up": 0
+        }
+      }
+    },
+    "held_mixed": {
+      "paid": {
+        "any_coleader": {
+          "alternative": 26,
+          "anchor": 29,
+          "censored": 10,
+          "down": 5,
+          "opportunities": 138,
+          "paired": 128,
+          "up": 2
+        },
+        "clockwise": {
+          "alternative": 14,
+          "anchor": 15,
+          "down": 2,
+          "opportunities": 138,
+          "paired": 138,
+          "up": 1
+        },
+        "other_coleaders": {
+          "alternative": 15,
+          "anchor": 17,
+          "censored": 12,
+          "down": 4,
+          "opportunities": 144,
+          "paired": 132,
+          "up": 2
+        },
+        "own": {
+          "alternative": 31,
+          "anchor": 30,
+          "censored": 11,
+          "down": 2,
+          "opportunities": 138,
+          "paired": 127,
+          "up": 3
+        }
+      },
+      "ready": {
+        "any_coleader": {
+          "alternative": 9,
+          "anchor": 9,
+          "censored": 10,
+          "down": 0,
+          "opportunities": 138,
+          "paired": 128,
+          "up": 0
+        },
+        "clockwise": {
+          "alternative": 6,
+          "anchor": 6,
+          "down": 0,
+          "opportunities": 138,
+          "paired": 138,
+          "up": 0
+        },
+        "other_coleaders": {
+          "alternative": 4,
+          "anchor": 4,
+          "censored": 12,
+          "down": 0,
+          "opportunities": 144,
+          "paired": 132,
+          "up": 0
+        },
+        "own": {
+          "alternative": 12,
+          "anchor": 11,
+          "censored": 11,
+          "down": 1,
+          "opportunities": 138,
+          "paired": 127,
+          "up": 2
+        }
+      }
+    },
+    "held_strict": {
+      "paid": {
+        "any_coleader": {
+          "alternative": 45,
+          "anchor": 43,
+          "censored": 5,
+          "down": 4,
+          "opportunities": 174,
+          "paired": 169,
+          "up": 6
+        },
+        "clockwise": {
+          "alternative": 24,
+          "anchor": 23,
+          "censored": 4,
+          "down": 3,
+          "opportunities": 174,
+          "paired": 170,
+          "up": 4
+        },
+        "other_coleaders": {
+          "alternative": 24,
+          "anchor": 25,
+          "censored": 5,
+          "down": 3,
+          "opportunities": 189,
+          "paired": 184,
+          "up": 2
+        },
+        "own": {
+          "alternative": 38,
+          "anchor": 33,
+          "censored": 7,
+          "down": 0,
+          "opportunities": 174,
+          "paired": 167,
+          "up": 5
+        }
+      },
+      "ready": {
+        "any_coleader": {
+          "alternative": 14,
+          "anchor": 15,
+          "censored": 5,
+          "down": 4,
+          "opportunities": 174,
+          "paired": 169,
+          "up": 3
+        },
+        "clockwise": {
+          "alternative": 8,
+          "anchor": 10,
+          "censored": 4,
+          "down": 3,
+          "opportunities": 174,
+          "paired": 170,
+          "up": 1
+        },
+        "other_coleaders": {
+          "alternative": 7,
+          "anchor": 6,
+          "censored": 5,
+          "down": 1,
+          "opportunities": 189,
+          "paired": 184,
+          "up": 2
+        },
+        "own": {
+          "alternative": 19,
+          "anchor": 16,
+          "censored": 7,
+          "down": 0,
+          "opportunities": 174,
+          "paired": 167,
+          "up": 3
+        }
+      }
+    }
+  },
+  "evaluation": {
+    "paid": {
+      "fit_mixed": {
+        "boards": 17,
+        "cases": 24,
+        "changes": 4,
+        "mse": {
+          "clockwise": 0.0457516339869281,
+          "pooled": 0.0457516339869281,
+          "zero": 0.0457516339869281
+        },
+        "mse_gain_c95": [
+          0.0,
+          0.0
+        ]
+      },
+      "fit_strict": {
+        "boards": 19,
+        "cases": 32,
+        "changes": 7,
+        "mse": {
+          "clockwise": 0.02680311890838206,
+          "pooled": 0.02680311890838206,
+          "zero": 0.02680311890838206
+        },
+        "mse_gain_c95": [
+          0.0,
+          0.0
+        ]
+      },
+      "held_mixed": {
+        "boards": 30,
+        "cases": 45,
+        "changes": 6,
+        "mse": {
+          "clockwise": 0.029012345679012345,
+          "pooled": 0.029012345679012345,
+          "zero": 0.029012345679012345
+        },
+        "mse_gain_c95": [
+          0.0,
+          0.0
+        ]
+      },
+      "held_strict": {
+        "boards": 34,
+        "cases": 57,
+        "changes": 9,
+        "mse": {
+          "clockwise": 0.02886710239651416,
+          "pooled": 0.02886710239651416,
+          "zero": 0.02886710239651416
+        },
+        "mse_gain_c95": [
+          0.0,
+          0.0
+        ]
+      },
+      "slopes": {
+        "clockwise": 0.0,
+        "pooled": 0.0
+      }
+    },
+    "ready": {
+      "fit_mixed": {
+        "boards": 17,
+        "cases": 24,
+        "changes": 1,
+        "mse": {
+          "clockwise": 0.0065359477124183,
+          "pooled": 0.011097866355939118,
+          "zero": 0.0065359477124183
+        },
+        "mse_gain_c95": [
+          -0.013068253913022364,
+          0.003944416625980727
+        ]
+      },
+      "fit_strict": {
+        "boards": 19,
+        "cases": 32,
+        "changes": 6,
+        "mse": {
+          "clockwise": 0.01705653021442495,
+          "pooled": 0.0120545105865684,
+          "zero": 0.01705653021442495
+        },
+        "mse_gain_c95": [
+          -0.0011335665945683441,
+          0.011137605850281444
+        ]
+      },
+      "held_mixed": {
+        "boards": 30,
+        "cases": 45,
+        "changes": 0,
+        "mse": {
+          "clockwise": 0.0,
+          "pooled": 1.8871889679361706e-05,
+          "zero": 0.0
+        },
+        "mse_gain_c95": [
+          -4.288678134438473e-05,
+          5.143001985661318e-06
+        ]
+      },
+      "held_strict": {
+        "boards": 34,
+        "cases": 57,
+        "changes": 7,
+        "mse": {
+          "clockwise": 0.015250544662309367,
+          "pooled": 0.012791431128309747,
+          "zero": 0.015250544662309367
+        },
+        "mse_gain_c95": [
+          -0.0005128224267643183,
+          0.0054310494947635585
+        ]
+      },
+      "slopes": {
+        "clockwise": 0.0,
+        "pooled": 0.5117179532890531
+      }
+    }
+  },
+  "experiment": 216,
+  "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+  "incumbent": "planning-robust-evolution-70",
+  "incumbent_sha256": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+  "limitations": "Not a game-strength evaluation: the candidate tile is sampled, not a deployed policy. Static forecast ignores future reallocations except the immediate random theft, freezes stock and robber, uses elapsed seat distance rather than accounting for an extra current turn roll after a pre-roll Knight, and treats individual co-leader readiness as independent when pooling. Reject partial co-leader tape labels; separately count early endings.",
+  "native_play": "Not applicable: this is a diagnostic, with no browser policy or runtime change.",
+  "opponents": [
+    "planning-robust-evolution-70",
+    "graph-imitation",
+    "planning"
+  ],
+  "panels": {
+    "fit_mixed": [
+      23547000,
+      30,
+      false
+    ],
+    "fit_strict": [
+      23548000,
+      30,
+      true
+    ],
+    "held_mixed": [
+      23551000,
+      48,
+      false
+    ],
+    "held_strict": [
+      23552000,
+      48,
+      true
+    ]
+  },
+  "raw_data": {
+    "path": "experiments/challenger-216-robber-coleaders-boards.json.gz",
+    "sha256": "d1379e40ea19b2700ba82abcf017e662033b92ad6869b4ff653b3b234ac94bdc"
+  },
+  "replay": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 python audit_robber_coleaders.py --pages docs --output /tmp/ch216-check.json --workers 7",
+  "revision": "0d98c5bd6a47eb487eb22a720ebe89a666acf06b",
+  "ruleset": "classic-knight-preroll-v1",
+  "simulator_sha256": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+  "tape_masks": [
+    12882456,
+    8631466,
+    15876510
+  ],
+  "tests": {
+    "command": "python -m unittest discover",
+    "discovered": 803,
+    "result": "passed",
+    "skipped": 1
+  }
+}
