@@ -1,0 +1,3957 @@
+{
+  "audit": {
+    "mirror": {
+      "totals": {
+        "candidate": {
+          "bank": 209,
+          "buys": 233,
+          "cards_given": 115,
+          "cards_received": 117,
+          "cities": 56,
+          "confirmed": 114,
+          "confirmed_as_maker": 60,
+          "edits": 11,
+          "equal": 111,
+          "menus": 40,
+          "negative": 1,
+          "net_cards": 2,
+          "positive": 2,
+          "roads": 358,
+          "settlements": 189,
+          "won": 12
+        },
+        "control": {
+          "bank": 214,
+          "buys": 238,
+          "cards_given": 117,
+          "cards_received": 120,
+          "cities": 59,
+          "confirmed": 116,
+          "confirmed_as_maker": 61,
+          "edits": 6,
+          "equal": 112,
+          "menus": 43,
+          "negative": 1,
+          "net_cards": 3,
+          "positive": 3,
+          "roads": 362,
+          "settlements": 189,
+          "won": 13
+        },
+        "incumbent": {
+          "bank": 211,
+          "buys": 238,
+          "cards_given": 121,
+          "cards_received": 121,
+          "cities": 55,
+          "confirmed": 118,
+          "confirmed_as_maker": 59,
+          "equal": 114,
+          "negative": 2,
+          "net_cards": 0,
+          "positive": 2,
+          "roads": 356,
+          "settlements": 192,
+          "won": 12
+        }
+      }
+    },
+    "mixed": {
+      "totals": {
+        "candidate": {
+          "bank": 243,
+          "buys": 230,
+          "cards_given": 263,
+          "cards_received": 483,
+          "cities": 73,
+          "confirmed": 257,
+          "confirmed_as_maker": 183,
+          "edits": 17,
+          "equal": 114,
+          "menus": 41,
+          "negative": 3,
+          "net_cards": 220,
+          "positive": 140,
+          "roads": 376,
+          "settlements": 200,
+          "won": 18
+        },
+        "control": {
+          "bank": 229,
+          "buys": 235,
+          "cards_given": 276,
+          "cards_received": 509,
+          "cities": 70,
+          "confirmed": 268,
+          "confirmed_as_maker": 191,
+          "edits": 5,
+          "equal": 117,
+          "menus": 52,
+          "negative": 4,
+          "net_cards": 233,
+          "positive": 147,
+          "roads": 386,
+          "settlements": 198,
+          "won": 22
+        },
+        "incumbent": {
+          "bank": 239,
+          "buys": 240,
+          "cards_given": 276,
+          "cards_received": 511,
+          "cities": 70,
+          "confirmed": 268,
+          "confirmed_as_maker": 190,
+          "equal": 115,
+          "negative": 4,
+          "net_cards": 235,
+          "positive": 149,
+          "roads": 392,
+          "settlements": 199,
+          "won": 19
+        }
+      }
+    },
+    "strict": {
+      "totals": {
+        "candidate": {
+          "bank": 263,
+          "buys": 248,
+          "cards_given": 161,
+          "cards_received": 155,
+          "cities": 67,
+          "confirmed": 155,
+          "confirmed_as_maker": 53,
+          "edits": 10,
+          "equal": 152,
+          "menus": 37,
+          "negative": 3,
+          "net_cards": -6,
+          "positive": 0,
+          "roads": 378,
+          "settlements": 194,
+          "won": 17
+        },
+        "control": {
+          "bank": 264,
+          "buys": 243,
+          "cards_given": 161,
+          "cards_received": 155,
+          "cities": 66,
+          "confirmed": 155,
+          "confirmed_as_maker": 51,
+          "edits": 2,
+          "equal": 152,
+          "menus": 47,
+          "negative": 3,
+          "net_cards": -6,
+          "positive": 0,
+          "roads": 382,
+          "settlements": 193,
+          "won": 16
+        },
+        "incumbent": {
+          "bank": 263,
+          "buys": 243,
+          "cards_given": 165,
+          "cards_received": 159,
+          "cities": 66,
+          "confirmed": 159,
+          "confirmed_as_maker": 52,
+          "equal": 156,
+          "negative": 3,
+          "net_cards": -6,
+          "positive": 0,
+          "roads": 385,
+          "settlements": 193,
+          "won": 16
+        }
+      }
+    }
+  },
+  "audit_seed": 21001000,
+  "boards_archive": {
+    "path": "experiments/challenger-190-build-resilience-boards.json.gz",
+    "sha256": "9e005a14ca33eefcb394c4f810e52109252e71d0e2e56182c72b7ae4d5277ada"
+  },
+  "candidate": null,
+  "conservative": {
+    "boards": 108,
+    "control": {
+      "ci95": [
+        0.32454253961855417,
+        0.4023093122332977
+      ],
+      "games": 432,
+      "mean_vp": 7.851851851851852,
+      "rate": 0.36342592592592593,
+      "unfinished": 0,
+      "wins": 157
+    },
+    "paired": {
+      "ci95": [
+        -0.018924439608077364,
+        0.04207258775622551
+      ],
+      "gain": 0.011574074074074073
+    },
+    "panel_start": 20971000,
+    "results": {
+      "candidate": [
+        [
+          20971000,
+          2,
+          4,
+          0,
+          31
+        ],
+        [
+          20971001,
+          1,
+          4,
+          0,
+          27
+        ],
+        [
+          20971002,
+          2,
+          4,
+          0,
+          36
+        ],
+        [
+          20971003,
+          2,
+          4,
+          0,
+          30
+        ],
+        [
+          20971004,
+          1,
+          4,
+          0,
+          25
+        ],
+        [
+          20971005,
+          1,
+          4,
+          0,
+          26
+        ],
+        [
+          20971006,
+          1,
+          4,
+          0,
+          31
+        ],
+        [
+          20971007,
+          1,
+          4,
+          0,
+          19
+        ],
+        [
+          20971008,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          20971009,
+          2,
+          4,
+          0,
+          35
+        ],
+        [
+          20971010,
+          0,
+          4,
+          0,
+          32
+        ],
+        [
+          20971011,
+          2,
+          4,
+          0,
+          34
+        ],
+        [
+          20971012,
+          0,
+          4,
+          0,
+          31
+        ],
+        [
+          20971013,
+          1,
+          4,
+          0,
+          32
+        ],
+        [
+          20971014,
+          1,
+          4,
+          0,
+          27
+        ],
+        [
+          20971015,
+          1,
+          4,
+          0,
+          23
+        ],
+        [
+          20971016,
+          3,
+          4,
+          0,
+          37
+        ],
+        [
+          20971017,
+          1,
+          4,
+          0,
+          30
+        ],
+        [
+          20971018,
+          3,
+          4,
+          0,
+          39
+        ],
+        [
+          20971019,
+          3,
+          4,
+          0,
+          38
+        ],
+        [
+          20971020,
+          1,
+          4,
+          0,
+          28
+        ],
+        [
+          20971021,
+          3,
+          4,
+          0,
+          38
+        ],
+        [
+          20971022,
+          2,
+          4,
+          0,
+          34
+        ],
+        [
+          20971023,
+          1,
+          4,
+          0,
+          27
+        ],
+        [
+          20971024,
+          0,
+          4,
+          0,
+          26
+        ],
+        [
+          20971025,
+          0,
+          4,
+          0,
+          32
+        ],
+        [
+          20971026,
+          1,
+          4,
+          0,
+          36
+        ],
+        [
+          20971027,
+          2,
+          4,
+          0,
+          32
+        ],
+        [
+          20971028,
+          1,
+          4,
+          0,
+          26
+        ],
+        [
+          20971029,
+          1,
+          4,
+          0,
+          26
+        ],
+        [
+          20971030,
+          1,
+          4,
+          0,
+          35
+        ],
+        [
+          20971031,
+          3,
+          4,
+          0,
+          38
+        ],
+        [
+          20971032,
+          1,
+          4,
+          0,
+          28
+        ],
+        [
+          20971033,
+          1,
+          4,
+          0,
+          31
+        ],
+        [
+          20971034,
+          0,
+          4,
+          0,
+          25
+        ],
+        [
+          20971035,
+          2,
+          4,
+          0,
+          30
+        ],
+        [
+          20971036,
+          1,
+          4,
+          0,
+          29
+        ],
+        [
+          20971037,
+          1,
+          4,
+          0,
+          32
+        ],
+        [
+          20971038,
+          1,
+          4,
+          0,
+          33
+        ],
+        [
+          20971039,
+          3,
+          4,
+          0,
+          34
+        ],
+        [
+          20971040,
+          2,
+          4,
+          0,
+          32
+        ],
+        [
+          20971041,
+          1,
+          4,
+          0,
+          32
+        ],
+        [
+          20971042,
+          1,
+          4,
+          0,
+          31
+        ],
+        [
+          20971043,
+          2,
+          4,
+          0,
+          34
+        ],
+        [
+          20971044,
+          2,
+          4,
+          0,
+          34
+        ],
+        [
+          20971045,
+          1,
+          4,
+          0,
+          31
+        ],
+        [
+          20971046,
+          3,
+          4,
+          0,
+          36
+        ],
+        [
+          20971047,
+          1,
+          4,
+          0,
+          31
+        ],
+        [
+          20971048,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          20971049,
+          0,
+          4,
+          0,
+          25
+        ],
+        [
+          20971050,
+          1,
+          4,
+          0,
+          27
+        ],
+        [
+          20971051,
+          2,
+          4,
+          0,
+          35
+        ],
+        [
+          20971052,
+          2,
+          4,
+          0,
+          35
+        ],
+        [
+          20971053,
+          0,
+          4,
+          0,
+          31
+        ],
+        [
+          20971054,
+          2,
+          4,
+          0,
+          32
+        ],
+        [
+          20971055,
+          3,
+          4,
+          0,
+          34
+        ],
+        [
+          20971056,
+          1,
+          4,
+          0,
+          31
+        ],
+        [
+          20971057,
+          1,
+          4,
+          0,
+          29
+        ],
+        [
+          20971058,
+          1,
+          4,
+          0,
+          29
+        ],
+        [
+          20971059,
+          3,
+          4,
+          0,
+          38
+        ],
+        [
+          20971060,
+          1,
+          4,
+          0,
+          29
+        ],
+        [
+          20971061,
+          4,
+          4,
+          0,
+          40
+        ],
+        [
+          20971062,
+          2,
+          4,
+          0,
+          32
+        ],
+        [
+          20971063,
+          2,
+          4,
+          0,
+          35
+        ],
+        [
+          20971064,
+          2,
+          4,
+          0,
+          35
+        ],
+        [
+          20971065,
+          2,
+          4,
+          0,
+          34
+        ],
+        [
+          20971066,
+          1,
+          4,
+          0,
+          28
+        ],
+        [
+          20971067,
+          3,
+          4,
+          0,
+          34
+        ],
+        [
+          20971068,
+          1,
+          4,
+          0,
+          33
+        ],
+        [
+          20971069,
+          0,
+          4,
+          0,
+          30
+        ],
+        [
+          20971070,
+          1,
+          4,
+          0,
+          34
+        ],
+        [
+          20971071,
+          1,
+          4,
+          0,
+          27
+        ],
+        [
+          20971072,
+          1,
+          4,
+          0,
+          29
+        ],
+        [
+          20971073,
+          1,
+          4,
+          0,
+          30
+        ],
+        [
+          20971074,
+          2,
+          4,
+          0,
+          30
+        ],
+        [
+          20971075,
+          2,
+          4,
+          0,
+          32
+        ],
+        [
+          20971076,
+          1,
+          4,
+          0,
+          24
+        ],
+        [
+          20971077,
+          1,
+          4,
+          0,
+          20
+        ],
+        [
+          20971078,
+          1,
+          4,
+          0,
+          26
+        ],
+        [
+          20971079,
+          1,
+          4,
+          0,
+          33
+        ],
+        [
+          20971080,
+          1,
+          4,
+          0,
+          27
+        ],
+        [
+          20971081,
+          1,
+          4,
+          0,
+          32
+        ],
+        [
+          20971082,
+          3,
+          4,
+          0,
+          38
+        ],
+        [
+          20971083,
+          2,
+          4,
+          0,
+          32
+        ],
+        [
+          20971084,
+          1,
+          4,
+          0,
+          34
+        ],
+        [
+          20971085,
+          2,
+          4,
+          0,
+          29
+        ],
+        [
+          20971086,
+          2,
+          4,
+          0,
+          36
+        ],
+        [
+          20971087,
+          0,
+          4,
+          0,
+          27
+        ],
+        [
+          20971088,
+          2,
+          4,
+          0,
+          32
+        ],
+        [
+          20971089,
+          1,
+          4,
+          0,
+          33
+        ],
+        [
+          20971090,
+          2,
+          4,
+          0,
+          28
+        ],
+        [
+          20971091,
+          2,
+          4,
+          0,
+          35
+        ],
+        [
+          20971092,
+          2,
+          4,
+          0,
+          34
+        ],
+        [
+          20971093,
+          1,
+          4,
+          0,
+          31
+        ],
+        [
+          20971094,
+          2,
+          4,
+          0,
+          32
+        ],
+        [
+          20971095,
+          1,
+          4,
+          0,
+          32
+        ],
+        [
+          20971096,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          20971097,
+          0,
+          4,
+          0,
+          29
+        ],
+        [
+          20971098,
+          1,
+          4,
+          0,
+          29
+        ],
+        [
+          20971099,
+          2,
+          4,
+          0,
+          29
+        ],
+        [
+          20971100,
+          1,
+          4,
+          0,
+          29
+        ],
+        [
+          20971101,
+          1,
+          4,
+          0,
+          33
+        ],
+        [
+          20971102,
+          3,
+          4,
+          0,
+          37
+        ],
+        [
+          20971103,
+          3,
+          4,
+          0,
+          35
+        ],
+        [
+          20971104,
+          3,
+          4,
+          0,
+          36
+        ],
+        [
+          20971105,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          20971106,
+          1,
+          4,
+          0,
+          29
+        ],
+        [
+          20971107,
+          2,
+          4,
+          0,
+          38
+        ]
+      ],
+      "incumbent": [
+        [
+          20971000,
+          1,
+          4,
+          0,
+          30
+        ],
+        [
+          20971001,
+          1,
+          4,
+          0,
+          30
+        ],
+        [
+          20971002,
+          2,
+          4,
+          0,
+          36
+        ],
+        [
+          20971003,
+          2,
+          4,
+          0,
+          30
+        ],
+        [
+          20971004,
+          0,
+          4,
+          0,
+          25
+        ],
+        [
+          20971005,
+          1,
+          4,
+          0,
+          27
+        ],
+        [
+          20971006,
+          1,
+          4,
+          0,
+          30
+        ],
+        [
+          20971007,
+          1,
+          4,
+          0,
+          19
+        ],
+        [
+          20971008,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          20971009,
+          1,
+          4,
+          0,
+          32
+        ],
+        [
+          20971010,
+          3,
+          4,
+          0,
+          38
+        ],
+        [
+          20971011,
+          1,
+          4,
+          0,
+          29
+        ],
+        [
+          20971012,
+          0,
+          4,
+          0,
+          33
+        ],
+        [
+          20971013,
+          1,
+          4,
+          0,
+          32
+        ],
+        [
+          20971014,
+          0,
+          4,
+          0,
+          27
+        ],
+        [
+          20971015,
+          1,
+          4,
+          0,
+          23
+        ],
+        [
+          20971016,
+          3,
+          4,
+          0,
+          37
+        ],
+        [
+          20971017,
+          1,
+          4,
+          0,
+          29
+        ],
+        [
+          20971018,
+          2,
+          4,
+          0,
+          36
+        ],
+        [
+          20971019,
+          3,
+          4,
+          0,
+          38
+        ],
+        [
+          20971020,
+          1,
+          4,
+          0,
+          27
+        ],
+        [
+          20971021,
+          1,
+          4,
+          0,
+          30
+        ],
+        [
+          20971022,
+          2,
+          4,
+          0,
+          34
+        ],
+        [
+          20971023,
+          0,
+          4,
+          0,
+          24
+        ],
+        [
+          20971024,
+          0,
+          4,
+          0,
+          26
+        ],
+        [
+          20971025,
+          0,
+          4,
+          0,
+          32
+        ],
+        [
+          20971026,
+          2,
+          4,
+          0,
+          37
+        ],
+        [
+          20971027,
+          2,
+          4,
+          0,
+          32
+        ],
+        [
+          20971028,
+          1,
+          4,
+          0,
+          26
+        ],
+        [
+          20971029,
+          1,
+          4,
+          0,
+          27
+        ],
+        [
+          20971030,
+          1,
+          4,
+          0,
+          35
+        ],
+        [
+          20971031,
+          2,
+          4,
+          0,
+          34
+        ],
+        [
+          20971032,
+          1,
+          4,
+          0,
+          28
+        ],
+        [
+          20971033,
+          1,
+          4,
+          0,
+          31
+        ],
+        [
+          20971034,
+          0,
+          4,
+          0,
+          25
+        ],
+        [
+          20971035,
+          2,
+          4,
+          0,
+          30
+        ],
+        [
+          20971036,
+          1,
+          4,
+          0,
+          29
+        ],
+        [
+          20971037,
+          1,
+          4,
+          0,
+          33
+        ],
+        [
+          20971038,
+          1,
+          4,
+          0,
+          33
+        ],
+        [
+          20971039,
+          3,
+          4,
+          0,
+          34
+        ],
+        [
+          20971040,
+          2,
+          4,
+          0,
+          32
+        ],
+        [
+          20971041,
+          1,
+          4,
+          0,
+          32
+        ],
+        [
+          20971042,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          20971043,
+          1,
+          4,
+          0,
+          31
+        ],
+        [
+          20971044,
+          1,
+          4,
+          0,
+          31
+        ],
+        [
+          20971045,
+          1,
+          4,
+          0,
+          32
+        ],
+        [
+          20971046,
+          2,
+          4,
+          0,
+          30
+        ],
+        [
+          20971047,
+          1,
+          4,
+          0,
+          31
+        ],
+        [
+          20971048,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          20971049,
+          0,
+          4,
+          0,
+          25
+        ],
+        [
+          20971050,
+          2,
+          4,
+          0,
+          32
+        ],
+        [
+          20971051,
+          2,
+          4,
+          0,
+          35
+        ],
+        [
+          20971052,
+          3,
+          4,
+          0,
+          38
+        ],
+        [
+          20971053,
+          0,
+          4,
+          0,
+          28
+        ],
+        [
+          20971054,
+          2,
+          4,
+          0,
+          32
+        ],
+        [
+          20971055,
+          3,
+          4,
+          0,
+          34
+        ],
+        [
+          20971056,
+          2,
+          4,
+          0,
+          32
+        ],
+        [
+          20971057,
+          1,
+          4,
+          0,
+          30
+        ],
+        [
+          20971058,
+          1,
+          4,
+          0,
+          29
+        ],
+        [
+          20971059,
+          2,
+          4,
+          0,
+          34
+        ],
+        [
+          20971060,
+          1,
+          4,
+          0,
+          33
+        ],
+        [
+          20971061,
+          3,
+          4,
+          0,
+          35
+        ],
+        [
+          20971062,
+          2,
+          4,
+          0,
+          32
+        ],
+        [
+          20971063,
+          2,
+          4,
+          0,
+          35
+        ],
+        [
+          20971064,
+          1,
+          4,
+          0,
+          32
+        ],
+        [
+          20971065,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          20971066,
+          1,
+          4,
+          0,
+          28
+        ],
+        [
+          20971067,
+          3,
+          4,
+          0,
+          34
+        ],
+        [
+          20971068,
+          1,
+          4,
+          0,
+          34
+        ],
+        [
+          20971069,
+          0,
+          4,
+          0,
+          30
+        ],
+        [
+          20971070,
+          2,
+          4,
+          0,
+          36
+        ],
+        [
+          20971071,
+          1,
+          4,
+          0,
+          27
+        ],
+        [
+          20971072,
+          1,
+          4,
+          0,
+          29
+        ],
+        [
+          20971073,
+          1,
+          4,
+          0,
+          30
+        ],
+        [
+          20971074,
+          2,
+          4,
+          0,
+          30
+        ],
+        [
+          20971075,
+          3,
+          4,
+          0,
+          36
+        ],
+        [
+          20971076,
+          1,
+          4,
+          0,
+          24
+        ],
+        [
+          20971077,
+          1,
+          4,
+          0,
+          20
+        ],
+        [
+          20971078,
+          1,
+          4,
+          0,
+          27
+        ],
+        [
+          20971079,
+          2,
+          4,
+          0,
+          36
+        ],
+        [
+          20971080,
+          1,
+          4,
+          0,
+          27
+        ],
+        [
+          20971081,
+          1,
+          4,
+          0,
+          32
+        ],
+        [
+          20971082,
+          3,
+          4,
+          0,
+          38
+        ],
+        [
+          20971083,
+          2,
+          4,
+          0,
+          32
+        ],
+        [
+          20971084,
+          2,
+          4,
+          0,
+          36
+        ],
+        [
+          20971085,
+          2,
+          4,
+          0,
+          29
+        ],
+        [
+          20971086,
+          1,
+          4,
+          0,
+          32
+        ],
+        [
+          20971087,
+          1,
+          4,
+          0,
+          30
+        ],
+        [
+          20971088,
+          2,
+          4,
+          0,
+          32
+        ],
+        [
+          20971089,
+          1,
+          4,
+          0,
+          33
+        ],
+        [
+          20971090,
+          2,
+          4,
+          0,
+          28
+        ],
+        [
+          20971091,
+          2,
+          4,
+          0,
+          35
+        ],
+        [
+          20971092,
+          2,
+          4,
+          0,
+          35
+        ],
+        [
+          20971093,
+          2,
+          4,
+          0,
+          31
+        ],
+        [
+          20971094,
+          1,
+          4,
+          0,
+          33
+        ],
+        [
+          20971095,
+          1,
+          4,
+          0,
+          32
+        ],
+        [
+          20971096,
+          2,
+          4,
+          0,
+          34
+        ],
+        [
+          20971097,
+          0,
+          4,
+          0,
+          29
+        ],
+        [
+          20971098,
+          1,
+          4,
+          0,
+          27
+        ],
+        [
+          20971099,
+          2,
+          4,
+          0,
+          29
+        ],
+        [
+          20971100,
+          1,
+          4,
+          0,
+          29
+        ],
+        [
+          20971101,
+          2,
+          4,
+          0,
+          36
+        ],
+        [
+          20971102,
+          1,
+          4,
+          0,
+          33
+        ],
+        [
+          20971103,
+          3,
+          4,
+          0,
+          35
+        ],
+        [
+          20971104,
+          3,
+          4,
+          0,
+          36
+        ],
+        [
+          20971105,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          20971106,
+          1,
+          4,
+          0,
+          29
+        ],
+        [
+          20971107,
+          2,
+          4,
+          0,
+          38
+        ]
+      ]
+    },
+    "summary": {
+      "candidate": {
+        "ci95": [
+          0.336293460073505,
+          0.4183361695561246
+        ],
+        "games": 432,
+        "mean_vp": 7.854166666666667,
+        "rate": 0.3773148148148148,
+        "unfinished": 0,
+        "wins": 163
+      },
+      "incumbent": {
+        "ci95": [
+          0.32683509649058473,
+          0.4046463849908968
+        ],
+        "games": 432,
+        "mean_vp": 7.8217592592592595,
+        "rate": 0.36574074074074076,
+        "unfinished": 0,
+        "wins": 158
+      }
+    },
+    "vs_control": {
+      "ci95": [
+        -0.010086780001516572,
+        0.037864557779294344
+      ],
+      "gain": 0.013888888888888888
+    }
+  },
+  "contrast_games": {
+    "0.8": 30,
+    "2.2": 34,
+    "4.5": 41
+  },
+  "decision": "reject: independent screen",
+  "design": "Same-kind legal city or settlement choices, never certified wins. Both arms price concentration and diversity across resource tiles, and hold the current robber fixed for a quarter of the modeled horizon. Candidate weights future blocks by squared public focal payout; control assumes a uniform future block over focal production tiles. First require at least 12 of 96 frozen champion trajectories with paired action differences. Select using 75% ordinary and 25% strict matched fit, require +1.5 pp independent screen; normal mirror and strong gates apply.",
+  "diagnostic_candidate": {
+    "architecture": "planning-build-resilience-v1",
+    "build_resilience": {
+      "mode": "targeted",
+      "weight": 0.8
+    },
+    "cards": {
+      "knight": 0.00788,
+      "monopoly": 0,
+      "plenty": 1.55416
+    },
+    "commit_finish": {
+      "budget": 670,
+      "deep": true,
+      "knight": true,
+      "trade": true
+    },
+    "counteroffer": {
+      "breadth": 0,
+      "counter": 2,
+      "risk": 0.3,
+      "urgency": 0.1
+    },
+    "experiment": "https://github.com/ltwalsdorf/catanBot/blob/6e03e73ffb621157887a25adedabcd7ddc8eda2a/experiments/challenger-70-robust-evolution.json",
+    "monopoly": {
+      "conversion": 1.45536,
+      "denial": 0.82973,
+      "early": 1.62195,
+      "patience": 3.91876,
+      "surplus": 0.15845
+    },
+    "parameters": {
+      "army": 0.7981126,
+      "buy_value": 1.8662432,
+      "city_resources": 0.3416097,
+      "diversity": 1.2762725,
+      "production": 1.9129395,
+      "road_award": 0.4234426,
+      "road_reserve": 0.9155768,
+      "road_value": 0.9825945,
+      "robber": 0.4632402,
+      "trade": 0.8806976,
+      "trade_rival": 0.1920841
+    },
+    "snake": {
+      "city": 1.61618,
+      "floor": 0.07579,
+      "forecast": 1.25084,
+      "port": 0.28155,
+      "road": 0.05037,
+      "synergy": 0.46095
+    },
+    "trade_defense": {
+      "immediate_threat": 0,
+      "loss": 14,
+      "opponent": 0,
+      "own_build": 0,
+      "reserve": 0
+    },
+    "trade_premium": {
+      "minimum": 1.08527,
+      "opening": 2.31123,
+      "premium": 0.34115,
+      "protection": 1.58656,
+      "scarcity": 0.90677
+    },
+    "winning_offer": {
+      "max_pay": 3,
+      "min_close": 0.12
+    }
+  },
+  "experiment": 190,
+  "fit_mixed": {
+    "incumbent": {
+      "ci95": [
+        0.3637636649849664,
+        0.5112363350150336
+      ],
+      "games": 96,
+      "mean_vp": 7.90625,
+      "rate": 0.4375,
+      "unfinished": 0,
+      "wins": 42
+    },
+    "targeted:0.8": {
+      "ci95": [
+        0.39109366362524484,
+        0.5672396697080885
+      ],
+      "games": 96,
+      "mean_vp": 8.197916666666666,
+      "rate": 0.4791666666666667,
+      "unfinished": 0,
+      "wins": 46
+    },
+    "targeted:2.2": {
+      "ci95": [
+        0.38371311009375086,
+        0.5537868899062491
+      ],
+      "games": 96,
+      "mean_vp": 8.114583333333334,
+      "rate": 0.46875,
+      "unfinished": 0,
+      "wins": 45
+    },
+    "targeted:4.5": {
+      "ci95": [
+        0.35278340083600473,
+        0.5222165991639953
+      ],
+      "games": 96,
+      "mean_vp": 8.083333333333334,
+      "rate": 0.4375,
+      "unfinished": 0,
+      "wins": 42
+    },
+    "uniform:0.8": {
+      "ci95": [
+        0.34642148961896635,
+        0.5077451770477003
+      ],
+      "games": 96,
+      "mean_vp": 8.0,
+      "rate": 0.4270833333333333,
+      "unfinished": 0,
+      "wins": 41
+    },
+    "uniform:2.2": {
+      "ci95": [
+        0.3595355355596889,
+        0.5362977977736445
+      ],
+      "games": 96,
+      "mean_vp": 8.114583333333334,
+      "rate": 0.4479166666666667,
+      "unfinished": 0,
+      "wins": 43
+    },
+    "uniform:4.5": {
+      "ci95": [
+        0.3580436493904212,
+        0.4961230172762454
+      ],
+      "games": 96,
+      "mean_vp": 8.0625,
+      "rate": 0.4270833333333333,
+      "unfinished": 0,
+      "wins": 41
+    }
+  },
+  "fit_strict": {
+    "incumbent": {
+      "ci95": [
+        0.25465127623645245,
+        0.46757094598576976
+      ],
+      "games": 72,
+      "mean_vp": 7.680555555555555,
+      "rate": 0.3611111111111111,
+      "unfinished": 0,
+      "wins": 26
+    },
+    "targeted:0.8": {
+      "ci95": [
+        0.23420804582469273,
+        0.4602363986197517
+      ],
+      "games": 72,
+      "mean_vp": 7.625,
+      "rate": 0.3472222222222222,
+      "unfinished": 0,
+      "wins": 25
+    },
+    "targeted:2.2": {
+      "ci95": [
+        0.24475339639071536,
+        0.42191327027595127
+      ],
+      "games": 72,
+      "mean_vp": 7.638888888888889,
+      "rate": 0.3333333333333333,
+      "unfinished": 0,
+      "wins": 24
+    },
+    "targeted:4.5": {
+      "ci95": [
+        0.22399525223523065,
+        0.4148936366536582
+      ],
+      "games": 72,
+      "mean_vp": 7.652777777777778,
+      "rate": 0.3194444444444444,
+      "unfinished": 0,
+      "wins": 23
+    },
+    "uniform:0.8": {
+      "ci95": [
+        0.24907110416792472,
+        0.4453733402765197
+      ],
+      "games": 72,
+      "mean_vp": 7.597222222222222,
+      "rate": 0.3472222222222222,
+      "unfinished": 0,
+      "wins": 25
+    },
+    "uniform:2.2": {
+      "ci95": [
+        0.24137836070413382,
+        0.4530660837403106
+      ],
+      "games": 72,
+      "mean_vp": 7.611111111111111,
+      "rate": 0.3472222222222222,
+      "unfinished": 0,
+      "wins": 25
+    },
+    "uniform:4.5": {
+      "ci95": [
+        0.2362988741216192,
+        0.4303677925450474
+      ],
+      "games": 72,
+      "mean_vp": 7.680555555555555,
+      "rate": 0.3333333333333333,
+      "unfinished": 0,
+      "wins": 24
+    }
+  },
+  "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+  "incumbent": "planning-robust-evolution-70",
+  "incumbent_config": {
+    "architecture": "planning-winning-offer-v1",
+    "cards": {
+      "knight": 0.00788,
+      "monopoly": 0,
+      "plenty": 1.55416
+    },
+    "commit_finish": {
+      "budget": 670,
+      "deep": true,
+      "knight": true,
+      "trade": true
+    },
+    "counteroffer": {
+      "breadth": 0,
+      "counter": 2,
+      "risk": 0.3,
+      "urgency": 0.1
+    },
+    "experiment": "https://github.com/ltwalsdorf/catanBot/blob/6e03e73ffb621157887a25adedabcd7ddc8eda2a/experiments/challenger-70-robust-evolution.json",
+    "monopoly": {
+      "conversion": 1.45536,
+      "denial": 0.82973,
+      "early": 1.62195,
+      "patience": 3.91876,
+      "surplus": 0.15845
+    },
+    "parameters": {
+      "army": 0.7981126,
+      "buy_value": 1.8662432,
+      "city_resources": 0.3416097,
+      "diversity": 1.2762725,
+      "production": 1.9129395,
+      "road_award": 0.4234426,
+      "road_reserve": 0.9155768,
+      "road_value": 0.9825945,
+      "robber": 0.4632402,
+      "trade": 0.8806976,
+      "trade_rival": 0.1920841
+    },
+    "snake": {
+      "city": 1.61618,
+      "floor": 0.07579,
+      "forecast": 1.25084,
+      "port": 0.28155,
+      "road": 0.05037,
+      "synergy": 0.46095
+    },
+    "trade_defense": {
+      "immediate_threat": 0,
+      "loss": 14,
+      "opponent": 0,
+      "own_build": 0,
+      "reserve": 0
+    },
+    "trade_premium": {
+      "minimum": 1.08527,
+      "opening": 2.31123,
+      "premium": 0.34115,
+      "protection": 1.58656,
+      "scarcity": 0.90677
+    },
+    "winning_offer": {
+      "max_pay": 3,
+      "min_close": 0.12
+    }
+  },
+  "incumbent_config_sha256": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+  "native": {
+    "candidate_actions": {
+      "accept": 27,
+      "action_edits": 5,
+      "action_menus": 15,
+      "bank": 79,
+      "buy": 106,
+      "city": 29,
+      "confirm": 53,
+      "counter": 33,
+      "discard": 17,
+      "end": 275,
+      "knight": 58,
+      "monopoly": 8,
+      "offer": 203,
+      "plenty": 8,
+      "reject": 83,
+      "road": 144,
+      "roads": 9,
+      "robber": 116,
+      "roll": 284,
+      "settlement": 68
+    },
+    "diagnostic_only": true,
+    "games": [
+      {
+        "candidate": 1,
+        "human": 0,
+        "seed": 21006000,
+        "steps": 354,
+        "winner": 1
+      },
+      {
+        "candidate": 2,
+        "human": 1,
+        "seed": 21006001,
+        "steps": 409,
+        "winner": 2
+      },
+      {
+        "candidate": 3,
+        "human": 2,
+        "seed": 21006002,
+        "steps": 249,
+        "winner": 3
+      },
+      {
+        "candidate": 0,
+        "human": 3,
+        "seed": 21006003,
+        "steps": 468,
+        "winner": 3
+      },
+      {
+        "candidate": 1,
+        "human": 0,
+        "seed": 21006004,
+        "steps": 327,
+        "winner": 0
+      },
+      {
+        "candidate": 2,
+        "human": 1,
+        "seed": 21006005,
+        "steps": 528,
+        "winner": 2
+      },
+      {
+        "candidate": 3,
+        "human": 2,
+        "seed": 21006006,
+        "steps": 329,
+        "winner": 3
+      },
+      {
+        "candidate": 0,
+        "human": 3,
+        "seed": 21006007,
+        "steps": 317,
+        "winner": 0
+      },
+      {
+        "candidate": 1,
+        "human": 0,
+        "seed": 21006008,
+        "steps": 401,
+        "winner": 0
+      },
+      {
+        "candidate": 2,
+        "human": 1,
+        "seed": 21006009,
+        "steps": 426,
+        "winner": 2
+      },
+      {
+        "candidate": 3,
+        "human": 2,
+        "seed": 21006010,
+        "steps": 480,
+        "winner": 3
+      },
+      {
+        "candidate": 0,
+        "human": 3,
+        "seed": 21006011,
+        "steps": 448,
+        "winner": 0
+      },
+      {
+        "candidate": 1,
+        "human": 0,
+        "seed": 21006012,
+        "steps": 328,
+        "winner": 2
+      },
+      {
+        "candidate": 2,
+        "human": 1,
+        "seed": 21006013,
+        "steps": 429,
+        "winner": 1
+      },
+      {
+        "candidate": 3,
+        "human": 2,
+        "seed": 21006014,
+        "steps": 365,
+        "winner": 3
+      },
+      {
+        "candidate": 0,
+        "human": 3,
+        "seed": 21006015,
+        "steps": 226,
+        "winner": 0
+      }
+    ],
+    "model_bytes": 1158
+  },
+  "objective": "Tune location choices for resilience to targeted rather than uniform robber pressure.",
+  "pages_revision": "8008aca4fc9745397ed225f4add34d8659b159a3",
+  "pages_tree": "280b5f8668720f7260e185833a8d4686a4a2ff4a",
+  "panels": {
+    "conservative": [
+      20971000,
+      108,
+      "conservative"
+    ],
+    "fit_mixed": [
+      20951000,
+      24,
+      "strong"
+    ],
+    "fit_strict": [
+      20952000,
+      18,
+      "conservative"
+    ],
+    "mirror": [
+      20981000,
+      256,
+      "mirror"
+    ],
+    "screen": [
+      20961000,
+      108,
+      "strong"
+    ],
+    "strong": [
+      20991000,
+      756,
+      "strong"
+    ]
+  },
+  "pilot": [
+    20947000,
+    24,
+    12
+  ],
+  "pilot_counts": {
+    "0.8": {
+      "common_edit": 5,
+      "different_edits": 1,
+      "independent_only": 4,
+      "joint_only": 27,
+      "untouched": 526
+    },
+    "2.2": {
+      "common_edit": 21,
+      "different_edits": 2,
+      "independent_only": 9,
+      "joint_only": 34,
+      "untouched": 497
+    },
+    "4.5": {
+      "common_edit": 38,
+      "different_edits": 4,
+      "independent_only": 22,
+      "joint_only": 26,
+      "untouched": 473
+    }
+  },
+  "reproducibility": {
+    "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 python train_build_resilience.py --pages docs --workers 7 --output /tmp/ch190/result.json",
+    "policy_sha256": "be56d0ce29c97cc52d1b3600388cebdc59f61314ca0442c0af0f29a01c044897",
+    "trainer_sha256": "ec7f6c8d18c75ad9bbbaba743ee2954522c7f88cd5d57eeaf17d6ffdbdfeeaa2"
+  },
+  "row_schema": {
+    "audit_rows": [
+      "seed",
+      "order_mod_6",
+      "focal_seat",
+      "trade_mode",
+      "results_by_policy"
+    ],
+    "pilot": [
+      "seed",
+      "order_mod_6",
+      "focal_seat",
+      "position_counts_by_weight_and_agreement"
+    ]
+  },
+  "ruleset": "classic-knight-preroll-v1",
+  "scope": "Root-only experiment archive. Deployment requires independent release verification.",
+  "screen": {
+    "boards": 108,
+    "control": {
+      "ci95": [
+        0.3423295598362014,
+        0.4169296994230579
+      ],
+      "games": 432,
+      "mean_vp": 7.819444444444445,
+      "rate": 0.37962962962962965,
+      "unfinished": 0,
+      "wins": 164
+    },
+    "paired": {
+      "ci95": [
+        -0.021491007206274282,
+        0.03537989609516317
+      ],
+      "gain": 0.006944444444444444
+    },
+    "panel_start": 20961000,
+    "results": {
+      "candidate": [
+        [
+          20961000,
+          1,
+          4,
+          0,
+          30
+        ],
+        [
+          20961001,
+          2,
+          4,
+          0,
+          32
+        ],
+        [
+          20961002,
+          1,
+          4,
+          0,
+          28
+        ],
+        [
+          20961003,
+          1,
+          4,
+          0,
+          27
+        ],
+        [
+          20961004,
+          2,
+          4,
+          0,
+          29
+        ],
+        [
+          20961005,
+          2,
+          4,
+          0,
+          30
+        ],
+        [
+          20961006,
+          2,
+          4,
+          0,
+          35
+        ],
+        [
+          20961007,
+          2,
+          4,
+          0,
+          30
+        ],
+        [
+          20961008,
+          2,
+          4,
+          0,
+          36
+        ],
+        [
+          20961009,
+          3,
+          4,
+          0,
+          36
+        ],
+        [
+          20961010,
+          2,
+          4,
+          0,
+          28
+        ],
+        [
+          20961011,
+          2,
+          4,
+          0,
+          35
+        ],
+        [
+          20961012,
+          1,
+          4,
+          0,
+          26
+        ],
+        [
+          20961013,
+          2,
+          4,
+          0,
+          34
+        ],
+        [
+          20961014,
+          1,
+          4,
+          0,
+          31
+        ],
+        [
+          20961015,
+          1,
+          4,
+          0,
+          34
+        ],
+        [
+          20961016,
+          2,
+          4,
+          0,
+          35
+        ],
+        [
+          20961017,
+          1,
+          4,
+          0,
+          31
+        ],
+        [
+          20961018,
+          1,
+          4,
+          0,
+          29
+        ],
+        [
+          20961019,
+          2,
+          4,
+          0,
+          32
+        ],
+        [
+          20961020,
+          2,
+          4,
+          0,
+          34
+        ],
+        [
+          20961021,
+          1,
+          4,
+          0,
+          28
+        ],
+        [
+          20961022,
+          1,
+          4,
+          0,
+          31
+        ],
+        [
+          20961023,
+          1,
+          4,
+          0,
+          29
+        ],
+        [
+          20961024,
+          2,
+          4,
+          0,
+          28
+        ],
+        [
+          20961025,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          20961026,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          20961027,
+          1,
+          4,
+          0,
+          32
+        ],
+        [
+          20961028,
+          0,
+          4,
+          0,
+          24
+        ],
+        [
+          20961029,
+          2,
+          4,
+          0,
+          34
+        ],
+        [
+          20961030,
+          0,
+          4,
+          0,
+          25
+        ],
+        [
+          20961031,
+          0,
+          4,
+          0,
+          31
+        ],
+        [
+          20961032,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          20961033,
+          2,
+          4,
+          0,
+          29
+        ],
+        [
+          20961034,
+          0,
+          4,
+          0,
+          27
+        ],
+        [
+          20961035,
+          1,
+          4,
+          0,
+          27
+        ],
+        [
+          20961036,
+          2,
+          4,
+          0,
+          31
+        ],
+        [
+          20961037,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          20961038,
+          2,
+          4,
+          0,
+          29
+        ],
+        [
+          20961039,
+          1,
+          4,
+          0,
+          31
+        ],
+        [
+          20961040,
+          1,
+          4,
+          0,
+          24
+        ],
+        [
+          20961041,
+          3,
+          4,
+          0,
+          34
+        ],
+        [
+          20961042,
+          1,
+          4,
+          0,
+          23
+        ],
+        [
+          20961043,
+          2,
+          4,
+          0,
+          34
+        ],
+        [
+          20961044,
+          0,
+          4,
+          0,
+          26
+        ],
+        [
+          20961045,
+          3,
+          4,
+          0,
+          37
+        ],
+        [
+          20961046,
+          0,
+          4,
+          0,
+          28
+        ],
+        [
+          20961047,
+          2,
+          4,
+          0,
+          36
+        ],
+        [
+          20961048,
+          2,
+          4,
+          0,
+          34
+        ],
+        [
+          20961049,
+          2,
+          4,
+          0,
+          32
+        ],
+        [
+          20961050,
+          3,
+          4,
+          0,
+          36
+        ],
+        [
+          20961051,
+          2,
+          4,
+          0,
+          29
+        ],
+        [
+          20961052,
+          1,
+          4,
+          0,
+          34
+        ],
+        [
+          20961053,
+          3,
+          4,
+          0,
+          38
+        ],
+        [
+          20961054,
+          1,
+          4,
+          0,
+          27
+        ],
+        [
+          20961055,
+          1,
+          4,
+          0,
+          32
+        ],
+        [
+          20961056,
+          2,
+          4,
+          0,
+          37
+        ],
+        [
+          20961057,
+          1,
+          4,
+          0,
+          28
+        ],
+        [
+          20961058,
+          2,
+          4,
+          0,
+          32
+        ],
+        [
+          20961059,
+          1,
+          4,
+          0,
+          30
+        ],
+        [
+          20961060,
+          2,
+          4,
+          0,
+          31
+        ],
+        [
+          20961061,
+          1,
+          4,
+          0,
+          31
+        ],
+        [
+          20961062,
+          1,
+          4,
+          0,
+          31
+        ],
+        [
+          20961063,
+          1,
+          4,
+          0,
+          31
+        ],
+        [
+          20961064,
+          2,
+          4,
+          0,
+          30
+        ],
+        [
+          20961065,
+          0,
+          4,
+          0,
+          29
+        ],
+        [
+          20961066,
+          2,
+          4,
+          0,
+          32
+        ],
+        [
+          20961067,
+          1,
+          4,
+          0,
+          34
+        ],
+        [
+          20961068,
+          2,
+          4,
+          0,
+          36
+        ],
+        [
+          20961069,
+          0,
+          4,
+          0,
+          25
+        ],
+        [
+          20961070,
+          1,
+          4,
+          0,
+          32
+        ],
+        [
+          20961071,
+          1,
+          4,
+          0,
+          25
+        ],
+        [
+          20961072,
+          1,
+          4,
+          0,
+          34
+        ],
+        [
+          20961073,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          20961074,
+          2,
+          4,
+          0,
+          35
+        ],
+        [
+          20961075,
+          0,
+          4,
+          0,
+          27
+        ],
+        [
+          20961076,
+          2,
+          4,
+          0,
+          35
+        ],
+        [
+          20961077,
+          1,
+          4,
+          0,
+          30
+        ],
+        [
+          20961078,
+          3,
+          4,
+          0,
+          38
+        ],
+        [
+          20961079,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          20961080,
+          1,
+          4,
+          0,
+          34
+        ],
+        [
+          20961081,
+          1,
+          4,
+          0,
+          25
+        ],
+        [
+          20961082,
+          2,
+          4,
+          0,
+          31
+        ],
+        [
+          20961083,
+          2,
+          4,
+          0,
+          27
+        ],
+        [
+          20961084,
+          1,
+          4,
+          0,
+          30
+        ],
+        [
+          20961085,
+          2,
+          4,
+          0,
+          34
+        ],
+        [
+          20961086,
+          1,
+          4,
+          0,
+          28
+        ],
+        [
+          20961087,
+          1,
+          4,
+          0,
+          29
+        ],
+        [
+          20961088,
+          1,
+          4,
+          0,
+          33
+        ],
+        [
+          20961089,
+          1,
+          4,
+          0,
+          32
+        ],
+        [
+          20961090,
+          2,
+          4,
+          0,
+          35
+        ],
+        [
+          20961091,
+          3,
+          4,
+          0,
+          38
+        ],
+        [
+          20961092,
+          2,
+          4,
+          0,
+          30
+        ],
+        [
+          20961093,
+          2,
+          4,
+          0,
+          32
+        ],
+        [
+          20961094,
+          1,
+          4,
+          0,
+          29
+        ],
+        [
+          20961095,
+          2,
+          4,
+          0,
+          30
+        ],
+        [
+          20961096,
+          0,
+          4,
+          0,
+          26
+        ],
+        [
+          20961097,
+          2,
+          4,
+          0,
+          32
+        ],
+        [
+          20961098,
+          2,
+          4,
+          0,
+          32
+        ],
+        [
+          20961099,
+          3,
+          4,
+          0,
+          36
+        ],
+        [
+          20961100,
+          2,
+          4,
+          0,
+          32
+        ],
+        [
+          20961101,
+          2,
+          4,
+          0,
+          36
+        ],
+        [
+          20961102,
+          2,
+          4,
+          0,
+          34
+        ],
+        [
+          20961103,
+          2,
+          4,
+          0,
+          38
+        ],
+        [
+          20961104,
+          3,
+          4,
+          0,
+          35
+        ],
+        [
+          20961105,
+          1,
+          4,
+          0,
+          28
+        ],
+        [
+          20961106,
+          1,
+          4,
+          0,
+          28
+        ],
+        [
+          20961107,
+          1,
+          4,
+          0,
+          25
+        ]
+      ],
+      "incumbent": [
+        [
+          20961000,
+          0,
+          4,
+          0,
+          27
+        ],
+        [
+          20961001,
+          2,
+          4,
+          0,
+          32
+        ],
+        [
+          20961002,
+          1,
+          4,
+          0,
+          28
+        ],
+        [
+          20961003,
+          1,
+          4,
+          0,
+          27
+        ],
+        [
+          20961004,
+          2,
+          4,
+          0,
+          30
+        ],
+        [
+          20961005,
+          2,
+          4,
+          0,
+          29
+        ],
+        [
+          20961006,
+          1,
+          4,
+          0,
+          31
+        ],
+        [
+          20961007,
+          1,
+          4,
+          0,
+          28
+        ],
+        [
+          20961008,
+          2,
+          4,
+          0,
+          36
+        ],
+        [
+          20961009,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          20961010,
+          2,
+          4,
+          0,
+          29
+        ],
+        [
+          20961011,
+          2,
+          4,
+          0,
+          35
+        ],
+        [
+          20961012,
+          1,
+          4,
+          0,
+          26
+        ],
+        [
+          20961013,
+          2,
+          4,
+          0,
+          31
+        ],
+        [
+          20961014,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          20961015,
+          1,
+          4,
+          0,
+          33
+        ],
+        [
+          20961016,
+          2,
+          4,
+          0,
+          35
+        ],
+        [
+          20961017,
+          1,
+          4,
+          0,
+          31
+        ],
+        [
+          20961018,
+          1,
+          4,
+          0,
+          29
+        ],
+        [
+          20961019,
+          2,
+          4,
+          0,
+          32
+        ],
+        [
+          20961020,
+          2,
+          4,
+          0,
+          34
+        ],
+        [
+          20961021,
+          1,
+          4,
+          0,
+          29
+        ],
+        [
+          20961022,
+          1,
+          4,
+          0,
+          30
+        ],
+        [
+          20961023,
+          1,
+          4,
+          0,
+          29
+        ],
+        [
+          20961024,
+          1,
+          4,
+          0,
+          26
+        ],
+        [
+          20961025,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          20961026,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          20961027,
+          1,
+          4,
+          0,
+          33
+        ],
+        [
+          20961028,
+          0,
+          4,
+          0,
+          24
+        ],
+        [
+          20961029,
+          2,
+          4,
+          0,
+          34
+        ],
+        [
+          20961030,
+          0,
+          4,
+          0,
+          25
+        ],
+        [
+          20961031,
+          0,
+          4,
+          0,
+          31
+        ],
+        [
+          20961032,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          20961033,
+          2,
+          4,
+          0,
+          28
+        ],
+        [
+          20961034,
+          1,
+          4,
+          0,
+          29
+        ],
+        [
+          20961035,
+          2,
+          4,
+          0,
+          30
+        ],
+        [
+          20961036,
+          1,
+          4,
+          0,
+          30
+        ],
+        [
+          20961037,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          20961038,
+          2,
+          4,
+          0,
+          30
+        ],
+        [
+          20961039,
+          1,
+          4,
+          0,
+          33
+        ],
+        [
+          20961040,
+          1,
+          4,
+          0,
+          24
+        ],
+        [
+          20961041,
+          3,
+          4,
+          0,
+          34
+        ],
+        [
+          20961042,
+          1,
+          4,
+          0,
+          23
+        ],
+        [
+          20961043,
+          2,
+          4,
+          0,
+          34
+        ],
+        [
+          20961044,
+          1,
+          4,
+          0,
+          27
+        ],
+        [
+          20961045,
+          3,
+          4,
+          0,
+          38
+        ],
+        [
+          20961046,
+          0,
+          4,
+          0,
+          28
+        ],
+        [
+          20961047,
+          2,
+          4,
+          0,
+          36
+        ],
+        [
+          20961048,
+          1,
+          4,
+          0,
+          32
+        ],
+        [
+          20961049,
+          2,
+          4,
+          0,
+          32
+        ],
+        [
+          20961050,
+          2,
+          4,
+          0,
+          30
+        ],
+        [
+          20961051,
+          2,
+          4,
+          0,
+          29
+        ],
+        [
+          20961052,
+          1,
+          4,
+          0,
+          33
+        ],
+        [
+          20961053,
+          1,
+          4,
+          0,
+          34
+        ],
+        [
+          20961054,
+          2,
+          4,
+          0,
+          32
+        ],
+        [
+          20961055,
+          1,
+          4,
+          0,
+          32
+        ],
+        [
+          20961056,
+          2,
+          4,
+          0,
+          36
+        ],
+        [
+          20961057,
+          1,
+          4,
+          0,
+          29
+        ],
+        [
+          20961058,
+          2,
+          4,
+          0,
+          32
+        ],
+        [
+          20961059,
+          1,
+          4,
+          0,
+          31
+        ],
+        [
+          20961060,
+          2,
+          4,
+          0,
+          31
+        ],
+        [
+          20961061,
+          1,
+          4,
+          0,
+          35
+        ],
+        [
+          20961062,
+          0,
+          4,
+          0,
+          29
+        ],
+        [
+          20961063,
+          3,
+          4,
+          0,
+          36
+        ],
+        [
+          20961064,
+          2,
+          4,
+          0,
+          30
+        ],
+        [
+          20961065,
+          0,
+          4,
+          0,
+          29
+        ],
+        [
+          20961066,
+          2,
+          4,
+          0,
+          32
+        ],
+        [
+          20961067,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          20961068,
+          2,
+          4,
+          0,
+          34
+        ],
+        [
+          20961069,
+          1,
+          4,
+          0,
+          30
+        ],
+        [
+          20961070,
+          1,
+          4,
+          0,
+          29
+        ],
+        [
+          20961071,
+          1,
+          4,
+          0,
+          25
+        ],
+        [
+          20961072,
+          1,
+          4,
+          0,
+          34
+        ],
+        [
+          20961073,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          20961074,
+          2,
+          4,
+          0,
+          35
+        ],
+        [
+          20961075,
+          1,
+          4,
+          0,
+          30
+        ],
+        [
+          20961076,
+          1,
+          4,
+          0,
+          33
+        ],
+        [
+          20961077,
+          1,
+          4,
+          0,
+          32
+        ],
+        [
+          20961078,
+          3,
+          4,
+          0,
+          38
+        ],
+        [
+          20961079,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          20961080,
+          1,
+          4,
+          0,
+          34
+        ],
+        [
+          20961081,
+          1,
+          4,
+          0,
+          24
+        ],
+        [
+          20961082,
+          2,
+          4,
+          0,
+          31
+        ],
+        [
+          20961083,
+          1,
+          4,
+          0,
+          25
+        ],
+        [
+          20961084,
+          1,
+          4,
+          0,
+          30
+        ],
+        [
+          20961085,
+          3,
+          4,
+          0,
+          36
+        ],
+        [
+          20961086,
+          1,
+          4,
+          0,
+          28
+        ],
+        [
+          20961087,
+          1,
+          4,
+          0,
+          26
+        ],
+        [
+          20961088,
+          1,
+          4,
+          0,
+          33
+        ],
+        [
+          20961089,
+          1,
+          4,
+          0,
+          32
+        ],
+        [
+          20961090,
+          3,
+          4,
+          0,
+          36
+        ],
+        [
+          20961091,
+          1,
+          4,
+          0,
+          34
+        ],
+        [
+          20961092,
+          2,
+          4,
+          0,
+          31
+        ],
+        [
+          20961093,
+          2,
+          4,
+          0,
+          32
+        ],
+        [
+          20961094,
+          2,
+          4,
+          0,
+          32
+        ],
+        [
+          20961095,
+          2,
+          4,
+          0,
+          31
+        ],
+        [
+          20961096,
+          0,
+          4,
+          0,
+          26
+        ],
+        [
+          20961097,
+          1,
+          4,
+          0,
+          30
+        ],
+        [
+          20961098,
+          2,
+          4,
+          0,
+          32
+        ],
+        [
+          20961099,
+          3,
+          4,
+          0,
+          36
+        ],
+        [
+          20961100,
+          2,
+          4,
+          0,
+          32
+        ],
+        [
+          20961101,
+          2,
+          4,
+          0,
+          36
+        ],
+        [
+          20961102,
+          3,
+          4,
+          0,
+          36
+        ],
+        [
+          20961103,
+          3,
+          4,
+          0,
+          39
+        ],
+        [
+          20961104,
+          3,
+          4,
+          0,
+          36
+        ],
+        [
+          20961105,
+          0,
+          4,
+          0,
+          26
+        ],
+        [
+          20961106,
+          1,
+          4,
+          0,
+          28
+        ],
+        [
+          20961107,
+          0,
+          4,
+          0,
+          22
+        ]
+      ]
+    },
+    "summary": {
+      "candidate": {
+        "ci95": [
+          0.34521871594935716,
+          0.4186701729395317
+        ],
+        "games": 432,
+        "mean_vp": 7.805555555555555,
+        "rate": 0.3819444444444444,
+        "unfinished": 0,
+        "wins": 165
+      },
+      "incumbent": {
+        "ci95": [
+          0.3376896163477286,
+          0.4123103836522714
+        ],
+        "games": 432,
+        "mean_vp": 7.784722222222222,
+        "rate": 0.375,
+        "unfinished": 0,
+        "wins": 162
+      }
+    },
+    "vs_control": {
+      "ci95": [
+        -0.0222278643173291,
+        0.02685749394695873
+      ],
+      "gain": 0.0023148148148148147
+    }
+  },
+  "screen_failed": true,
+  "selected_weight": 0.8,
+  "selection": {
+    "0.8": {
+      "incumbent": 0.027777777777777776,
+      "uniform:0.8": 0.0390625
+    },
+    "2.2": {
+      "incumbent": 0.016493055555555556,
+      "uniform:2.2": 0.012152777777777778
+    },
+    "4.5": {
+      "incumbent": -0.010416666666666666,
+      "uniform:4.5": 0.004340277777777778
+    }
+  },
+  "simulator_sha256": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+  "strong_opponents": [
+    "planning-robust-evolution-70",
+    "graph-imitation",
+    "planning"
+  ],
+  "tests": {
+    "command": "python -m unittest discover",
+    "positive_fixture": "On a real legal city menu, the frozen trainer and runtime match unlocked decisions and protect the certificate-queued twin.",
+    "ran": 741,
+    "seconds": 57.4,
+    "skipped": 1
+  },
+  "uniform_control": {
+    "architecture": "planning-build-resilience-v1",
+    "build_resilience": {
+      "mode": "uniform",
+      "weight": 0.8
+    },
+    "cards": {
+      "knight": 0.00788,
+      "monopoly": 0,
+      "plenty": 1.55416
+    },
+    "commit_finish": {
+      "budget": 670,
+      "deep": true,
+      "knight": true,
+      "trade": true
+    },
+    "counteroffer": {
+      "breadth": 0,
+      "counter": 2,
+      "risk": 0.3,
+      "urgency": 0.1
+    },
+    "experiment": "https://github.com/ltwalsdorf/catanBot/blob/6e03e73ffb621157887a25adedabcd7ddc8eda2a/experiments/challenger-70-robust-evolution.json",
+    "monopoly": {
+      "conversion": 1.45536,
+      "denial": 0.82973,
+      "early": 1.62195,
+      "patience": 3.91876,
+      "surplus": 0.15845
+    },
+    "parameters": {
+      "army": 0.7981126,
+      "buy_value": 1.8662432,
+      "city_resources": 0.3416097,
+      "diversity": 1.2762725,
+      "production": 1.9129395,
+      "road_award": 0.4234426,
+      "road_reserve": 0.9155768,
+      "road_value": 0.9825945,
+      "robber": 0.4632402,
+      "trade": 0.8806976,
+      "trade_rival": 0.1920841
+    },
+    "snake": {
+      "city": 1.61618,
+      "floor": 0.07579,
+      "forecast": 1.25084,
+      "port": 0.28155,
+      "road": 0.05037,
+      "synergy": 0.46095
+    },
+    "trade_defense": {
+      "immediate_threat": 0,
+      "loss": 14,
+      "opponent": 0,
+      "own_build": 0,
+      "reserve": 0
+    },
+    "trade_premium": {
+      "minimum": 1.08527,
+      "opening": 2.31123,
+      "premium": 0.34115,
+      "protection": 1.58656,
+      "scarcity": 0.90677
+    },
+    "winning_offer": {
+      "max_pay": 3,
+      "min_close": 0.12
+    }
+  },
+  "weights": [
+    0.8,
+    2.2,
+    4.5
+  ]
+}
