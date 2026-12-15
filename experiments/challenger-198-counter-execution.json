@@ -1,0 +1,1192 @@
+{
+  "archive": "challenger-198-counter-execution.boards.json.gz",
+  "decision": "no replicated override of premium counter",
+  "design": "One reservoir-sampled unprotected exact incumbent premium counter per seat-game where accepting the original is also legal. Force original counter, accept, or reject, then resume the same policies. Track exact trade acceptance and confirmation before the quote is replaced. Two fresh matched IID dice streams per case, clustered by board; these are local forks rather than promotion games.",
+  "docs_tree": "280b5f8668720f7260e185833a8d4686a4a2ff4a",
+  "experiment": 198,
+  "fit_lead": null,
+  "gate": "Beats both other actions in at least 12 boards, +2 pp board mean, positive net on both tapes. Pick at most one regime/price/action on fit. Held also needs positive lower 95% board-cluster bounds for both contrasts.",
+  "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+  "gzip_sha256": "6b50a0f9a4da4b3b1c8e162d65b81be1466ba5dc7f22a6238be51c9c32d48173",
+  "incumbent": "planning-robust-evolution-70",
+  "incumbent_config_sha256": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+  "main": "aa2faac40b0543f4c551a6956209e0824c3b82c8",
+  "objective": "Compare a champion's proposed premium counter with accepting or declining the original.",
+  "opponents": [
+    "planning-robust-evolution-70",
+    "graph-imitation",
+    "planning"
+  ],
+  "panels": {
+    "fit": [
+      21747000,
+      48
+    ],
+    "held": [
+      21749000,
+      48
+    ]
+  },
+  "replicated": false,
+  "results": {
+    "fit": {
+      "mixed:even": {
+        "arms": {
+          "accept": {
+            "accepted": 118,
+            "closed": 118,
+            "near_builds": 35,
+            "net_cards": 0,
+            "won": 41
+          },
+          "counter": {
+            "accepted": 54,
+            "closed": 54,
+            "near_builds": 38,
+            "net_cards": 90,
+            "won": 48
+          },
+          "reject": {
+            "accepted": 0,
+            "closed": 0,
+            "near_builds": 50,
+            "net_cards": 0,
+            "won": 46
+          }
+        },
+        "cases": 59,
+        "exposures": 237,
+        "paired": {
+          "accept:counter": {
+            "boards": 42,
+            "ci95": [
+              -0.14243451523762235,
+              0.04719641999952713
+            ],
+            "gain": -0.047619047619047616,
+            "tape_net": [
+              -3,
+              -4
+            ]
+          },
+          "accept:reject": {
+            "boards": 42,
+            "ci95": [
+              -0.09663370748121936,
+              0.08472894557645744
+            ],
+            "gain": -0.005952380952380952,
+            "tape_net": [
+              -7,
+              2
+            ]
+          },
+          "counter:accept": {
+            "boards": 42,
+            "ci95": [
+              -0.04719641999952713,
+              0.14243451523762235
+            ],
+            "gain": 0.047619047619047616,
+            "tape_net": [
+              3,
+              4
+            ]
+          },
+          "counter:reject": {
+            "boards": 42,
+            "ci95": [
+              -0.03285847868691786,
+              0.1161918120202512
+            ],
+            "gain": 0.041666666666666664,
+            "tape_net": [
+              -4,
+              6
+            ]
+          },
+          "reject:accept": {
+            "boards": 42,
+            "ci95": [
+              -0.08472894557645744,
+              0.09663370748121936
+            ],
+            "gain": 0.005952380952380952,
+            "tape_net": [
+              7,
+              -2
+            ]
+          },
+          "reject:counter": {
+            "boards": 42,
+            "ci95": [
+              -0.1161918120202512,
+              0.03285847868691786
+            ],
+            "gain": -0.041666666666666664,
+            "tape_net": [
+              4,
+              -6
+            ]
+          }
+        }
+      },
+      "mixed:pays": {
+        "arms": {
+          "accept": {
+            "accepted": 66,
+            "closed": 66,
+            "near_builds": 34,
+            "net_cards": -96,
+            "won": 22
+          },
+          "counter": {
+            "accepted": 0,
+            "closed": 0,
+            "near_builds": 33,
+            "net_cards": 0,
+            "won": 24
+          },
+          "reject": {
+            "accepted": 0,
+            "closed": 0,
+            "near_builds": 33,
+            "net_cards": 0,
+            "won": 24
+          }
+        },
+        "cases": 33,
+        "exposures": 128,
+        "paired": {
+          "accept:counter": {
+            "boards": 29,
+            "ci95": [
+              -0.11411964262363128,
+              0.04515412538225197
+            ],
+            "gain": -0.034482758620689655,
+            "tape_net": [
+              -1,
+              -1
+            ]
+          },
+          "accept:reject": {
+            "boards": 29,
+            "ci95": [
+              -0.11411964262363128,
+              0.04515412538225197
+            ],
+            "gain": -0.034482758620689655,
+            "tape_net": [
+              -1,
+              -1
+            ]
+          },
+          "counter:accept": {
+            "boards": 29,
+            "ci95": [
+              -0.04515412538225197,
+              0.11411964262363128
+            ],
+            "gain": 0.034482758620689655,
+            "tape_net": [
+              1,
+              1
+            ]
+          },
+          "counter:reject": {
+            "boards": 29,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "gain": 0,
+            "tape_net": [
+              0,
+              0
+            ]
+          },
+          "reject:accept": {
+            "boards": 29,
+            "ci95": [
+              -0.04515412538225197,
+              0.11411964262363128
+            ],
+            "gain": 0.034482758620689655,
+            "tape_net": [
+              1,
+              1
+            ]
+          },
+          "reject:counter": {
+            "boards": 29,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "gain": 0,
+            "tape_net": [
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "mixed:receives": {
+        "arms": {
+          "accept": {},
+          "counter": {},
+          "reject": {}
+        },
+        "cases": 0,
+        "exposures": 0,
+        "paired": {
+          "accept:counter": {
+            "boards": 0,
+            "ci95": [
+              -1.0,
+              1.0
+            ],
+            "gain": 0.0,
+            "tape_net": [
+              0,
+              0
+            ]
+          },
+          "accept:reject": {
+            "boards": 0,
+            "ci95": [
+              -1.0,
+              1.0
+            ],
+            "gain": 0.0,
+            "tape_net": [
+              0,
+              0
+            ]
+          },
+          "counter:accept": {
+            "boards": 0,
+            "ci95": [
+              -1.0,
+              1.0
+            ],
+            "gain": 0.0,
+            "tape_net": [
+              0,
+              0
+            ]
+          },
+          "counter:reject": {
+            "boards": 0,
+            "ci95": [
+              -1.0,
+              1.0
+            ],
+            "gain": 0.0,
+            "tape_net": [
+              0,
+              0
+            ]
+          },
+          "reject:accept": {
+            "boards": 0,
+            "ci95": [
+              -1.0,
+              1.0
+            ],
+            "gain": 0.0,
+            "tape_net": [
+              0,
+              0
+            ]
+          },
+          "reject:counter": {
+            "boards": 0,
+            "ci95": [
+              -1.0,
+              1.0
+            ],
+            "gain": 0.0,
+            "tape_net": [
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "strict:even": {
+        "arms": {
+          "accept": {
+            "accepted": 148,
+            "closed": 148,
+            "near_builds": 58,
+            "net_cards": 0,
+            "won": 50
+          },
+          "counter": {
+            "accepted": 0,
+            "closed": 0,
+            "near_builds": 54,
+            "net_cards": 0,
+            "won": 45
+          },
+          "reject": {
+            "accepted": 0,
+            "closed": 0,
+            "near_builds": 54,
+            "net_cards": 0,
+            "won": 49
+          }
+        },
+        "cases": 74,
+        "exposures": 333,
+        "paired": {
+          "accept:counter": {
+            "boards": 47,
+            "ci95": [
+              -0.01138121557545424,
+              0.13904079004353934
+            ],
+            "gain": 0.06382978723404255,
+            "tape_net": [
+              7,
+              -2
+            ]
+          },
+          "accept:reject": {
+            "boards": 47,
+            "ci95": [
+              -0.03094174505754426,
+              0.11604812803626766
+            ],
+            "gain": 0.0425531914893617,
+            "tape_net": [
+              4,
+              -3
+            ]
+          },
+          "counter:accept": {
+            "boards": 47,
+            "ci95": [
+              -0.13904079004353934,
+              0.01138121557545424
+            ],
+            "gain": -0.06382978723404255,
+            "tape_net": [
+              -7,
+              2
+            ]
+          },
+          "counter:reject": {
+            "boards": 47,
+            "ci95": [
+              -0.04634693001451311,
+              0.00379373852515141
+            ],
+            "gain": -0.02127659574468085,
+            "tape_net": [
+              -3,
+              -1
+            ]
+          },
+          "reject:accept": {
+            "boards": 47,
+            "ci95": [
+              -0.11604812803626766,
+              0.03094174505754426
+            ],
+            "gain": -0.0425531914893617,
+            "tape_net": [
+              -4,
+              3
+            ]
+          },
+          "reject:counter": {
+            "boards": 47,
+            "ci95": [
+              -0.00379373852515141,
+              0.04634693001451311
+            ],
+            "gain": 0.02127659574468085,
+            "tape_net": [
+              3,
+              1
+            ]
+          }
+        }
+      },
+      "strict:pays": {
+        "arms": {
+          "accept": {
+            "accepted": 38,
+            "closed": 38,
+            "near_builds": 16,
+            "net_cards": -58,
+            "won": 15
+          },
+          "counter": {
+            "accepted": 0,
+            "closed": 0,
+            "near_builds": 24,
+            "net_cards": 0,
+            "won": 16
+          },
+          "reject": {
+            "accepted": 0,
+            "closed": 0,
+            "near_builds": 24,
+            "net_cards": 0,
+            "won": 16
+          }
+        },
+        "cases": 19,
+        "exposures": 139,
+        "paired": {
+          "accept:counter": {
+            "boards": 18,
+            "ci95": [
+              -0.21311481791249254,
+              0.157559262356937
+            ],
+            "gain": -0.027777777777777776,
+            "tape_net": [
+              -2,
+              1
+            ]
+          },
+          "accept:reject": {
+            "boards": 18,
+            "ci95": [
+              -0.21311481791249254,
+              0.157559262356937
+            ],
+            "gain": -0.027777777777777776,
+            "tape_net": [
+              -2,
+              1
+            ]
+          },
+          "counter:accept": {
+            "boards": 18,
+            "ci95": [
+              -0.157559262356937,
+              0.21311481791249254
+            ],
+            "gain": 0.027777777777777776,
+            "tape_net": [
+              2,
+              -1
+            ]
+          },
+          "counter:reject": {
+            "boards": 18,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "gain": 0,
+            "tape_net": [
+              0,
+              0
+            ]
+          },
+          "reject:accept": {
+            "boards": 18,
+            "ci95": [
+              -0.157559262356937,
+              0.21311481791249254
+            ],
+            "gain": 0.027777777777777776,
+            "tape_net": [
+              2,
+              -1
+            ]
+          },
+          "reject:counter": {
+            "boards": 18,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "gain": 0,
+            "tape_net": [
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "strict:receives": {
+        "arms": {
+          "accept": {},
+          "counter": {},
+          "reject": {}
+        },
+        "cases": 0,
+        "exposures": 0,
+        "paired": {
+          "accept:counter": {
+            "boards": 0,
+            "ci95": [
+              -1.0,
+              1.0
+            ],
+            "gain": 0.0,
+            "tape_net": [
+              0,
+              0
+            ]
+          },
+          "accept:reject": {
+            "boards": 0,
+            "ci95": [
+              -1.0,
+              1.0
+            ],
+            "gain": 0.0,
+            "tape_net": [
+              0,
+              0
+            ]
+          },
+          "counter:accept": {
+            "boards": 0,
+            "ci95": [
+              -1.0,
+              1.0
+            ],
+            "gain": 0.0,
+            "tape_net": [
+              0,
+              0
+            ]
+          },
+          "counter:reject": {
+            "boards": 0,
+            "ci95": [
+              -1.0,
+              1.0
+            ],
+            "gain": 0.0,
+            "tape_net": [
+              0,
+              0
+            ]
+          },
+          "reject:accept": {
+            "boards": 0,
+            "ci95": [
+              -1.0,
+              1.0
+            ],
+            "gain": 0.0,
+            "tape_net": [
+              0,
+              0
+            ]
+          },
+          "reject:counter": {
+            "boards": 0,
+            "ci95": [
+              -1.0,
+              1.0
+            ],
+            "gain": 0.0,
+            "tape_net": [
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "held": {
+      "mixed:even": {
+        "arms": {
+          "accept": {
+            "accepted": 124,
+            "closed": 124,
+            "near_builds": 54,
+            "net_cards": 0,
+            "won": 42
+          },
+          "counter": {
+            "accepted": 66,
+            "closed": 66,
+            "near_builds": 51,
+            "net_cards": 110,
+            "won": 50
+          },
+          "reject": {
+            "accepted": 0,
+            "closed": 0,
+            "near_builds": 52,
+            "net_cards": 0,
+            "won": 47
+          }
+        },
+        "cases": 62,
+        "exposures": 236,
+        "paired": {
+          "accept:counter": {
+            "boards": 44,
+            "ci95": [
+              -0.14956576811868216,
+              0.001838495391409442
+            ],
+            "gain": -0.07386363636363637,
+            "tape_net": [
+              -1,
+              -7
+            ]
+          },
+          "accept:reject": {
+            "boards": 44,
+            "ci95": [
+              -0.11927617710483203,
+              0.05109435892301385
+            ],
+            "gain": -0.03409090909090909,
+            "tape_net": [
+              -3,
+              -2
+            ]
+          },
+          "counter:accept": {
+            "boards": 44,
+            "ci95": [
+              -0.001838495391409442,
+              0.14956576811868216
+            ],
+            "gain": 0.07386363636363637,
+            "tape_net": [
+              1,
+              7
+            ]
+          },
+          "counter:reject": {
+            "boards": 44,
+            "ci95": [
+              -0.02771118322490377,
+              0.10725663777035832
+            ],
+            "gain": 0.03977272727272727,
+            "tape_net": [
+              -2,
+              5
+            ]
+          },
+          "reject:accept": {
+            "boards": 44,
+            "ci95": [
+              -0.05109435892301385,
+              0.11927617710483203
+            ],
+            "gain": 0.03409090909090909,
+            "tape_net": [
+              3,
+              2
+            ]
+          },
+          "reject:counter": {
+            "boards": 44,
+            "ci95": [
+              -0.10725663777035832,
+              0.02771118322490377
+            ],
+            "gain": -0.03977272727272727,
+            "tape_net": [
+              2,
+              -5
+            ]
+          }
+        }
+      },
+      "mixed:pays": {
+        "arms": {
+          "accept": {
+            "accepted": 60,
+            "closed": 60,
+            "near_builds": 17,
+            "net_cards": -88,
+            "won": 15
+          },
+          "counter": {
+            "accepted": 0,
+            "closed": 0,
+            "near_builds": 17,
+            "net_cards": 0,
+            "won": 15
+          },
+          "reject": {
+            "accepted": 0,
+            "closed": 0,
+            "near_builds": 17,
+            "net_cards": 0,
+            "won": 15
+          }
+        },
+        "cases": 30,
+        "exposures": 103,
+        "paired": {
+          "accept:counter": {
+            "boards": 28,
+            "ci95": [
+              -0.11271070802591786,
+              0.11271070802591786
+            ],
+            "gain": 0.0,
+            "tape_net": [
+              1,
+              -1
+            ]
+          },
+          "accept:reject": {
+            "boards": 28,
+            "ci95": [
+              -0.11271070802591786,
+              0.11271070802591786
+            ],
+            "gain": 0.0,
+            "tape_net": [
+              1,
+              -1
+            ]
+          },
+          "counter:accept": {
+            "boards": 28,
+            "ci95": [
+              -0.11271070802591786,
+              0.11271070802591786
+            ],
+            "gain": 0.0,
+            "tape_net": [
+              -1,
+              1
+            ]
+          },
+          "counter:reject": {
+            "boards": 28,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "gain": 0,
+            "tape_net": [
+              0,
+              0
+            ]
+          },
+          "reject:accept": {
+            "boards": 28,
+            "ci95": [
+              -0.11271070802591786,
+              0.11271070802591786
+            ],
+            "gain": 0.0,
+            "tape_net": [
+              -1,
+              1
+            ]
+          },
+          "reject:counter": {
+            "boards": 28,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "gain": 0,
+            "tape_net": [
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "mixed:receives": {
+        "arms": {
+          "accept": {},
+          "counter": {},
+          "reject": {}
+        },
+        "cases": 0,
+        "exposures": 0,
+        "paired": {
+          "accept:counter": {
+            "boards": 0,
+            "ci95": [
+              -1.0,
+              1.0
+            ],
+            "gain": 0.0,
+            "tape_net": [
+              0,
+              0
+            ]
+          },
+          "accept:reject": {
+            "boards": 0,
+            "ci95": [
+              -1.0,
+              1.0
+            ],
+            "gain": 0.0,
+            "tape_net": [
+              0,
+              0
+            ]
+          },
+          "counter:accept": {
+            "boards": 0,
+            "ci95": [
+              -1.0,
+              1.0
+            ],
+            "gain": 0.0,
+            "tape_net": [
+              0,
+              0
+            ]
+          },
+          "counter:reject": {
+            "boards": 0,
+            "ci95": [
+              -1.0,
+              1.0
+            ],
+            "gain": 0.0,
+            "tape_net": [
+              0,
+              0
+            ]
+          },
+          "reject:accept": {
+            "boards": 0,
+            "ci95": [
+              -1.0,
+              1.0
+            ],
+            "gain": 0.0,
+            "tape_net": [
+              0,
+              0
+            ]
+          },
+          "reject:counter": {
+            "boards": 0,
+            "ci95": [
+              -1.0,
+              1.0
+            ],
+            "gain": 0.0,
+            "tape_net": [
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "strict:even": {
+        "arms": {
+          "accept": {
+            "accepted": 132,
+            "closed": 132,
+            "near_builds": 49,
+            "net_cards": 0,
+            "won": 45
+          },
+          "counter": {
+            "accepted": 0,
+            "closed": 0,
+            "near_builds": 59,
+            "net_cards": 0,
+            "won": 45
+          },
+          "reject": {
+            "accepted": 0,
+            "closed": 0,
+            "near_builds": 59,
+            "net_cards": 0,
+            "won": 41
+          }
+        },
+        "cases": 66,
+        "exposures": 287,
+        "paired": {
+          "accept:counter": {
+            "boards": 42,
+            "ci95": [
+              -0.08625371846434796,
+              0.09815848036910987
+            ],
+            "gain": 0.005952380952380952,
+            "tape_net": [
+              2,
+              -2
+            ]
+          },
+          "accept:reject": {
+            "boards": 42,
+            "ci95": [
+              -0.08155344413249145,
+              0.12917249175153905
+            ],
+            "gain": 0.023809523809523808,
+            "tape_net": [
+              2,
+              2
+            ]
+          },
+          "counter:accept": {
+            "boards": 42,
+            "ci95": [
+              -0.09815848036910987,
+              0.08625371846434796
+            ],
+            "gain": -0.005952380952380952,
+            "tape_net": [
+              -2,
+              2
+            ]
+          },
+          "counter:reject": {
+            "boards": 42,
+            "ci95": [
+              -0.04325550802269523,
+              0.07896979373698094
+            ],
+            "gain": 0.017857142857142856,
+            "tape_net": [
+              0,
+              4
+            ]
+          },
+          "reject:accept": {
+            "boards": 42,
+            "ci95": [
+              -0.12917249175153905,
+              0.08155344413249145
+            ],
+            "gain": -0.023809523809523808,
+            "tape_net": [
+              -2,
+              -2
+            ]
+          },
+          "reject:counter": {
+            "boards": 42,
+            "ci95": [
+              -0.07896979373698094,
+              0.04325550802269523
+            ],
+            "gain": -0.017857142857142856,
+            "tape_net": [
+              0,
+              -4
+            ]
+          }
+        }
+      },
+      "strict:pays": {
+        "arms": {
+          "accept": {
+            "accepted": 50,
+            "closed": 50,
+            "near_builds": 20,
+            "net_cards": -84,
+            "won": 13
+          },
+          "counter": {
+            "accepted": 0,
+            "closed": 0,
+            "near_builds": 27,
+            "net_cards": 0,
+            "won": 14
+          },
+          "reject": {
+            "accepted": 0,
+            "closed": 0,
+            "near_builds": 27,
+            "net_cards": 0,
+            "won": 14
+          }
+        },
+        "cases": 25,
+        "exposures": 133,
+        "paired": {
+          "accept:counter": {
+            "boards": 19,
+            "ci95": [
+              -0.174213106274485,
+              0.14789731680080076
+            ],
+            "gain": -0.013157894736842105,
+            "tape_net": [
+              -1,
+              0
+            ]
+          },
+          "accept:reject": {
+            "boards": 19,
+            "ci95": [
+              -0.174213106274485,
+              0.14789731680080076
+            ],
+            "gain": -0.013157894736842105,
+            "tape_net": [
+              -1,
+              0
+            ]
+          },
+          "counter:accept": {
+            "boards": 19,
+            "ci95": [
+              -0.14789731680080076,
+              0.174213106274485
+            ],
+            "gain": 0.013157894736842105,
+            "tape_net": [
+              1,
+              0
+            ]
+          },
+          "counter:reject": {
+            "boards": 19,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "gain": 0,
+            "tape_net": [
+              0,
+              0
+            ]
+          },
+          "reject:accept": {
+            "boards": 19,
+            "ci95": [
+              -0.14789731680080076,
+              0.174213106274485
+            ],
+            "gain": 0.013157894736842105,
+            "tape_net": [
+              1,
+              0
+            ]
+          },
+          "reject:counter": {
+            "boards": 19,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "gain": 0,
+            "tape_net": [
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "strict:receives": {
+        "arms": {
+          "accept": {},
+          "counter": {},
+          "reject": {}
+        },
+        "cases": 0,
+        "exposures": 0,
+        "paired": {
+          "accept:counter": {
+            "boards": 0,
+            "ci95": [
+              -1.0,
+              1.0
+            ],
+            "gain": 0.0,
+            "tape_net": [
+              0,
+              0
+            ]
+          },
+          "accept:reject": {
+            "boards": 0,
+            "ci95": [
+              -1.0,
+              1.0
+            ],
+            "gain": 0.0,
+            "tape_net": [
+              0,
+              0
+            ]
+          },
+          "counter:accept": {
+            "boards": 0,
+            "ci95": [
+              -1.0,
+              1.0
+            ],
+            "gain": 0.0,
+            "tape_net": [
+              0,
+              0
+            ]
+          },
+          "counter:reject": {
+            "boards": 0,
+            "ci95": [
+              -1.0,
+              1.0
+            ],
+            "gain": 0.0,
+            "tape_net": [
+              0,
+              0
+            ]
+          },
+          "reject:accept": {
+            "boards": 0,
+            "ci95": [
+              -1.0,
+              1.0
+            ],
+            "gain": 0.0,
+            "tape_net": [
+              0,
+              0
+            ]
+          },
+          "reject:counter": {
+            "boards": 0,
+            "ci95": [
+              -1.0,
+              1.0
+            ],
+            "gain": 0.0,
+            "tape_net": [
+              0,
+              0
+            ]
+          }
+        }
+      }
+    }
+  },
+  "ruleset": "classic-knight-preroll-v1",
+  "simulator_sha256": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+  "tapes": [
+    1916412573,
+    588994331
+  ],
+  "verification": {
+    "complete_branch_games": 2208,
+    "matched_case_integrity": true,
+    "matched_cases": 368,
+    "no_runtime_change": true,
+    "skipped": 1,
+    "source_games": 384,
+    "tests": 757
+  }
+}
