@@ -1,0 +1,88 @@
+{
+  "experiment": "228-sensitivity",
+  "diagnostic_only": true,
+  "seed": 24756000,
+  "boards": 24,
+  "cutoffs": [
+    0.12109290163306703,
+    0.11694669383122758
+  ],
+  "heads": [
+    [
+      -1.7791653227321809,
+      -0.17807535288216653,
+      -0.11199330531300385,
+      -0.11364060583435234
+    ],
+    [
+      -1.6798369400795834,
+      -0.14832987735622835,
+      -0.11520147479148637,
+      -0.1147980470398135,
+      -0.20830781157924447,
+      -0.21964471012705303,
+      0.26343628627301674,
+      0.26786993583913726,
+      0.3398292256740814,
+      0.3181418332632024,
+      0.13967633321251607,
+      0.134413112568683
+    ]
+  ],
+  "incumbent": "planning-robust-evolution-70",
+  "incumbent_sha256": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+  "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+  "design": "After the preregistered router's cutoff nearly saturated, test whether two training-only median cuts generate different actions on a separately seeded diagnostic panel. No policy intervenes; exact threshold is not a release candidate. Cast both probabilities to the same fit quantile, measure actual out-of-sample receipt prediction and board-cluster uncertainty.",
+  "results": {
+    "conservative": {
+      "actions": {
+        "menu": 68,
+        "market_edits": 55,
+        "state_edits": 35,
+        "market_only": 23,
+        "state_only": 3
+      },
+      "different_boards": 14,
+      "different_games": 22,
+      "positive": 0,
+      "n": 1754,
+      "brier": [
+        0.016055770294129218,
+        0.014560914682428719
+      ],
+      "brier_board_gain": 0.0014995311468703116,
+      "board_bootstrap_ci95": [
+        0.0012577259936344095,
+        0.0017560018076926615
+      ],
+      "censored": 0
+    },
+    "ordinary": {
+      "actions": {
+        "menu": 62,
+        "market_edits": 12,
+        "state_edits": 19,
+        "market_only": 3,
+        "state_only": 10
+      },
+      "different_boards": 9,
+      "different_games": 10,
+      "positive": 421,
+      "n": 1478,
+      "brier": [
+        0.2287054468369065,
+        0.2253518748830583
+      ],
+      "brier_board_gain": 0.003419708055007061,
+      "board_bootstrap_ci95": [
+        0.0014768030544542328,
+        0.0059809283406588865
+      ],
+      "censored": 0
+    }
+  },
+  "raw": {
+    "path": "experiments/challenger-228-market-sensitivity.boards.json.gz",
+    "sha256": "946a8f1786343c74a8e233dd00888c889b4166220fe6c8628e9eb136dea6c42e"
+  }
+}

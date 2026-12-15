@@ -1,0 +1,82 @@
+{
+  "experiment": "228-median-fit",
+  "diagnostic_only": true,
+  "panels": {
+    "ordinary": [
+      24758000,
+      48,
+      "strong"
+    ],
+    "conservative": [
+      24759000,
+      36,
+      "conservative"
+    ]
+  },
+  "cutoffs": [
+    0.12109290163306703,
+    0.11694669383122758
+  ],
+  "incumbent": "planning-robust-evolution-70",
+  "incumbent_sha256": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+  "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+  "design": "Separate exploratory study after observing saturation in the preregistered head. Fixed original fit-only median cutoffs and original fit-only weights; gauge whole-game response on fresh untouched seeds with same public model and live comparators. No model qualifies from this panel.",
+  "results": {
+    "ordinary": {
+      "wins": {
+        "state": 77,
+        "market": 76,
+        "incumbent": 78
+      },
+      "unfinished": {
+        "state": 0,
+        "market": 0,
+        "incumbent": 0
+      },
+      "vs_live": {
+        "gain": -0.010416666666666666,
+        "ci95": [
+          -0.035510388744247265,
+          0.014677055410913931
+        ]
+      },
+      "vs_state": {
+        "gain": -0.005208333333333333,
+        "ci95": [
+          -0.036121574980898484,
+          0.02570490831423182
+        ]
+      }
+    },
+    "conservative": {
+      "wins": {
+        "state": 55,
+        "market": 53,
+        "incumbent": 55
+      },
+      "unfinished": {
+        "state": 0,
+        "market": 0,
+        "incumbent": 0
+      },
+      "vs_live": {
+        "gain": -0.013888888888888888,
+        "ci95": [
+          -0.0473875529492236,
+          0.019609775171445826
+        ]
+      },
+      "vs_state": {
+        "gain": -0.013888888888888888,
+        "ci95": [
+          -0.04111111111111111,
+          0.013333333333333332
+        ]
+      }
+    }
+  },
+  "raw": {
+    "path": "experiments/challenger-228-market-median.boards.json.gz",
+    "sha256": "71d826b854d2ff1038689d9425266c3b0020fcb22ff7cfb99a5940c97c6fc790"
+  }
+}
