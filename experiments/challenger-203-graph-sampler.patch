@@ -1,0 +1,23 @@
+--- a/docs/runtime/browser_tensor.py
++++ b/docs/runtime/browser_tensor.py
+@@ -96,7 +96,19 @@
+ 
+ def multinomial(probs, n, *, generator):
+     if n != 1: raise ValueError("Only one sample is supported")
+-    return Tensor(generator.random.choices(range(len(probs)), weights=probs, k=1), np.int64)
++    # Keep weighted draws on strictly positive indices. Accumulating NumPy
++    # float32 scalars in random.choices can round a near-one draw onto padding.
++    indices, weights = [], []
++    for i, p in enumerate(probs):
++        w = float(p)
++        if not np.isfinite(w) or w < 0.0:
++            raise ValueError("Invalid sampling probability")
++        if w > 0.0:
++            indices.append(i)
++            weights.append(w)
++    if not indices:
++        raise ValueError("No positive sampling probability")
++    return Tensor(generator.random.choices(indices, weights=weights, k=1), np.int64)
+ 
+ def install():
+     torch = types.ModuleType("torch")

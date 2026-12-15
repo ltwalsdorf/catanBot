@@ -1,0 +1,215 @@
+{
+  "archive": {
+    "path": "challenger-203-graph-sampler.boards.json.gz",
+    "sha256": "e96664ce81f9c9af6b4069e6b38dc51791f24ecfe862899b9e2b5309a7258547"
+  },
+  "boards": 72,
+  "counts": {
+    "games": 288,
+    "legacy_draws": 55772,
+    "legal_draws": 55772,
+    "old_finished": 288,
+    "old_invalid": 0,
+    "same_trace": 288,
+    "same_winner": 288,
+    "strict": 144
+  },
+  "decision": "offline sampler guardrail validated; no model release",
+  "docs_tree": "280b5f8668720f7260e185833a8d4686a4a2ff4a",
+  "experiment": 203,
+  "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+  "incumbent": "planning-robust-evolution-70",
+  "incumbent_config_sha256": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+  "main": "fe8b5acb120447a695a7c5112ba6dca46e528b85",
+  "objective": "Check the browser graph sampler fix against exact replays and untouched boards.",
+  "opponents": [
+    "planning-robust-evolution-70",
+    "graph-imitation",
+    "planning"
+  ],
+  "regressions": [
+    [
+      [
+        22201100,
+        0,
+        true,
+        0
+      ],
+      {
+        "actor": 2,
+        "complete": false,
+        "draws": 201,
+        "invalid": [
+          19
+        ],
+        "moves": "f4ca75802936dbd0d424863c3bed0890a8f5cfbb860d3fa59d0a12d9843962b2",
+        "phase": "main",
+        "steps": 377,
+        "turn": 66
+      },
+      {
+        "complete": true,
+        "draws": 206,
+        "invalid": [],
+        "moves": "22f46e80621a07d6316a067423ed10e8cd52902e6229d737fbf6d2775f14c5c6",
+        "steps": 386,
+        "turn": 68,
+        "winner": 0
+      }
+    ],
+    [
+      [
+        22201100,
+        1,
+        true,
+        0
+      ],
+      {
+        "actor": 2,
+        "complete": false,
+        "draws": 201,
+        "invalid": [
+          19
+        ],
+        "moves": "f4ca75802936dbd0d424863c3bed0890a8f5cfbb860d3fa59d0a12d9843962b2",
+        "phase": "main",
+        "steps": 377,
+        "turn": 66
+      },
+      {
+        "complete": true,
+        "draws": 206,
+        "invalid": [],
+        "moves": "22f46e80621a07d6316a067423ed10e8cd52902e6229d737fbf6d2775f14c5c6",
+        "steps": 386,
+        "turn": 68,
+        "winner": 0
+      }
+    ]
+  ],
+  "ruleset": "classic-knight-preroll-v1",
+  "sampler_sha256": "286179b350b78478a95fd90f1bb130e42a0ba7c03f1e714104173359a7b1e9d5",
+  "seed": 22247000,
+  "simulator_sha256": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+  "staged_sha256": "4874ed9fac71dd2976984727edc073c296b3545e73de3ffcc6f5d5bae6f3398a",
+  "verification": {
+    "graph_native_steps": 1332,
+    "patch_applies_cleanly": true,
+    "skipped": 1,
+    "staged_native_play": [
+      {
+        "graph": 1,
+        "graph_steps": 91,
+        "human": 0,
+        "seed": 22306000,
+        "winner": 1
+      },
+      {
+        "graph": 2,
+        "graph_steps": 67,
+        "human": 1,
+        "seed": 22306001,
+        "winner": 3
+      },
+      {
+        "graph": 3,
+        "graph_steps": 111,
+        "human": 2,
+        "seed": 22306002,
+        "winner": 1
+      },
+      {
+        "graph": 0,
+        "graph_steps": 95,
+        "human": 3,
+        "seed": 22306003,
+        "winner": 2
+      },
+      {
+        "graph": 2,
+        "graph_steps": 63,
+        "human": 0,
+        "seed": 22306004,
+        "winner": 3
+      },
+      {
+        "graph": 3,
+        "graph_steps": 52,
+        "human": 1,
+        "seed": 22306005,
+        "winner": 2
+      },
+      {
+        "graph": 0,
+        "graph_steps": 43,
+        "human": 2,
+        "seed": 22306006,
+        "winner": 3
+      },
+      {
+        "graph": 1,
+        "graph_steps": 94,
+        "human": 3,
+        "seed": 22306007,
+        "winner": 2
+      },
+      {
+        "graph": 3,
+        "graph_steps": 61,
+        "human": 0,
+        "seed": 22306008,
+        "winner": 1
+      },
+      {
+        "graph": 0,
+        "graph_steps": 139,
+        "human": 1,
+        "seed": 22306009,
+        "winner": 1
+      },
+      {
+        "graph": 1,
+        "graph_steps": 80,
+        "human": 2,
+        "seed": 22306010,
+        "winner": 2
+      },
+      {
+        "graph": 2,
+        "graph_steps": 68,
+        "human": 3,
+        "seed": 22306011,
+        "winner": 1
+      },
+      {
+        "graph": 1,
+        "graph_steps": 86,
+        "human": 0,
+        "seed": 22306012,
+        "winner": 0
+      },
+      {
+        "graph": 2,
+        "graph_steps": 99,
+        "human": 1,
+        "seed": 22306013,
+        "winner": 3
+      },
+      {
+        "graph": 3,
+        "graph_steps": 118,
+        "human": 2,
+        "seed": 22306014,
+        "winner": 0
+      },
+      {
+        "graph": 0,
+        "graph_steps": 65,
+        "human": 3,
+        "seed": 22306015,
+        "winner": 1
+      }
+    ],
+    "unit_tests": 769
+  }
+}
