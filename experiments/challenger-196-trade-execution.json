@@ -1,0 +1,447 @@
+{
+  "decision": "no replicated trade execution intervention",
+  "design": "Sample one legal unprotected exact decision per focal game, uniformly over eligible visits. Exclude proposed counters, all visible scores 8+, never assume acceptance executes. Force one atomic action in each branch then resume the champion. Pair two fresh independent IID dice tapes within each case; use board-cluster descriptive intervals, not a release test. Source trajectories and publication gates use normal simulator draws. Branch results estimate local alternatives, not whole-policy wins.",
+  "docs_tree": "280b5f8668720f7260e185833a8d4686a4a2ff4a",
+  "experiment": 196,
+  "exposures": {
+    "fit": {
+      "mixed": {
+        "accept:even:accept": 218,
+        "accept:even:reject": 453,
+        "accept:premium_paid:reject": 260,
+        "baseline_counters": 547,
+        "confirm:even:confirm": 101,
+        "confirm:premium_received:confirm": 121,
+        "games": 120,
+        "protected": 0
+      },
+      "strict": {
+        "accept:even:accept": 243,
+        "accept:even:reject": 509,
+        "accept:premium_paid:reject": 293,
+        "accept:premium_received:accept": 1,
+        "baseline_counters": 711,
+        "confirm:even:confirm": 124,
+        "games": 120,
+        "protected": 0
+      }
+    },
+    "held": {
+      "mixed": {
+        "accept:even:accept": 203,
+        "accept:even:reject": 448,
+        "accept:premium_paid:reject": 250,
+        "accept:premium_received:accept": 1,
+        "baseline_counters": 505,
+        "confirm:even:confirm": 81,
+        "confirm:premium_received:confirm": 127,
+        "games": 120,
+        "protected": 0
+      },
+      "strict": {
+        "accept:even:accept": 260,
+        "accept:even:reject": 484,
+        "accept:premium_paid:reject": 278,
+        "accept:premium_received:accept": 3,
+        "baseline_counters": 671,
+        "confirm:even:confirm": 116,
+        "games": 120,
+        "protected": 0
+      }
+    }
+  },
+  "fit_gate": "10 boards, +2 pp, positive net wins on both tapes",
+  "fit_lead": "confirm:premium_received:negative",
+  "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+  "gzip_sha256": "4b34bf009190467878be598276b5b2a5c024ccd60dcbb735bb5da70e137c80d7",
+  "held_gate": "Meet fit rule plus positive lower 95% board-cluster bound, on one fit-selected cell",
+  "incumbent": "planning-robust-evolution-70",
+  "incumbent_config_sha256": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+  "main": "71cc71e154bdfaec256adda38b57e7595234d7cd",
+  "objective": "Find repeatable accept/reject and confirm/cancel opportunities under the live policy.",
+  "opponents": [
+    "planning-robust-evolution-70",
+    "graph-imitation",
+    "planning"
+  ],
+  "panels": {
+    "fit": [
+      21547000,
+      60
+    ],
+    "held": [
+      21549000,
+      60
+    ]
+  },
+  "per_cell": {
+    "fit": {
+      "accept:even:negative": {
+        "base_closes": 114,
+        "base_wins": 44,
+        "boards": 40,
+        "cases": 57,
+        "ci95": [
+          -0.1569273054079414,
+          0.02359397207460806
+        ],
+        "focal_8_turn_build_delta": 3,
+        "forced_closes": 0,
+        "forced_wins": 39,
+        "gain": -0.06666666666666667,
+        "tape_net": [
+          -3,
+          -2
+        ]
+      },
+      "accept:even:positive": {
+        "base_closes": 0,
+        "base_wins": 68,
+        "boards": 51,
+        "cases": 92,
+        "ci95": [
+          -0.06514560036781693,
+          0.0733155350083398
+        ],
+        "focal_8_turn_build_delta": -7,
+        "forced_closes": 184,
+        "forced_wins": 67,
+        "gain": 0.004084967320261439,
+        "tape_net": [
+          2,
+          -3
+        ]
+      },
+      "accept:premium_paid:negative": {
+        "boards": 0,
+        "ci95": [
+          -1.0,
+          1.0
+        ],
+        "gain": 0.0,
+        "tape_net": [
+          0,
+          0
+        ]
+      },
+      "accept:premium_paid:positive": {
+        "base_closes": 0,
+        "base_wins": 39,
+        "boards": 37,
+        "cases": 53,
+        "ci95": [
+          -0.006486486486486488,
+          0.020000000000000004
+        ],
+        "focal_8_turn_build_delta": 2,
+        "forced_closes": 6,
+        "forced_wins": 40,
+        "gain": 0.006756756756756757,
+        "tape_net": [
+          1,
+          0
+        ]
+      },
+      "accept:premium_received:negative": {
+        "boards": 0,
+        "ci95": [
+          -1.0,
+          1.0
+        ],
+        "gain": 0.0,
+        "tape_net": [
+          0,
+          0
+        ]
+      },
+      "accept:premium_received:positive": {
+        "boards": 0,
+        "ci95": [
+          -1.0,
+          1.0
+        ],
+        "gain": 0.0,
+        "tape_net": [
+          0,
+          0
+        ]
+      },
+      "confirm:even:negative": {
+        "base_closes": 50,
+        "base_wins": 23,
+        "boards": 21,
+        "cases": 25,
+        "ci95": [
+          -0.22829302711176602,
+          0.09337239219113112
+        ],
+        "focal_8_turn_build_delta": -4,
+        "forced_closes": 0,
+        "forced_wins": 21,
+        "gain": -0.06746031746031746,
+        "tape_net": [
+          2,
+          -4
+        ]
+      },
+      "confirm:even:positive": {
+        "boards": 0,
+        "ci95": [
+          -1.0,
+          1.0
+        ],
+        "gain": 0.0,
+        "tape_net": [
+          0,
+          0
+        ]
+      },
+      "confirm:premium_paid:negative": {
+        "boards": 0,
+        "ci95": [
+          -1.0,
+          1.0
+        ],
+        "gain": 0.0,
+        "tape_net": [
+          0,
+          0
+        ]
+      },
+      "confirm:premium_paid:positive": {
+        "boards": 0,
+        "ci95": [
+          -1.0,
+          1.0
+        ],
+        "gain": 0.0,
+        "tape_net": [
+          0,
+          0
+        ]
+      },
+      "confirm:premium_received:negative": {
+        "base_closes": 26,
+        "base_wins": 10,
+        "boards": 12,
+        "cases": 13,
+        "ci95": [
+          -0.06055283013399328,
+          0.26888616346732663
+        ],
+        "focal_8_turn_build_delta": 0,
+        "forced_closes": 0,
+        "forced_wins": 13,
+        "gain": 0.10416666666666667,
+        "tape_net": [
+          2,
+          1
+        ]
+      },
+      "confirm:premium_received:positive": {
+        "boards": 0,
+        "ci95": [
+          -1.0,
+          1.0
+        ],
+        "gain": 0.0,
+        "tape_net": [
+          0,
+          0
+        ]
+      }
+    },
+    "held": {
+      "accept:even:negative": {
+        "base_closes": 110,
+        "base_wins": 32,
+        "boards": 38,
+        "cases": 55,
+        "ci95": [
+          -0.037474996627368626,
+          0.13396622469754405
+        ],
+        "focal_8_turn_build_delta": -13,
+        "forced_closes": 0,
+        "forced_wins": 36,
+        "gain": 0.04824561403508772,
+        "tape_net": [
+          -4,
+          8
+        ]
+      },
+      "accept:even:positive": {
+        "base_closes": 0,
+        "base_wins": 61,
+        "boards": 48,
+        "cases": 83,
+        "ci95": [
+          -0.14612730339778146,
+          0.0002939700644481319
+        ],
+        "focal_8_turn_build_delta": -6,
+        "forced_closes": 164,
+        "forced_wins": 52,
+        "gain": -0.07291666666666667,
+        "tape_net": [
+          -6,
+          -3
+        ]
+      },
+      "accept:premium_paid:negative": {
+        "boards": 0,
+        "ci95": [
+          -1.0,
+          1.0
+        ],
+        "gain": 0.0,
+        "tape_net": [
+          0,
+          0
+        ]
+      },
+      "accept:premium_paid:positive": {
+        "base_closes": 0,
+        "base_wins": 53,
+        "boards": 44,
+        "cases": 66,
+        "ci95": [
+          -0.005454545454545453,
+          0.016818181818181815
+        ],
+        "focal_8_turn_build_delta": 0,
+        "forced_closes": 6,
+        "forced_wins": 54,
+        "gain": 0.005681818181818182,
+        "tape_net": [
+          1,
+          0
+        ]
+      },
+      "accept:premium_received:negative": {
+        "boards": 0,
+        "ci95": [
+          -1.0,
+          1.0
+        ],
+        "gain": 0.0,
+        "tape_net": [
+          0,
+          0
+        ]
+      },
+      "accept:premium_received:positive": {
+        "boards": 0,
+        "ci95": [
+          -1.0,
+          1.0
+        ],
+        "gain": 0.0,
+        "tape_net": [
+          0,
+          0
+        ]
+      },
+      "confirm:even:negative": {
+        "base_closes": 44,
+        "base_wins": 28,
+        "boards": 19,
+        "cases": 22,
+        "ci95": [
+          -0.37143410172535307,
+          -0.023302740379910064
+        ],
+        "focal_8_turn_build_delta": -7,
+        "forced_closes": 0,
+        "forced_wins": 18,
+        "gain": -0.19736842105263158,
+        "tape_net": [
+          -4,
+          -6
+        ]
+      },
+      "confirm:even:positive": {
+        "boards": 0,
+        "ci95": [
+          -1.0,
+          1.0
+        ],
+        "gain": 0.0,
+        "tape_net": [
+          0,
+          0
+        ]
+      },
+      "confirm:premium_paid:negative": {
+        "boards": 0,
+        "ci95": [
+          -1.0,
+          1.0
+        ],
+        "gain": 0.0,
+        "tape_net": [
+          0,
+          0
+        ]
+      },
+      "confirm:premium_paid:positive": {
+        "boards": 0,
+        "ci95": [
+          -1.0,
+          1.0
+        ],
+        "gain": 0.0,
+        "tape_net": [
+          0,
+          0
+        ]
+      },
+      "confirm:premium_received:negative": {
+        "base_closes": 28,
+        "base_wins": 8,
+        "boards": 12,
+        "cases": 14,
+        "ci95": [
+          -0.2725220947972625,
+          0.1475220947972625
+        ],
+        "focal_8_turn_build_delta": -3,
+        "forced_closes": 0,
+        "forced_wins": 7,
+        "gain": -0.0625,
+        "tape_net": [
+          2,
+          -3
+        ]
+      },
+      "confirm:premium_received:positive": {
+        "boards": 0,
+        "ci95": [
+          -1.0,
+          1.0
+        ],
+        "gain": 0.0,
+        "tape_net": [
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "raw_name": "challenger-196-trade-execution.boards.json.gz",
+  "replicated": false,
+  "ruleset": "classic-knight-preroll-v1",
+  "simulator_sha256": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+  "tape_salts": [
+    2032107313,
+    3272768775
+  ],
+  "verification": {
+    "matched_case_integrity": true,
+    "no_runtime_change": true,
+    "observed_cases": 480,
+    "paired_branch_games": 1920,
+    "skipped": 1,
+    "unit_tests": 752
+  }
+}
