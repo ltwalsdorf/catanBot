@@ -1,0 +1,780 @@
+{
+  "experiment": 223,
+  "incumbent": "planning-robust-evolution-70",
+  "incumbent_sha256": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+  "pilot_sha256": "e253698d26199c96f93e4491f334862f0c4acf01bfe13432d982628d27cef9db",
+  "revision": "fbd0becc1c541e4936fc5409aa9b3b918accbe4a",
+  "simulator_sha256": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+  "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+  "ruleset": "classic-knight-preroll-v1",
+  "panels": {
+    "fit": [
+      24247000,
+      120,
+      "strong"
+    ],
+    "screen": [
+      24249000,
+      108,
+      "strong"
+    ],
+    "conservative": [
+      24250000,
+      36,
+      "conservative"
+    ],
+    "mirror": [
+      24251000,
+      256,
+      "mirror"
+    ],
+    "strong": [
+      24252000,
+      756,
+      "strong"
+    ]
+  },
+  "features": [
+    "city_supply",
+    "city_cohabitation",
+    "road_supply",
+    "top_site_floor"
+  ],
+  "design": "Fit a single public board threshold on all four focal seats' paired full-game wins. Route whole game to the frozen Ch200 build forecast or the live champion. Candidate thresholds use three fit-only quartiles, both signs, and support >=10 boards on both sides in each alternating six-board fit block parity. Each parity must give nonnegative gain versus each frozen policy; global fit needs >=0.5pp against both. If no rule, no held screen. Use actual champion as opponent in screen and strong; rival order balanced across every panel. All panels use natural dice.",
+  "fit_pilot_vs_live": {
+    "gain": -0.025,
+    "ci95": [
+      -0.061858499964158105,
+      0.011858499964158102
+    ]
+  },
+  "fit": [
+    {
+      "rule": {
+        "feature": "city_supply",
+        "direction": "low",
+        "split": 16
+      },
+      "coverage": [
+        39,
+        81
+      ],
+      "gain_vs_frozen_members": [
+        -0.0020833333333333333,
+        0.022916666666666665
+      ],
+      "split_checks": [
+        [
+          16,
+          44,
+          0.004166666666666667,
+          0.029166666666666667
+        ],
+        [
+          23,
+          37,
+          -0.008333333333333333,
+          0.016666666666666666
+        ]
+      ],
+      "qualified": false
+    },
+    {
+      "rule": {
+        "feature": "city_supply",
+        "direction": "high",
+        "split": 16
+      },
+      "coverage": [
+        81,
+        39
+      ],
+      "gain_vs_frozen_members": [
+        -0.022916666666666665,
+        0.0020833333333333333
+      ],
+      "split_checks": [
+        [
+          44,
+          16,
+          -0.029166666666666667,
+          -0.004166666666666667
+        ],
+        [
+          37,
+          23,
+          -0.016666666666666666,
+          0.008333333333333333
+        ]
+      ],
+      "qualified": false
+    },
+    {
+      "rule": {
+        "feature": "city_supply",
+        "direction": "low",
+        "split": 20
+      },
+      "coverage": [
+        81,
+        39
+      ],
+      "gain_vs_frozen_members": [
+        -0.010416666666666666,
+        0.014583333333333334
+      ],
+      "split_checks": [
+        [
+          36,
+          24,
+          0.0,
+          0.025
+        ],
+        [
+          45,
+          15,
+          -0.020833333333333332,
+          0.004166666666666667
+        ]
+      ],
+      "qualified": false
+    },
+    {
+      "rule": {
+        "feature": "city_supply",
+        "direction": "high",
+        "split": 20
+      },
+      "coverage": [
+        39,
+        81
+      ],
+      "gain_vs_frozen_members": [
+        -0.014583333333333334,
+        0.010416666666666666
+      ],
+      "split_checks": [
+        [
+          24,
+          36,
+          -0.025,
+          -0.0
+        ],
+        [
+          15,
+          45,
+          -0.004166666666666667,
+          0.020833333333333332
+        ]
+      ],
+      "qualified": false
+    },
+    {
+      "rule": {
+        "feature": "city_supply",
+        "direction": "low",
+        "split": 22
+      },
+      "coverage": [
+        94,
+        26
+      ],
+      "gain_vs_frozen_members": [
+        -0.00625,
+        0.01875
+      ],
+      "split_checks": [
+        [
+          44,
+          16,
+          -0.004166666666666667,
+          0.020833333333333332
+        ],
+        [
+          50,
+          10,
+          -0.008333333333333333,
+          0.016666666666666666
+        ]
+      ],
+      "qualified": false
+    },
+    {
+      "rule": {
+        "feature": "city_supply",
+        "direction": "high",
+        "split": 22
+      },
+      "coverage": [
+        26,
+        94
+      ],
+      "gain_vs_frozen_members": [
+        -0.01875,
+        0.00625
+      ],
+      "split_checks": [
+        [
+          16,
+          44,
+          -0.020833333333333332,
+          0.004166666666666667
+        ],
+        [
+          10,
+          50,
+          -0.016666666666666666,
+          0.008333333333333333
+        ]
+      ],
+      "qualified": false
+    },
+    {
+      "rule": {
+        "feature": "city_cohabitation",
+        "direction": "low",
+        "split": 9
+      },
+      "coverage": [
+        32,
+        88
+      ],
+      "gain_vs_frozen_members": [
+        -0.0020833333333333333,
+        0.022916666666666665
+      ],
+      "split_checks": [
+        [
+          13,
+          47,
+          0.0,
+          0.025
+        ],
+        [
+          19,
+          41,
+          -0.004166666666666667,
+          0.020833333333333332
+        ]
+      ],
+      "qualified": false
+    },
+    {
+      "rule": {
+        "feature": "city_cohabitation",
+        "direction": "high",
+        "split": 9
+      },
+      "coverage": [
+        88,
+        32
+      ],
+      "gain_vs_frozen_members": [
+        -0.022916666666666665,
+        0.0020833333333333333
+      ],
+      "split_checks": [
+        [
+          47,
+          13,
+          -0.025,
+          -0.0
+        ],
+        [
+          41,
+          19,
+          -0.020833333333333332,
+          0.004166666666666667
+        ]
+      ],
+      "qualified": false
+    },
+    {
+      "rule": {
+        "feature": "city_cohabitation",
+        "direction": "low",
+        "split": 14
+      },
+      "coverage": [
+        70,
+        50
+      ],
+      "gain_vs_frozen_members": [
+        0.0,
+        0.025
+      ],
+      "split_checks": [
+        [
+          32,
+          28,
+          -0.004166666666666667,
+          0.020833333333333332
+        ],
+        [
+          38,
+          22,
+          0.004166666666666667,
+          0.029166666666666667
+        ]
+      ],
+      "qualified": false
+    },
+    {
+      "rule": {
+        "feature": "city_cohabitation",
+        "direction": "high",
+        "split": 14
+      },
+      "coverage": [
+        50,
+        70
+      ],
+      "gain_vs_frozen_members": [
+        -0.025,
+        -0.0
+      ],
+      "split_checks": [
+        [
+          28,
+          32,
+          -0.020833333333333332,
+          0.004166666666666667
+        ],
+        [
+          22,
+          38,
+          -0.029166666666666667,
+          -0.004166666666666667
+        ]
+      ],
+      "qualified": false
+    },
+    {
+      "rule": {
+        "feature": "city_cohabitation",
+        "direction": "low",
+        "split": 18
+      },
+      "coverage": [
+        95,
+        25
+      ],
+      "gain_vs_frozen_members": [
+        -0.010416666666666666,
+        0.014583333333333334
+      ],
+      "split_checks": [
+        [
+          46,
+          14,
+          -0.016666666666666666,
+          0.008333333333333333
+        ],
+        [
+          49,
+          11,
+          -0.004166666666666667,
+          0.020833333333333332
+        ]
+      ],
+      "qualified": false
+    },
+    {
+      "rule": {
+        "feature": "city_cohabitation",
+        "direction": "high",
+        "split": 18
+      },
+      "coverage": [
+        25,
+        95
+      ],
+      "gain_vs_frozen_members": [
+        -0.014583333333333334,
+        0.010416666666666666
+      ],
+      "split_checks": [
+        [
+          14,
+          46,
+          -0.008333333333333333,
+          0.016666666666666666
+        ],
+        [
+          11,
+          49,
+          -0.020833333333333332,
+          0.004166666666666667
+        ]
+      ],
+      "qualified": false
+    },
+    {
+      "rule": {
+        "feature": "road_supply",
+        "direction": "low",
+        "split": 8
+      },
+      "coverage": [
+        44,
+        76
+      ],
+      "gain_vs_frozen_members": [
+        -0.01875,
+        0.00625
+      ],
+      "split_checks": [
+        [
+          23,
+          37,
+          -0.025,
+          -0.0
+        ],
+        [
+          21,
+          39,
+          -0.0125,
+          0.0125
+        ]
+      ],
+      "qualified": false
+    },
+    {
+      "rule": {
+        "feature": "road_supply",
+        "direction": "high",
+        "split": 8
+      },
+      "coverage": [
+        76,
+        44
+      ],
+      "gain_vs_frozen_members": [
+        -0.00625,
+        0.01875
+      ],
+      "split_checks": [
+        [
+          37,
+          23,
+          0.0,
+          0.025
+        ],
+        [
+          39,
+          21,
+          -0.0125,
+          0.0125
+        ]
+      ],
+      "qualified": false
+    },
+    {
+      "rule": {
+        "feature": "road_supply",
+        "direction": "low",
+        "split": 9
+      },
+      "coverage": [
+        64,
+        56
+      ],
+      "gain_vs_frozen_members": [
+        -0.022916666666666665,
+        0.0020833333333333333
+      ],
+      "split_checks": [
+        [
+          31,
+          29,
+          -0.020833333333333332,
+          0.004166666666666667
+        ],
+        [
+          33,
+          27,
+          -0.025,
+          -0.0
+        ]
+      ],
+      "qualified": false
+    },
+    {
+      "rule": {
+        "feature": "road_supply",
+        "direction": "high",
+        "split": 9
+      },
+      "coverage": [
+        56,
+        64
+      ],
+      "gain_vs_frozen_members": [
+        -0.0020833333333333333,
+        0.022916666666666665
+      ],
+      "split_checks": [
+        [
+          29,
+          31,
+          -0.004166666666666667,
+          0.020833333333333332
+        ],
+        [
+          27,
+          33,
+          0.0,
+          0.025
+        ]
+      ],
+      "qualified": false
+    },
+    {
+      "rule": {
+        "feature": "road_supply",
+        "direction": "low",
+        "split": 11
+      },
+      "coverage": [
+        103,
+        17
+      ],
+      "gain_vs_frozen_members": [
+        -0.027083333333333334,
+        -0.0020833333333333333
+      ],
+      "split_checks": [
+        [
+          50,
+          10,
+          -0.029166666666666667,
+          -0.004166666666666667
+        ],
+        [
+          53,
+          7,
+          -0.025,
+          -0.0
+        ]
+      ],
+      "qualified": false
+    },
+    {
+      "rule": {
+        "feature": "road_supply",
+        "direction": "high",
+        "split": 11
+      },
+      "coverage": [
+        17,
+        103
+      ],
+      "gain_vs_frozen_members": [
+        0.0020833333333333333,
+        0.027083333333333334
+      ],
+      "split_checks": [
+        [
+          10,
+          50,
+          0.004166666666666667,
+          0.029166666666666667
+        ],
+        [
+          7,
+          53,
+          0.0,
+          0.025
+        ]
+      ],
+      "qualified": false
+    },
+    {
+      "rule": {
+        "feature": "top_site_floor",
+        "direction": "low",
+        "split": 88
+      },
+      "coverage": [
+        37,
+        83
+      ],
+      "gain_vs_frozen_members": [
+        -0.0125,
+        0.0125
+      ],
+      "split_checks": [
+        [
+          19,
+          41,
+          -0.008333333333333333,
+          0.016666666666666666
+        ],
+        [
+          18,
+          42,
+          -0.016666666666666666,
+          0.008333333333333333
+        ]
+      ],
+      "qualified": false
+    },
+    {
+      "rule": {
+        "feature": "top_site_floor",
+        "direction": "high",
+        "split": 88
+      },
+      "coverage": [
+        83,
+        37
+      ],
+      "gain_vs_frozen_members": [
+        -0.0125,
+        0.0125
+      ],
+      "split_checks": [
+        [
+          41,
+          19,
+          -0.016666666666666666,
+          0.008333333333333333
+        ],
+        [
+          42,
+          18,
+          -0.008333333333333333,
+          0.016666666666666666
+        ]
+      ],
+      "qualified": false
+    },
+    {
+      "rule": {
+        "feature": "top_site_floor",
+        "direction": "low",
+        "split": 90
+      },
+      "coverage": [
+        64,
+        56
+      ],
+      "gain_vs_frozen_members": [
+        -0.01875,
+        0.00625
+      ],
+      "split_checks": [
+        [
+          32,
+          28,
+          -0.025,
+          -0.0
+        ],
+        [
+          32,
+          28,
+          -0.0125,
+          0.0125
+        ]
+      ],
+      "qualified": false
+    },
+    {
+      "rule": {
+        "feature": "top_site_floor",
+        "direction": "high",
+        "split": 90
+      },
+      "coverage": [
+        56,
+        64
+      ],
+      "gain_vs_frozen_members": [
+        -0.00625,
+        0.01875
+      ],
+      "split_checks": [
+        [
+          28,
+          32,
+          0.0,
+          0.025
+        ],
+        [
+          28,
+          32,
+          -0.0125,
+          0.0125
+        ]
+      ],
+      "qualified": false
+    },
+    {
+      "rule": {
+        "feature": "top_site_floor",
+        "direction": "low",
+        "split": 93
+      },
+      "coverage": [
+        99,
+        21
+      ],
+      "gain_vs_frozen_members": [
+        -0.025,
+        -0.0
+      ],
+      "split_checks": [
+        [
+          48,
+          12,
+          -0.020833333333333332,
+          0.004166666666666667
+        ],
+        [
+          51,
+          9,
+          -0.029166666666666667,
+          -0.004166666666666667
+        ]
+      ],
+      "qualified": false
+    },
+    {
+      "rule": {
+        "feature": "top_site_floor",
+        "direction": "high",
+        "split": 93
+      },
+      "coverage": [
+        21,
+        99
+      ],
+      "gain_vs_frozen_members": [
+        0.0,
+        0.025
+      ],
+      "split_checks": [
+        [
+          12,
+          48,
+          -0.004166666666666667,
+          0.020833333333333332
+        ],
+        [
+          9,
+          51,
+          0.004166666666666667,
+          0.029166666666666667
+        ]
+      ],
+      "qualified": false
+    }
+  ],
+  "selected": null,
+  "candidate": null,
+  "decision": "reject: no robust public board split on fit",
+  "raw": {
+    "path": "experiments/challenger-223-board-router.boards.json.gz",
+    "sha256": "90faa7bee2686363ca6440637c4b4db8d776928f22a19e5d6ad4c5062740d4fa"
+  }
+}
