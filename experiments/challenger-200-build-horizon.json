@@ -1,0 +1,758 @@
+{
+  "candidate": null,
+  "conservative": {
+    "boards": 108,
+    "paired": {
+      "ci95": [
+        -0.030667050215897433,
+        0.03992630947515669
+      ],
+      "gain": 0.004629629629629629
+    },
+    "panel_start": 21971000,
+    "summary": {
+      "candidate": {
+        "ci95": [
+          0.29297541258350085,
+          0.36906162445353624
+        ],
+        "games": 432,
+        "mean_vp": 7.458333333333333,
+        "rate": 0.33101851851851855,
+        "unfinished": 0,
+        "wins": 143
+      },
+      "control": {
+        "ci95": [
+          0.29635135894723547,
+          0.3749449373490608
+        ],
+        "games": 432,
+        "mean_vp": 7.546296296296297,
+        "rate": 0.33564814814814814,
+        "unfinished": 0,
+        "wins": 145
+      },
+      "incumbent": {
+        "ci95": [
+          0.2885485998376447,
+          0.3642291779401331
+        ],
+        "games": 432,
+        "mean_vp": 7.493055555555555,
+        "rate": 0.3263888888888889,
+        "unfinished": 0,
+        "wins": 141
+      }
+    }
+  },
+  "conservative_paired": {
+    "ci95": [
+      -0.030667050215897433,
+      0.03992630947515669
+    ],
+    "gain": 0.004629629629629629
+  },
+  "decision": "reject: strong",
+  "design": "Actual next scoring build under observed continuation, not counterfactual robber effectiveness. Fit regularized sigmoid on public geometry, tracker posterior and game state. Include any paid city or settlement in next 8 turns, inclusive of anchor current turn; if game ends before horizon, no later builds. Compare a nested score/hand/turn control. Calibration must improve Brier by .002 and improve NLL separately on both held regimes, then at least 12 contrasting frozen games. Normal dice on all phases.",
+  "diagnostic_candidate": {
+    "architecture": "planning-build-horizon-v1",
+    "build_horizon": {
+      "gain": 3.0,
+      "weights": [
+        -2.48947039,
+        0.11036056,
+        0.88380123,
+        0.13688219,
+        0.05891263,
+        0.04619706,
+        0.63807418,
+        0.19611161,
+        1.1561693,
+        -0.22596091,
+        -0.55948461,
+        0.24765486,
+        0.56274704,
+        2.00211281,
+        1.10503787,
+        0.17353263,
+        0.36484166
+      ]
+    },
+    "cards": {
+      "knight": 0.00788,
+      "monopoly": 0,
+      "plenty": 1.55416
+    },
+    "commit_finish": {
+      "budget": 670,
+      "deep": true,
+      "knight": true,
+      "trade": true
+    },
+    "counteroffer": {
+      "breadth": 0,
+      "counter": 2,
+      "risk": 0.3,
+      "urgency": 0.1
+    },
+    "experiment": "https://github.com/ltwalsdorf/catanBot/blob/6e03e73ffb621157887a25adedabcd7ddc8eda2a/experiments/challenger-70-robust-evolution.json",
+    "monopoly": {
+      "conversion": 1.45536,
+      "denial": 0.82973,
+      "early": 1.62195,
+      "patience": 3.91876,
+      "surplus": 0.15845
+    },
+    "parameters": {
+      "army": 0.7981126,
+      "buy_value": 1.8662432,
+      "city_resources": 0.3416097,
+      "diversity": 1.2762725,
+      "production": 1.9129395,
+      "road_award": 0.4234426,
+      "road_reserve": 0.9155768,
+      "road_value": 0.9825945,
+      "robber": 0.4632402,
+      "trade": 0.8806976,
+      "trade_rival": 0.1920841
+    },
+    "snake": {
+      "city": 1.61618,
+      "floor": 0.07579,
+      "forecast": 1.25084,
+      "port": 0.28155,
+      "road": 0.05037,
+      "synergy": 0.46095
+    },
+    "trade_defense": {
+      "immediate_threat": 0,
+      "loss": 14,
+      "opponent": 0,
+      "own_build": 0,
+      "reserve": 0
+    },
+    "trade_premium": {
+      "minimum": 1.08527,
+      "opening": 2.31123,
+      "premium": 0.34115,
+      "protection": 1.58656,
+      "scarcity": 0.90677
+    },
+    "winning_offer": {
+      "max_pay": 3,
+      "min_close": 0.12
+    }
+  },
+  "docs_tree": "280b5f8668720f7260e185833a8d4686a4a2ff4a",
+  "experiment": 200,
+  "features_control": [
+    "bias",
+    "score",
+    "hand",
+    "half_turn",
+    "own_score"
+  ],
+  "features_full": [
+    "bias",
+    "score",
+    "hand",
+    "half_turn",
+    "own_score",
+    "city_now",
+    "settlement_now",
+    "income",
+    "ore_grain",
+    "wood_brick",
+    "blocked_loss",
+    "high_hand",
+    "dev_hand",
+    "ready",
+    "near_ready",
+    "good_port",
+    "liquidity"
+  ],
+  "fit_objective": {
+    "13.0": 0.006076388888888888,
+    "3.0": 0.0390625,
+    "7.0": 0.026041666666666664
+  },
+  "gains": [
+    3.0,
+    7.0,
+    13.0
+  ],
+  "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+  "held_calibration": {
+    "mixed": {
+      "full": {
+        "brier": 0.16507351653304755,
+        "mean_prediction": 0.2615199490204004,
+        "n": 909,
+        "nll": 0.5050452655510212,
+        "positive": 231
+      },
+      "simple": {
+        "brier": 0.17921565141919238,
+        "mean_prediction": 0.2725843660290749,
+        "n": 909,
+        "nll": 0.5402545271561839,
+        "positive": 231
+      }
+    },
+    "strict": {
+      "full": {
+        "brier": 0.16111683541191335,
+        "mean_prediction": 0.2795028899331428,
+        "n": 951,
+        "nll": 0.49860219875589157,
+        "positive": 228
+      },
+      "simple": {
+        "brier": 0.18154862910061695,
+        "mean_prediction": 0.28233681917980713,
+        "n": 951,
+        "nll": 0.5476124733961022,
+        "positive": 228
+      }
+    }
+  },
+  "horizon": 8,
+  "incumbent": "planning-robust-evolution-70",
+  "incumbent_config_sha256": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+  "labels": {
+    "forecast_fit": [
+      21947000,
+      54
+    ],
+    "forecast_held": [
+      21949000,
+      30
+    ],
+    "pilot": [
+      21951000,
+      24
+    ]
+  },
+  "mirror": {
+    "boards": 256,
+    "paired": {
+      "ci95": [
+        -0.025124894225823924,
+        0.021218644225823924
+      ],
+      "gain": -0.001953125
+    },
+    "panel_start": 21981000,
+    "summary": {
+      "candidate": {
+        "ci95": [
+          0.22487510577417608,
+          0.2712186442258239
+        ],
+        "games": 1024,
+        "mean_vp": 7.1904296875,
+        "rate": 0.248046875,
+        "unfinished": 0,
+        "wins": 254
+      },
+      "incumbent": {
+        "ci95": [
+          0.25,
+          0.25
+        ],
+        "games": 1024,
+        "mean_vp": 7.21484375,
+        "rate": 0.25,
+        "unfinished": 0,
+        "wins": 256
+      }
+    }
+  },
+  "mirror_paired": {
+    "ci95": [
+      -0.025124894225823924,
+      0.021218644225823924
+    ],
+    "gain": -0.001953125
+  },
+  "mixed_fit": {
+    "full:13.0": {
+      "ci95": [
+        0.335,
+        0.49833333333333335
+      ],
+      "games": 96,
+      "mean_vp": 7.979166666666667,
+      "rate": 0.4166666666666667,
+      "unfinished": 0,
+      "wins": 40
+    },
+    "full:3.0": {
+      "ci95": [
+        0.35278340083600473,
+        0.5222165991639953
+      ],
+      "games": 96,
+      "mean_vp": 8.166666666666666,
+      "rate": 0.4375,
+      "unfinished": 0,
+      "wins": 42
+    },
+    "full:7.0": {
+      "ci95": [
+        0.34119817415182596,
+        0.5129684925148407
+      ],
+      "games": 96,
+      "mean_vp": 8.072916666666666,
+      "rate": 0.4270833333333333,
+      "unfinished": 0,
+      "wins": 41
+    },
+    "incumbent": {
+      "ci95": [
+        0.25166666666666665,
+        0.415
+      ],
+      "games": 96,
+      "mean_vp": 7.885416666666667,
+      "rate": 0.3333333333333333,
+      "unfinished": 0,
+      "wins": 32
+    },
+    "simple:13.0": {
+      "ci95": [
+        0.3271531418178133,
+        0.5270135248488533
+      ],
+      "games": 96,
+      "mean_vp": 8.0625,
+      "rate": 0.4270833333333333,
+      "unfinished": 0,
+      "wins": 41
+    },
+    "simple:3.0": {
+      "ci95": [
+        0.31329564527170073,
+        0.45753768806163264
+      ],
+      "games": 96,
+      "mean_vp": 8.020833333333334,
+      "rate": 0.3854166666666667,
+      "unfinished": 0,
+      "wins": 37
+    },
+    "simple:7.0": {
+      "ci95": [
+        0.31869295337870585,
+        0.49380704662129415
+      ],
+      "games": 96,
+      "mean_vp": 8.041666666666666,
+      "rate": 0.40625,
+      "unfinished": 0,
+      "wins": 39
+    }
+  },
+  "objective": "Train and test a calibrated rival scoring-build forecast over the next eight turns.",
+  "pages_revision": "6e694b747eed69a208fd2da4b1124210441843aa",
+  "panels": {
+    "conservative": [
+      21971000,
+      108,
+      "conservative"
+    ],
+    "mirror": [
+      21981000,
+      256,
+      "mirror"
+    ],
+    "mixed_fit": [
+      21952000,
+      24,
+      "strong"
+    ],
+    "screen": [
+      21961000,
+      108,
+      "strong"
+    ],
+    "strict_fit": [
+      21953000,
+      18,
+      "conservative"
+    ],
+    "strong": [
+      21991000,
+      756,
+      "strong"
+    ]
+  },
+  "pilot_contrast": {
+    "13.0": 84,
+    "3.0": 67,
+    "7.0": 82
+  },
+  "raw_archive": {
+    "path": "challenger-200-build-horizon.boards.json.gz",
+    "sha256": "bb8507468b82c99cb14c6063d59d605aa61b97249aeaef3c4ebb6bef6359f184"
+  },
+  "ruleset": "classic-knight-preroll-v1",
+  "screen": {
+    "boards": 108,
+    "paired": {
+      "ci95": [
+        -0.029159223224115106,
+        0.06619626026115213
+      ],
+      "gain": 0.018518518518518517
+    },
+    "panel_start": 21961000,
+    "summary": {
+      "candidate": {
+        "ci95": [
+          0.3739045546993328,
+          0.4733176675228894
+        ],
+        "games": 432,
+        "mean_vp": 7.981481481481482,
+        "rate": 0.4236111111111111,
+        "unfinished": 0,
+        "wins": 183
+      },
+      "control": {
+        "ci95": [
+          0.3555120369737458,
+          0.43615462969292085
+        ],
+        "games": 432,
+        "mean_vp": 7.837962962962963,
+        "rate": 0.3958333333333333,
+        "unfinished": 0,
+        "wins": 171
+      },
+      "incumbent": {
+        "ci95": [
+          0.3699515919792708,
+          0.44023359320591443
+        ],
+        "games": 432,
+        "mean_vp": 7.944444444444445,
+        "rate": 0.4050925925925926,
+        "unfinished": 0,
+        "wins": 175
+      }
+    }
+  },
+  "screen_ok": true,
+  "screen_paired": {
+    "ci95": [
+      -0.029159223224115106,
+      0.06619626026115213
+    ],
+    "gain": 0.018518518518518517
+  },
+  "selected_gain": 3.0,
+  "simulator_sha256": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+  "strict_fit": {
+    "full:13.0": {
+      "ci95": [
+        0.24137836070413382,
+        0.4530660837403106
+      ],
+      "games": 72,
+      "mean_vp": 7.680555555555555,
+      "rate": 0.3472222222222222,
+      "unfinished": 0,
+      "wins": 25
+    },
+    "full:3.0": {
+      "ci95": [
+        0.19263128644349736,
+        0.390702046889836
+      ],
+      "games": 72,
+      "mean_vp": 7.416666666666667,
+      "rate": 0.2916666666666667,
+      "unfinished": 0,
+      "wins": 21
+    },
+    "full:7.0": {
+      "ci95": [
+        0.22852413850644115,
+        0.4381425281602255
+      ],
+      "games": 72,
+      "mean_vp": 7.597222222222222,
+      "rate": 0.3333333333333333,
+      "unfinished": 0,
+      "wins": 24
+    },
+    "incumbent": {
+      "ci95": [
+        0.22100410975950852,
+        0.39010700135160264
+      ],
+      "games": 72,
+      "mean_vp": 7.638888888888889,
+      "rate": 0.3055555555555556,
+      "unfinished": 0,
+      "wins": 22
+    },
+    "simple:13.0": {
+      "ci95": [
+        0.2008992413963855,
+        0.3824340919369479
+      ],
+      "games": 72,
+      "mean_vp": 7.611111111111111,
+      "rate": 0.2916666666666667,
+      "unfinished": 0,
+      "wins": 21
+    },
+    "simple:3.0": {
+      "ci95": [
+        0.22025123837072486,
+        0.3630820949626085
+      ],
+      "games": 72,
+      "mean_vp": 7.611111111111111,
+      "rate": 0.2916666666666667,
+      "unfinished": 0,
+      "wins": 21
+    },
+    "simple:7.0": {
+      "ci95": [
+        0.21000000000000002,
+        0.37333333333333335
+      ],
+      "games": 72,
+      "mean_vp": 7.569444444444445,
+      "rate": 0.2916666666666667,
+      "unfinished": 0,
+      "wins": 21
+    }
+  },
+  "strong": {
+    "boards": 756,
+    "paired": {
+      "ci95": [
+        -0.0008912789294713442,
+        0.027346305384497796
+      ],
+      "gain": 0.013227513227513227
+    },
+    "panel_start": 21991000,
+    "summary": {
+      "candidate": {
+        "ci95": [
+          0.410902864924488,
+          0.4422717382501151
+        ],
+        "games": 3024,
+        "mean_vp": 8.00165343915344,
+        "rate": 0.42658730158730157,
+        "unfinished": 0,
+        "wins": 1290
+      },
+      "incumbent": {
+        "ci95": [
+          0.3994312080048966,
+          0.4272883687146801
+        ],
+        "games": 3024,
+        "mean_vp": 7.966600529100529,
+        "rate": 0.41335978835978837,
+        "unfinished": 0,
+        "wins": 1250
+      }
+    }
+  },
+  "strong_opponents": [
+    "planning-robust-evolution-70",
+    "graph-imitation",
+    "planning"
+  ],
+  "strong_paired": {
+    "ci95": [
+      -0.0008912789294713442,
+      0.027346305384497796
+    ],
+    "gain": 0.013227513227513227
+  },
+  "verification": {
+    "continued_preexisting_strong_rows": 768,
+    "resumed_exact": true,
+    "selected_native_play": {
+      "candidate_actions": {
+        "accept": 26,
+        "action_edits": 25,
+        "action_menus": 95,
+        "bank": 80,
+        "buy": 89,
+        "city": 30,
+        "confirm": 39,
+        "counter": 36,
+        "discard": 24,
+        "end": 297,
+        "knight": 51,
+        "monopoly": 7,
+        "offer": 196,
+        "plenty": 8,
+        "reject": 103,
+        "road": 112,
+        "roads": 6,
+        "robber": 100,
+        "roll": 303,
+        "settlement": 62
+      },
+      "diagnostic_only": true,
+      "games": [
+        {
+          "candidate": 1,
+          "human": 0,
+          "seed": 22006000,
+          "steps": 458,
+          "winner": 2
+        },
+        {
+          "candidate": 2,
+          "human": 1,
+          "seed": 22006001,
+          "steps": 524,
+          "winner": 3
+        },
+        {
+          "candidate": 3,
+          "human": 2,
+          "seed": 22006002,
+          "steps": 533,
+          "winner": 0
+        },
+        {
+          "candidate": 0,
+          "human": 3,
+          "seed": 22006003,
+          "steps": 450,
+          "winner": 1
+        },
+        {
+          "candidate": 1,
+          "human": 0,
+          "seed": 22006004,
+          "steps": 142,
+          "winner": 1
+        },
+        {
+          "candidate": 2,
+          "human": 1,
+          "seed": 22006005,
+          "steps": 287,
+          "winner": 2
+        },
+        {
+          "candidate": 3,
+          "human": 2,
+          "seed": 22006006,
+          "steps": 520,
+          "winner": 1
+        },
+        {
+          "candidate": 0,
+          "human": 3,
+          "seed": 22006007,
+          "steps": 459,
+          "winner": 0
+        },
+        {
+          "candidate": 1,
+          "human": 0,
+          "seed": 22006008,
+          "steps": 303,
+          "winner": 2
+        },
+        {
+          "candidate": 2,
+          "human": 1,
+          "seed": 22006009,
+          "steps": 295,
+          "winner": 2
+        },
+        {
+          "candidate": 3,
+          "human": 2,
+          "seed": 22006010,
+          "steps": 516,
+          "winner": 1
+        },
+        {
+          "candidate": 0,
+          "human": 3,
+          "seed": 22006011,
+          "steps": 317,
+          "winner": 0
+        },
+        {
+          "candidate": 1,
+          "human": 0,
+          "seed": 22006012,
+          "steps": 271,
+          "winner": 1
+        },
+        {
+          "candidate": 2,
+          "human": 1,
+          "seed": 22006013,
+          "steps": 371,
+          "winner": 0
+        },
+        {
+          "candidate": 3,
+          "human": 2,
+          "seed": 22006014,
+          "steps": 444,
+          "winner": 2
+        },
+        {
+          "candidate": 0,
+          "human": 3,
+          "seed": 22006015,
+          "steps": 392,
+          "winner": 2
+        }
+      ],
+      "model_bytes": 1333
+    },
+    "skipped": 1,
+    "unit_tests": 761
+  },
+  "weights": [
+    [
+      -2.48947039,
+      0.11036056,
+      0.88380123,
+      0.13688219,
+      0.05891263,
+      0.04619706,
+      0.63807418,
+      0.19611161,
+      1.1561693,
+      -0.22596091,
+      -0.55948461,
+      0.24765486,
+      0.56274704,
+      2.00211281,
+      1.10503787,
+      0.17353263,
+      0.36484166
+    ],
+    [
+      -1.76263953,
+      0.20909241,
+      1.5330169,
+      0.10590948,
+      0.25323125
+    ]
+  ]
+}
