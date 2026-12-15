@@ -1,0 +1,417 @@
+{
+  "calibration": {
+    "held_mixed": {
+      "age": {
+        "brier": 0.04162569178073937,
+        "count": 425,
+        "count_nll": 0.5063924743265708,
+        "nll": 0.12942273752181793,
+        "positives": 70
+      },
+      "exchangeable": {
+        "brier": 0.0686516107949188,
+        "count": 425,
+        "count_nll": 0.8731138903126421,
+        "nll": 0.2057617905694178,
+        "positives": 70
+      },
+      "uniform_hidden": {
+        "brier": 0.05765569795453983,
+        "count": 425,
+        "count_nll": 0.6718018527340986,
+        "nll": 0.16883691530702155,
+        "positives": 70
+      }
+    },
+    "held_strict": {
+      "age": {
+        "brier": 0.05492229317789619,
+        "count": 359,
+        "count_nll": 0.4971815511606328,
+        "nll": 0.19119224364782522,
+        "positives": 76
+      },
+      "exchangeable": {
+        "brier": 0.08714154819877622,
+        "count": 359,
+        "count_nll": 0.9291621417567497,
+        "nll": 0.2523208563725079,
+        "positives": 76
+      },
+      "uniform_hidden": {
+        "brier": 0.06262579178882503,
+        "count": 359,
+        "count_nll": 0.6199202627330216,
+        "nll": 0.1833654609786471,
+        "positives": 76
+      }
+    }
+  },
+  "calibration_models": {
+    "age": [
+      0.75,
+      0.8
+    ],
+    "exchangeable": [
+      0.0,
+      0.0
+    ],
+    "uniform_hidden": [
+      1.5,
+      0.0
+    ]
+  },
+  "calibration_panels": {
+    "held_mixed": [
+      23047000,
+      60,
+      "strong"
+    ],
+    "held_strict": [
+      23048000,
+      48,
+      "conservative"
+    ]
+  },
+  "candidate": null,
+  "decision": "reject: frozen public ages did not improve both held near-finish panels",
+  "design": "Use frozen Ch210 age and uniform-hidden coefficients with joint weighted assignment over deck and all rival slots. Validate actual rival hidden VP count and at least nine true VP only once per focal robber turn when rivals sit at 6\u20138 public VP and own unseen cards. Distinct fresh boards; strong ordinary and conservative regimes. Lower held near-finish log loss vs both controls in both regimes and >=.001 mean edge; then test real robber behavior, not purchases.",
+  "diagnostic_candidate": {
+    "architecture": "planning-joint-hidden-points-v1",
+    "cards": {
+      "knight": 0.00788,
+      "monopoly": 0,
+      "plenty": 1.55416
+    },
+    "commit_finish": {
+      "budget": 670,
+      "deep": true,
+      "knight": true,
+      "trade": true
+    },
+    "counteroffer": {
+      "breadth": 0,
+      "counter": 2,
+      "risk": 0.3,
+      "urgency": 0.1
+    },
+    "experiment": "https://github.com/ltwalsdorf/catanBot/blob/6e03e73ffb621157887a25adedabcd7ddc8eda2a/experiments/challenger-70-robust-evolution.json",
+    "joint_hidden_points": {
+      "gain": 4.0,
+      "intercept": 0.75,
+      "slope": 0.8
+    },
+    "monopoly": {
+      "conversion": 1.45536,
+      "denial": 0.82973,
+      "early": 1.62195,
+      "patience": 3.91876,
+      "surplus": 0.15845
+    },
+    "parameters": {
+      "army": 0.7981126,
+      "buy_value": 1.8662432,
+      "city_resources": 0.3416097,
+      "diversity": 1.2762725,
+      "production": 1.9129395,
+      "road_award": 0.4234426,
+      "road_reserve": 0.9155768,
+      "road_value": 0.9825945,
+      "robber": 0.4632402,
+      "trade": 0.8806976,
+      "trade_rival": 0.1920841
+    },
+    "snake": {
+      "city": 1.61618,
+      "floor": 0.07579,
+      "forecast": 1.25084,
+      "port": 0.28155,
+      "road": 0.05037,
+      "synergy": 0.46095
+    },
+    "trade_defense": {
+      "immediate_threat": 0,
+      "loss": 14,
+      "opponent": 0,
+      "own_build": 0,
+      "reserve": 0
+    },
+    "trade_premium": {
+      "minimum": 1.08527,
+      "opening": 2.31123,
+      "premium": 0.34115,
+      "protection": 1.58656,
+      "scarcity": 0.90677
+    },
+    "winning_offer": {
+      "max_pay": 3,
+      "min_close": 0.12
+    }
+  },
+  "donor": "experiments/challenger-210-deck-age.json",
+  "donor_sha256": "9fab7009c8700524d75dc873681e83abb1b76842b854fe19631222e99e4f1084",
+  "experiment": 211,
+  "game_panels": {
+    "conservative": [
+      23071000,
+      108,
+      "conservative"
+    ],
+    "fit_mixed": [
+      23051000,
+      30,
+      "strong"
+    ],
+    "fit_strict": [
+      23052000,
+      24,
+      "conservative"
+    ],
+    "mirror": [
+      23081000,
+      256,
+      "mirror"
+    ],
+    "screen": [
+      23061000,
+      108,
+      "strong"
+    ],
+    "strong": [
+      23091000,
+      756,
+      "strong"
+    ]
+  },
+  "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+  "held_edges": [
+    0.03941417778520362,
+    -0.007826782669178134
+  ],
+  "incumbent": "planning-robust-evolution-70",
+  "incumbent_config": {
+    "architecture": "planning-winning-offer-v1",
+    "cards": {
+      "knight": 0.00788,
+      "monopoly": 0,
+      "plenty": 1.55416
+    },
+    "commit_finish": {
+      "budget": 670,
+      "deep": true,
+      "knight": true,
+      "trade": true
+    },
+    "counteroffer": {
+      "breadth": 0,
+      "counter": 2,
+      "risk": 0.3,
+      "urgency": 0.1
+    },
+    "experiment": "https://github.com/ltwalsdorf/catanBot/blob/6e03e73ffb621157887a25adedabcd7ddc8eda2a/experiments/challenger-70-robust-evolution.json",
+    "monopoly": {
+      "conversion": 1.45536,
+      "denial": 0.82973,
+      "early": 1.62195,
+      "patience": 3.91876,
+      "surplus": 0.15845
+    },
+    "parameters": {
+      "army": 0.7981126,
+      "buy_value": 1.8662432,
+      "city_resources": 0.3416097,
+      "diversity": 1.2762725,
+      "production": 1.9129395,
+      "road_award": 0.4234426,
+      "road_reserve": 0.9155768,
+      "road_value": 0.9825945,
+      "robber": 0.4632402,
+      "trade": 0.8806976,
+      "trade_rival": 0.1920841
+    },
+    "snake": {
+      "city": 1.61618,
+      "floor": 0.07579,
+      "forecast": 1.25084,
+      "port": 0.28155,
+      "road": 0.05037,
+      "synergy": 0.46095
+    },
+    "trade_defense": {
+      "immediate_threat": 0,
+      "loss": 14,
+      "opponent": 0,
+      "own_build": 0,
+      "reserve": 0
+    },
+    "trade_premium": {
+      "minimum": 1.08527,
+      "opening": 2.31123,
+      "premium": 0.34115,
+      "protection": 1.58656,
+      "scarcity": 0.90677
+    },
+    "winning_offer": {
+      "max_pay": 3,
+      "min_close": 0.12
+    }
+  },
+  "incumbent_config_sha256": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+  "native": {
+    "candidate_actions": {
+      "accept": 32,
+      "action_edits": 6,
+      "action_menus": 10,
+      "bank": 78,
+      "buy": 87,
+      "city": 30,
+      "confirm": 54,
+      "counter": 26,
+      "discard": 20,
+      "end": 291,
+      "knight": 43,
+      "monopoly": 9,
+      "offer": 188,
+      "plenty": 4,
+      "reject": 89,
+      "road": 124,
+      "roads": 9,
+      "robber": 86,
+      "roll": 302,
+      "settlement": 66
+    },
+    "diagnostic_only": true,
+    "games": [
+      {
+        "candidate": 1,
+        "human": 0,
+        "seed": 23106000,
+        "steps": 389,
+        "winner": 1
+      },
+      {
+        "candidate": 2,
+        "human": 1,
+        "seed": 23106001,
+        "steps": 373,
+        "winner": 0
+      },
+      {
+        "candidate": 3,
+        "human": 2,
+        "seed": 23106002,
+        "steps": 319,
+        "winner": 1
+      },
+      {
+        "candidate": 0,
+        "human": 3,
+        "seed": 23106003,
+        "steps": 257,
+        "winner": 2
+      },
+      {
+        "candidate": 1,
+        "human": 0,
+        "seed": 23106004,
+        "steps": 663,
+        "winner": 1
+      },
+      {
+        "candidate": 2,
+        "human": 1,
+        "seed": 23106005,
+        "steps": 245,
+        "winner": 0
+      },
+      {
+        "candidate": 3,
+        "human": 2,
+        "seed": 23106006,
+        "steps": 364,
+        "winner": 3
+      },
+      {
+        "candidate": 0,
+        "human": 3,
+        "seed": 23106007,
+        "steps": 330,
+        "winner": 0
+      },
+      {
+        "candidate": 1,
+        "human": 0,
+        "seed": 23106008,
+        "steps": 406,
+        "winner": 1
+      },
+      {
+        "candidate": 2,
+        "human": 1,
+        "seed": 23106009,
+        "steps": 432,
+        "winner": 2
+      },
+      {
+        "candidate": 3,
+        "human": 2,
+        "seed": 23106010,
+        "steps": 384,
+        "winner": 3
+      },
+      {
+        "candidate": 0,
+        "human": 3,
+        "seed": 23106011,
+        "steps": 384,
+        "winner": 0
+      },
+      {
+        "candidate": 1,
+        "human": 0,
+        "seed": 23106012,
+        "steps": 492,
+        "winner": 1
+      },
+      {
+        "candidate": 2,
+        "human": 1,
+        "seed": 23106013,
+        "steps": 433,
+        "winner": 3
+      },
+      {
+        "candidate": 3,
+        "human": 2,
+        "seed": 23106014,
+        "steps": 437,
+        "winner": 3
+      },
+      {
+        "candidate": 0,
+        "human": 3,
+        "seed": 23106015,
+        "steps": 238,
+        "winner": 0
+      }
+    ],
+    "model_bytes": 1173
+  },
+  "objective": "Validate frozen card-age posterior on actual rival points and train robber ordering.",
+  "pages_revision": "884c4c9a7774411980fe3a99221a5808390ea878",
+  "pages_tree": "280b5f8668720f7260e185833a8d4686a4a2ff4a",
+  "raw_board_data": "challenger-211-joint-hidden-points.boards.json.gz",
+  "raw_board_sha256": "d30ed6cf0d68b2948fc3f12f5e4a0e6d656b9c0920231f05f8c257f752d1ce34",
+  "ruleset": "classic-knight-preroll-v1",
+  "simulator_sha256": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+  "strong_opponents": [
+    "planning-robust-evolution-70",
+    "graph-imitation",
+    "planning"
+  ],
+  "units": {
+    "failures": 0,
+    "run": 788,
+    "skipped": 1
+  }
+}
