@@ -1,0 +1,1165 @@
+{
+  "experiment": 221,
+  "diagnostic_only": true,
+  "seed": 24047000,
+  "boards": 48,
+  "revision": "aa71091f687884dc502a0873014c4f447328495e",
+  "ruleset": "classic-knight-preroll-v1",
+  "incumbent": "planning-robust-evolution-70",
+  "incumbent_sha256": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+  "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+  "simulator_sha256": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+  "design": "One fixed live focal policy, all four seats and balanced rival orders. Ordinary and conservative rival versions share starting seeds, not subsequent dice realizations. Frozen whole-game diagnostic, no policy tuning or release decision. Main-end snapshots only; terminating laps are censored rather than imputed. Turn resource balance is exact by source and expense. Funded and one-bank classification accounts for current legal sites, pieces, bank stock and exact payments; no causal claim about end decisions or resource flows. Grouped retrospectively by opponent who won.",
+  "rivals": [
+    "planning-robust-evolution-70",
+    "graph-imitation",
+    "planning"
+  ],
+  "paired": {
+    "lost_to_incumbent/lost_to_incumbent": 29,
+    "won/won": 39,
+    "lost_to_incumbent/won": 21,
+    "won/lost_to_incumbent": 23,
+    "lost_to_incumbent/lost_to_graph": 13,
+    "won/lost_to_frozen": 10,
+    "lost_to_graph/lost_to_incumbent": 6,
+    "lost_to_frozen/lost_to_incumbent": 4,
+    "lost_to_incumbent/lost_to_frozen": 10,
+    "lost_to_frozen/won": 2,
+    "won/lost_to_graph": 10,
+    "lost_to_graph/won": 4,
+    "lost_to_frozen/lost_to_frozen": 14,
+    "lost_to_graph/lost_to_graph": 3,
+    "lost_to_graph/lost_to_frozen": 2,
+    "lost_to_frozen/lost_to_graph": 2
+  },
+  "raw": {
+    "path": "experiments/challenger-221-loss-paths.boards.json.gz",
+    "sha256": "bbf89dd083b86eafde9293e62a04c64080a70bfb0f15fb185e28921c3728dd07"
+  },
+  "results": {
+    "ordinary": {
+      "lost_to_frozen": {
+        "games": 22,
+        "boards": 14,
+        "ends": {
+          "multiple_cards": 369,
+          "no_build:multiple_cards": 311,
+          "one_card": 47,
+          "no_build:one_card": 39,
+          "no_sites": 6,
+          "no_build:no_sites": 4
+        },
+        "late": {
+          "one_card": 5,
+          "multiple_cards": 17,
+          "no_sites": 2
+        },
+        "flow": {
+          "setup": 63,
+          "dice": 1233,
+          "trade": 100,
+          "robber": -42,
+          "road": -262,
+          "settlement": -196,
+          "bank": -229,
+          "buy": -300,
+          "discard": -134,
+          "city": -105,
+          "development": 18
+        },
+        "trades": {
+          "deals": 113,
+          "premium": 62
+        },
+        "winner_moves": {
+          "city": 7,
+          "settlement": 9,
+          "buy": 4,
+          "road": 1,
+          "knight": 1
+        },
+        "final_true": {
+          "8": 4,
+          "5": 1,
+          "9": 3,
+          "4": 3,
+          "6": 5,
+          "7": 6
+        },
+        "snapshots": {
+          "6": {
+            "n": 22,
+            "public_gap": {
+              "4": 1,
+              "-2": 7,
+              "-1": 1,
+              "2": 2,
+              "1": 2,
+              "0": 9
+            },
+            "structures": {
+              "5": 1,
+              "2": 9,
+              "3": 10,
+              "4": 2
+            },
+            "no_connected_site": 11
+          },
+          "10": {
+            "n": 22,
+            "public_gap": {
+              "2": 3,
+              "-1": 5,
+              "-2": 8,
+              "1": 2,
+              "0": 3,
+              "-3": 1
+            },
+            "structures": {
+              "5": 3,
+              "3": 9,
+              "4": 5,
+              "2": 4,
+              "6": 1
+            },
+            "no_connected_site": 11
+          },
+          "14": {
+            "n": 22,
+            "public_gap": {
+              "1": 3,
+              "-2": 9,
+              "-3": 1,
+              "-1": 2,
+              "2": 2,
+              "0": 2,
+              "-4": 3
+            },
+            "structures": {
+              "5": 5,
+              "3": 5,
+              "4": 7,
+              "6": 2,
+              "2": 2,
+              "8": 1
+            },
+            "no_connected_site": 10
+          }
+        },
+        "first_purchase_by_lap": {
+          "road": {
+            "6": 20,
+            "10": 21,
+            "14": 21
+          },
+          "settlement": {
+            "6": 10,
+            "10": 14,
+            "14": 18
+          },
+          "city": {
+            "6": 3,
+            "10": 6,
+            "14": 8
+          },
+          "buy": {
+            "6": 16,
+            "10": 20,
+            "14": 22
+          }
+        }
+      },
+      "lost_to_graph": {
+        "games": 15,
+        "boards": 10,
+        "ends": {
+          "multiple_cards": 260,
+          "no_build:multiple_cards": 217,
+          "one_card": 29,
+          "no_build:one_card": 25,
+          "no_sites": 21,
+          "no_build:no_sites": 19
+        },
+        "late": {
+          "multiple_cards": 37,
+          "no_sites": 8,
+          "one_card": 1
+        },
+        "flow": {
+          "setup": 43,
+          "road": -164,
+          "dice": 893,
+          "robber": -17,
+          "bank": -188,
+          "settlement": -128,
+          "buy": -252,
+          "trade": 67,
+          "city": -105,
+          "discard": -89,
+          "development": 29
+        },
+        "trades": {
+          "deals": 92,
+          "premium": 42
+        },
+        "winner_moves": {
+          "buy": 4,
+          "settlement": 8,
+          "city": 3
+        },
+        "final_true": {
+          "9": 3,
+          "6": 2,
+          "5": 3,
+          "8": 4,
+          "7": 3
+        },
+        "snapshots": {
+          "6": {
+            "n": 15,
+            "public_gap": {
+              "-2": 4,
+              "0": 5,
+              "-1": 5,
+              "1": 1
+            },
+            "structures": {
+              "3": 8,
+              "4": 1,
+              "2": 6
+            },
+            "no_connected_site": 4
+          },
+          "10": {
+            "n": 15,
+            "public_gap": {
+              "-1": 3,
+              "1": 3,
+              "-4": 3,
+              "0": 2,
+              "-3": 1,
+              "-2": 3
+            },
+            "structures": {
+              "4": 7,
+              "3": 4,
+              "5": 1,
+              "2": 3
+            },
+            "no_connected_site": 8
+          },
+          "14": {
+            "n": 14,
+            "public_gap": {
+              "0": 4,
+              "4": 1,
+              "-2": 2,
+              "2": 3,
+              "-3": 2,
+              "-1": 1,
+              "1": 1
+            },
+            "structures": {
+              "5": 4,
+              "4": 5,
+              "6": 2,
+              "3": 3
+            },
+            "no_connected_site": 6
+          }
+        },
+        "first_purchase_by_lap": {
+          "road": {
+            "6": 13,
+            "10": 15,
+            "14": 15
+          },
+          "settlement": {
+            "6": 7,
+            "10": 9,
+            "14": 12
+          },
+          "city": {
+            "6": 3,
+            "10": 4,
+            "14": 8
+          },
+          "buy": {
+            "6": 11,
+            "10": 14,
+            "14": 15
+          }
+        }
+      },
+      "lost_to_incumbent": {
+        "games": 73,
+        "boards": 42,
+        "ends": {
+          "multiple_cards": 1068,
+          "no_build:multiple_cards": 898,
+          "one_card": 137,
+          "no_build:one_card": 134,
+          "no_sites": 28,
+          "no_build:no_sites": 20
+        },
+        "late": {
+          "multiple_cards": 68,
+          "one_card": 6,
+          "no_sites": 3
+        },
+        "flow": {
+          "setup": 207,
+          "robber": -32,
+          "dice": 3438,
+          "trade": 327,
+          "bank": -696,
+          "road": -696,
+          "buy": -1059,
+          "development": -17,
+          "city": -310,
+          "settlement": -496,
+          "discard": -265
+        },
+        "trades": {
+          "deals": 410,
+          "premium": 201
+        },
+        "winner_moves": {
+          "road": 22,
+          "city": 23,
+          "buy": 7,
+          "settlement": 18,
+          "knight": 3
+        },
+        "final_true": {
+          "5": 9,
+          "9": 6,
+          "8": 14,
+          "6": 15,
+          "4": 9,
+          "7": 16,
+          "3": 2,
+          "2": 2
+        },
+        "snapshots": {
+          "6": {
+            "n": 73,
+            "public_gap": {
+              "-1": 17,
+              "-3": 7,
+              "0": 21,
+              "2": 3,
+              "-2": 16,
+              "3": 1,
+              "1": 8
+            },
+            "structures": {
+              "2": 37,
+              "3": 31,
+              "4": 5
+            },
+            "no_connected_site": 39
+          },
+          "10": {
+            "n": 72,
+            "public_gap": {
+              "0": 15,
+              "-2": 15,
+              "2": 5,
+              "-1": 12,
+              "1": 9,
+              "3": 1,
+              "-4": 5,
+              "-3": 10
+            },
+            "structures": {
+              "2": 21,
+              "4": 26,
+              "3": 22,
+              "6": 1,
+              "5": 2
+            },
+            "no_connected_site": 30
+          },
+          "14": {
+            "n": 59,
+            "public_gap": {
+              "-3": 13,
+              "1": 5,
+              "-2": 13,
+              "-5": 2,
+              "-1": 8,
+              "4": 2,
+              "-4": 9,
+              "0": 6,
+              "2": 1
+            },
+            "structures": {
+              "4": 26,
+              "6": 3,
+              "5": 12,
+              "2": 10,
+              "3": 7,
+              "7": 1
+            },
+            "no_connected_site": 31
+          }
+        },
+        "first_purchase_by_lap": {
+          "road": {
+            "6": 62,
+            "10": 70,
+            "14": 73
+          },
+          "settlement": {
+            "6": 27,
+            "10": 41,
+            "14": 56
+          },
+          "city": {
+            "6": 10,
+            "10": 24,
+            "14": 29
+          },
+          "buy": {
+            "6": 59,
+            "10": 70,
+            "14": 73
+          }
+        }
+      },
+      "won": {
+        "games": 82,
+        "boards": 47,
+        "ends": {
+          "multiple_cards": 1205,
+          "no_build:multiple_cards": 919,
+          "one_card": 147,
+          "no_build:one_card": 137,
+          "no_sites": 47,
+          "no_build:no_sites": 37
+        },
+        "late": {
+          "multiple_cards": 227,
+          "one_card": 25,
+          "no_sites": 23
+        },
+        "flow": {
+          "setup": 233,
+          "robber": -163,
+          "dice": 5299,
+          "trade": 346,
+          "road": -964,
+          "bank": -1060,
+          "settlement": -884,
+          "buy": -1386,
+          "city": -875,
+          "development": 165,
+          "discard": -382
+        },
+        "trades": {
+          "deals": 432,
+          "premium": 217
+        },
+        "winner_moves": {
+          "road": 14,
+          "city": 35,
+          "settlement": 20,
+          "buy": 10,
+          "knight": 3
+        },
+        "final_true": {
+          "10": 80,
+          "11": 2
+        },
+        "snapshots": {
+          "6": {
+            "n": 82,
+            "public_gap": {
+              "0": 35,
+              "-1": 20,
+              "1": 11,
+              "-2": 6,
+              "2": 5,
+              "3": 4,
+              "-3": 1
+            },
+            "structures": {
+              "3": 43,
+              "4": 17,
+              "2": 18,
+              "6": 2,
+              "5": 2
+            },
+            "no_connected_site": 40
+          },
+          "10": {
+            "n": 81,
+            "public_gap": {
+              "1": 11,
+              "0": 25,
+              "-1": 10,
+              "2": 12,
+              "-2": 12,
+              "-3": 3,
+              "4": 1,
+              "3": 6,
+              "-4": 1
+            },
+            "structures": {
+              "5": 26,
+              "3": 18,
+              "4": 26,
+              "2": 5,
+              "6": 6
+            },
+            "no_connected_site": 41
+          },
+          "14": {
+            "n": 65,
+            "public_gap": {
+              "-1": 10,
+              "0": 13,
+              "3": 8,
+              "1": 9,
+              "-2": 6,
+              "-3": 3,
+              "2": 14,
+              "4": 2
+            },
+            "structures": {
+              "6": 17,
+              "4": 15,
+              "5": 23,
+              "3": 5,
+              "7": 5
+            },
+            "no_connected_site": 37
+          }
+        },
+        "first_purchase_by_lap": {
+          "road": {
+            "6": 79,
+            "10": 80,
+            "14": 81
+          },
+          "settlement": {
+            "6": 46,
+            "10": 66,
+            "14": 78
+          },
+          "city": {
+            "6": 27,
+            "10": 42,
+            "14": 59
+          },
+          "buy": {
+            "6": 72,
+            "10": 80,
+            "14": 82
+          }
+        }
+      }
+    },
+    "conservative": {
+      "lost_to_frozen": {
+        "games": 36,
+        "boards": 17,
+        "ends": {
+          "multiple_cards": 589,
+          "no_build:multiple_cards": 483,
+          "one_card": 100,
+          "no_build:one_card": 95,
+          "no_sites": 33,
+          "no_build:no_sites": 28
+        },
+        "late": {
+          "multiple_cards": 40,
+          "no_sites": 9,
+          "one_card": 3
+        },
+        "flow": {
+          "setup": 100,
+          "road": -370,
+          "robber": -23,
+          "dice": 2101,
+          "trade": 0,
+          "buy": -534,
+          "bank": -404,
+          "settlement": -292,
+          "city": -225,
+          "discard": -198,
+          "development": 49
+        },
+        "trades": {
+          "deals": 125,
+          "premium": 0
+        },
+        "winner_moves": {
+          "settlement": 10,
+          "knight": 5,
+          "road": 3,
+          "buy": 7,
+          "city": 11
+        },
+        "final_true": {
+          "6": 10,
+          "9": 5,
+          "7": 10,
+          "8": 7,
+          "5": 4
+        },
+        "snapshots": {
+          "6": {
+            "n": 36,
+            "public_gap": {
+              "1": 8,
+              "-1": 5,
+              "-3": 2,
+              "-2": 6,
+              "0": 15
+            },
+            "structures": {
+              "4": 5,
+              "2": 17,
+              "3": 14
+            },
+            "no_connected_site": 19
+          },
+          "10": {
+            "n": 36,
+            "public_gap": {
+              "2": 3,
+              "-2": 14,
+              "-3": 6,
+              "0": 4,
+              "1": 3,
+              "-1": 4,
+              "3": 1,
+              "-4": 1
+            },
+            "structures": {
+              "5": 1,
+              "4": 10,
+              "3": 19,
+              "2": 6
+            },
+            "no_connected_site": 16
+          },
+          "14": {
+            "n": 36,
+            "public_gap": {
+              "4": 1,
+              "0": 3,
+              "-4": 5,
+              "1": 3,
+              "-2": 5,
+              "2": 2,
+              "-1": 10,
+              "-3": 5,
+              "3": 2
+            },
+            "structures": {
+              "6": 1,
+              "4": 13,
+              "3": 11,
+              "5": 11
+            },
+            "no_connected_site": 18
+          }
+        },
+        "first_purchase_by_lap": {
+          "road": {
+            "6": 31,
+            "10": 33,
+            "14": 34
+          },
+          "settlement": {
+            "6": 15,
+            "10": 24,
+            "14": 31
+          },
+          "city": {
+            "6": 6,
+            "10": 10,
+            "14": 18
+          },
+          "buy": {
+            "6": 29,
+            "10": 32,
+            "14": 33
+          }
+        }
+      },
+      "lost_to_graph": {
+        "games": 28,
+        "boards": 18,
+        "ends": {
+          "multiple_cards": 472,
+          "no_build:multiple_cards": 397,
+          "one_card": 48,
+          "no_build:one_card": 45,
+          "no_sites": 9,
+          "no_build:no_sites": 7
+        },
+        "late": {
+          "multiple_cards": 40,
+          "one_card": 3
+        },
+        "flow": {
+          "setup": 80,
+          "trade": 0,
+          "dice": 1548,
+          "robber": 11,
+          "buy": -432,
+          "development": 48,
+          "road": -268,
+          "bank": -321,
+          "discard": -142,
+          "city": -185,
+          "settlement": -180
+        },
+        "trades": {
+          "deals": 97,
+          "premium": 0
+        },
+        "winner_moves": {
+          "settlement": 16,
+          "city": 5,
+          "buy": 6,
+          "road": 1
+        },
+        "final_true": {
+          "3": 1,
+          "7": 6,
+          "8": 4,
+          "5": 5,
+          "9": 4,
+          "6": 4,
+          "4": 4
+        },
+        "snapshots": {
+          "6": {
+            "n": 28,
+            "public_gap": {
+              "-2": 6,
+              "1": 3,
+              "0": 10,
+              "-1": 8,
+              "2": 1
+            },
+            "structures": {
+              "2": 15,
+              "3": 11,
+              "4": 2
+            },
+            "no_connected_site": 12
+          },
+          "10": {
+            "n": 28,
+            "public_gap": {
+              "-4": 3,
+              "3": 1,
+              "-1": 6,
+              "1": 4,
+              "-2": 6,
+              "0": 4,
+              "-5": 2,
+              "-3": 2
+            },
+            "structures": {
+              "2": 9,
+              "3": 9,
+              "5": 3,
+              "4": 7
+            },
+            "no_connected_site": 12
+          },
+          "14": {
+            "n": 22,
+            "public_gap": {
+              "-4": 4,
+              "0": 4,
+              "-2": 5,
+              "1": 1,
+              "-3": 3,
+              "-1": 5
+            },
+            "structures": {
+              "3": 9,
+              "2": 3,
+              "4": 4,
+              "6": 3,
+              "5": 3
+            },
+            "no_connected_site": 11
+          }
+        },
+        "first_purchase_by_lap": {
+          "road": {
+            "6": 25,
+            "10": 27,
+            "14": 28
+          },
+          "settlement": {
+            "6": 8,
+            "10": 15,
+            "14": 19
+          },
+          "city": {
+            "6": 6,
+            "10": 11,
+            "14": 14
+          },
+          "buy": {
+            "6": 21,
+            "10": 25,
+            "14": 27
+          }
+        }
+      },
+      "lost_to_incumbent": {
+        "games": 62,
+        "boards": 38,
+        "ends": {
+          "multiple_cards": 1048,
+          "no_build:multiple_cards": 895,
+          "one_card": 156,
+          "no_build:one_card": 146,
+          "no_sites": 10,
+          "no_build:no_sites": 6
+        },
+        "late": {
+          "multiple_cards": 61,
+          "one_card": 13,
+          "no_sites": 4
+        },
+        "flow": {
+          "setup": 179,
+          "robber": -31,
+          "dice": 3495,
+          "bank": -685,
+          "road": -600,
+          "trade": 0,
+          "buy": -963,
+          "discard": -265,
+          "settlement": -448,
+          "development": -24,
+          "city": -295
+        },
+        "trades": {
+          "deals": 215,
+          "premium": 0
+        },
+        "winner_moves": {
+          "road": 15,
+          "buy": 4,
+          "city": 20,
+          "settlement": 19,
+          "knight": 4
+        },
+        "final_true": {
+          "9": 10,
+          "6": 11,
+          "4": 5,
+          "7": 13,
+          "5": 11,
+          "8": 9,
+          "3": 3
+        },
+        "snapshots": {
+          "6": {
+            "n": 62,
+            "public_gap": {
+              "-1": 22,
+              "-2": 10,
+              "1": 4,
+              "0": 20,
+              "2": 2,
+              "-3": 4
+            },
+            "structures": {
+              "2": 31,
+              "4": 3,
+              "3": 28
+            },
+            "no_connected_site": 25
+          },
+          "10": {
+            "n": 60,
+            "public_gap": {
+              "-2": 18,
+              "-1": 12,
+              "3": 4,
+              "2": 3,
+              "-3": 5,
+              "-4": 2,
+              "0": 11,
+              "1": 5
+            },
+            "structures": {
+              "2": 16,
+              "3": 23,
+              "5": 4,
+              "4": 17
+            },
+            "no_connected_site": 27
+          },
+          "14": {
+            "n": 57,
+            "public_gap": {
+              "-4": 5,
+              "-1": 15,
+              "5": 1,
+              "-2": 8,
+              "-3": 11,
+              "2": 5,
+              "3": 1,
+              "0": 7,
+              "1": 2,
+              "-5": 2
+            },
+            "structures": {
+              "2": 8,
+              "4": 17,
+              "5": 14,
+              "3": 17,
+              "7": 1
+            },
+            "no_connected_site": 28
+          }
+        },
+        "first_purchase_by_lap": {
+          "road": {
+            "6": 53,
+            "10": 58,
+            "14": 62
+          },
+          "settlement": {
+            "6": 25,
+            "10": 37,
+            "14": 48
+          },
+          "city": {
+            "6": 6,
+            "10": 13,
+            "14": 21
+          },
+          "buy": {
+            "6": 53,
+            "10": 56,
+            "14": 59
+          }
+        }
+      },
+      "won": {
+        "games": 66,
+        "boards": 42,
+        "ends": {
+          "multiple_cards": 1101,
+          "no_build:multiple_cards": 866,
+          "one_card": 117,
+          "no_build:one_card": 110,
+          "no_sites": 22,
+          "no_build:no_sites": 13
+        },
+        "late": {
+          "multiple_cards": 176,
+          "one_card": 28,
+          "no_sites": 7
+        },
+        "flow": {
+          "setup": 187,
+          "robber": -78,
+          "dice": 4530,
+          "bank": -917,
+          "road": -760,
+          "trade": -16,
+          "settlement": -684,
+          "city": -695,
+          "discard": -283,
+          "buy": -1134,
+          "development": 118
+        },
+        "trades": {
+          "deals": 245,
+          "premium": 0
+        },
+        "winner_moves": {
+          "road": 13,
+          "settlement": 23,
+          "buy": 5,
+          "city": 21,
+          "knight": 4
+        },
+        "final_true": {
+          "10": 63,
+          "11": 3
+        },
+        "snapshots": {
+          "6": {
+            "n": 66,
+            "public_gap": {
+              "0": 28,
+              "1": 14,
+              "2": 3,
+              "-1": 13,
+              "-2": 3,
+              "-3": 3,
+              "3": 1,
+              "-4": 1
+            },
+            "structures": {
+              "3": 32,
+              "4": 7,
+              "2": 26,
+              "5": 1
+            },
+            "no_connected_site": 30
+          },
+          "10": {
+            "n": 65,
+            "public_gap": {
+              "1": 15,
+              "4": 2,
+              "2": 7,
+              "0": 14,
+              "3": 3,
+              "-2": 11,
+              "-3": 2,
+              "-1": 11
+            },
+            "structures": {
+              "4": 20,
+              "7": 1,
+              "3": 24,
+              "2": 7,
+              "6": 3,
+              "5": 10
+            },
+            "no_connected_site": 28
+          },
+          "14": {
+            "n": 61,
+            "public_gap": {
+              "-2": 6,
+              "2": 10,
+              "0": 9,
+              "4": 2,
+              "-3": 6,
+              "-1": 9,
+              "3": 6,
+              "1": 10,
+              "5": 1,
+              "-4": 2
+            },
+            "structures": {
+              "4": 15,
+              "5": 16,
+              "7": 4,
+              "2": 3,
+              "8": 1,
+              "3": 12,
+              "6": 10
+            },
+            "no_connected_site": 27
+          }
+        },
+        "first_purchase_by_lap": {
+          "road": {
+            "6": 58,
+            "10": 64,
+            "14": 64
+          },
+          "settlement": {
+            "6": 26,
+            "10": 48,
+            "14": 56
+          },
+          "city": {
+            "6": 17,
+            "10": 34,
+            "14": 43
+          },
+          "buy": {
+            "6": 56,
+            "10": 60,
+            "14": 64
+          }
+        }
+      }
+    }
+  },
+  "priorities": {
+    "conservative": {
+      "observed_turn_ends": 3705,
+      "funded": 0,
+      "bank_then_point": 0,
+      "cohorts": {
+        "won": {
+          "games": 66,
+          "final_8_or_more": 66,
+          "observed_own_end_6": 66,
+          "structure_vp_sum_end_6": 181,
+          "public_gap_sum_end_6": -9,
+          "paid_city_by_6": 17,
+          "paid_settlement_by_6": 26
+        },
+        "lost": {
+          "games": 126,
+          "final_8_or_more": 39,
+          "observed_own_end_6": 126,
+          "structure_vp_sum_end_6": 325,
+          "public_gap_sum_end_6": -76,
+          "paid_city_by_6": 18,
+          "paid_settlement_by_6": 48
+        },
+        "lost_to_incumbent": {
+          "games": 62,
+          "final_8_or_more": 19,
+          "observed_own_end_6": 62,
+          "structure_vp_sum_end_6": 158,
+          "public_gap_sum_end_6": -46,
+          "paid_city_by_6": 6,
+          "paid_settlement_by_6": 25
+        }
+      }
+    },
+    "ordinary": {
+      "observed_turn_ends": 3364,
+      "funded": 0,
+      "bank_then_point": 0,
+      "cohorts": {
+        "won": {
+          "games": 82,
+          "final_8_or_more": 82,
+          "observed_own_end_6": 82,
+          "structure_vp_sum_end_6": 255,
+          "public_gap_sum_end_6": -2,
+          "paid_city_by_6": 27,
+          "paid_settlement_by_6": 46
+        },
+        "lost": {
+          "games": 110,
+          "final_8_or_more": 34,
+          "observed_own_end_6": 110,
+          "structure_vp_sum_end_6": 288,
+          "public_gap_sum_end_6": -70,
+          "paid_city_by_6": 16,
+          "paid_settlement_by_6": 44
+        },
+        "lost_to_incumbent": {
+          "games": 73,
+          "final_8_or_more": 20,
+          "observed_own_end_6": 73,
+          "structure_vp_sum_end_6": 187,
+          "public_gap_sum_end_6": -53,
+          "paid_city_by_6": 10,
+          "paid_settlement_by_6": 27
+        }
+      }
+    }
+  },
+  "followup": "Deprioritize direct end-turn bank-for-point overrides in this matchup: zero legal opportunities in either full panel. More losses terminate before eight true points than at or above eight; investigate early main-turn city/settlement conversion on fresh boards with same-state counterfactuals and a matched control. Early gaps are retrospective and can reflect dice luck, not a proven policy defect."
+}
