@@ -1,0 +1,426 @@
+{
+  "candidate": null,
+  "decision": "reject: held action-effect gate",
+  "design": "Sample one ordinary menu uniformly per focal game, alternative uniformly among close exact legal target/victim choices. Branch paired IID dice two times only to 8 turns; label difference in paid city/settlement count minus visible-score-weighted opposing builds. Match a nested control with scalar builder propensity and generic blockade, against resource-specific deficit/posterior features. This approximates a local rollout contrast, not a terminal value model. Held rich MSE must beat zero and nested controls by .001 in both regimes.",
+  "diagnostic_candidate": {
+    "architecture": "planning-recipe-denial-v1",
+    "cards": {
+      "knight": 0.00788,
+      "monopoly": 0,
+      "plenty": 1.55416
+    },
+    "commit_finish": {
+      "budget": 670,
+      "deep": true,
+      "knight": true,
+      "trade": true
+    },
+    "counteroffer": {
+      "breadth": 0,
+      "counter": 2,
+      "risk": 0.3,
+      "urgency": 0.1
+    },
+    "experiment": "https://github.com/ltwalsdorf/catanBot/blob/6e03e73ffb621157887a25adedabcd7ddc8eda2a/experiments/challenger-70-robust-evolution.json",
+    "monopoly": {
+      "conversion": 1.45536,
+      "denial": 0.82973,
+      "early": 1.62195,
+      "patience": 3.91876,
+      "surplus": 0.15845
+    },
+    "parameters": {
+      "army": 0.7981126,
+      "buy_value": 1.8662432,
+      "city_resources": 0.3416097,
+      "diversity": 1.2762725,
+      "production": 1.9129395,
+      "road_award": 0.4234426,
+      "road_reserve": 0.9155768,
+      "road_value": 0.9825945,
+      "robber": 0.4632402,
+      "trade": 0.8806976,
+      "trade_rival": 0.1920841
+    },
+    "recipe_denial": {
+      "forecast": [
+        -2.48947039,
+        0.11036056,
+        0.88380123,
+        0.13688219,
+        0.05891263,
+        0.04619706,
+        0.63807418,
+        0.19611161,
+        1.1561693,
+        -0.22596091,
+        -0.55948461,
+        0.24765486,
+        0.56274704,
+        2.00211281,
+        1.10503787,
+        0.17353263,
+        0.36484166
+      ],
+      "gain": 16.0,
+      "weights": [
+        0.08685818,
+        0.0,
+        0.0043601,
+        -0.00672719,
+        0.0,
+        0.09453564,
+        0.13386482,
+        -0.11026165,
+        0.0,
+        1.122329,
+        -0.30628596
+      ]
+    },
+    "snake": {
+      "city": 1.61618,
+      "floor": 0.07579,
+      "forecast": 1.25084,
+      "port": 0.28155,
+      "road": 0.05037,
+      "synergy": 0.46095
+    },
+    "trade_defense": {
+      "immediate_threat": 0,
+      "loss": 14,
+      "opponent": 0,
+      "own_build": 0,
+      "reserve": 0
+    },
+    "trade_premium": {
+      "minimum": 1.08527,
+      "opening": 2.31123,
+      "premium": 0.34115,
+      "protection": 1.58656,
+      "scarcity": 0.90677
+    },
+    "winning_offer": {
+      "max_pay": 3,
+      "min_close": 0.12
+    }
+  },
+  "docs_tree": "280b5f8668720f7260e185833a8d4686a4a2ff4a",
+  "experiment": 201,
+  "features_full": [
+    "raw",
+    "own_denied",
+    "rival_denied",
+    "predicted_builder_denied",
+    "steal",
+    "victim_cards",
+    "victim_predicted_build",
+    "rich_recipe_bottleneck",
+    "own_recipe_bottleneck",
+    "victim_stolen_recipe",
+    "own_stolen_recipe"
+  ],
+  "features_short": [
+    "raw",
+    "own_denied",
+    "rival_denied",
+    "predicted_builder_denied",
+    "steal",
+    "victim_cards",
+    "victim_predicted_build"
+  ],
+  "forecast": [
+    -2.48947039,
+    0.11036056,
+    0.88380123,
+    0.13688219,
+    0.05891263,
+    0.04619706,
+    0.63807418,
+    0.19611161,
+    1.1561693,
+    -0.22596091,
+    -0.55948461,
+    0.24765486,
+    0.56274704,
+    2.00211281,
+    1.10503787,
+    0.17353263,
+    0.36484166
+  ],
+  "forecast_file_sha256": "1205b1ac63413821608003b2c3114f1c958ca4f2ffaaef3af29def8af9422d69",
+  "gains": [
+    4.0,
+    9.0,
+    16.0
+  ],
+  "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+  "held_quality": {
+    "mixed": {
+      "full": {
+        "informative": 36,
+        "mse": 0.06037972278784573,
+        "n": 68,
+        "null_mse": 0.06750408496732026,
+        "sign_correct": 21
+      },
+      "short": {
+        "informative": 36,
+        "mse": 0.06446737210712067,
+        "n": 68,
+        "null_mse": 0.06750408496732026,
+        "sign_correct": 17
+      }
+    },
+    "strict": {
+      "full": {
+        "informative": 33,
+        "mse": 0.0570135851858634,
+        "n": 72,
+        "null_mse": 0.05620756172839506,
+        "sign_correct": 16
+      },
+      "short": {
+        "informative": 33,
+        "mse": 0.06188823589537794,
+        "n": 72,
+        "null_mse": 0.05620756172839506,
+        "sign_correct": 18
+      }
+    }
+  },
+  "horizon": 8,
+  "incumbent": "planning-robust-evolution-70",
+  "incumbent_config_sha256": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+  "objective": "Train a short-horizon action-effect correction on paired intervened robber choices.",
+  "pages_revision": "6f7ff1482e839b6644e0851dedccdeeb859d6dc1",
+  "panels": {
+    "conservative": [
+      22071000,
+      108,
+      "conservative"
+    ],
+    "fit_mixed": [
+      22052000,
+      24,
+      "strong"
+    ],
+    "fit_strict": [
+      22053000,
+      18,
+      "conservative"
+    ],
+    "mirror": [
+      22081000,
+      256,
+      "mirror"
+    ],
+    "screen": [
+      22061000,
+      108,
+      "strong"
+    ],
+    "strong": [
+      22091000,
+      756,
+      "strong"
+    ]
+  },
+  "raw_archive": {
+    "path": "challenger-201-recipe-denial.boards.json.gz",
+    "sha256": "60d0d584ce67c0933c3315ccf5019f59af4a2f9f68ecde48b947cd10bb1532c1"
+  },
+  "ruleset": "classic-knight-preroll-v1",
+  "samples": {
+    "fit_labels": [
+      22047000,
+      66
+    ],
+    "held_labels": [
+      22049000,
+      36
+    ],
+    "pilot": [
+      22051000,
+      24
+    ]
+  },
+  "simulator_sha256": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+  "strong_opponents": [
+    "planning-robust-evolution-70",
+    "graph-imitation",
+    "planning"
+  ],
+  "tapes": [
+    1052903793,
+    362204879
+  ],
+  "verification": {
+    "matched_cases": 403,
+    "native": {
+      "candidate_actions": {
+        "accept": 24,
+        "action_edits": 39,
+        "action_menus": 107,
+        "bank": 112,
+        "buy": 84,
+        "city": 19,
+        "confirm": 50,
+        "counter": 37,
+        "discard": 16,
+        "end": 331,
+        "knight": 47,
+        "monopoly": 7,
+        "offer": 229,
+        "plenty": 7,
+        "reject": 74,
+        "road": 163,
+        "roads": 6,
+        "robber": 119,
+        "roll": 339,
+        "settlement": 78
+      },
+      "diagnostic_only": true,
+      "games": [
+        {
+          "candidate": 1,
+          "human": 0,
+          "seed": 22106000,
+          "steps": 464,
+          "winner": 1
+        },
+        {
+          "candidate": 2,
+          "human": 1,
+          "seed": 22106001,
+          "steps": 558,
+          "winner": 3
+        },
+        {
+          "candidate": 3,
+          "human": 2,
+          "seed": 22106002,
+          "steps": 380,
+          "winner": 0
+        },
+        {
+          "candidate": 0,
+          "human": 3,
+          "seed": 22106003,
+          "steps": 558,
+          "winner": 0
+        },
+        {
+          "candidate": 1,
+          "human": 0,
+          "seed": 22106004,
+          "steps": 404,
+          "winner": 2
+        },
+        {
+          "candidate": 2,
+          "human": 1,
+          "seed": 22106005,
+          "steps": 453,
+          "winner": 0
+        },
+        {
+          "candidate": 3,
+          "human": 2,
+          "seed": 22106006,
+          "steps": 463,
+          "winner": 3
+        },
+        {
+          "candidate": 0,
+          "human": 3,
+          "seed": 22106007,
+          "steps": 313,
+          "winner": 0
+        },
+        {
+          "candidate": 1,
+          "human": 0,
+          "seed": 22106008,
+          "steps": 275,
+          "winner": 1
+        },
+        {
+          "candidate": 2,
+          "human": 1,
+          "seed": 22106009,
+          "steps": 500,
+          "winner": 0
+        },
+        {
+          "candidate": 3,
+          "human": 2,
+          "seed": 22106010,
+          "steps": 378,
+          "winner": 3
+        },
+        {
+          "candidate": 0,
+          "human": 3,
+          "seed": 22106011,
+          "steps": 387,
+          "winner": 3
+        },
+        {
+          "candidate": 1,
+          "human": 0,
+          "seed": 22106012,
+          "steps": 587,
+          "winner": 2
+        },
+        {
+          "candidate": 2,
+          "human": 1,
+          "seed": 22106013,
+          "steps": 421,
+          "winner": 3
+        },
+        {
+          "candidate": 3,
+          "human": 2,
+          "seed": 22106014,
+          "steps": 518,
+          "winner": 3
+        },
+        {
+          "candidate": 0,
+          "human": 3,
+          "seed": 22106015,
+          "steps": 322,
+          "winner": 0
+        }
+      ],
+      "model_bytes": 1447
+    },
+    "skipped": 1,
+    "unit_tests": 764
+  },
+  "weights": [
+    [
+      0.08685818,
+      0.0,
+      0.0043601,
+      -0.00672719,
+      0.0,
+      0.09453564,
+      0.13386482,
+      -0.11026165,
+      0.0,
+      1.122329,
+      -0.30628596
+    ],
+    [
+      0.05940025,
+      0.0,
+      0.00594825,
+      -0.02160625,
+      0.0,
+      0.07789751,
+      0.18657053
+    ]
+  ]
+}
