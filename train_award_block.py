@@ -65,7 +65,7 @@ def pilot(incumbent,job):
         queued=bool(getattr(b,"cert_queue",()))
         a=b.choose(v)
         if v.seat==p and a.kind in ("end","road"):
-            menus={mode:menu(b,v,a,mode,queued) for mode in ("block","growth")}
+            menus={mode:menu(b,v,a,locked=queued,mode=mode) for mode in ("block","growth")}
             for w in WEIGHTS:
                 choices=[]
                 for options in menus.values():
