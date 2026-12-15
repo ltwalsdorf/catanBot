@@ -12,10 +12,13 @@
     "4.0": 0
   },
   "correction": {
+    "corrected_boards": "experiments/challenger-188-award-block-corrected-boards.json.gz",
+    "corrected_report": "experiments/challenger-188-award-block-corrected.json",
+    "corrected_result": "The corrected pilot measured 0, 1 and 1 contrasting trajectories at the three registered weights, below 12 of 96. No model reached fit or was released. The zero-edit original counts remain invalid.",
     "details": "The pilot passed mode and locked in the wrong order, so the lock guard suppressed the evaluated options. Do not interpret the recorded zero-edit counts as policy behavior. The separate opportunity replay and native smoke used the correct order and are not invalidated. No model was released.",
     "found_during": 189,
     "original_boards_preserved": true,
-    "status": "pilot contrast invalid; exact replay pending"
+    "status": "original pilot invalid; exact corrected replay complete"
   },
   "decision": "reject: insufficient frozen-position contrast",
   "design": "Only paid roads and end as incumbent actions. Compare own connected award progress with and without rival loss of an available extension. First require at least 12 of 96 frozen champion trajectories with candidate-versus-control action differences at a weight. Select by 75% ordinary and 25% strict matched fit gain, maximizing the worse of the two comparisons. Independent ordinary screen requires at least +1.5 percentage points. Strict diagnostic cannot rescue failure. Mirror and strong gates unchanged.",

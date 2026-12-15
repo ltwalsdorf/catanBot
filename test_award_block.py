@@ -1,7 +1,8 @@
 from types import SimpleNamespace
 import unittest
+from unittest.mock import patch
 from board import EDGES,INCIDENT,POINTS
-from planning_award_block import configure,menu,policy_metrics,reach
+from planning_award_block import AwardBlockBot, WinningOfferBot, configure, menu, policy_metrics, reach
 from simulator import Action,available_road_sites,longest_road
 
 
@@ -46,6 +47,56 @@ class AwardBlockTests(unittest.TestCase):
             v=SimpleNamespace(**{**dict(phase="main",turn=40,offer=None,scores=(4,6,7,8),seat=0),**updates})
             b=SimpleNamespace(last_certificate=(),last_winning_quote=())
             self.assertEqual(menu(b,v,a,l,"block"),())
+
+    def test_pilot_and_runtime_agree_on_unlocked_block_and_locked_twin(self):
+        import train_award_block as trainer
+
+        vs, es = chain(7)
+        buildings = [None] * len(POINTS)
+        roads = [None] * len(EDGES)
+        for e in es[:4]:
+            roads[e] = 1
+        for e in es[5:]:
+            roads[e] = 0
+        extension = es[4]
+        for vertex in vs[:5]:
+            for e in INCIDENT[vertex]:
+                if roads[e] is None and e != extension:
+                    roads[e] = 2
+        buildings[vs[-1]] = (0, 1)
+        anchor = Action("end")
+        alternate = Action("road", (extension,))
+        legal_roads = available_road_sites(tuple(buildings), tuple(roads), 0)
+        self.assertIn(extension, legal_roads)
+        v = SimpleNamespace(seat=0, buildings=tuple(buildings), roads=tuple(roads),
+                            actions=(anchor, *(Action("road", (e,)) for e in legal_roads)),
+                            road_award=None, scores=(5, 7, 4, 5), phase="main", offer=None, turn=40)
+        for locked in (False, True):
+            b = AwardBlockBot.__new__(AwardBlockBot)
+            b.cert_queue = (anchor,) if locked else ()
+            b.last_certificate = b.last_winning_quote = ()
+            b.block_turn = -1
+            b.score = lambda view, action, lengths: (0 if action == anchor
+                                                      else -1 if action == alternate else -3)
+            for mode in ("block", "growth"):
+                b.award_block = (mode, 2.)
+                self.assertEqual(bool(menu(b, v, anchor, locked=locked, mode=mode)), not locked)
+                with patch.object(WinningOfferBot, "choose", return_value=anchor):
+                    self.assertEqual(b.choose(v), alternate if not locked and mode == "block" else anchor)
+                b.block_turn = -1
+
+            def advance(action):
+                self.assertEqual(action, anchor)
+                g.winner = 0
+
+            g = SimpleNamespace(winner=None)
+            sim = SimpleNamespace(game=g, decision=lambda: (b, v), advance=advance)
+            # Freeze only the incumbent action and harness. Exercise the real menu.
+            with patch.object(b, "choose", return_value=anchor), \
+                 patch.object(trainer, "Simulation", return_value=sim), \
+                 patch.object(trainer.core, "seats_for", return_value=()):
+                row = trainer.pilot({}, (424204, 0, 0))
+            self.assertEqual(row[3]["2.0"], {"untouched" if locked else "joint_only": 1})
 
     def test_bad_controls_and_weight(self):
         self.assertEqual(configure({"mode":"block","weight":4.}),("block",4.))
