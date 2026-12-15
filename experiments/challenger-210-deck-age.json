@@ -1,0 +1,545 @@
+{
+  "calibration": {
+    "fit_mixed": {
+      "age": {
+        "actual": 0.2109851787271142,
+        "brier": 0.16235723099451194,
+        "count": 1147,
+        "nll": 0.501635165334124,
+        "predicted": 0.20461713762268555
+      },
+      "exchangeable": {
+        "actual": 0.2109851787271142,
+        "brier": 0.17911127222072354,
+        "count": 1147,
+        "nll": 0.5420863787737746,
+        "predicted": 0.27785250832565117
+      },
+      "uniform_hidden": {
+        "actual": 0.2109851787271142,
+        "brier": 0.16570128956038824,
+        "count": 1147,
+        "nll": 0.511711176446079,
+        "predicted": 0.21843346726475352
+      }
+    },
+    "fit_strict": {
+      "age": {
+        "actual": 0.20192307692307693,
+        "brier": 0.155511161535459,
+        "count": 728,
+        "nll": 0.4848308148394862,
+        "predicted": 0.19423745654252536
+      },
+      "exchangeable": {
+        "actual": 0.20192307692307693,
+        "brier": 0.1780339567359444,
+        "count": 728,
+        "nll": 0.5396981149870845,
+        "predicted": 0.2900408305944659
+      },
+      "uniform_hidden": {
+        "actual": 0.20192307692307693,
+        "brier": 0.1589686029899683,
+        "count": 728,
+        "nll": 0.4956616014984083,
+        "predicted": 0.21571794109086243
+      }
+    },
+    "held_mixed": {
+      "age": {
+        "actual": 0.21453590192644484,
+        "brier": 0.16339544200822353,
+        "count": 1142,
+        "nll": 0.502918799480572,
+        "predicted": 0.1974304297787427
+      },
+      "exchangeable": {
+        "actual": 0.21453590192644484,
+        "brier": 0.17499929111835913,
+        "count": 1142,
+        "nll": 0.5341618675703179,
+        "predicted": 0.2734737512132888
+      },
+      "uniform_hidden": {
+        "actual": 0.21453590192644484,
+        "brier": 0.16498459301350538,
+        "count": 1142,
+        "nll": 0.5095692704526759,
+        "predicted": 0.2140584441824401
+      }
+    },
+    "held_strict": {
+      "age": {
+        "actual": 0.19084967320261437,
+        "brier": 0.14763853754366998,
+        "count": 765,
+        "nll": 0.46502882360782716,
+        "predicted": 0.19613950196514657
+      },
+      "exchangeable": {
+        "actual": 0.19084967320261437,
+        "brier": 0.17594669702802684,
+        "count": 765,
+        "nll": 0.5359787417538643,
+        "predicted": 0.28624237120770973
+      },
+      "uniform_hidden": {
+        "actual": 0.19084967320261437,
+        "brier": 0.1533511618744524,
+        "count": 765,
+        "nll": 0.48368935784609907,
+        "predicted": 0.2184418457159841
+      }
+    }
+  },
+  "calibration_models": {
+    "age": [
+      0.75,
+      0.8
+    ],
+    "exchangeable": [
+      0.0,
+      0.0
+    ],
+    "uniform_hidden": [
+      1.5,
+      0.0
+    ]
+  },
+  "calibration_panels": {
+    "fit_mixed": [
+      22947000,
+      54,
+      "strong"
+    ],
+    "fit_strict": [
+      22948000,
+      36,
+      "conservative"
+    ],
+    "held_mixed": [
+      22949000,
+      54,
+      "strong"
+    ],
+    "held_strict": [
+      22950000,
+      36,
+      "conservative"
+    ]
+  },
+  "candidate": null,
+  "decision": "reject: aged policy did not beat both fit controls",
+  "design": "Use every actual focal purchase, label next point from simulator after purchase is selected, observe public buy/play events only for features, FIFO approximate retirement of oldest eligible unknown purchases, age clipped at five laps. Compare joint weighted placement of remaining point cards to exchangeable known-count and fitted hidden-slot-uniform models. Need lower held NLL than both controls separately in both regimes and at least .001 pooled improvement over best control before trying policy.",
+  "diagnostic_candidate": {
+    "architecture": "planning-deck-age-v1",
+    "cards": {
+      "knight": 0.00788,
+      "monopoly": 0,
+      "plenty": 1.55416
+    },
+    "commit_finish": {
+      "budget": 670,
+      "deep": true,
+      "knight": true,
+      "trade": true
+    },
+    "counteroffer": {
+      "breadth": 0,
+      "counter": 2,
+      "risk": 0.3,
+      "urgency": 0.1
+    },
+    "deck_age": {
+      "gain": 8.0,
+      "intercept": 0.75,
+      "slope": 0.8
+    },
+    "experiment": "https://github.com/ltwalsdorf/catanBot/blob/6e03e73ffb621157887a25adedabcd7ddc8eda2a/experiments/challenger-70-robust-evolution.json",
+    "monopoly": {
+      "conversion": 1.45536,
+      "denial": 0.82973,
+      "early": 1.62195,
+      "patience": 3.91876,
+      "surplus": 0.15845
+    },
+    "parameters": {
+      "army": 0.7981126,
+      "buy_value": 1.8662432,
+      "city_resources": 0.3416097,
+      "diversity": 1.2762725,
+      "production": 1.9129395,
+      "road_award": 0.4234426,
+      "road_reserve": 0.9155768,
+      "road_value": 0.9825945,
+      "robber": 0.4632402,
+      "trade": 0.8806976,
+      "trade_rival": 0.1920841
+    },
+    "snake": {
+      "city": 1.61618,
+      "floor": 0.07579,
+      "forecast": 1.25084,
+      "port": 0.28155,
+      "road": 0.05037,
+      "synergy": 0.46095
+    },
+    "trade_defense": {
+      "immediate_threat": 0,
+      "loss": 14,
+      "opponent": 0,
+      "own_build": 0,
+      "reserve": 0
+    },
+    "trade_premium": {
+      "minimum": 1.08527,
+      "opening": 2.31123,
+      "premium": 0.34115,
+      "protection": 1.58656,
+      "scarcity": 0.90677
+    },
+    "winning_offer": {
+      "max_pay": 3,
+      "min_close": 0.12
+    }
+  },
+  "experiment": 210,
+  "game_panels": {
+    "conservative": [
+      22971000,
+      108,
+      "conservative"
+    ],
+    "fit_mixed": [
+      22951000,
+      24,
+      "strong"
+    ],
+    "fit_strict": [
+      22952000,
+      18,
+      "conservative"
+    ],
+    "mirror": [
+      22981000,
+      256,
+      "mirror"
+    ],
+    "screen": [
+      22961000,
+      108,
+      "strong"
+    ],
+    "strong": [
+      22991000,
+      756,
+      "strong"
+    ]
+  },
+  "games_fit_mixed": {
+    "aged": {
+      "ci95": [
+        0.335,
+        0.49833333333333335
+      ],
+      "games": 96,
+      "mean_vp": 7.875,
+      "rate": 0.4166666666666667,
+      "unfinished": 0,
+      "wins": 40
+    },
+    "flat": {
+      "ci95": [
+        0.34642148961896635,
+        0.5077451770477003
+      ],
+      "games": 96,
+      "mean_vp": 7.916666666666667,
+      "rate": 0.4270833333333333,
+      "unfinished": 0,
+      "wins": 41
+    },
+    "incumbent": {
+      "ci95": [
+        0.3646022213434401,
+        0.5312311119898933
+      ],
+      "games": 96,
+      "mean_vp": 7.979166666666667,
+      "rate": 0.4479166666666667,
+      "unfinished": 0,
+      "wins": 43
+    }
+  },
+  "games_fit_strict": {
+    "aged": {
+      "ci95": [
+        0.19965761634446105,
+        0.3558979392110945
+      ],
+      "games": 72,
+      "mean_vp": 7.305555555555555,
+      "rate": 0.2777777777777778,
+      "unfinished": 0,
+      "wins": 20
+    },
+    "flat": {
+      "ci95": [
+        0.22025123837072486,
+        0.3630820949626085
+      ],
+      "games": 72,
+      "mean_vp": 7.388888888888889,
+      "rate": 0.2916666666666667,
+      "unfinished": 0,
+      "wins": 21
+    },
+    "incumbent": {
+      "ci95": [
+        0.21610118467805683,
+        0.422787704210832
+      ],
+      "games": 72,
+      "mean_vp": 7.527777777777778,
+      "rate": 0.3194444444444444,
+      "unfinished": 0,
+      "wins": 23
+    }
+  },
+  "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+  "held_edges": [
+    0.006650470972103806,
+    0.01866053423827191
+  ],
+  "incumbent": "planning-robust-evolution-70",
+  "incumbent_config": {
+    "architecture": "planning-winning-offer-v1",
+    "cards": {
+      "knight": 0.00788,
+      "monopoly": 0,
+      "plenty": 1.55416
+    },
+    "commit_finish": {
+      "budget": 670,
+      "deep": true,
+      "knight": true,
+      "trade": true
+    },
+    "counteroffer": {
+      "breadth": 0,
+      "counter": 2,
+      "risk": 0.3,
+      "urgency": 0.1
+    },
+    "experiment": "https://github.com/ltwalsdorf/catanBot/blob/6e03e73ffb621157887a25adedabcd7ddc8eda2a/experiments/challenger-70-robust-evolution.json",
+    "monopoly": {
+      "conversion": 1.45536,
+      "denial": 0.82973,
+      "early": 1.62195,
+      "patience": 3.91876,
+      "surplus": 0.15845
+    },
+    "parameters": {
+      "army": 0.7981126,
+      "buy_value": 1.8662432,
+      "city_resources": 0.3416097,
+      "diversity": 1.2762725,
+      "production": 1.9129395,
+      "road_award": 0.4234426,
+      "road_reserve": 0.9155768,
+      "road_value": 0.9825945,
+      "robber": 0.4632402,
+      "trade": 0.8806976,
+      "trade_rival": 0.1920841
+    },
+    "snake": {
+      "city": 1.61618,
+      "floor": 0.07579,
+      "forecast": 1.25084,
+      "port": 0.28155,
+      "road": 0.05037,
+      "synergy": 0.46095
+    },
+    "trade_defense": {
+      "immediate_threat": 0,
+      "loss": 14,
+      "opponent": 0,
+      "own_build": 0,
+      "reserve": 0
+    },
+    "trade_premium": {
+      "minimum": 1.08527,
+      "opening": 2.31123,
+      "premium": 0.34115,
+      "protection": 1.58656,
+      "scarcity": 0.90677
+    },
+    "winning_offer": {
+      "max_pay": 3,
+      "min_close": 0.12
+    }
+  },
+  "incumbent_config_sha256": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+  "native": {
+    "candidate_actions": {
+      "accept": 25,
+      "bank": 76,
+      "buy": 89,
+      "city": 40,
+      "confirm": 47,
+      "counter": 38,
+      "discard": 9,
+      "end": 266,
+      "knight": 46,
+      "monopoly": 6,
+      "offer": 203,
+      "plenty": 7,
+      "purchase_edits": 1,
+      "purchase_menus": 89,
+      "reject": 84,
+      "road": 124,
+      "roads": 8,
+      "robber": 70,
+      "roll": 277,
+      "settlement": 63
+    },
+    "diagnostic_only": true,
+    "games": [
+      {
+        "candidate": 1,
+        "human": 0,
+        "seed": 23006000,
+        "steps": 336,
+        "winner": 2
+      },
+      {
+        "candidate": 2,
+        "human": 1,
+        "seed": 23006001,
+        "steps": 394,
+        "winner": 2
+      },
+      {
+        "candidate": 3,
+        "human": 2,
+        "seed": 23006002,
+        "steps": 350,
+        "winner": 3
+      },
+      {
+        "candidate": 0,
+        "human": 3,
+        "seed": 23006003,
+        "steps": 282,
+        "winner": 0
+      },
+      {
+        "candidate": 1,
+        "human": 0,
+        "seed": 23006004,
+        "steps": 453,
+        "winner": 1
+      },
+      {
+        "candidate": 2,
+        "human": 1,
+        "seed": 23006005,
+        "steps": 337,
+        "winner": 2
+      },
+      {
+        "candidate": 3,
+        "human": 2,
+        "seed": 23006006,
+        "steps": 272,
+        "winner": 1
+      },
+      {
+        "candidate": 0,
+        "human": 3,
+        "seed": 23006007,
+        "steps": 341,
+        "winner": 0
+      },
+      {
+        "candidate": 1,
+        "human": 0,
+        "seed": 23006008,
+        "steps": 503,
+        "winner": 1
+      },
+      {
+        "candidate": 2,
+        "human": 1,
+        "seed": 23006009,
+        "steps": 342,
+        "winner": 0
+      },
+      {
+        "candidate": 3,
+        "human": 2,
+        "seed": 23006010,
+        "steps": 466,
+        "winner": 3
+      },
+      {
+        "candidate": 0,
+        "human": 3,
+        "seed": 23006011,
+        "steps": 395,
+        "winner": 0
+      },
+      {
+        "candidate": 1,
+        "human": 0,
+        "seed": 23006012,
+        "steps": 460,
+        "winner": 1
+      },
+      {
+        "candidate": 2,
+        "human": 1,
+        "seed": 23006013,
+        "steps": 323,
+        "winner": 2
+      },
+      {
+        "candidate": 3,
+        "human": 2,
+        "seed": 23006014,
+        "steps": 340,
+        "winner": 3
+      },
+      {
+        "candidate": 0,
+        "human": 3,
+        "seed": 23006015,
+        "steps": 193,
+        "winner": 0
+      }
+    ],
+    "model_bytes": 1151
+  },
+  "objective": "Calibrate public development-card age on disjoint actual draws before testing policy.",
+  "pages_revision": "2e013132e0b27c75683f4319fabf952ea49e2b17",
+  "pages_tree": "280b5f8668720f7260e185833a8d4686a4a2ff4a",
+  "policy_fit_gains": {
+    "flat": -0.011284722222222222,
+    "incumbent": -0.033854166666666664
+  },
+  "raw_board_data": "challenger-210-deck-age.boards.json.gz",
+  "raw_board_sha256": "58de9255e09bae8069d27427d864f9080f816d79850acf73df323dc70da64c3e",
+  "ruleset": "classic-knight-preroll-v1",
+  "simulator_sha256": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+  "strong_opponents": [
+    "planning-robust-evolution-70",
+    "graph-imitation",
+    "planning"
+  ],
+  "units": {
+    "failures": 0,
+    "run": 785,
+    "skipped": 1
+  }
+}
