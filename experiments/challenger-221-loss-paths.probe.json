@@ -1,0 +1,1401 @@
+{
+  "experiment": "221-probe",
+  "diagnostic_only": true,
+  "seed": 24047000,
+  "training_games": 120,
+  "fit_board_offsets": [
+    0,
+    29
+  ],
+  "held_board_offsets": [
+    30,
+    47
+  ],
+  "design": "Fit two fixed L2 logistic probes on ordinary boards only. Only features available to focal at its sixth completed turn; private rival scores never enter. A game ending before that snapshot does not receive a prediction. Both held panels use board seeds excluded from fitting; conservative is a stress test with the same held seeds. This tests predictive association, never placement causality or a playable improvement.",
+  "models": {
+    "score_only": {
+      "features": [
+        "own_public",
+        "leading_rival_public"
+      ],
+      "means": [
+        3.033333333333333,
+        3.35
+      ],
+      "devs": [
+        1.0561986345169907,
+        0.9456038635002856
+      ],
+      "weights": [
+        -0.24514489935327344,
+        0.27290352718503974,
+        -0.3525741861434103
+      ]
+    },
+    "score_and_economy": {
+      "features": [
+        "own_public",
+        "leading_rival_public",
+        "structure_vp",
+        "paid_city",
+        "paid_settlement",
+        "connected_sites"
+      ],
+      "means": [
+        3.033333333333333,
+        3.35,
+        2.8666666666666667,
+        0.21666666666666667,
+        0.49166666666666664,
+        0.8166666666666667
+      ],
+      "devs": [
+        1.0561986345169907,
+        0.9456038635002856,
+        0.8749603165604458,
+        0.41197356981027583,
+        0.49993055073235476,
+        1.1545802508078664
+      ],
+      "weights": [
+        -0.24985982441326401,
+        -0.3192765868659474,
+        -0.442685796512878,
+        0.6052970311561685,
+        0.2312941368615907,
+        0.26422906734757157,
+        -0.014861144125298577
+      ]
+    }
+  },
+  "held": {
+    "conservative": {
+      "games": 72,
+      "excluded": 0,
+      "boards": 18,
+      "observed": [
+        {
+          "seed": 24047030,
+          "seat": 0,
+          "won": 1,
+          "predicted": {
+            "score_only": 0.40573122064585676,
+            "score_and_economy": 0.31649267077513105
+          }
+        },
+        {
+          "seed": 24047030,
+          "seat": 1,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.469224449156629,
+            "score_and_economy": 0.5433529184990676
+          }
+        },
+        {
+          "seed": 24047030,
+          "seat": 2,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.40573122064585676,
+            "score_and_economy": 0.31928364589687747
+          }
+        },
+        {
+          "seed": 24047030,
+          "seat": 3,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.6243330241212802,
+            "score_and_economy": 0.7372086625086373
+          }
+        },
+        {
+          "seed": 24047031,
+          "seat": 0,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.40573122064585676,
+            "score_and_economy": 0.31928364589687747
+          }
+        },
+        {
+          "seed": 24047031,
+          "seat": 1,
+          "won": 1,
+          "predicted": {
+            "score_only": 0.469224449156629,
+            "score_and_economy": 0.5401575038379549
+          }
+        },
+        {
+          "seed": 24047031,
+          "seat": 2,
+          "won": 1,
+          "predicted": {
+            "score_only": 0.469224449156629,
+            "score_and_economy": 0.5433529184990676
+          }
+        },
+        {
+          "seed": 24047031,
+          "seat": 3,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.40573122064585676,
+            "score_and_economy": 0.31928364589687747
+          }
+        },
+        {
+          "seed": 24047032,
+          "seat": 0,
+          "won": 1,
+          "predicted": {
+            "score_only": 0.49780384742320016,
+            "score_and_economy": 0.42512097066173554
+          }
+        },
+        {
+          "seed": 24047032,
+          "seat": 1,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.40573122064585676,
+            "score_and_economy": 0.31928364589687747
+          }
+        },
+        {
+          "seed": 24047032,
+          "seat": 2,
+          "won": 1,
+          "predicted": {
+            "score_only": 0.40573122064585676,
+            "score_and_economy": 0.3220876352016857
+          }
+        },
+        {
+          "seed": 24047032,
+          "seat": 3,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.3784542950371082,
+            "score_and_economy": 0.43501830758699245
+          }
+        },
+        {
+          "seed": 24047033,
+          "seat": 0,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.469224449156629,
+            "score_and_economy": 0.5483174369948137
+          }
+        },
+        {
+          "seed": 24047033,
+          "seat": 1,
+          "won": 1,
+          "predicted": {
+            "score_only": 0.469224449156629,
+            "score_and_economy": 0.5515032296053559
+          }
+        },
+        {
+          "seed": 24047033,
+          "seat": 2,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.40573122064585676,
+            "score_and_economy": 0.31928364589687747
+          }
+        },
+        {
+          "seed": 24047033,
+          "seat": 3,
+          "won": 1,
+          "predicted": {
+            "score_only": 0.40573122064585676,
+            "score_and_economy": 0.3220876352016857
+          }
+        },
+        {
+          "seed": 24047034,
+          "seat": 0,
+          "won": 1,
+          "predicted": {
+            "score_only": 0.469224449156629,
+            "score_and_economy": 0.5433529184990676
+          }
+        },
+        {
+          "seed": 24047034,
+          "seat": 1,
+          "won": 1,
+          "predicted": {
+            "score_only": 0.40573122064585676,
+            "score_and_economy": 0.31649267077513105
+          }
+        },
+        {
+          "seed": 24047034,
+          "seat": 2,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.40573122064585676,
+            "score_and_economy": 0.3220876352016857
+          }
+        },
+        {
+          "seed": 24047034,
+          "seat": 3,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.24464992203098987,
+            "score_and_economy": 0.15365202233878703
+          }
+        },
+        {
+          "seed": 24047035,
+          "seat": 0,
+          "won": 1,
+          "predicted": {
+            "score_only": 0.5620775775254411,
+            "score_and_economy": 0.6597153925244059
+          }
+        },
+        {
+          "seed": 24047035,
+          "seat": 1,
+          "won": 1,
+          "predicted": {
+            "score_only": 0.49780384742320016,
+            "score_and_economy": 0.42512097066173554
+          }
+        },
+        {
+          "seed": 24047035,
+          "seat": 2,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.31984223854629956,
+            "score_and_economy": 0.2292862550621719
+          }
+        },
+        {
+          "seed": 24047035,
+          "seat": 3,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.6243330241212802,
+            "score_and_economy": 0.2824977308547031
+          }
+        },
+        {
+          "seed": 24047036,
+          "seat": 0,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.469224449156629,
+            "score_and_economy": 0.5433529184990676
+          }
+        },
+        {
+          "seed": 24047036,
+          "seat": 1,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.469224449156629,
+            "score_and_economy": 0.5433529184990676
+          }
+        },
+        {
+          "seed": 24047036,
+          "seat": 2,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.5620775775254411,
+            "score_and_economy": 0.6552053406507872
+          }
+        },
+        {
+          "seed": 24047036,
+          "seat": 3,
+          "won": 1,
+          "predicted": {
+            "score_only": 0.5337298815272621,
+            "score_and_economy": 0.6372294437992272
+          }
+        },
+        {
+          "seed": 24047037,
+          "seat": 0,
+          "won": 1,
+          "predicted": {
+            "score_only": 0.5337298815272621,
+            "score_and_economy": 0.20397346484780784
+          }
+        },
+        {
+          "seed": 24047037,
+          "seat": 1,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.3784542950371082,
+            "score_and_economy": 0.42695069632051913
+          }
+        },
+        {
+          "seed": 24047037,
+          "seat": 2,
+          "won": 1,
+          "predicted": {
+            "score_only": 0.24464992203098987,
+            "score_and_economy": 0.15533333992890094
+          }
+        },
+        {
+          "seed": 24047037,
+          "seat": 3,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.40573122064585676,
+            "score_and_economy": 0.3220876352016857
+          }
+        },
+        {
+          "seed": 24047038,
+          "seat": 0,
+          "won": 1,
+          "predicted": {
+            "score_only": 0.5620775775254411,
+            "score_and_economy": 0.6539127975372979
+          }
+        },
+        {
+          "seed": 24047038,
+          "seat": 1,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.31984223854629956,
+            "score_and_economy": 0.22701961474139118
+          }
+        },
+        {
+          "seed": 24047038,
+          "seat": 2,
+          "won": 1,
+          "predicted": {
+            "score_only": 0.5337298815272621,
+            "score_and_economy": 0.19982546722237612
+          }
+        },
+        {
+          "seed": 24047038,
+          "seat": 3,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.24464992203098987,
+            "score_and_economy": 0.15533333992890094
+          }
+        },
+        {
+          "seed": 24047039,
+          "seat": 0,
+          "won": 1,
+          "predicted": {
+            "score_only": 0.469224449156629,
+            "score_and_economy": 0.5433529184990676
+          }
+        },
+        {
+          "seed": 24047039,
+          "seat": 1,
+          "won": 1,
+          "predicted": {
+            "score_only": 0.5337298815272621,
+            "score_and_economy": 0.7548759051017466
+          }
+        },
+        {
+          "seed": 24047039,
+          "seat": 2,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.3784542950371082,
+            "score_and_economy": 0.42695069632051913
+          }
+        },
+        {
+          "seed": 24047039,
+          "seat": 3,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.31984223854629956,
+            "score_and_economy": 0.22476884683183365
+          }
+        },
+        {
+          "seed": 24047040,
+          "seat": 0,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.5620775775254411,
+            "score_and_economy": 0.6552053406507872
+          }
+        },
+        {
+          "seed": 24047040,
+          "seat": 1,
+          "won": 1,
+          "predicted": {
+            "score_only": 0.469224449156629,
+            "score_and_economy": 0.5401575038379549
+          }
+        },
+        {
+          "seed": 24047040,
+          "seat": 2,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.40573122064585676,
+            "score_and_economy": 0.3220876352016857
+          }
+        },
+        {
+          "seed": 24047040,
+          "seat": 3,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.5337298815272621,
+            "score_and_economy": 0.19777532983434465
+          }
+        },
+        {
+          "seed": 24047041,
+          "seat": 0,
+          "won": 1,
+          "predicted": {
+            "score_only": 0.3784542950371082,
+            "score_and_economy": 0.43501830758699245
+          }
+        },
+        {
+          "seed": 24047041,
+          "seat": 1,
+          "won": 1,
+          "predicted": {
+            "score_only": 0.469224449156629,
+            "score_and_economy": 0.5515032296053559
+          }
+        },
+        {
+          "seed": 24047041,
+          "seat": 2,
+          "won": 1,
+          "predicted": {
+            "score_only": 0.40573122064585676,
+            "score_and_economy": 0.31928364589687747
+          }
+        },
+        {
+          "seed": 24047041,
+          "seat": 3,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.40573122064585676,
+            "score_and_economy": 0.31928364589687747
+          }
+        },
+        {
+          "seed": 24047042,
+          "seat": 0,
+          "won": 1,
+          "predicted": {
+            "score_only": 0.3784542950371082,
+            "score_and_economy": 0.43501830758699245
+          }
+        },
+        {
+          "seed": 24047042,
+          "seat": 1,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.31984223854629956,
+            "score_and_economy": 0.2292862550621719
+          }
+        },
+        {
+          "seed": 24047042,
+          "seat": 2,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.31984223854629956,
+            "score_and_economy": 0.2292862550621719
+          }
+        },
+        {
+          "seed": 24047042,
+          "seat": 3,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.4408454952088994,
+            "score_and_economy": 0.13224192938301843
+          }
+        },
+        {
+          "seed": 24047043,
+          "seat": 0,
+          "won": 1,
+          "predicted": {
+            "score_only": 0.469224449156629,
+            "score_and_economy": 0.5369587841834923
+          }
+        },
+        {
+          "seed": 24047043,
+          "seat": 1,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.469224449156629,
+            "score_and_economy": 0.5401575038379549
+          }
+        },
+        {
+          "seed": 24047043,
+          "seat": 2,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.469224449156629,
+            "score_and_economy": 0.5433529184990676
+          }
+        },
+        {
+          "seed": 24047043,
+          "seat": 3,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.3784542950371082,
+            "score_and_economy": 0.42695069632051913
+          }
+        },
+        {
+          "seed": 24047044,
+          "seat": 0,
+          "won": 1,
+          "predicted": {
+            "score_only": 0.3784542950371082,
+            "score_and_economy": 0.42695069632051913
+          }
+        },
+        {
+          "seed": 24047044,
+          "seat": 1,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.3784542950371082,
+            "score_and_economy": 0.4287021901763821
+          }
+        },
+        {
+          "seed": 24047044,
+          "seat": 2,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.31984223854629956,
+            "score_and_economy": 0.22476884683183365
+          }
+        },
+        {
+          "seed": 24047044,
+          "seat": 3,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.3784542950371082,
+            "score_and_economy": 0.42695069632051913
+          }
+        },
+        {
+          "seed": 24047045,
+          "seat": 0,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.49780384742320016,
+            "score_and_economy": 0.4314241699690791
+          }
+        },
+        {
+          "seed": 24047045,
+          "seat": 1,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.40573122064585676,
+            "score_and_economy": 0.31928364589687747
+          }
+        },
+        {
+          "seed": 24047045,
+          "seat": 2,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.2954686159418957,
+            "score_and_economy": 0.3252920280141026
+          }
+        },
+        {
+          "seed": 24047045,
+          "seat": 3,
+          "won": 1,
+          "predicted": {
+            "score_only": 0.24464992203098987,
+            "score_and_economy": 0.15533333992890094
+          }
+        },
+        {
+          "seed": 24047046,
+          "seat": 0,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.49780384742320016,
+            "score_and_economy": 0.42826966056286975
+          }
+        },
+        {
+          "seed": 24047046,
+          "seat": 1,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.4408454952088994,
+            "score_and_economy": 0.523783987303098
+          }
+        },
+        {
+          "seed": 24047046,
+          "seat": 2,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.31984223854629956,
+            "score_and_economy": 0.2292862550621719
+          }
+        },
+        {
+          "seed": 24047046,
+          "seat": 3,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.2954686159418957,
+            "score_and_economy": 0.3252920280141026
+          }
+        },
+        {
+          "seed": 24047047,
+          "seat": 0,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.5337298815272621,
+            "score_and_economy": 0.6372294437992272
+          }
+        },
+        {
+          "seed": 24047047,
+          "seat": 1,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.40573122064585676,
+            "score_and_economy": 0.31928364589687747
+          }
+        },
+        {
+          "seed": 24047047,
+          "seat": 2,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.31984223854629956,
+            "score_and_economy": 0.22701961474139118
+          }
+        },
+        {
+          "seed": 24047047,
+          "seat": 3,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.5337298815272621,
+            "score_and_economy": 0.19982546722237612
+          }
+        }
+      ],
+      "brier": {
+        "score_only": 0.22682581081360811,
+        "score_and_economy": 0.22281060613655929
+      },
+      "board_weighted_brier_gain": 0.0040152046770488515,
+      "bootstrap_ci95": [
+        -0.02375299493263378,
+        0.030775201384556406
+      ]
+    },
+    "ordinary": {
+      "games": 72,
+      "excluded": 0,
+      "boards": 18,
+      "observed": [
+        {
+          "seed": 24047030,
+          "seat": 0,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.5620775775254411,
+            "score_and_economy": 0.6493667144627138
+          }
+        },
+        {
+          "seed": 24047030,
+          "seat": 1,
+          "won": 1,
+          "predicted": {
+            "score_only": 0.40573122064585676,
+            "score_and_economy": 0.31928364589687747
+          }
+        },
+        {
+          "seed": 24047030,
+          "seat": 2,
+          "won": 1,
+          "predicted": {
+            "score_only": 0.469224449156629,
+            "score_and_economy": 0.5483174369948137
+          }
+        },
+        {
+          "seed": 24047030,
+          "seat": 3,
+          "won": 1,
+          "predicted": {
+            "score_only": 0.3784542950371082,
+            "score_and_economy": 0.4206644995803931
+          }
+        },
+        {
+          "seed": 24047031,
+          "seat": 0,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.5620775775254411,
+            "score_and_economy": 0.6552053406507872
+          }
+        },
+        {
+          "seed": 24047031,
+          "seat": 1,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.469224449156629,
+            "score_and_economy": 0.5401575038379549
+          }
+        },
+        {
+          "seed": 24047031,
+          "seat": 2,
+          "won": 1,
+          "predicted": {
+            "score_only": 0.5337298815272621,
+            "score_and_economy": 0.6372294437992272
+          }
+        },
+        {
+          "seed": 24047031,
+          "seat": 3,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.31984223854629956,
+            "score_and_economy": 0.22701961474139118
+          }
+        },
+        {
+          "seed": 24047032,
+          "seat": 0,
+          "won": 1,
+          "predicted": {
+            "score_only": 0.49780384742320016,
+            "score_and_economy": 0.42512097066173554
+          }
+        },
+        {
+          "seed": 24047032,
+          "seat": 1,
+          "won": 1,
+          "predicted": {
+            "score_only": 0.5620775775254411,
+            "score_and_economy": 0.6597153925244059
+          }
+        },
+        {
+          "seed": 24047032,
+          "seat": 2,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.40573122064585676,
+            "score_and_economy": 0.31649267077513105
+          }
+        },
+        {
+          "seed": 24047032,
+          "seat": 3,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.3784542950371082,
+            "score_and_economy": 0.43501830758699245
+          }
+        },
+        {
+          "seed": 24047033,
+          "seat": 0,
+          "won": 1,
+          "predicted": {
+            "score_only": 0.469224449156629,
+            "score_and_economy": 0.5483174369948137
+          }
+        },
+        {
+          "seed": 24047033,
+          "seat": 1,
+          "won": 1,
+          "predicted": {
+            "score_only": 0.469224449156629,
+            "score_and_economy": 0.5483174369948137
+          }
+        },
+        {
+          "seed": 24047033,
+          "seat": 2,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.40573122064585676,
+            "score_and_economy": 0.3220876352016857
+          }
+        },
+        {
+          "seed": 24047033,
+          "seat": 3,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.469224449156629,
+            "score_and_economy": 0.5433529184990676
+          }
+        },
+        {
+          "seed": 24047034,
+          "seat": 0,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.49780384742320016,
+            "score_and_economy": 0.4219783442671564
+          }
+        },
+        {
+          "seed": 24047034,
+          "seat": 1,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.3784542950371082,
+            "score_and_economy": 0.4206644995803931
+          }
+        },
+        {
+          "seed": 24047034,
+          "seat": 2,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.31984223854629956,
+            "score_and_economy": 0.2292862550621719
+          }
+        },
+        {
+          "seed": 24047034,
+          "seat": 3,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.24464992203098987,
+            "score_and_economy": 0.15365202233878703
+          }
+        },
+        {
+          "seed": 24047035,
+          "seat": 0,
+          "won": 1,
+          "predicted": {
+            "score_only": 0.469224449156629,
+            "score_and_economy": 0.5433529184990676
+          }
+        },
+        {
+          "seed": 24047035,
+          "seat": 1,
+          "won": 1,
+          "predicted": {
+            "score_only": 0.3784542950371082,
+            "score_and_economy": 0.42695069632051913
+          }
+        },
+        {
+          "seed": 24047035,
+          "seat": 2,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.40573122064585676,
+            "score_and_economy": 0.31928364589687747
+          }
+        },
+        {
+          "seed": 24047035,
+          "seat": 3,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.40573122064585676,
+            "score_and_economy": 0.31649267077513105
+          }
+        },
+        {
+          "seed": 24047036,
+          "seat": 0,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.469224449156629,
+            "score_and_economy": 0.5433529184990676
+          }
+        },
+        {
+          "seed": 24047036,
+          "seat": 1,
+          "won": 1,
+          "predicted": {
+            "score_only": 0.469224449156629,
+            "score_and_economy": 0.5433529184990676
+          }
+        },
+        {
+          "seed": 24047036,
+          "seat": 2,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.469224449156629,
+            "score_and_economy": 0.5433529184990676
+          }
+        },
+        {
+          "seed": 24047036,
+          "seat": 3,
+          "won": 1,
+          "predicted": {
+            "score_only": 0.5337298815272621,
+            "score_and_economy": 0.6372294437992272
+          }
+        },
+        {
+          "seed": 24047037,
+          "seat": 0,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.5337298815272621,
+            "score_and_economy": 0.20397346484780784
+          }
+        },
+        {
+          "seed": 24047037,
+          "seat": 1,
+          "won": 1,
+          "predicted": {
+            "score_only": 0.3784542950371082,
+            "score_and_economy": 0.42695069632051913
+          }
+        },
+        {
+          "seed": 24047037,
+          "seat": 2,
+          "won": 1,
+          "predicted": {
+            "score_only": 0.24464992203098987,
+            "score_and_economy": 0.15533333992890094
+          }
+        },
+        {
+          "seed": 24047037,
+          "seat": 3,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.31984223854629956,
+            "score_and_economy": 0.2292862550621719
+          }
+        },
+        {
+          "seed": 24047038,
+          "seat": 0,
+          "won": 1,
+          "predicted": {
+            "score_only": 0.4408454952088994,
+            "score_and_economy": 0.5287767478003477
+          }
+        },
+        {
+          "seed": 24047038,
+          "seat": 1,
+          "won": 1,
+          "predicted": {
+            "score_only": 0.469224449156629,
+            "score_and_economy": 0.5401575038379549
+          }
+        },
+        {
+          "seed": 24047038,
+          "seat": 2,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.40573122064585676,
+            "score_and_economy": 0.31928364589687747
+          }
+        },
+        {
+          "seed": 24047038,
+          "seat": 3,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.24464992203098987,
+            "score_and_economy": 0.15533333992890094
+          }
+        },
+        {
+          "seed": 24047039,
+          "seat": 0,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.469224449156629,
+            "score_and_economy": 0.5433529184990676
+          }
+        },
+        {
+          "seed": 24047039,
+          "seat": 1,
+          "won": 1,
+          "predicted": {
+            "score_only": 0.5971267774067305,
+            "score_and_economy": 0.3925883852145266
+          }
+        },
+        {
+          "seed": 24047039,
+          "seat": 2,
+          "won": 1,
+          "predicted": {
+            "score_only": 0.3519251962217031,
+            "score_and_economy": 0.4078299303125031
+          }
+        },
+        {
+          "seed": 24047039,
+          "seat": 3,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.3519251962217031,
+            "score_and_economy": 0.4078299303125031
+          }
+        },
+        {
+          "seed": 24047040,
+          "seat": 0,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.469224449156629,
+            "score_and_economy": 0.5401575038379549
+          }
+        },
+        {
+          "seed": 24047040,
+          "seat": 1,
+          "won": 1,
+          "predicted": {
+            "score_only": 0.469224449156629,
+            "score_and_economy": 0.5433529184990676
+          }
+        },
+        {
+          "seed": 24047040,
+          "seat": 2,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.40573122064585676,
+            "score_and_economy": 0.31649267077513105
+          }
+        },
+        {
+          "seed": 24047040,
+          "seat": 3,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.5337298815272621,
+            "score_and_economy": 0.19777532983434465
+          }
+        },
+        {
+          "seed": 24047041,
+          "seat": 0,
+          "won": 1,
+          "predicted": {
+            "score_only": 0.469224449156629,
+            "score_and_economy": 0.5451276793797584
+          }
+        },
+        {
+          "seed": 24047041,
+          "seat": 1,
+          "won": 1,
+          "predicted": {
+            "score_only": 0.5620775775254411,
+            "score_and_economy": 0.6509941025110504
+          }
+        },
+        {
+          "seed": 24047041,
+          "seat": 2,
+          "won": 1,
+          "predicted": {
+            "score_only": 0.469224449156629,
+            "score_and_economy": 0.5401575038379549
+          }
+        },
+        {
+          "seed": 24047041,
+          "seat": 3,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.469224449156629,
+            "score_and_economy": 0.5433529184990676
+          }
+        },
+        {
+          "seed": 24047042,
+          "seat": 0,
+          "won": 1,
+          "predicted": {
+            "score_only": 0.3784542950371082,
+            "score_and_economy": 0.43185747900445126
+          }
+        },
+        {
+          "seed": 24047042,
+          "seat": 1,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.31984223854629956,
+            "score_and_economy": 0.2292862550621719
+          }
+        },
+        {
+          "seed": 24047042,
+          "seat": 2,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.40573122064585676,
+            "score_and_economy": 0.3220876352016857
+          }
+        },
+        {
+          "seed": 24047042,
+          "seat": 3,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.24464992203098987,
+            "score_and_economy": 0.14869736523283034
+          }
+        },
+        {
+          "seed": 24047043,
+          "seat": 0,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.5971267774067305,
+            "score_and_economy": 0.39088348585486865
+          }
+        },
+        {
+          "seed": 24047043,
+          "seat": 1,
+          "won": 1,
+          "predicted": {
+            "score_only": 0.2954686159418957,
+            "score_and_economy": 0.3140952440799656
+          }
+        },
+        {
+          "seed": 24047043,
+          "seat": 2,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.469224449156629,
+            "score_and_economy": 0.5433529184990676
+          }
+        },
+        {
+          "seed": 24047043,
+          "seat": 3,
+          "won": 1,
+          "predicted": {
+            "score_only": 0.5971267774067305,
+            "score_and_economy": 0.3939523679599197
+          }
+        },
+        {
+          "seed": 24047044,
+          "seat": 0,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.3784542950371082,
+            "score_and_economy": 0.42695069632051913
+          }
+        },
+        {
+          "seed": 24047044,
+          "seat": 1,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.469224449156629,
+            "score_and_economy": 0.5515032296053559
+          }
+        },
+        {
+          "seed": 24047044,
+          "seat": 2,
+          "won": 1,
+          "predicted": {
+            "score_only": 0.40573122064585676,
+            "score_and_economy": 0.31928364589687747
+          }
+        },
+        {
+          "seed": 24047044,
+          "seat": 3,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.3784542950371082,
+            "score_and_economy": 0.42555268722352885
+          }
+        },
+        {
+          "seed": 24047045,
+          "seat": 0,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.31984223854629956,
+            "score_and_economy": 0.2292862550621719
+          }
+        },
+        {
+          "seed": 24047045,
+          "seat": 1,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.469224449156629,
+            "score_and_economy": 0.5483174369948137
+          }
+        },
+        {
+          "seed": 24047045,
+          "seat": 2,
+          "won": 1,
+          "predicted": {
+            "score_only": 0.3784542950371082,
+            "score_and_economy": 0.43185747900445126
+          }
+        },
+        {
+          "seed": 24047045,
+          "seat": 3,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.31984223854629956,
+            "score_and_economy": 0.22476884683183365
+          }
+        },
+        {
+          "seed": 24047046,
+          "seat": 0,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.4128478852678354,
+            "score_and_economy": 0.1969217311933084
+          }
+        },
+        {
+          "seed": 24047046,
+          "seat": 1,
+          "won": 1,
+          "predicted": {
+            "score_only": 0.3784542950371082,
+            "score_and_economy": 0.4206644995803931
+          }
+        },
+        {
+          "seed": 24047046,
+          "seat": 2,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.5337298815272621,
+            "score_and_economy": 0.6447995539600427
+          }
+        },
+        {
+          "seed": 24047046,
+          "seat": 3,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.2954686159418957,
+            "score_and_economy": 0.319667648153264
+          }
+        },
+        {
+          "seed": 24047047,
+          "seat": 0,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.5337298815272621,
+            "score_and_economy": 0.6372294437992272
+          }
+        },
+        {
+          "seed": 24047047,
+          "seat": 1,
+          "won": 1,
+          "predicted": {
+            "score_only": 0.40573122064585676,
+            "score_and_economy": 0.31928364589687747
+          }
+        },
+        {
+          "seed": 24047047,
+          "seat": 2,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.469224449156629,
+            "score_and_economy": 0.5433529184990676
+          }
+        },
+        {
+          "seed": 24047047,
+          "seat": 3,
+          "won": 0,
+          "predicted": {
+            "score_only": 0.469224449156629,
+            "score_and_economy": 0.5433529184990676
+          }
+        }
+      ],
+      "brier": {
+        "score_only": 0.23646649607729564,
+        "score_and_economy": 0.2266787613777759
+      },
+      "board_weighted_brier_gain": 0.009787734699519747,
+      "bootstrap_ci95": [
+        -0.012518151261837028,
+        0.030576451139621354
+      ]
+    }
+  }
+}
