@@ -1,0 +1,3841 @@
+{
+  "audit": {
+    "mirror": {
+      "totals": {
+        "candidate": {
+          "accept_updates": 9,
+          "bank": 203,
+          "buys": 222,
+          "cards_given": 116,
+          "cards_received": 118,
+          "cities": 52,
+          "confirmed": 114,
+          "confirmed_as_maker": 57,
+          "equal": 111,
+          "negative": 1,
+          "net_cards": 2,
+          "offer_updates": 56,
+          "positive": 2,
+          "roads": 382,
+          "settlements": 190,
+          "won": 13
+        },
+        "control": {
+          "accept_updates": 0,
+          "bank": 203,
+          "buys": 222,
+          "cards_given": 116,
+          "cards_received": 118,
+          "cities": 52,
+          "confirmed": 114,
+          "confirmed_as_maker": 57,
+          "equal": 111,
+          "negative": 1,
+          "net_cards": 2,
+          "offer_updates": 56,
+          "positive": 2,
+          "roads": 382,
+          "settlements": 190,
+          "won": 13
+        },
+        "incumbent": {
+          "accept_updates": 0,
+          "bank": 195,
+          "buys": 221,
+          "cards_given": 120,
+          "cards_received": 120,
+          "cities": 52,
+          "confirmed": 116,
+          "confirmed_as_maker": 58,
+          "equal": 112,
+          "negative": 2,
+          "net_cards": 0,
+          "offer_updates": 0,
+          "positive": 2,
+          "roads": 380,
+          "settlements": 188,
+          "won": 12
+        }
+      }
+    },
+    "mixed": {
+      "totals": {
+        "candidate": {
+          "accept_updates": 16,
+          "bank": 236,
+          "buys": 257,
+          "cards_given": 291,
+          "cards_received": 507,
+          "cities": 83,
+          "confirmed": 285,
+          "confirmed_as_maker": 191,
+          "equal": 145,
+          "negative": 3,
+          "net_cards": 216,
+          "offer_updates": 34,
+          "positive": 137,
+          "roads": 379,
+          "settlements": 193,
+          "won": 20
+        },
+        "control": {
+          "accept_updates": 0,
+          "bank": 236,
+          "buys": 257,
+          "cards_given": 291,
+          "cards_received": 507,
+          "cities": 83,
+          "confirmed": 285,
+          "confirmed_as_maker": 191,
+          "equal": 145,
+          "negative": 3,
+          "net_cards": 216,
+          "offer_updates": 34,
+          "positive": 137,
+          "roads": 379,
+          "settlements": 193,
+          "won": 20
+        },
+        "incumbent": {
+          "accept_updates": 0,
+          "bank": 233,
+          "buys": 257,
+          "cards_given": 291,
+          "cards_received": 509,
+          "cities": 82,
+          "confirmed": 285,
+          "confirmed_as_maker": 192,
+          "equal": 144,
+          "negative": 3,
+          "net_cards": 218,
+          "offer_updates": 0,
+          "positive": 138,
+          "roads": 377,
+          "settlements": 193,
+          "won": 20
+        }
+      }
+    },
+    "strict": {
+      "totals": {
+        "candidate": {
+          "accept_updates": 12,
+          "bank": 205,
+          "buys": 240,
+          "cards_given": 194,
+          "cards_received": 188,
+          "cities": 72,
+          "confirmed": 188,
+          "confirmed_as_maker": 55,
+          "equal": 185,
+          "negative": 3,
+          "net_cards": -6,
+          "offer_updates": 31,
+          "positive": 0,
+          "roads": 416,
+          "settlements": 195,
+          "won": 15
+        },
+        "control": {
+          "accept_updates": 0,
+          "bank": 205,
+          "buys": 240,
+          "cards_given": 194,
+          "cards_received": 188,
+          "cities": 72,
+          "confirmed": 188,
+          "confirmed_as_maker": 55,
+          "equal": 185,
+          "negative": 3,
+          "net_cards": -6,
+          "offer_updates": 31,
+          "positive": 0,
+          "roads": 416,
+          "settlements": 195,
+          "won": 15
+        },
+        "incumbent": {
+          "accept_updates": 0,
+          "bank": 204,
+          "buys": 247,
+          "cards_given": 195,
+          "cards_received": 189,
+          "cities": 69,
+          "confirmed": 189,
+          "confirmed_as_maker": 58,
+          "equal": 186,
+          "negative": 3,
+          "net_cards": -6,
+          "offer_updates": 0,
+          "positive": 0,
+          "roads": 412,
+          "settlements": 193,
+          "won": 16
+        }
+      }
+    }
+  },
+  "audit_seed": 21401000,
+  "boards_archive": {
+    "path": "experiments/challenger-194-quote-evidence-boards.json.gz",
+    "sha256": "4aef94a4f981b56231b6895a64ca6275cf754b31bcba2ff466926a89ab01637a"
+  },
+  "calibration_starts": [
+    [
+      21347000,
+      24,
+      "fit"
+    ],
+    [
+      21349000,
+      36,
+      "held"
+    ]
+  ],
+  "calibration_summary": {
+    "fit": {
+      "both": {
+        "accept_updates": 31,
+        "ambiguous": 1350,
+        "brier": 765.6441665416263,
+        "mean_brier": 0.15931006378310994,
+        "mean_nll": 0.2639664878345654,
+        "nll": 1268.6229405329213,
+        "observations": 4806,
+        "offer_updates": 85
+      },
+      "incumbent": {
+        "accept_updates": 0,
+        "ambiguous": 1413,
+        "brier": 804.4605966970204,
+        "mean_brier": 0.1673867242399127,
+        "mean_nll": 0.2816088981684351,
+        "nll": 1353.4123645974992,
+        "observations": 4806,
+        "offer_updates": 0
+      },
+      "offer": {
+        "accept_updates": 0,
+        "ambiguous": 1364,
+        "brier": 772.8894701884419,
+        "mean_brier": 0.16081761760059132,
+        "mean_nll": 0.26694716793004875,
+        "nll": 1282.9480890718141,
+        "observations": 4806,
+        "offer_updates": 85
+      }
+    },
+    "held": {
+      "both": {
+        "accept_updates": 48,
+        "ambiguous": 1915,
+        "brier": 1077.3854567330511,
+        "mean_brier": 0.16371151143185703,
+        "mean_nll": 0.2688526473141153,
+        "nll": 1769.3192719741926,
+        "observations": 6581,
+        "offer_updates": 90
+      },
+      "incumbent": {
+        "accept_updates": 0,
+        "ambiguous": 2040,
+        "brier": 1140.073445745649,
+        "mean_brier": 0.1732371137738412,
+        "mean_nll": 0.2885662940832036,
+        "nll": 1899.0547813615628,
+        "observations": 6581,
+        "offer_updates": 0
+      },
+      "offer": {
+        "accept_updates": 0,
+        "ambiguous": 1938,
+        "brier": 1091.7210766338753,
+        "mean_brier": 0.16588984601639192,
+        "mean_nll": 0.27267108043282356,
+        "nll": 1794.448380328412,
+        "observations": 6581,
+        "offer_updates": 90
+      }
+    }
+  },
+  "candidate": null,
+  "conservative": {
+    "boards": 108,
+    "control": {
+      "ci95": [
+        0.28359498054992505,
+        0.35992353796859344
+      ],
+      "games": 432,
+      "mean_vp": 7.581018518518518,
+      "rate": 0.32175925925925924,
+      "unfinished": 0,
+      "wins": 139
+    },
+    "paired": {
+      "ci95": [
+        -0.022031831327305684,
+        0.003513312808787165
+      ],
+      "gain": -0.009259259259259259
+    },
+    "panel_start": 21371000,
+    "results": {
+      "candidate": [
+        [
+          21371000,
+          1,
+          4,
+          0,
+          32
+        ],
+        [
+          21371001,
+          3,
+          4,
+          0,
+          38
+        ],
+        [
+          21371002,
+          1,
+          4,
+          0,
+          29
+        ],
+        [
+          21371003,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          21371004,
+          1,
+          4,
+          0,
+          30
+        ],
+        [
+          21371005,
+          0,
+          4,
+          0,
+          29
+        ],
+        [
+          21371006,
+          1,
+          4,
+          0,
+          36
+        ],
+        [
+          21371007,
+          1,
+          4,
+          0,
+          25
+        ],
+        [
+          21371008,
+          1,
+          4,
+          0,
+          31
+        ],
+        [
+          21371009,
+          1,
+          4,
+          0,
+          30
+        ],
+        [
+          21371010,
+          2,
+          4,
+          0,
+          29
+        ],
+        [
+          21371011,
+          1,
+          4,
+          0,
+          26
+        ],
+        [
+          21371012,
+          2,
+          4,
+          0,
+          31
+        ],
+        [
+          21371013,
+          1,
+          4,
+          0,
+          35
+        ],
+        [
+          21371014,
+          1,
+          4,
+          0,
+          30
+        ],
+        [
+          21371015,
+          1,
+          4,
+          0,
+          37
+        ],
+        [
+          21371016,
+          1,
+          4,
+          0,
+          29
+        ],
+        [
+          21371017,
+          1,
+          4,
+          0,
+          28
+        ],
+        [
+          21371018,
+          2,
+          4,
+          0,
+          35
+        ],
+        [
+          21371019,
+          1,
+          4,
+          0,
+          28
+        ],
+        [
+          21371020,
+          1,
+          4,
+          0,
+          27
+        ],
+        [
+          21371021,
+          2,
+          4,
+          0,
+          31
+        ],
+        [
+          21371022,
+          0,
+          4,
+          0,
+          29
+        ],
+        [
+          21371023,
+          1,
+          4,
+          0,
+          32
+        ],
+        [
+          21371024,
+          1,
+          4,
+          0,
+          26
+        ],
+        [
+          21371025,
+          2,
+          4,
+          0,
+          32
+        ],
+        [
+          21371026,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          21371027,
+          1,
+          4,
+          0,
+          30
+        ],
+        [
+          21371028,
+          0,
+          4,
+          0,
+          25
+        ],
+        [
+          21371029,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          21371030,
+          1,
+          4,
+          0,
+          30
+        ],
+        [
+          21371031,
+          2,
+          4,
+          0,
+          29
+        ],
+        [
+          21371032,
+          2,
+          4,
+          0,
+          37
+        ],
+        [
+          21371033,
+          0,
+          4,
+          0,
+          33
+        ],
+        [
+          21371034,
+          2,
+          4,
+          0,
+          35
+        ],
+        [
+          21371035,
+          2,
+          4,
+          0,
+          32
+        ],
+        [
+          21371036,
+          2,
+          4,
+          0,
+          30
+        ],
+        [
+          21371037,
+          1,
+          4,
+          0,
+          37
+        ],
+        [
+          21371038,
+          0,
+          4,
+          0,
+          28
+        ],
+        [
+          21371039,
+          2,
+          4,
+          0,
+          34
+        ],
+        [
+          21371040,
+          2,
+          4,
+          0,
+          31
+        ],
+        [
+          21371041,
+          1,
+          4,
+          0,
+          29
+        ],
+        [
+          21371042,
+          0,
+          4,
+          0,
+          28
+        ],
+        [
+          21371043,
+          2,
+          4,
+          0,
+          37
+        ],
+        [
+          21371044,
+          1,
+          4,
+          0,
+          27
+        ],
+        [
+          21371045,
+          0,
+          4,
+          0,
+          25
+        ],
+        [
+          21371046,
+          1,
+          4,
+          0,
+          20
+        ],
+        [
+          21371047,
+          0,
+          4,
+          0,
+          20
+        ],
+        [
+          21371048,
+          0,
+          4,
+          0,
+          28
+        ],
+        [
+          21371049,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          21371050,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          21371051,
+          2,
+          4,
+          0,
+          36
+        ],
+        [
+          21371052,
+          2,
+          4,
+          0,
+          34
+        ],
+        [
+          21371053,
+          0,
+          4,
+          0,
+          25
+        ],
+        [
+          21371054,
+          0,
+          4,
+          0,
+          19
+        ],
+        [
+          21371055,
+          1,
+          4,
+          0,
+          26
+        ],
+        [
+          21371056,
+          1,
+          4,
+          0,
+          26
+        ],
+        [
+          21371057,
+          1,
+          4,
+          0,
+          31
+        ],
+        [
+          21371058,
+          1,
+          4,
+          0,
+          33
+        ],
+        [
+          21371059,
+          3,
+          4,
+          0,
+          37
+        ],
+        [
+          21371060,
+          1,
+          4,
+          0,
+          31
+        ],
+        [
+          21371061,
+          1,
+          4,
+          0,
+          32
+        ],
+        [
+          21371062,
+          0,
+          4,
+          0,
+          27
+        ],
+        [
+          21371063,
+          1,
+          4,
+          0,
+          27
+        ],
+        [
+          21371064,
+          1,
+          4,
+          0,
+          35
+        ],
+        [
+          21371065,
+          1,
+          4,
+          0,
+          34
+        ],
+        [
+          21371066,
+          0,
+          4,
+          0,
+          31
+        ],
+        [
+          21371067,
+          0,
+          4,
+          0,
+          22
+        ],
+        [
+          21371068,
+          3,
+          4,
+          0,
+          37
+        ],
+        [
+          21371069,
+          1,
+          4,
+          0,
+          30
+        ],
+        [
+          21371070,
+          0,
+          4,
+          0,
+          23
+        ],
+        [
+          21371071,
+          1,
+          4,
+          0,
+          23
+        ],
+        [
+          21371072,
+          3,
+          4,
+          0,
+          35
+        ],
+        [
+          21371073,
+          2,
+          4,
+          0,
+          32
+        ],
+        [
+          21371074,
+          0,
+          4,
+          0,
+          26
+        ],
+        [
+          21371075,
+          2,
+          4,
+          0,
+          31
+        ],
+        [
+          21371076,
+          2,
+          4,
+          0,
+          30
+        ],
+        [
+          21371077,
+          2,
+          4,
+          0,
+          26
+        ],
+        [
+          21371078,
+          2,
+          4,
+          0,
+          35
+        ],
+        [
+          21371079,
+          1,
+          4,
+          0,
+          30
+        ],
+        [
+          21371080,
+          1,
+          4,
+          0,
+          26
+        ],
+        [
+          21371081,
+          1,
+          4,
+          0,
+          32
+        ],
+        [
+          21371082,
+          2,
+          4,
+          0,
+          34
+        ],
+        [
+          21371083,
+          2,
+          4,
+          0,
+          35
+        ],
+        [
+          21371084,
+          1,
+          4,
+          0,
+          30
+        ],
+        [
+          21371085,
+          1,
+          4,
+          0,
+          26
+        ],
+        [
+          21371086,
+          2,
+          4,
+          0,
+          31
+        ],
+        [
+          21371087,
+          3,
+          4,
+          0,
+          35
+        ],
+        [
+          21371088,
+          1,
+          4,
+          0,
+          28
+        ],
+        [
+          21371089,
+          2,
+          4,
+          0,
+          31
+        ],
+        [
+          21371090,
+          2,
+          4,
+          0,
+          34
+        ],
+        [
+          21371091,
+          3,
+          4,
+          0,
+          36
+        ],
+        [
+          21371092,
+          2,
+          4,
+          0,
+          32
+        ],
+        [
+          21371093,
+          0,
+          4,
+          0,
+          29
+        ],
+        [
+          21371094,
+          1,
+          4,
+          0,
+          31
+        ],
+        [
+          21371095,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          21371096,
+          2,
+          4,
+          0,
+          30
+        ],
+        [
+          21371097,
+          1,
+          4,
+          0,
+          29
+        ],
+        [
+          21371098,
+          1,
+          4,
+          0,
+          27
+        ],
+        [
+          21371099,
+          1,
+          4,
+          0,
+          29
+        ],
+        [
+          21371100,
+          1,
+          4,
+          0,
+          31
+        ],
+        [
+          21371101,
+          1,
+          4,
+          0,
+          28
+        ],
+        [
+          21371102,
+          1,
+          4,
+          0,
+          29
+        ],
+        [
+          21371103,
+          1,
+          4,
+          0,
+          28
+        ],
+        [
+          21371104,
+          1,
+          4,
+          0,
+          29
+        ],
+        [
+          21371105,
+          3,
+          4,
+          0,
+          36
+        ],
+        [
+          21371106,
+          1,
+          4,
+          0,
+          27
+        ],
+        [
+          21371107,
+          2,
+          4,
+          0,
+          30
+        ]
+      ],
+      "incumbent": [
+        [
+          21371000,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          21371001,
+          4,
+          4,
+          0,
+          40
+        ],
+        [
+          21371002,
+          1,
+          4,
+          0,
+          31
+        ],
+        [
+          21371003,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          21371004,
+          1,
+          4,
+          0,
+          30
+        ],
+        [
+          21371005,
+          1,
+          4,
+          0,
+          29
+        ],
+        [
+          21371006,
+          1,
+          4,
+          0,
+          36
+        ],
+        [
+          21371007,
+          2,
+          4,
+          0,
+          30
+        ],
+        [
+          21371008,
+          1,
+          4,
+          0,
+          31
+        ],
+        [
+          21371009,
+          1,
+          4,
+          0,
+          30
+        ],
+        [
+          21371010,
+          2,
+          4,
+          0,
+          29
+        ],
+        [
+          21371011,
+          1,
+          4,
+          0,
+          26
+        ],
+        [
+          21371012,
+          2,
+          4,
+          0,
+          31
+        ],
+        [
+          21371013,
+          1,
+          4,
+          0,
+          35
+        ],
+        [
+          21371014,
+          1,
+          4,
+          0,
+          30
+        ],
+        [
+          21371015,
+          1,
+          4,
+          0,
+          37
+        ],
+        [
+          21371016,
+          1,
+          4,
+          0,
+          29
+        ],
+        [
+          21371017,
+          1,
+          4,
+          0,
+          28
+        ],
+        [
+          21371018,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          21371019,
+          1,
+          4,
+          0,
+          28
+        ],
+        [
+          21371020,
+          1,
+          4,
+          0,
+          27
+        ],
+        [
+          21371021,
+          2,
+          4,
+          0,
+          31
+        ],
+        [
+          21371022,
+          0,
+          4,
+          0,
+          29
+        ],
+        [
+          21371023,
+          1,
+          4,
+          0,
+          30
+        ],
+        [
+          21371024,
+          1,
+          4,
+          0,
+          26
+        ],
+        [
+          21371025,
+          2,
+          4,
+          0,
+          32
+        ],
+        [
+          21371026,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          21371027,
+          1,
+          4,
+          0,
+          30
+        ],
+        [
+          21371028,
+          0,
+          4,
+          0,
+          25
+        ],
+        [
+          21371029,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          21371030,
+          1,
+          4,
+          0,
+          30
+        ],
+        [
+          21371031,
+          2,
+          4,
+          0,
+          29
+        ],
+        [
+          21371032,
+          2,
+          4,
+          0,
+          39
+        ],
+        [
+          21371033,
+          0,
+          4,
+          0,
+          30
+        ],
+        [
+          21371034,
+          2,
+          4,
+          0,
+          35
+        ],
+        [
+          21371035,
+          2,
+          4,
+          0,
+          32
+        ],
+        [
+          21371036,
+          2,
+          4,
+          0,
+          30
+        ],
+        [
+          21371037,
+          1,
+          4,
+          0,
+          37
+        ],
+        [
+          21371038,
+          0,
+          4,
+          0,
+          28
+        ],
+        [
+          21371039,
+          2,
+          4,
+          0,
+          34
+        ],
+        [
+          21371040,
+          2,
+          4,
+          0,
+          31
+        ],
+        [
+          21371041,
+          1,
+          4,
+          0,
+          29
+        ],
+        [
+          21371042,
+          1,
+          4,
+          0,
+          31
+        ],
+        [
+          21371043,
+          2,
+          4,
+          0,
+          37
+        ],
+        [
+          21371044,
+          1,
+          4,
+          0,
+          27
+        ],
+        [
+          21371045,
+          0,
+          4,
+          0,
+          23
+        ],
+        [
+          21371046,
+          1,
+          4,
+          0,
+          20
+        ],
+        [
+          21371047,
+          0,
+          4,
+          0,
+          19
+        ],
+        [
+          21371048,
+          0,
+          4,
+          0,
+          28
+        ],
+        [
+          21371049,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          21371050,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          21371051,
+          3,
+          4,
+          0,
+          38
+        ],
+        [
+          21371052,
+          2,
+          4,
+          0,
+          35
+        ],
+        [
+          21371053,
+          0,
+          4,
+          0,
+          24
+        ],
+        [
+          21371054,
+          0,
+          4,
+          0,
+          19
+        ],
+        [
+          21371055,
+          1,
+          4,
+          0,
+          26
+        ],
+        [
+          21371056,
+          1,
+          4,
+          0,
+          30
+        ],
+        [
+          21371057,
+          1,
+          4,
+          0,
+          30
+        ],
+        [
+          21371058,
+          1,
+          4,
+          0,
+          34
+        ],
+        [
+          21371059,
+          3,
+          4,
+          0,
+          37
+        ],
+        [
+          21371060,
+          0,
+          4,
+          0,
+          26
+        ],
+        [
+          21371061,
+          1,
+          4,
+          0,
+          31
+        ],
+        [
+          21371062,
+          0,
+          4,
+          0,
+          27
+        ],
+        [
+          21371063,
+          1,
+          4,
+          0,
+          27
+        ],
+        [
+          21371064,
+          1,
+          4,
+          0,
+          35
+        ],
+        [
+          21371065,
+          1,
+          4,
+          0,
+          34
+        ],
+        [
+          21371066,
+          0,
+          4,
+          0,
+          31
+        ],
+        [
+          21371067,
+          0,
+          4,
+          0,
+          22
+        ],
+        [
+          21371068,
+          3,
+          4,
+          0,
+          37
+        ],
+        [
+          21371069,
+          1,
+          4,
+          0,
+          30
+        ],
+        [
+          21371070,
+          0,
+          4,
+          0,
+          23
+        ],
+        [
+          21371071,
+          1,
+          4,
+          0,
+          23
+        ],
+        [
+          21371072,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          21371073,
+          2,
+          4,
+          0,
+          32
+        ],
+        [
+          21371074,
+          0,
+          4,
+          0,
+          26
+        ],
+        [
+          21371075,
+          2,
+          4,
+          0,
+          31
+        ],
+        [
+          21371076,
+          2,
+          4,
+          0,
+          30
+        ],
+        [
+          21371077,
+          2,
+          4,
+          0,
+          26
+        ],
+        [
+          21371078,
+          2,
+          4,
+          0,
+          35
+        ],
+        [
+          21371079,
+          1,
+          4,
+          0,
+          30
+        ],
+        [
+          21371080,
+          1,
+          4,
+          0,
+          26
+        ],
+        [
+          21371081,
+          1,
+          4,
+          0,
+          32
+        ],
+        [
+          21371082,
+          2,
+          4,
+          0,
+          34
+        ],
+        [
+          21371083,
+          2,
+          4,
+          0,
+          32
+        ],
+        [
+          21371084,
+          1,
+          4,
+          0,
+          30
+        ],
+        [
+          21371085,
+          1,
+          4,
+          0,
+          26
+        ],
+        [
+          21371086,
+          2,
+          4,
+          0,
+          31
+        ],
+        [
+          21371087,
+          3,
+          4,
+          0,
+          35
+        ],
+        [
+          21371088,
+          1,
+          4,
+          0,
+          28
+        ],
+        [
+          21371089,
+          2,
+          4,
+          0,
+          31
+        ],
+        [
+          21371090,
+          2,
+          4,
+          0,
+          34
+        ],
+        [
+          21371091,
+          3,
+          4,
+          0,
+          36
+        ],
+        [
+          21371092,
+          2,
+          4,
+          0,
+          32
+        ],
+        [
+          21371093,
+          0,
+          4,
+          0,
+          29
+        ],
+        [
+          21371094,
+          1,
+          4,
+          0,
+          30
+        ],
+        [
+          21371095,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          21371096,
+          2,
+          4,
+          0,
+          31
+        ],
+        [
+          21371097,
+          1,
+          4,
+          0,
+          29
+        ],
+        [
+          21371098,
+          1,
+          4,
+          0,
+          27
+        ],
+        [
+          21371099,
+          1,
+          4,
+          0,
+          29
+        ],
+        [
+          21371100,
+          1,
+          4,
+          0,
+          31
+        ],
+        [
+          21371101,
+          1,
+          4,
+          0,
+          28
+        ],
+        [
+          21371102,
+          1,
+          4,
+          0,
+          29
+        ],
+        [
+          21371103,
+          1,
+          4,
+          0,
+          28
+        ],
+        [
+          21371104,
+          1,
+          4,
+          0,
+          29
+        ],
+        [
+          21371105,
+          3,
+          4,
+          0,
+          36
+        ],
+        [
+          21371106,
+          1,
+          4,
+          0,
+          27
+        ],
+        [
+          21371107,
+          2,
+          4,
+          0,
+          30
+        ]
+      ]
+    },
+    "summary": {
+      "candidate": {
+        "ci95": [
+          0.28359498054992505,
+          0.35992353796859344
+        ],
+        "games": 432,
+        "mean_vp": 7.581018518518518,
+        "rate": 0.32175925925925924,
+        "unfinished": 0,
+        "wins": 139
+      },
+      "incumbent": {
+        "ci95": [
+          0.29189836704680483,
+          0.37013866999023226
+        ],
+        "games": 432,
+        "mean_vp": 7.581018518518518,
+        "rate": 0.33101851851851855,
+        "unfinished": 0,
+        "wins": 143
+      }
+    },
+    "vs_control": {
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "gain": 0.0
+    }
+  },
+  "decision": "reject: independent screen",
+  "design": "Exact feasibility from legal public offers and pre-transfer acceptances (never from rejections), under the pinned engine. Counterfactual hand probabilities scored at rival quote events. Require at least 30 held informative observations from conditioning (and active-seat calibration NLL/Brier not worse than offer-only), then usual fresh win qualification. Private truth is scoring-only.",
+  "diagnostic_candidate": {
+    "architecture": "planning-quote-evidence-v1",
+    "cards": {
+      "knight": 0.00788,
+      "monopoly": 0,
+      "plenty": 1.55416
+    },
+    "commit_finish": {
+      "budget": 670,
+      "deep": true,
+      "knight": true,
+      "trade": true
+    },
+    "counteroffer": {
+      "breadth": 0,
+      "counter": 2,
+      "risk": 0.3,
+      "urgency": 0.1
+    },
+    "experiment": "https://github.com/ltwalsdorf/catanBot/blob/6e03e73ffb621157887a25adedabcd7ddc8eda2a/experiments/challenger-70-robust-evolution.json",
+    "monopoly": {
+      "conversion": 1.45536,
+      "denial": 0.82973,
+      "early": 1.62195,
+      "patience": 3.91876,
+      "surplus": 0.15845
+    },
+    "parameters": {
+      "army": 0.7981126,
+      "buy_value": 1.8662432,
+      "city_resources": 0.3416097,
+      "diversity": 1.2762725,
+      "production": 1.9129395,
+      "road_award": 0.4234426,
+      "road_reserve": 0.9155768,
+      "road_value": 0.9825945,
+      "robber": 0.4632402,
+      "trade": 0.8806976,
+      "trade_rival": 0.1920841
+    },
+    "quote_evidence": {
+      "mode": "both"
+    },
+    "snake": {
+      "city": 1.61618,
+      "floor": 0.07579,
+      "forecast": 1.25084,
+      "port": 0.28155,
+      "road": 0.05037,
+      "synergy": 0.46095
+    },
+    "trade_defense": {
+      "immediate_threat": 0,
+      "loss": 14,
+      "opponent": 0,
+      "own_build": 0,
+      "reserve": 0
+    },
+    "trade_premium": {
+      "minimum": 1.08527,
+      "opening": 2.31123,
+      "premium": 0.34115,
+      "protection": 1.58656,
+      "scarcity": 0.90677
+    },
+    "winning_offer": {
+      "max_pay": 3,
+      "min_close": 0.12
+    }
+  },
+  "experiment": 194,
+  "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+  "incumbent": "planning-robust-evolution-70",
+  "incumbent_config": {
+    "architecture": "planning-winning-offer-v1",
+    "cards": {
+      "knight": 0.00788,
+      "monopoly": 0,
+      "plenty": 1.55416
+    },
+    "commit_finish": {
+      "budget": 670,
+      "deep": true,
+      "knight": true,
+      "trade": true
+    },
+    "counteroffer": {
+      "breadth": 0,
+      "counter": 2,
+      "risk": 0.3,
+      "urgency": 0.1
+    },
+    "experiment": "https://github.com/ltwalsdorf/catanBot/blob/6e03e73ffb621157887a25adedabcd7ddc8eda2a/experiments/challenger-70-robust-evolution.json",
+    "monopoly": {
+      "conversion": 1.45536,
+      "denial": 0.82973,
+      "early": 1.62195,
+      "patience": 3.91876,
+      "surplus": 0.15845
+    },
+    "parameters": {
+      "army": 0.7981126,
+      "buy_value": 1.8662432,
+      "city_resources": 0.3416097,
+      "diversity": 1.2762725,
+      "production": 1.9129395,
+      "road_award": 0.4234426,
+      "road_reserve": 0.9155768,
+      "road_value": 0.9825945,
+      "robber": 0.4632402,
+      "trade": 0.8806976,
+      "trade_rival": 0.1920841
+    },
+    "snake": {
+      "city": 1.61618,
+      "floor": 0.07579,
+      "forecast": 1.25084,
+      "port": 0.28155,
+      "road": 0.05037,
+      "synergy": 0.46095
+    },
+    "trade_defense": {
+      "immediate_threat": 0,
+      "loss": 14,
+      "opponent": 0,
+      "own_build": 0,
+      "reserve": 0
+    },
+    "trade_premium": {
+      "minimum": 1.08527,
+      "opening": 2.31123,
+      "premium": 0.34115,
+      "protection": 1.58656,
+      "scarcity": 0.90677
+    },
+    "winning_offer": {
+      "max_pay": 3,
+      "min_close": 0.12
+    }
+  },
+  "incumbent_config_sha256": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+  "interpretation": "Truth is used only to score simulated hands and assert support. Neither published aggregate rows nor the runtime consume unseen resource hands. This measures affordance information already public in legal quotes; it does not model why a player declines.",
+  "modes": [
+    "offer",
+    "both"
+  ],
+  "native": {
+    "candidate_actions": {
+      "accept": 22,
+      "bank": 62,
+      "buy": 70,
+      "city": 21,
+      "confirm": 42,
+      "counter": 45,
+      "discard": 20,
+      "end": 298,
+      "informative_acceptances": 1,
+      "informative_offers": 5,
+      "knight": 45,
+      "monopoly": 4,
+      "offer": 202,
+      "plenty": 4,
+      "reject": 92,
+      "road": 136,
+      "roads": 6,
+      "robber": 97,
+      "roll": 308,
+      "settlement": 70
+    },
+    "diagnostic_only": true,
+    "games": [
+      {
+        "candidate": 1,
+        "human": 0,
+        "seed": 21406000,
+        "steps": 415,
+        "winner": 3
+      },
+      {
+        "candidate": 2,
+        "human": 1,
+        "seed": 21406001,
+        "steps": 505,
+        "winner": 2
+      },
+      {
+        "candidate": 3,
+        "human": 2,
+        "seed": 21406002,
+        "steps": 338,
+        "winner": 3
+      },
+      {
+        "candidate": 0,
+        "human": 3,
+        "seed": 21406003,
+        "steps": 312,
+        "winner": 0
+      },
+      {
+        "candidate": 1,
+        "human": 0,
+        "seed": 21406004,
+        "steps": 466,
+        "winner": 2
+      },
+      {
+        "candidate": 2,
+        "human": 1,
+        "seed": 21406005,
+        "steps": 354,
+        "winner": 2
+      },
+      {
+        "candidate": 3,
+        "human": 2,
+        "seed": 21406006,
+        "steps": 373,
+        "winner": 3
+      },
+      {
+        "candidate": 0,
+        "human": 3,
+        "seed": 21406007,
+        "steps": 463,
+        "winner": 1
+      },
+      {
+        "candidate": 1,
+        "human": 0,
+        "seed": 21406008,
+        "steps": 321,
+        "winner": 1
+      },
+      {
+        "candidate": 2,
+        "human": 1,
+        "seed": 21406009,
+        "steps": 237,
+        "winner": 2
+      },
+      {
+        "candidate": 3,
+        "human": 2,
+        "seed": 21406010,
+        "steps": 448,
+        "winner": 0
+      },
+      {
+        "candidate": 0,
+        "human": 3,
+        "seed": 21406011,
+        "steps": 242,
+        "winner": 0
+      },
+      {
+        "candidate": 1,
+        "human": 0,
+        "seed": 21406012,
+        "steps": 390,
+        "winner": 1
+      },
+      {
+        "candidate": 2,
+        "human": 1,
+        "seed": 21406013,
+        "steps": 491,
+        "winner": 3
+      },
+      {
+        "candidate": 3,
+        "human": 2,
+        "seed": 21406014,
+        "steps": 607,
+        "winner": 3
+      },
+      {
+        "candidate": 0,
+        "human": 3,
+        "seed": 21406015,
+        "steps": 332,
+        "winner": 0
+      }
+    ],
+    "model_bytes": 1137
+  },
+  "objective": "Calibrate legal quote affordability against stock tracking and an offer-only ablation.",
+  "offer_control": {
+    "architecture": "planning-quote-evidence-v1",
+    "cards": {
+      "knight": 0.00788,
+      "monopoly": 0,
+      "plenty": 1.55416
+    },
+    "commit_finish": {
+      "budget": 670,
+      "deep": true,
+      "knight": true,
+      "trade": true
+    },
+    "counteroffer": {
+      "breadth": 0,
+      "counter": 2,
+      "risk": 0.3,
+      "urgency": 0.1
+    },
+    "experiment": "https://github.com/ltwalsdorf/catanBot/blob/6e03e73ffb621157887a25adedabcd7ddc8eda2a/experiments/challenger-70-robust-evolution.json",
+    "monopoly": {
+      "conversion": 1.45536,
+      "denial": 0.82973,
+      "early": 1.62195,
+      "patience": 3.91876,
+      "surplus": 0.15845
+    },
+    "parameters": {
+      "army": 0.7981126,
+      "buy_value": 1.8662432,
+      "city_resources": 0.3416097,
+      "diversity": 1.2762725,
+      "production": 1.9129395,
+      "road_award": 0.4234426,
+      "road_reserve": 0.9155768,
+      "road_value": 0.9825945,
+      "robber": 0.4632402,
+      "trade": 0.8806976,
+      "trade_rival": 0.1920841
+    },
+    "quote_evidence": {
+      "mode": "offer"
+    },
+    "snake": {
+      "city": 1.61618,
+      "floor": 0.07579,
+      "forecast": 1.25084,
+      "port": 0.28155,
+      "road": 0.05037,
+      "synergy": 0.46095
+    },
+    "trade_defense": {
+      "immediate_threat": 0,
+      "loss": 14,
+      "opponent": 0,
+      "own_build": 0,
+      "reserve": 0
+    },
+    "trade_premium": {
+      "minimum": 1.08527,
+      "opening": 2.31123,
+      "premium": 0.34115,
+      "protection": 1.58656,
+      "scarcity": 0.90677
+    },
+    "winning_offer": {
+      "max_pay": 3,
+      "min_close": 0.12
+    }
+  },
+  "pages_revision": "3231556b6c264d6f6355e67314bc395503efccd6",
+  "pages_tree": "280b5f8668720f7260e185833a8d4686a4a2ff4a",
+  "panels": {
+    "conservative": [
+      21371000,
+      108,
+      "conservative"
+    ],
+    "mirror": [
+      21381000,
+      256,
+      "mirror"
+    ],
+    "screen": [
+      21361000,
+      108,
+      "strong"
+    ],
+    "strong": [
+      21391000,
+      756,
+      "strong"
+    ]
+  },
+  "reproducibility": {
+    "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 python train_quote_evidence.py --pages docs --workers 7 --output /tmp/ch194/result.json",
+    "policy_sha256": "a97610bd01f6545d2ceb0579799f107896879e30a1eba192cae7ebd2d4d07962",
+    "trainer_sha256": "3f64ea40ed327942016b8dee3407af9583dcbacc537095b9c20ddff4e54b575d"
+  },
+  "row_schema": {
+    "audit_rows": [
+      "seed",
+      "order_mod_6",
+      "focal_seat",
+      "trade_mode",
+      "results_by_policy"
+    ],
+    "calibration": [
+      "seed",
+      "order_mod_6",
+      "focal_seat",
+      "fit_or_held",
+      "scoring_only_aggregates_by_policy"
+    ],
+    "fit_and_validation": [
+      "board_seed",
+      "wins",
+      "games",
+      "unfinished",
+      "focal_victory_point_sum"
+    ]
+  },
+  "ruleset": "classic-knight-preroll-v1",
+  "scope": "Root-only experiment archive. Deployment requires independent release verification.",
+  "screen": {
+    "boards": 108,
+    "control": {
+      "ci95": [
+        0.37299649372713495,
+        0.44644795071730947
+      ],
+      "games": 432,
+      "mean_vp": 7.886574074074074,
+      "rate": 0.4097222222222222,
+      "unfinished": 0,
+      "wins": 177
+    },
+    "paired": {
+      "ci95": [
+        -0.018932278889647172,
+        0.005043390000758286
+      ],
+      "gain": -0.006944444444444444
+    },
+    "panel_start": 21361000,
+    "results": {
+      "candidate": [
+        [
+          21361000,
+          1,
+          4,
+          0,
+          29
+        ],
+        [
+          21361001,
+          1,
+          4,
+          0,
+          34
+        ],
+        [
+          21361002,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          21361003,
+          2,
+          4,
+          0,
+          30
+        ],
+        [
+          21361004,
+          2,
+          4,
+          0,
+          38
+        ],
+        [
+          21361005,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          21361006,
+          1,
+          4,
+          0,
+          28
+        ],
+        [
+          21361007,
+          2,
+          4,
+          0,
+          34
+        ],
+        [
+          21361008,
+          1,
+          4,
+          0,
+          33
+        ],
+        [
+          21361009,
+          2,
+          4,
+          0,
+          34
+        ],
+        [
+          21361010,
+          1,
+          4,
+          0,
+          30
+        ],
+        [
+          21361011,
+          1,
+          4,
+          0,
+          30
+        ],
+        [
+          21361012,
+          1,
+          4,
+          0,
+          27
+        ],
+        [
+          21361013,
+          1,
+          4,
+          0,
+          31
+        ],
+        [
+          21361014,
+          1,
+          4,
+          0,
+          28
+        ],
+        [
+          21361015,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          21361016,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          21361017,
+          1,
+          4,
+          0,
+          31
+        ],
+        [
+          21361018,
+          2,
+          4,
+          0,
+          31
+        ],
+        [
+          21361019,
+          1,
+          4,
+          0,
+          33
+        ],
+        [
+          21361020,
+          1,
+          4,
+          0,
+          32
+        ],
+        [
+          21361021,
+          3,
+          4,
+          0,
+          39
+        ],
+        [
+          21361022,
+          0,
+          4,
+          0,
+          33
+        ],
+        [
+          21361023,
+          2,
+          4,
+          0,
+          34
+        ],
+        [
+          21361024,
+          1,
+          4,
+          0,
+          32
+        ],
+        [
+          21361025,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          21361026,
+          3,
+          4,
+          0,
+          38
+        ],
+        [
+          21361027,
+          1,
+          4,
+          0,
+          29
+        ],
+        [
+          21361028,
+          1,
+          4,
+          0,
+          27
+        ],
+        [
+          21361029,
+          2,
+          4,
+          0,
+          32
+        ],
+        [
+          21361030,
+          2,
+          4,
+          0,
+          31
+        ],
+        [
+          21361031,
+          1,
+          4,
+          0,
+          26
+        ],
+        [
+          21361032,
+          1,
+          4,
+          0,
+          30
+        ],
+        [
+          21361033,
+          3,
+          4,
+          0,
+          32
+        ],
+        [
+          21361034,
+          1,
+          4,
+          0,
+          24
+        ],
+        [
+          21361035,
+          1,
+          4,
+          0,
+          26
+        ],
+        [
+          21361036,
+          1,
+          4,
+          0,
+          29
+        ],
+        [
+          21361037,
+          3,
+          4,
+          0,
+          38
+        ],
+        [
+          21361038,
+          3,
+          4,
+          0,
+          36
+        ],
+        [
+          21361039,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          21361040,
+          1,
+          4,
+          0,
+          29
+        ],
+        [
+          21361041,
+          2,
+          4,
+          0,
+          32
+        ],
+        [
+          21361042,
+          1,
+          4,
+          0,
+          30
+        ],
+        [
+          21361043,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          21361044,
+          1,
+          4,
+          0,
+          32
+        ],
+        [
+          21361045,
+          1,
+          4,
+          0,
+          29
+        ],
+        [
+          21361046,
+          2,
+          4,
+          0,
+          35
+        ],
+        [
+          21361047,
+          1,
+          4,
+          0,
+          33
+        ],
+        [
+          21361048,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          21361049,
+          2,
+          4,
+          0,
+          29
+        ],
+        [
+          21361050,
+          3,
+          4,
+          0,
+          38
+        ],
+        [
+          21361051,
+          2,
+          4,
+          0,
+          30
+        ],
+        [
+          21361052,
+          2,
+          4,
+          0,
+          35
+        ],
+        [
+          21361053,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          21361054,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          21361055,
+          2,
+          4,
+          0,
+          35
+        ],
+        [
+          21361056,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          21361057,
+          0,
+          4,
+          0,
+          28
+        ],
+        [
+          21361058,
+          3,
+          4,
+          0,
+          36
+        ],
+        [
+          21361059,
+          0,
+          4,
+          0,
+          20
+        ],
+        [
+          21361060,
+          1,
+          4,
+          0,
+          30
+        ],
+        [
+          21361061,
+          1,
+          4,
+          0,
+          26
+        ],
+        [
+          21361062,
+          1,
+          4,
+          0,
+          26
+        ],
+        [
+          21361063,
+          1,
+          4,
+          0,
+          35
+        ],
+        [
+          21361064,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          21361065,
+          3,
+          4,
+          0,
+          39
+        ],
+        [
+          21361066,
+          1,
+          4,
+          0,
+          31
+        ],
+        [
+          21361067,
+          1,
+          4,
+          0,
+          30
+        ],
+        [
+          21361068,
+          1,
+          4,
+          0,
+          28
+        ],
+        [
+          21361069,
+          2,
+          4,
+          0,
+          27
+        ],
+        [
+          21361070,
+          1,
+          4,
+          0,
+          27
+        ],
+        [
+          21361071,
+          3,
+          4,
+          0,
+          38
+        ],
+        [
+          21361072,
+          1,
+          4,
+          0,
+          32
+        ],
+        [
+          21361073,
+          2,
+          4,
+          0,
+          36
+        ],
+        [
+          21361074,
+          1,
+          4,
+          0,
+          32
+        ],
+        [
+          21361075,
+          2,
+          4,
+          0,
+          35
+        ],
+        [
+          21361076,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          21361077,
+          1,
+          4,
+          0,
+          32
+        ],
+        [
+          21361078,
+          0,
+          4,
+          0,
+          25
+        ],
+        [
+          21361079,
+          2,
+          4,
+          0,
+          29
+        ],
+        [
+          21361080,
+          3,
+          4,
+          0,
+          35
+        ],
+        [
+          21361081,
+          3,
+          4,
+          0,
+          34
+        ],
+        [
+          21361082,
+          2,
+          4,
+          0,
+          32
+        ],
+        [
+          21361083,
+          1,
+          4,
+          0,
+          34
+        ],
+        [
+          21361084,
+          1,
+          4,
+          0,
+          25
+        ],
+        [
+          21361085,
+          2,
+          4,
+          0,
+          35
+        ],
+        [
+          21361086,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          21361087,
+          1,
+          4,
+          0,
+          26
+        ],
+        [
+          21361088,
+          2,
+          4,
+          0,
+          35
+        ],
+        [
+          21361089,
+          3,
+          4,
+          0,
+          33
+        ],
+        [
+          21361090,
+          2,
+          4,
+          0,
+          35
+        ],
+        [
+          21361091,
+          2,
+          4,
+          0,
+          32
+        ],
+        [
+          21361092,
+          2,
+          4,
+          0,
+          38
+        ],
+        [
+          21361093,
+          1,
+          4,
+          0,
+          25
+        ],
+        [
+          21361094,
+          1,
+          4,
+          0,
+          29
+        ],
+        [
+          21361095,
+          2,
+          4,
+          0,
+          38
+        ],
+        [
+          21361096,
+          1,
+          4,
+          0,
+          27
+        ],
+        [
+          21361097,
+          1,
+          4,
+          0,
+          30
+        ],
+        [
+          21361098,
+          3,
+          4,
+          0,
+          35
+        ],
+        [
+          21361099,
+          2,
+          4,
+          0,
+          28
+        ],
+        [
+          21361100,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          21361101,
+          2,
+          4,
+          0,
+          31
+        ],
+        [
+          21361102,
+          3,
+          4,
+          0,
+          36
+        ],
+        [
+          21361103,
+          0,
+          4,
+          0,
+          22
+        ],
+        [
+          21361104,
+          2,
+          4,
+          0,
+          27
+        ],
+        [
+          21361105,
+          3,
+          4,
+          0,
+          36
+        ],
+        [
+          21361106,
+          2,
+          4,
+          0,
+          29
+        ],
+        [
+          21361107,
+          1,
+          4,
+          0,
+          27
+        ]
+      ],
+      "incumbent": [
+        [
+          21361000,
+          1,
+          4,
+          0,
+          29
+        ],
+        [
+          21361001,
+          1,
+          4,
+          0,
+          34
+        ],
+        [
+          21361002,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          21361003,
+          2,
+          4,
+          0,
+          30
+        ],
+        [
+          21361004,
+          3,
+          4,
+          0,
+          39
+        ],
+        [
+          21361005,
+          2,
+          4,
+          0,
+          34
+        ],
+        [
+          21361006,
+          1,
+          4,
+          0,
+          29
+        ],
+        [
+          21361007,
+          2,
+          4,
+          0,
+          34
+        ],
+        [
+          21361008,
+          1,
+          4,
+          0,
+          33
+        ],
+        [
+          21361009,
+          2,
+          4,
+          0,
+          34
+        ],
+        [
+          21361010,
+          1,
+          4,
+          0,
+          30
+        ],
+        [
+          21361011,
+          1,
+          4,
+          0,
+          30
+        ],
+        [
+          21361012,
+          1,
+          4,
+          0,
+          27
+        ],
+        [
+          21361013,
+          1,
+          4,
+          0,
+          31
+        ],
+        [
+          21361014,
+          1,
+          4,
+          0,
+          28
+        ],
+        [
+          21361015,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          21361016,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          21361017,
+          1,
+          4,
+          0,
+          31
+        ],
+        [
+          21361018,
+          2,
+          4,
+          0,
+          31
+        ],
+        [
+          21361019,
+          1,
+          4,
+          0,
+          33
+        ],
+        [
+          21361020,
+          1,
+          4,
+          0,
+          32
+        ],
+        [
+          21361021,
+          3,
+          4,
+          0,
+          39
+        ],
+        [
+          21361022,
+          1,
+          4,
+          0,
+          35
+        ],
+        [
+          21361023,
+          2,
+          4,
+          0,
+          34
+        ],
+        [
+          21361024,
+          1,
+          4,
+          0,
+          32
+        ],
+        [
+          21361025,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          21361026,
+          3,
+          4,
+          0,
+          38
+        ],
+        [
+          21361027,
+          1,
+          4,
+          0,
+          29
+        ],
+        [
+          21361028,
+          1,
+          4,
+          0,
+          27
+        ],
+        [
+          21361029,
+          2,
+          4,
+          0,
+          32
+        ],
+        [
+          21361030,
+          2,
+          4,
+          0,
+          31
+        ],
+        [
+          21361031,
+          1,
+          4,
+          0,
+          26
+        ],
+        [
+          21361032,
+          1,
+          4,
+          0,
+          30
+        ],
+        [
+          21361033,
+          3,
+          4,
+          0,
+          32
+        ],
+        [
+          21361034,
+          1,
+          4,
+          0,
+          24
+        ],
+        [
+          21361035,
+          1,
+          4,
+          0,
+          26
+        ],
+        [
+          21361036,
+          1,
+          4,
+          0,
+          29
+        ],
+        [
+          21361037,
+          3,
+          4,
+          0,
+          38
+        ],
+        [
+          21361038,
+          3,
+          4,
+          0,
+          36
+        ],
+        [
+          21361039,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          21361040,
+          1,
+          4,
+          0,
+          29
+        ],
+        [
+          21361041,
+          2,
+          4,
+          0,
+          32
+        ],
+        [
+          21361042,
+          1,
+          4,
+          0,
+          29
+        ],
+        [
+          21361043,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          21361044,
+          1,
+          4,
+          0,
+          32
+        ],
+        [
+          21361045,
+          2,
+          4,
+          0,
+          31
+        ],
+        [
+          21361046,
+          2,
+          4,
+          0,
+          34
+        ],
+        [
+          21361047,
+          1,
+          4,
+          0,
+          33
+        ],
+        [
+          21361048,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          21361049,
+          2,
+          4,
+          0,
+          29
+        ],
+        [
+          21361050,
+          3,
+          4,
+          0,
+          38
+        ],
+        [
+          21361051,
+          2,
+          4,
+          0,
+          30
+        ],
+        [
+          21361052,
+          2,
+          4,
+          0,
+          35
+        ],
+        [
+          21361053,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          21361054,
+          1,
+          4,
+          0,
+          29
+        ],
+        [
+          21361055,
+          1,
+          4,
+          0,
+          33
+        ],
+        [
+          21361056,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          21361057,
+          0,
+          4,
+          0,
+          28
+        ],
+        [
+          21361058,
+          3,
+          4,
+          0,
+          36
+        ],
+        [
+          21361059,
+          0,
+          4,
+          0,
+          20
+        ],
+        [
+          21361060,
+          1,
+          4,
+          0,
+          30
+        ],
+        [
+          21361061,
+          1,
+          4,
+          0,
+          26
+        ],
+        [
+          21361062,
+          1,
+          4,
+          0,
+          26
+        ],
+        [
+          21361063,
+          1,
+          4,
+          0,
+          35
+        ],
+        [
+          21361064,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          21361065,
+          3,
+          4,
+          0,
+          39
+        ],
+        [
+          21361066,
+          1,
+          4,
+          0,
+          31
+        ],
+        [
+          21361067,
+          1,
+          4,
+          0,
+          30
+        ],
+        [
+          21361068,
+          1,
+          4,
+          0,
+          28
+        ],
+        [
+          21361069,
+          2,
+          4,
+          0,
+          27
+        ],
+        [
+          21361070,
+          1,
+          4,
+          0,
+          27
+        ],
+        [
+          21361071,
+          3,
+          4,
+          0,
+          38
+        ],
+        [
+          21361072,
+          1,
+          4,
+          0,
+          32
+        ],
+        [
+          21361073,
+          2,
+          4,
+          0,
+          36
+        ],
+        [
+          21361074,
+          1,
+          4,
+          0,
+          32
+        ],
+        [
+          21361075,
+          3,
+          4,
+          0,
+          36
+        ],
+        [
+          21361076,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          21361077,
+          1,
+          4,
+          0,
+          32
+        ],
+        [
+          21361078,
+          0,
+          4,
+          0,
+          25
+        ],
+        [
+          21361079,
+          2,
+          4,
+          0,
+          29
+        ],
+        [
+          21361080,
+          3,
+          4,
+          0,
+          35
+        ],
+        [
+          21361081,
+          3,
+          4,
+          0,
+          34
+        ],
+        [
+          21361082,
+          2,
+          4,
+          0,
+          32
+        ],
+        [
+          21361083,
+          1,
+          4,
+          0,
+          34
+        ],
+        [
+          21361084,
+          1,
+          4,
+          0,
+          25
+        ],
+        [
+          21361085,
+          2,
+          4,
+          0,
+          35
+        ],
+        [
+          21361086,
+          3,
+          4,
+          0,
+          36
+        ],
+        [
+          21361087,
+          1,
+          4,
+          0,
+          26
+        ],
+        [
+          21361088,
+          2,
+          4,
+          0,
+          35
+        ],
+        [
+          21361089,
+          3,
+          4,
+          0,
+          33
+        ],
+        [
+          21361090,
+          2,
+          4,
+          0,
+          35
+        ],
+        [
+          21361091,
+          2,
+          4,
+          0,
+          32
+        ],
+        [
+          21361092,
+          2,
+          4,
+          0,
+          38
+        ],
+        [
+          21361093,
+          1,
+          4,
+          0,
+          26
+        ],
+        [
+          21361094,
+          1,
+          4,
+          0,
+          29
+        ],
+        [
+          21361095,
+          2,
+          4,
+          0,
+          38
+        ],
+        [
+          21361096,
+          1,
+          4,
+          0,
+          27
+        ],
+        [
+          21361097,
+          1,
+          4,
+          0,
+          28
+        ],
+        [
+          21361098,
+          3,
+          4,
+          0,
+          35
+        ],
+        [
+          21361099,
+          2,
+          4,
+          0,
+          28
+        ],
+        [
+          21361100,
+          2,
+          4,
+          0,
+          33
+        ],
+        [
+          21361101,
+          2,
+          4,
+          0,
+          31
+        ],
+        [
+          21361102,
+          3,
+          4,
+          0,
+          36
+        ],
+        [
+          21361103,
+          0,
+          4,
+          0,
+          22
+        ],
+        [
+          21361104,
+          2,
+          4,
+          0,
+          27
+        ],
+        [
+          21361105,
+          3,
+          4,
+          0,
+          36
+        ],
+        [
+          21361106,
+          2,
+          4,
+          0,
+          29
+        ],
+        [
+          21361107,
+          1,
+          4,
+          0,
+          27
+        ]
+      ]
+    },
+    "summary": {
+      "candidate": {
+        "ci95": [
+          0.37299649372713495,
+          0.44644795071730947
+        ],
+        "games": 432,
+        "mean_vp": 7.886574074074074,
+        "rate": 0.4097222222222222,
+        "unfinished": 0,
+        "wins": 177
+      },
+      "incumbent": {
+        "ci95": [
+          0.3790788785729734,
+          0.45425445476035997
+        ],
+        "games": 432,
+        "mean_vp": 7.891203703703703,
+        "rate": 0.4166666666666667,
+        "unfinished": 0,
+        "wins": 180
+      }
+    },
+    "vs_control": {
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "gain": 0.0
+    }
+  },
+  "screen_board_win_differences": {
+    "control": {
+      "0": 108
+    },
+    "incumbent": {
+      "-1": 5,
+      "0": 101,
+      "1": 2
+    }
+  },
+  "screen_failed": true,
+  "simulator_sha256": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+  "strong_opponents": [
+    "planning-robust-evolution-70",
+    "graph-imitation",
+    "planning"
+  ],
+  "tests": {
+    "command": "python -m unittest discover",
+    "ran": 749,
+    "regressions": "Real legal broadcast offer forces maker affordability; reject does not constrain resources; redirected accept conditions the actual responder without transferring any cards.",
+    "seconds": 61.431,
+    "skipped": 1
+  }
+}
