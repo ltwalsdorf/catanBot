@@ -1,0 +1,300 @@
+{
+  "experiment": 222,
+  "diagnostic_only": true,
+  "ruleset": "classic-knight-preroll-v1",
+  "incumbent": "planning-robust-evolution-70",
+  "incumbent_sha256": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+  "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+  "revision": "6264733a337bbde593ea86a537aa678da6e91aae",
+  "simulator_sha256": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+  "seed": 24147000,
+  "boards": 96,
+  "fit_boards": 60,
+  "design": "Champion prefixes with natural dice and balanced opposing order. During first six focal turns reservoir-sample one menu per seat-game. Override a voluntary bank trade only with an exact, legal same-payment bank trade taking ore/grain and reducing a currently accessible city's post-trade shortage from one or two missing cards. Fork snapshot after champion decision, preserve proof queue and winning quotes, apply one legal move then resume identical frozen agents. Two matched diagnostic dice tapes through full game; early purchases measured through two focal turns. Cohort selection uses eight independent boards per market, no sampler censor, city gain, nonnegative combined paid structure effect, and win gain >= -2.5pp on fit only. Held never alters selection. No playable policy or formal panel was tested.",
+  "source": {
+    "conservative": {
+      "games": 384,
+      "censored": 0,
+      "eligible_bank": 268,
+      "menus": 10,
+      "cases": 10,
+      "tied_or_ahead": 5,
+      "immediately_funded_city": 0,
+      "shortfalls": {
+        "city:4": 51,
+        "settlement:0": 43,
+        "city:3": 41,
+        "settlement:3": 2,
+        "settlement:2": 5,
+        "settlement:1": 68
+      }
+    },
+    "ordinary": {
+      "games": 384,
+      "censored": 0,
+      "eligible_bank": 285,
+      "menus": 14,
+      "cases": 14,
+      "tied_or_ahead": 12,
+      "immediately_funded_city": 0,
+      "shortfalls": {
+        "city:4": 44,
+        "settlement:0": 48,
+        "city:3": 48,
+        "settlement:1": 54,
+        "settlement:3": 4
+      }
+    }
+  },
+  "fit": {
+    "ordinary": {
+      "all": {
+        "cases": 9,
+        "boards": 9,
+        "net": {
+          "pairs": 18,
+          "delta_city": 6,
+          "delta_settlement": -8,
+          "delta_road": -3,
+          "delta_vp": 1,
+          "base_wins": 12,
+          "alt_wins": 13
+        },
+        "board_mean_city_structure_win": [
+          0.3333333333333333,
+          -0.1111111111111111,
+          0.05555555555555555
+        ],
+        "paired_win_ci95": [
+          -0.1111111111111111,
+          0.2222222222222222
+        ]
+      },
+      "no_settlement_loss": {
+        "cases": 4,
+        "boards": 4,
+        "net": {
+          "pairs": 8,
+          "delta_city": 4,
+          "delta_settlement": 0,
+          "delta_road": -2,
+          "delta_vp": 6,
+          "base_wins": 5,
+          "alt_wins": 6
+        },
+        "board_mean_city_structure_win": [
+          0.5,
+          0.5,
+          0.125
+        ],
+        "paired_win_ci95": [
+          -0.25,
+          0.5
+        ]
+      },
+      "closes_city": {
+        "cases": 0,
+        "boards": 0,
+        "net": {},
+        "board_mean_city_structure_win": null,
+        "paired_win_ci95": null
+      },
+      "no_settlement_loss_close": {
+        "cases": 0,
+        "boards": 0,
+        "net": {},
+        "board_mean_city_structure_win": null,
+        "paired_win_ci95": null
+      }
+    },
+    "conservative": {
+      "all": {
+        "cases": 6,
+        "boards": 6,
+        "net": {
+          "pairs": 12,
+          "delta_city": 5,
+          "delta_settlement": -5,
+          "delta_road": 0,
+          "delta_vp": -1,
+          "base_wins": 5,
+          "alt_wins": 5
+        },
+        "board_mean_city_structure_win": [
+          0.4166666666666667,
+          0.0,
+          0.0
+        ],
+        "paired_win_ci95": [
+          -0.25,
+          0.25
+        ]
+      },
+      "no_settlement_loss": {
+        "cases": 2,
+        "boards": 2,
+        "net": {
+          "pairs": 4,
+          "delta_city": 2,
+          "delta_settlement": 0,
+          "delta_road": 0,
+          "delta_vp": 2,
+          "base_wins": 0,
+          "alt_wins": 0
+        },
+        "board_mean_city_structure_win": [
+          0.5,
+          0.5,
+          0
+        ],
+        "paired_win_ci95": [
+          0,
+          0
+        ]
+      },
+      "closes_city": {
+        "cases": 0,
+        "boards": 0,
+        "net": {},
+        "board_mean_city_structure_win": null,
+        "paired_win_ci95": null
+      },
+      "no_settlement_loss_close": {
+        "cases": 0,
+        "boards": 0,
+        "net": {},
+        "board_mean_city_structure_win": null,
+        "paired_win_ci95": null
+      }
+    }
+  },
+  "selected": null,
+  "held": {
+    "ordinary": {
+      "all": {
+        "cases": 5,
+        "boards": 5,
+        "net": {
+          "pairs": 10,
+          "delta_city": 3,
+          "delta_settlement": -1,
+          "delta_road": -2,
+          "delta_vp": -1,
+          "base_wins": 5,
+          "alt_wins": 5
+        },
+        "board_mean_city_structure_win": [
+          0.3,
+          0.2,
+          0
+        ],
+        "paired_win_ci95": [
+          0,
+          0
+        ]
+      },
+      "no_settlement_loss": {
+        "cases": 4,
+        "boards": 4,
+        "net": {
+          "pairs": 8,
+          "delta_city": 2,
+          "delta_settlement": -1,
+          "delta_road": -1,
+          "delta_vp": -2,
+          "base_wins": 5,
+          "alt_wins": 5
+        },
+        "board_mean_city_structure_win": [
+          0.25,
+          0.125,
+          0
+        ],
+        "paired_win_ci95": [
+          0,
+          0
+        ]
+      },
+      "closes_city": {
+        "cases": 0,
+        "boards": 0,
+        "net": {},
+        "board_mean_city_structure_win": null,
+        "paired_win_ci95": null
+      },
+      "no_settlement_loss_close": {
+        "cases": 0,
+        "boards": 0,
+        "net": {},
+        "board_mean_city_structure_win": null,
+        "paired_win_ci95": null
+      }
+    },
+    "conservative": {
+      "all": {
+        "cases": 4,
+        "boards": 4,
+        "net": {
+          "pairs": 8,
+          "delta_city": 3,
+          "delta_settlement": 0,
+          "delta_road": 0,
+          "delta_vp": 0,
+          "base_wins": 3,
+          "alt_wins": 2
+        },
+        "board_mean_city_structure_win": [
+          0.375,
+          0.375,
+          -0.125
+        ],
+        "paired_win_ci95": [
+          -0.375,
+          0
+        ]
+      },
+      "no_settlement_loss": {
+        "cases": 4,
+        "boards": 4,
+        "net": {
+          "pairs": 8,
+          "delta_city": 3,
+          "delta_settlement": 0,
+          "delta_road": 0,
+          "delta_vp": 0,
+          "base_wins": 3,
+          "alt_wins": 2
+        },
+        "board_mean_city_structure_win": [
+          0.375,
+          0.375,
+          -0.125
+        ],
+        "paired_win_ci95": [
+          -0.375,
+          0
+        ]
+      },
+      "closes_city": {
+        "cases": 0,
+        "boards": 0,
+        "net": {},
+        "board_mean_city_structure_win": null,
+        "paired_win_ci95": null
+      },
+      "no_settlement_loss_close": {
+        "cases": 0,
+        "boards": 0,
+        "net": {},
+        "board_mean_city_structure_win": null,
+        "paired_win_ci95": null
+      }
+    }
+  },
+  "decision": "No release: no subgroup cleared the fit gate in both markets.",
+  "raw": {
+    "path": "experiments/challenger-222-city-bank-fork.boards.json.gz",
+    "sha256": "7acbc504e1a6849720475ac54818932d6c9d6fa167f90be87afdad33d0b97888"
+  },
+  "limitations": "The same-payment bank subset does not test all ways to preserve ore or grain. The tiny held groups are descriptive, with percentile bootstrap potentially degenerate when no pair changed winners."
+}
