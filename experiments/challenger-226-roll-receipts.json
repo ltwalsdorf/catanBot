@@ -1,0 +1,98 @@
+{
+  "experiment": "226-receipts",
+  "diagnostic_only": true,
+  "seed": 24556000,
+  "boards": 18,
+  "incumbent": "planning-robust-evolution-70",
+  "incumbent_sha256": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+  "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+  "design": "Fresh natural full games in the same two markets, exact original terms and beneficiary tracked. A counter is a new deal and intentionally not credited. Followup paid builds are descriptive, not a causal consequence of the deal.",
+  "results": {
+    "ordinary": {
+      "live": {
+        "wins": 25,
+        "issued": 864,
+        "edited": 0,
+        "confirmed": 150,
+        "new_recipient": 12,
+        "new_focal": 37,
+        "recipient_paid": 27,
+        "focal_paid": 56,
+        "edited_confirmed": 0,
+        "reject": 544,
+        "counter": 170
+      },
+      "static": {
+        "wins": 24,
+        "issued": 851,
+        "edited": 18,
+        "confirmed": 146,
+        "new_recipient": 7,
+        "new_focal": 37,
+        "recipient_paid": 20,
+        "focal_paid": 58,
+        "edited_confirmed": 2,
+        "reject": 541,
+        "counter": 164
+      },
+      "forecast": {
+        "wins": 23,
+        "issued": 851,
+        "edited": 36,
+        "confirmed": 144,
+        "new_recipient": 10,
+        "new_focal": 36,
+        "recipient_paid": 23,
+        "focal_paid": 58,
+        "edited_confirmed": 2,
+        "reject": 539,
+        "counter": 168
+      }
+    },
+    "conservative": {
+      "live": {
+        "wins": 19,
+        "issued": 922,
+        "edited": 0,
+        "reject": 638,
+        "counter": 205,
+        "confirmed": 79,
+        "new_recipient": 1,
+        "new_focal": 27,
+        "recipient_paid": 7,
+        "focal_paid": 34,
+        "edited_confirmed": 0
+      },
+      "static": {
+        "wins": 19,
+        "issued": 926,
+        "edited": 13,
+        "reject": 639,
+        "counter": 208,
+        "confirmed": 79,
+        "new_recipient": 1,
+        "new_focal": 28,
+        "recipient_paid": 6,
+        "focal_paid": 34,
+        "edited_confirmed": 0
+      },
+      "forecast": {
+        "wins": 20,
+        "issued": 927,
+        "edited": 42,
+        "reject": 651,
+        "counter": 200,
+        "confirmed": 76,
+        "new_recipient": 1,
+        "new_focal": 28,
+        "recipient_paid": 6,
+        "focal_paid": 35,
+        "edited_confirmed": 2
+      }
+    }
+  },
+  "raw": {
+    "path": "experiments/challenger-226-roll-receipts.boards.json.gz",
+    "sha256": "ddb2f3451ad11a86aa2942310c4bc5a1ce8e0232f92e459471a4e5ef8782263d"
+  }
+}

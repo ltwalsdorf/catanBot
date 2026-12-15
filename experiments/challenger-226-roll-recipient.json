@@ -1,0 +1,220 @@
+{
+  "experiment": 226,
+  "incumbent": "planning-robust-evolution-70",
+  "incumbent_sha256": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+  "revision": "718ab89c5e4f2f4f9a70bfeb8e77e288e6a0a26c",
+  "simulator_sha256": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+  "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+  "ruleset": "classic-knight-preroll-v1",
+  "panels": {
+    "fit": [
+      24549000,
+      54,
+      "strong"
+    ],
+    "strict_fit": [
+      24550000,
+      30,
+      "conservative"
+    ],
+    "screen": [
+      24551000,
+      108,
+      "strong"
+    ],
+    "conservative": [
+      24552000,
+      36,
+      "conservative"
+    ],
+    "mirror": [
+      24553000,
+      256,
+      "mirror"
+    ],
+    "strong": [
+      24554000,
+      756,
+      "strong"
+    ]
+  },
+  "pilot_seed": 24547000,
+  "floors": [
+    0.06,
+    0.16
+  ],
+  "design": "Same bundles, same one targeted quote, no change to protected winning trades. Payable posterior mass is the unconditioned full-prior probability; no fictitious quote evidence. Compare each recipient's joint affordable-and-newly-funded actual-site point recipe probability today or after exact frozen same-dice payout to their next turn. At most three rolls; seven yields no payout, ignores intervening moves, trades, discards, stock updates and robber relocation. Both heads share affordability and rank penalties. Pilot must have >=8 boards and >=12 seat-games with forecast choosing a distinct non-live, non-static target in each market. Train on fresh complete natural games; held never fits.",
+  "candidate": null,
+  "diagnostic_candidate": {
+    "parameters": {
+      "production": 1.9129395,
+      "diversity": 1.2762725,
+      "city_resources": 0.3416097,
+      "road_value": 0.9825945,
+      "road_reserve": 0.9155768,
+      "buy_value": 1.8662432,
+      "army": 0.7981126,
+      "road_award": 0.4234426,
+      "trade": 0.8806976,
+      "trade_rival": 0.1920841,
+      "robber": 0.4632402
+    },
+    "snake": {
+      "forecast": 1.25084,
+      "synergy": 0.46095,
+      "road": 0.05037,
+      "city": 1.61618,
+      "port": 0.28155,
+      "floor": 0.07579
+    },
+    "cards": {
+      "monopoly": 0,
+      "plenty": 1.55416,
+      "knight": 0.00788
+    },
+    "counteroffer": {
+      "counter": 2,
+      "risk": 0.3,
+      "urgency": 0.1,
+      "breadth": 0
+    },
+    "monopoly": {
+      "conversion": 1.45536,
+      "denial": 0.82973,
+      "surplus": 0.15845,
+      "patience": 3.91876,
+      "early": 1.62195
+    },
+    "trade_premium": {
+      "minimum": 1.08527,
+      "premium": 0.34115,
+      "opening": 2.31123,
+      "scarcity": 0.90677,
+      "protection": 1.58656
+    },
+    "trade_defense": {
+      "loss": 14,
+      "own_build": 0,
+      "opponent": 0,
+      "immediate_threat": 0,
+      "reserve": 0
+    },
+    "architecture": "planning-trade-roll-recipient-v1",
+    "commit_finish": {
+      "trade": true,
+      "knight": true,
+      "deep": true,
+      "budget": 670
+    },
+    "winning_offer": {
+      "max_pay": 3,
+      "min_close": 0.12
+    },
+    "experiment": "https://github.com/ltwalsdorf/catanBot/blob/6e03e73ffb621157887a25adedabcd7ddc8eda2a/experiments/challenger-70-robust-evolution.json",
+    "recipient_roll": {
+      "mode": 2,
+      "floor": 0.06
+    }
+  },
+  "coverage": {
+    "0.06": {
+      "ordinary": {
+        "counts": {
+          "menus": 736,
+          "static_edits": 24,
+          "forecast_edits": 65,
+          "original_completed": 143,
+          "unique_forecast_changes": 43
+        },
+        "games": 38,
+        "boards": 26
+      },
+      "conservative": {
+        "counts": {
+          "menus": 813,
+          "static_edits": 36,
+          "forecast_edits": 116,
+          "original_completed": 110,
+          "unique_forecast_changes": 82
+        },
+        "games": 58,
+        "boards": 34
+      }
+    },
+    "0.16": {
+      "ordinary": {
+        "counts": {
+          "menus": 736,
+          "static_edits": 21,
+          "forecast_edits": 29,
+          "original_completed": 143,
+          "unique_forecast_changes": 11
+        },
+        "games": 10,
+        "boards": 10
+      },
+      "conservative": {
+        "counts": {
+          "menus": 813,
+          "static_edits": 28,
+          "forecast_edits": 52,
+          "original_completed": 110,
+          "unique_forecast_changes": 25
+        },
+        "games": 19,
+        "boards": 15
+      }
+    }
+  },
+  "pilot_source": {
+    "ordinary": {
+      "quotes": 2212,
+      "censored": 0
+    },
+    "conservative": {
+      "quotes": 2524,
+      "censored": 0
+    }
+  },
+  "decision": "reject: no gain against both fit references",
+  "fit": {
+    "0.06": {
+      "fit": [
+        {
+          "gain": -0.013888888888888888,
+          "ci95": [
+            -0.04111111111111111,
+            0.013333333333333332
+          ]
+        },
+        {
+          "gain": -0.013888888888888888,
+          "ci95": [
+            -0.03783183392115415,
+            0.010054056143376375
+          ]
+        }
+      ],
+      "strict_fit": [
+        {
+          "gain": -0.025,
+          "ci95": [
+            -0.07400000000000001,
+            0.024
+          ]
+        },
+        {
+          "gain": -0.025,
+          "ci95": [
+            -0.06800053461308933,
+            0.018000534613089335
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "path": "experiments/challenger-226-roll-recipient.boards.json.gz",
+    "sha256": "ec3f244e854536589899d72484a339aef2e9ef38940f891b909b3c98fabebd1b"
+  }
+}
