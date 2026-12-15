@@ -1,0 +1,298 @@
+{
+  "experiment": 225,
+  "incumbent": "planning-robust-evolution-70",
+  "incumbent_sha256": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+  "public_weights": [
+    -2.1939704319257274,
+    -0.003851969348283267,
+    0.9127130114055709,
+    -0.4441815132483326,
+    0.8541440681908814,
+    -0.18487584735629864
+  ],
+  "revision": "845ed015421c92778f795f1e75718aec9bd4e6fa",
+  "simulator_sha256": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+  "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+  "ruleset": "classic-knight-preroll-v1",
+  "thresholds": [
+    0.45,
+    0.7
+  ],
+  "panels": {
+    "fit": [
+      24449000,
+      60,
+      "strong"
+    ],
+    "strict_fit": [
+      24450000,
+      36,
+      "conservative"
+    ],
+    "screen": [
+      24451000,
+      108,
+      "strong"
+    ],
+    "conservative": [
+      24452000,
+      36,
+      "conservative"
+    ],
+    "mirror": [
+      24453000,
+      256,
+      "mirror"
+    ],
+    "strong": [
+      24454000,
+      756,
+      "strong"
+    ]
+  },
+  "pilot_seed": 24447000,
+  "design": "Reject a planned off-turn fair accept with strong risk of enabling the active rival to fund a legal city/settlement, but not when it immediately adds one's own funded point recipe or threatens a focal finishing line. Risk score credits own near-term distance and dev buy, discounts trailing rivals, protects proof actions. Same policy for public-only control, replacing posterior with the Ch224 training-only public head and fitting activation cut on Ch225 fresh pilot. Need >=12 posterior edits, >=8 different-action boards each market and approximate matched activation. Natural pilot follows exact terms through confirm/cancel and records actual rival same-turn and focal next-turn point builds; these descriptive labels do not enter either policy. No held data reused for selection.",
+  "candidate": null,
+  "matches": [
+    {
+      "posterior_cut": 0.45,
+      "public_cut": 0.15915961313055235,
+      "markets": {
+        "conservative": {
+          "counts": {
+            "menus": 439,
+            "posterior_edits": 59,
+            "public_edits": 63,
+            "posterior_only": 36,
+            "public_only": 40,
+            "posterior_confirmed": 59,
+            "posterior_confirmed_rival_paid": 59,
+            "posterior_confirmed_own_paid": 8,
+            "public_confirmed": 63,
+            "public_confirmed_rival_paid": 25,
+            "public_confirmed_own_paid": 6
+          },
+          "different_games": 62,
+          "different_boards": 40
+        },
+        "ordinary": {
+          "counts": {
+            "menus": 293,
+            "posterior_edits": 31,
+            "public_edits": 31,
+            "posterior_only": 22,
+            "public_only": 22,
+            "posterior_confirmed": 31,
+            "posterior_confirmed_rival_paid": 31,
+            "posterior_confirmed_own_paid": 7,
+            "public_confirmed": 31,
+            "public_confirmed_rival_paid": 11,
+            "public_confirmed_own_paid": 2
+          },
+          "different_games": 38,
+          "different_boards": 28
+        }
+      },
+      "qualified": true
+    },
+    {
+      "posterior_cut": 0.7,
+      "public_cut": 0.1888003909363866,
+      "markets": {
+        "conservative": {
+          "counts": {
+            "menus": 439,
+            "posterior_edits": 28,
+            "public_edits": 28,
+            "posterior_only": 17,
+            "public_only": 17,
+            "posterior_confirmed": 28,
+            "posterior_confirmed_rival_paid": 28,
+            "posterior_confirmed_own_paid": 1,
+            "public_confirmed": 28,
+            "public_confirmed_rival_paid": 15,
+            "public_confirmed_own_paid": 1
+          },
+          "different_games": 28,
+          "different_boards": 22
+        },
+        "ordinary": {
+          "counts": {
+            "menus": 293,
+            "posterior_edits": 14,
+            "public_edits": 11,
+            "posterior_only": 11,
+            "public_only": 8,
+            "posterior_confirmed": 14,
+            "posterior_confirmed_rival_paid": 14,
+            "posterior_confirmed_own_paid": 4,
+            "public_confirmed": 11,
+            "public_confirmed_rival_paid": 4,
+            "public_confirmed_own_paid": 1
+          },
+          "different_games": 16,
+          "different_boards": 16
+        }
+      },
+      "qualified": true
+    }
+  ],
+  "diagnostic_candidate": {
+    "parameters": {
+      "production": 1.9129395,
+      "diversity": 1.2762725,
+      "city_resources": 0.3416097,
+      "road_value": 0.9825945,
+      "road_reserve": 0.9155768,
+      "buy_value": 1.8662432,
+      "army": 0.7981126,
+      "road_award": 0.4234426,
+      "trade": 0.8806976,
+      "trade_rival": 0.1920841,
+      "robber": 0.4632402
+    },
+    "snake": {
+      "forecast": 1.25084,
+      "synergy": 0.46095,
+      "road": 0.05037,
+      "city": 1.61618,
+      "port": 0.28155,
+      "floor": 0.07579
+    },
+    "cards": {
+      "monopoly": 0,
+      "plenty": 1.55416,
+      "knight": 0.00788
+    },
+    "counteroffer": {
+      "counter": 2,
+      "risk": 0.3,
+      "urgency": 0.1,
+      "breadth": 0
+    },
+    "monopoly": {
+      "conversion": 1.45536,
+      "denial": 0.82973,
+      "surplus": 0.15845,
+      "patience": 3.91876,
+      "early": 1.62195
+    },
+    "trade_premium": {
+      "minimum": 1.08527,
+      "premium": 0.34115,
+      "opening": 2.31123,
+      "scarcity": 0.90677,
+      "protection": 1.58656
+    },
+    "trade_defense": {
+      "loss": 14,
+      "own_build": 0,
+      "opponent": 0,
+      "immediate_threat": 0,
+      "reserve": 0
+    },
+    "architecture": "planning-rival-build-veto-v1",
+    "commit_finish": {
+      "trade": true,
+      "knight": true,
+      "deep": true,
+      "budget": 670
+    },
+    "winning_offer": {
+      "max_pay": 3,
+      "min_close": 0.12
+    },
+    "experiment": "https://github.com/ltwalsdorf/catanBot/blob/6e03e73ffb621157887a25adedabcd7ddc8eda2a/experiments/challenger-70-robust-evolution.json",
+    "veto": {
+      "mode": 0,
+      "cut": 0.45,
+      "public_weights": [
+        -2.1939704319257274,
+        -0.003851969348283267,
+        0.9127130114055709,
+        -0.4441815132483326,
+        0.8541440681908814,
+        -0.18487584735629864
+      ]
+    }
+  },
+  "census_censored": {
+    "ordinary": 0,
+    "conservative": 0
+  },
+  "decision": "reject: no robust fit advantage over both controls",
+  "fit": {
+    "0.45": {
+      "fit": [
+        {
+          "gain": -0.008333333333333333,
+          "ci95": [
+            -0.034289583646507436,
+            0.017622916979840766
+          ]
+        },
+        {
+          "gain": 0.008333333333333333,
+          "ci95": [
+            -0.024540304780853596,
+            0.04120697144752026
+          ]
+        }
+      ],
+      "strict_fit": [
+        {
+          "gain": -0.006944444444444444,
+          "ci95": [
+            -0.03772568171491872,
+            0.02383679282602983
+          ]
+        },
+        {
+          "gain": -0.006944444444444444,
+          "ci95": [
+            -0.03772568171491872,
+            0.02383679282602983
+          ]
+        }
+      ]
+    },
+    "0.7": {
+      "fit": [
+        {
+          "gain": -0.008333333333333333,
+          "ci95": [
+            -0.03152982472332648,
+            0.014863158056659815
+          ]
+        },
+        {
+          "gain": -0.004166666666666667,
+          "ci95": [
+            -0.02593002111828596,
+            0.017596687784952627
+          ]
+        }
+      ],
+      "strict_fit": [
+        {
+          "gain": -0.013888888888888888,
+          "ci95": [
+            -0.03286092809412295,
+            0.005083150316345174
+          ]
+        },
+        {
+          "gain": -0.006944444444444444,
+          "ci95": [
+            -0.03074304643679104,
+            0.016854157547902152
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "path": "experiments/challenger-225-build-veto.boards.json.gz",
+    "sha256": "9057566df2f1dd5111bb590286f1e9c754a0ad67a47491336114595110d7b017"
+  }
+}
