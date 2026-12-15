@@ -1,0 +1,256 @@
+{
+  "archive": "challenger-205-road-building-timing.boards.json.gz",
+  "decision": "no replicated timing override",
+  "design": "Reservoir-sampled one unprotected legal focal Road Building window per game, only after dice, clone before evaluating the ordinary choice to preserve offer bookkeeping. Two paired dice continuations, play now with normal free road choices vs reserve to next turn except protected proofs. Classify geometry with normal free placement choices on a cloned state before dice. Source: normal dice. Board cluster matched analysis; fit lead must clear +2 pp on >=12 boards and both tapes net positive; held also requires a positive lower 95% interval. No release test or runtime change.",
+  "docs_tree": "280b5f8668720f7260e185833a8d4686a4a2ff4a",
+  "experiment": 205,
+  "fit_lead": null,
+  "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+  "gzip_sha256": "5037aec3fc6abefd79bae6e4c688410de4dc658e31fa57d56441f941aa3d2617",
+  "horizon": 12,
+  "incumbent": "planning-robust-evolution-70",
+  "incumbent_config_sha256": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+  "main": "1031362f40b673af545be2fb7dcaf464737df88d",
+  "objective": "Find when using Road Building now beats reserving it for a later turn.",
+  "opponents": [
+    "planning-robust-evolution-70",
+    "graph-imitation",
+    "planning"
+  ],
+  "panels": {
+    "fit": [
+      22447000,
+      72
+    ],
+    "held": [
+      22449000,
+      48
+    ]
+  },
+  "replicated": false,
+  "results": {
+    "fit": {
+      "funded_new_site:hold": {
+        "boards": 0,
+        "cases": 0,
+        "ci95": [
+          -1.0,
+          1.0
+        ],
+        "gain": 0.0,
+        "tape_net": [
+          0,
+          0
+        ]
+      },
+      "funded_new_site:now": {
+        "award_flip": 0,
+        "base_wins": 0,
+        "boards": 2,
+        "cases": 2,
+        "ci95": [
+          -0.23999999999999994,
+          0.74
+        ],
+        "gain": 0.25,
+        "near_build_delta": -1,
+        "near_paid_road_delta": -2,
+        "override_wins": 1,
+        "proof_plays": 0,
+        "road_award_delta": 0,
+        "strict": 0,
+        "tape_net": [
+          1,
+          0
+        ]
+      },
+      "future_site:hold": {
+        "boards": 0,
+        "cases": 0,
+        "ci95": [
+          -1.0,
+          1.0
+        ],
+        "gain": 0.0,
+        "tape_net": [
+          0,
+          0
+        ]
+      },
+      "future_site:now": {
+        "award_flip": 12,
+        "base_wins": 57,
+        "boards": 49,
+        "cases": 90,
+        "ci95": [
+          -0.04604478683870315,
+          0.049446147382920844
+        ],
+        "gain": 0.0017006802721088437,
+        "near_build_delta": -9,
+        "near_paid_road_delta": 17,
+        "override_wins": 56,
+        "proof_plays": 2,
+        "road_award_delta": -5,
+        "strict": 46,
+        "tape_net": [
+          2,
+          -3
+        ]
+      },
+      "no_new_site:hold": {
+        "boards": 0,
+        "cases": 0,
+        "ci95": [
+          -1.0,
+          1.0
+        ],
+        "gain": 0.0,
+        "tape_net": [
+          0,
+          0
+        ]
+      },
+      "no_new_site:now": {
+        "award_flip": 4,
+        "base_wins": 7,
+        "boards": 6,
+        "cases": 7,
+        "ci95": [
+          -0.24666666666666665,
+          0.08
+        ],
+        "gain": -0.08333333333333333,
+        "near_build_delta": -3,
+        "near_paid_road_delta": 4,
+        "override_wins": 6,
+        "proof_plays": 0,
+        "road_award_delta": 0,
+        "strict": 3,
+        "tape_net": [
+          -1,
+          0
+        ]
+      }
+    },
+    "held": {
+      "funded_new_site:hold": {
+        "boards": 0,
+        "cases": 0,
+        "ci95": [
+          -1.0,
+          1.0
+        ],
+        "gain": 0.0,
+        "tape_net": [
+          0,
+          0
+        ]
+      },
+      "funded_new_site:now": {
+        "award_flip": 2,
+        "base_wins": 3,
+        "boards": 3,
+        "cases": 3,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "gain": 0,
+        "near_build_delta": -4,
+        "near_paid_road_delta": 2,
+        "override_wins": 3,
+        "proof_plays": 0,
+        "road_award_delta": 0,
+        "strict": 0,
+        "tape_net": [
+          0,
+          0
+        ]
+      },
+      "future_site:hold": {
+        "boards": 0,
+        "cases": 0,
+        "ci95": [
+          -1.0,
+          1.0
+        ],
+        "gain": 0.0,
+        "tape_net": [
+          0,
+          0
+        ]
+      },
+      "future_site:now": {
+        "award_flip": 8,
+        "base_wins": 52,
+        "boards": 28,
+        "cases": 49,
+        "ci95": [
+          -0.09622504481989302,
+          0.10812980672465494
+        ],
+        "gain": 0.005952380952380953,
+        "near_build_delta": -12,
+        "near_paid_road_delta": 16,
+        "override_wins": 52,
+        "proof_plays": 2,
+        "road_award_delta": 4,
+        "strict": 25,
+        "tape_net": [
+          -1,
+          1
+        ]
+      },
+      "no_new_site:hold": {
+        "boards": 0,
+        "cases": 0,
+        "ci95": [
+          -1.0,
+          1.0
+        ],
+        "gain": 0.0,
+        "tape_net": [
+          0,
+          0
+        ]
+      },
+      "no_new_site:now": {
+        "award_flip": 1,
+        "base_wins": 2,
+        "boards": 7,
+        "cases": 7,
+        "ci95": [
+          -0.21142857142857144,
+          0.06857142857142859
+        ],
+        "gain": -0.07142857142857142,
+        "near_build_delta": 0,
+        "near_paid_road_delta": -1,
+        "override_wins": 1,
+        "proof_plays": 0,
+        "road_award_delta": 1,
+        "strict": 4,
+        "tape_net": [
+          0,
+          -1
+        ]
+      }
+    }
+  },
+  "ruleset": "classic-knight-preroll-v1",
+  "simulator_sha256": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+  "tapes": [
+    682479153,
+    2721184912
+  ],
+  "verification": {
+    "actual_free_road_fixture": true,
+    "branch_games": 632,
+    "matched_cases": 158,
+    "no_runtime_change": true,
+    "proof_exceptions_in_hold": 4,
+    "skipped": 1,
+    "unit_tests": 773
+  }
+}
