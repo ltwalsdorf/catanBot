@@ -1,0 +1,293 @@
+{
+  "counterparty_census": {
+    "conservative": {
+      "frozen": {
+        "2": {
+          "affordable_decline": 78,
+          "confirmed": 0,
+          "issued": 80,
+          "unable": 2
+        },
+        "3": {
+          "affordable_decline": 144,
+          "confirmed": 0,
+          "issued": 151,
+          "unable": 7
+        }
+      },
+      "graph": {
+        "2": {
+          "affordable_decline": 62,
+          "confirmed": 0,
+          "issued": 64,
+          "unable": 2
+        },
+        "3": {
+          "affordable_decline": 120,
+          "confirmed": 0,
+          "issued": 122,
+          "unable": 2
+        }
+      },
+      "incumbent": {
+        "2": {
+          "affordable_decline": 130,
+          "confirmed": 0,
+          "issued": 132,
+          "unable": 2
+        },
+        "3": {
+          "affordable_decline": 198,
+          "confirmed": 0,
+          "issued": 204,
+          "unable": 6
+        }
+      }
+    },
+    "ordinary": {
+      "frozen": {
+        "2": {
+          "affordable_decline": 26,
+          "confirmed": 46,
+          "issued": 74,
+          "unable": 2
+        },
+        "3": {
+          "affordable_decline": 18,
+          "confirmed": 65,
+          "issued": 85,
+          "unable": 2
+        }
+      },
+      "graph": {
+        "2": {
+          "affordable_decline": 26,
+          "confirmed": 34,
+          "issued": 61,
+          "unable": 1
+        },
+        "3": {
+          "affordable_decline": 25,
+          "confirmed": 68,
+          "issued": 94,
+          "unable": 1
+        }
+      },
+      "incumbent": {
+        "2": {
+          "affordable_decline": 136,
+          "confirmed": 0,
+          "issued": 139,
+          "unable": 3
+        },
+        "3": {
+          "affordable_decline": 247,
+          "confirmed": 0,
+          "issued": 248,
+          "unable": 1
+        }
+      }
+    }
+  },
+  "decision": "price-comparison support floor met on ordinary boards",
+  "design": "Whole-game census of actual focal premium quotes and receipts, with further coarsened post-transfer funds for a point recipe and next own build. Verify separately real accepted+confirmed and accepted+canceled fixtures. Exact received bundle is from the trade event, off-turn status from the beneficiary rather than the confirmer. Affordability is a simulator legality label, never an input to a playing policy.",
+  "diagnostic_only": true,
+  "experiment": 218,
+  "future_price_support": true,
+  "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+  "incumbent": "planning-robust-evolution-70",
+  "incumbent_sha256": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+  "interpretation": "There is substantial support for completed off-turn premium counters in ordinary matches. The conservative arm never confirms this kind of net payment by construction and should not be read as spontaneous dislike. This is an observational receipt census, not a causal price comparison; quote prices, terms and opponents are selected. Immediate newly funded recipes and later builds are descriptive, can overlap across trades, and do not imply a counter caused the build.",
+  "native_play": "Not applicable: no candidate policy, deployed file or runtime change. Real simulator fixtures verify transfer, cancellation, unaffordability and broadcast retargeting.",
+  "opponents": [
+    "planning-robust-evolution-70",
+    "graph-imitation",
+    "planning"
+  ],
+  "panels": {
+    "conservative": [
+      23751000,
+      36,
+      true
+    ],
+    "ordinary": [
+      23747000,
+      36,
+      false
+    ]
+  },
+  "raw": {
+    "path": "experiments/challenger-218-premium-receipts-boards.json.gz",
+    "sha256": "ef53290a1bd4122616f1958349a7a081e3941edf64d8331ee80b8402e9268b10"
+  },
+  "replay": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 python audit_premium_receipts.py --pages docs --output /tmp/ch218.json --raw experiments/challenger-218-premium-receipts-boards.json.gz --workers 7",
+  "results": {
+    "conservative": {
+      "boards_with_focal_off_turn_premium_counter_receipt": 0,
+      "confirmed_boards": {},
+      "games": 144,
+      "games_with_focal_off_turn_premium_counter_receipt": 0,
+      "gross": {
+        "confirmed_focal_trades": 528,
+        "focal_counters": 770,
+        "focal_offers": 1817,
+        "net_cards_all_confirmed": -19
+      },
+      "quotes": {
+        "counter:one_for_2": {
+          "affordable_reject": 270,
+          "original_even": 187,
+          "original_payable": 276,
+          "quotes": 276,
+          "terminal:rejected": 276,
+          "unaffordable_reject": 6
+        },
+        "counter:one_for_3": {
+          "affordable_reject": 462,
+          "original_even": 347,
+          "original_payable": 476,
+          "quotes": 477,
+          "terminal:rejected": 477,
+          "unaffordable_reject": 15
+        },
+        "offer:one_for_2": {
+          "affordable_counter": 115,
+          "affordable_reject": 316,
+          "quotes": 437,
+          "terminal:rejected": 321,
+          "terminal:superseded": 116,
+          "unaffordable_counter": 1,
+          "unaffordable_reject": 5
+        },
+        "offer:one_for_3": {
+          "affordable_counter": 118,
+          "affordable_reject": 262,
+          "quotes": 387,
+          "terminal:rejected": 267,
+          "terminal:superseded": 120,
+          "unaffordable_counter": 2,
+          "unaffordable_reject": 5
+        }
+      },
+      "transfers": {}
+    },
+    "ordinary": {
+      "boards_with_focal_off_turn_premium_counter_receipt": 36,
+      "confirmed_boards": {
+        "counter:one_for_2": 36,
+        "counter:one_for_3": 36,
+        "offer:one_for_2": 32,
+        "offer:one_for_3": 33
+      },
+      "games": 144,
+      "games_with_focal_off_turn_premium_counter_receipt": 110,
+      "gross": {
+        "active_positive_transfers": 165,
+        "confirmed_focal_trades": 772,
+        "focal_counters": 723,
+        "focal_offers": 1726,
+        "net_cards_all_confirmed": 584,
+        "off_turn_positive_transfers": 216
+      },
+      "quotes": {
+        "counter:one_for_2": {
+          "accepted": 80,
+          "affordable_reject": 188,
+          "original_even": 186,
+          "original_payable": 273,
+          "quotes": 274,
+          "terminal:confirmed": 80,
+          "terminal:rejected": 194,
+          "unaffordable_reject": 6
+        },
+        "counter:one_for_3": {
+          "accepted": 133,
+          "affordable_reject": 290,
+          "original_even": 286,
+          "original_payable": 427,
+          "quotes": 427,
+          "terminal:confirmed": 133,
+          "terminal:rejected": 294,
+          "unaffordable_reject": 4
+        },
+        "offer:one_for_2": {
+          "accepted": 83,
+          "affordable_counter": 90,
+          "affordable_reject": 164,
+          "quotes": 341,
+          "terminal:confirmed": 83,
+          "terminal:rejected": 167,
+          "terminal:superseded": 91,
+          "unaffordable_counter": 1,
+          "unaffordable_reject": 3
+        },
+        "offer:one_for_3": {
+          "accepted": 82,
+          "affordable_counter": 145,
+          "affordable_reject": 68,
+          "quotes": 296,
+          "terminal:confirmed": 82,
+          "terminal:rejected": 69,
+          "terminal:superseded": 145,
+          "unaffordable_reject": 1
+        }
+      },
+      "transfers": {
+        "active:offer:one_for_2": {
+          "crossed_seven": 5,
+          "discard_before_spending": 0,
+          "followup_complete": 83,
+          "funded_point_recipe": 21,
+          "later_point_build": 22,
+          "net_cards": 83,
+          "receipts": 83
+        },
+        "active:offer:one_for_3": {
+          "crossed_seven": 23,
+          "discard_before_spending": 0,
+          "followup_complete": 82,
+          "funded_point_recipe": 29,
+          "later_point_build": 34,
+          "net_cards": 164,
+          "receipts": 82
+        },
+        "off_turn:counter:one_for_2": {
+          "crossed_seven": 4,
+          "discard_before_spending": 3,
+          "followup_complete": 79,
+          "funded_point_recipe": 3,
+          "later_point_build": 14,
+          "net_cards": 80,
+          "receipts": 80
+        },
+        "off_turn:counter:one_for_3": {
+          "crossed_seven": 35,
+          "discard_before_spending": 13,
+          "followup_complete": 132,
+          "funded_point_recipe": 7,
+          "later_point_build": 47,
+          "net_cards": 266,
+          "receipts": 133
+        },
+        "off_turn:offer:one_for_3": {
+          "crossed_seven": 0,
+          "discard_before_spending": 0,
+          "followup_complete": 0,
+          "funded_point_recipe": 0,
+          "later_point_build": 0,
+          "net_cards": 6,
+          "receipts": 3
+        }
+      }
+    }
+  },
+  "revision": "845529563f0811b9a73f29357827ea2549a0dc6e",
+  "ruleset": "classic-knight-preroll-v1",
+  "simulator_sha256": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+  "tests": {
+    "command": "python -m unittest discover",
+    "discovered": 811,
+    "result": "passed",
+    "skipped": 1
+  }
+}
