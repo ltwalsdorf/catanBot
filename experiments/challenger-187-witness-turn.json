@@ -1,0 +1,474 @@
+{
+  "audit": {},
+  "audit_seed": 20701000,
+  "boards_archive": {
+    "path": "experiments/challenger-187-witness-turn-boards.json.gz",
+    "sha256": "0a1d3dc9a27f5e6010e367e093ce6634256b1808d2075b3ef5555da71bd50437"
+  },
+  "candidate": null,
+  "decision": "reject: insufficient executed continuation uplift",
+  "design": "Compare completing a positive same-turn witness versus same first edit with normal incumbent suffix. Require at least 12 sampled frozen starts with different continuations, plus a positive realized-leaf and point effect, before fit. Select by 75% ordinary and 25% strict matched fit gain, maximizing the worse of the two comparisons. Independent ordinary screen requires at least +1.5 percentage points. Strict diagnostic cannot rescue failure. Mirror and strong gates unchanged.",
+  "diagnostic_candidate": {
+    "architecture": "planning-witness-turn-v1",
+    "cards": {
+      "knight": 0.00788,
+      "monopoly": 0,
+      "plenty": 1.55416
+    },
+    "commit_finish": {
+      "budget": 670,
+      "deep": true,
+      "knight": true,
+      "trade": true
+    },
+    "counteroffer": {
+      "breadth": 0,
+      "counter": 2,
+      "risk": 0.3,
+      "urgency": 0.1
+    },
+    "experiment": "https://github.com/ltwalsdorf/catanBot/blob/6e03e73ffb621157887a25adedabcd7ddc8eda2a/experiments/challenger-70-robust-evolution.json",
+    "monopoly": {
+      "conversion": 1.45536,
+      "denial": 0.82973,
+      "early": 1.62195,
+      "patience": 3.91876,
+      "surplus": 0.15845
+    },
+    "parameters": {
+      "army": 0.7981126,
+      "buy_value": 1.8662432,
+      "city_resources": 0.3416097,
+      "diversity": 1.2762725,
+      "production": 1.9129395,
+      "road_award": 0.4234426,
+      "road_reserve": 0.9155768,
+      "road_value": 0.9825945,
+      "robber": 0.4632402,
+      "trade": 0.8806976,
+      "trade_rival": 0.1920841
+    },
+    "snake": {
+      "city": 1.61618,
+      "floor": 0.07579,
+      "forecast": 1.25084,
+      "port": 0.28155,
+      "road": 0.05037,
+      "synergy": 0.46095
+    },
+    "trade_defense": {
+      "immediate_threat": 0,
+      "loss": 14,
+      "opponent": 0,
+      "own_build": 0,
+      "reserve": 0
+    },
+    "trade_premium": {
+      "minimum": 1.08527,
+      "opening": 2.31123,
+      "premium": 0.34115,
+      "protection": 1.58656,
+      "scarcity": 0.90677
+    },
+    "winning_offer": {
+      "max_pay": 3,
+      "min_close": 0.12
+    },
+    "witness_turn": {
+      "floor": 0.08,
+      "mode": "commit"
+    }
+  },
+  "experiment": 187,
+  "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+  "greedy_control": {
+    "architecture": "planning-witness-turn-v1",
+    "cards": {
+      "knight": 0.00788,
+      "monopoly": 0,
+      "plenty": 1.55416
+    },
+    "commit_finish": {
+      "budget": 670,
+      "deep": true,
+      "knight": true,
+      "trade": true
+    },
+    "counteroffer": {
+      "breadth": 0,
+      "counter": 2,
+      "risk": 0.3,
+      "urgency": 0.1
+    },
+    "experiment": "https://github.com/ltwalsdorf/catanBot/blob/6e03e73ffb621157887a25adedabcd7ddc8eda2a/experiments/challenger-70-robust-evolution.json",
+    "monopoly": {
+      "conversion": 1.45536,
+      "denial": 0.82973,
+      "early": 1.62195,
+      "patience": 3.91876,
+      "surplus": 0.15845
+    },
+    "parameters": {
+      "army": 0.7981126,
+      "buy_value": 1.8662432,
+      "city_resources": 0.3416097,
+      "diversity": 1.2762725,
+      "production": 1.9129395,
+      "road_award": 0.4234426,
+      "road_reserve": 0.9155768,
+      "road_value": 0.9825945,
+      "robber": 0.4632402,
+      "trade": 0.8806976,
+      "trade_rival": 0.1920841
+    },
+    "snake": {
+      "city": 1.61618,
+      "floor": 0.07579,
+      "forecast": 1.25084,
+      "port": 0.28155,
+      "road": 0.05037,
+      "synergy": 0.46095
+    },
+    "trade_defense": {
+      "immediate_threat": 0,
+      "loss": 14,
+      "opponent": 0,
+      "own_build": 0,
+      "reserve": 0
+    },
+    "trade_premium": {
+      "minimum": 1.08527,
+      "opening": 2.31123,
+      "premium": 0.34115,
+      "protection": 1.58656,
+      "scarcity": 0.90677
+    },
+    "winning_offer": {
+      "max_pay": 3,
+      "min_close": 0.12
+    },
+    "witness_turn": {
+      "floor": 0.08,
+      "mode": "greedy"
+    }
+  },
+  "incumbent": "planning-robust-evolution-70",
+  "incumbent_config": {
+    "architecture": "planning-winning-offer-v1",
+    "cards": {
+      "knight": 0.00788,
+      "monopoly": 0,
+      "plenty": 1.55416
+    },
+    "commit_finish": {
+      "budget": 670,
+      "deep": true,
+      "knight": true,
+      "trade": true
+    },
+    "counteroffer": {
+      "breadth": 0,
+      "counter": 2,
+      "risk": 0.3,
+      "urgency": 0.1
+    },
+    "experiment": "https://github.com/ltwalsdorf/catanBot/blob/6e03e73ffb621157887a25adedabcd7ddc8eda2a/experiments/challenger-70-robust-evolution.json",
+    "monopoly": {
+      "conversion": 1.45536,
+      "denial": 0.82973,
+      "early": 1.62195,
+      "patience": 3.91876,
+      "surplus": 0.15845
+    },
+    "parameters": {
+      "army": 0.7981126,
+      "buy_value": 1.8662432,
+      "city_resources": 0.3416097,
+      "diversity": 1.2762725,
+      "production": 1.9129395,
+      "road_award": 0.4234426,
+      "road_reserve": 0.9155768,
+      "road_value": 0.9825945,
+      "robber": 0.4632402,
+      "trade": 0.8806976,
+      "trade_rival": 0.1920841
+    },
+    "snake": {
+      "city": 1.61618,
+      "floor": 0.07579,
+      "forecast": 1.25084,
+      "port": 0.28155,
+      "road": 0.05037,
+      "synergy": 0.46095
+    },
+    "trade_defense": {
+      "immediate_threat": 0,
+      "loss": 14,
+      "opponent": 0,
+      "own_build": 0,
+      "reserve": 0
+    },
+    "trade_premium": {
+      "minimum": 1.08527,
+      "opening": 2.31123,
+      "premium": 0.34115,
+      "protection": 1.58656,
+      "scarcity": 0.90677
+    },
+    "winning_offer": {
+      "max_pay": 3,
+      "min_close": 0.12
+    }
+  },
+  "incumbent_config_sha256": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+  "native": {
+    "candidate_actions": {
+      "accept": 23,
+      "action_edits": 9,
+      "action_menus": 9,
+      "bank": 95,
+      "buy": 88,
+      "city": 20,
+      "confirm": 54,
+      "counter": 51,
+      "discard": 16,
+      "end": 301,
+      "knight": 47,
+      "monopoly": 9,
+      "offer": 201,
+      "plenty": 4,
+      "reject": 85,
+      "road": 139,
+      "roads": 6,
+      "robber": 92,
+      "roll": 311,
+      "settlement": 81,
+      "witness_suffix_steps": 10
+    },
+    "diagnostic_only": true,
+    "games": [
+      {
+        "candidate": 1,
+        "human": 0,
+        "seed": 20706000,
+        "steps": 452,
+        "winner": 1
+      },
+      {
+        "candidate": 2,
+        "human": 1,
+        "seed": 20706001,
+        "steps": 360,
+        "winner": 2
+      },
+      {
+        "candidate": 3,
+        "human": 2,
+        "seed": 20706002,
+        "steps": 383,
+        "winner": 3
+      },
+      {
+        "candidate": 0,
+        "human": 3,
+        "seed": 20706003,
+        "steps": 411,
+        "winner": 2
+      },
+      {
+        "candidate": 1,
+        "human": 0,
+        "seed": 20706004,
+        "steps": 280,
+        "winner": 1
+      },
+      {
+        "candidate": 2,
+        "human": 1,
+        "seed": 20706005,
+        "steps": 271,
+        "winner": 2
+      },
+      {
+        "candidate": 3,
+        "human": 2,
+        "seed": 20706006,
+        "steps": 591,
+        "winner": 1
+      },
+      {
+        "candidate": 0,
+        "human": 3,
+        "seed": 20706007,
+        "steps": 469,
+        "winner": 0
+      },
+      {
+        "candidate": 1,
+        "human": 0,
+        "seed": 20706008,
+        "steps": 510,
+        "winner": 2
+      },
+      {
+        "candidate": 2,
+        "human": 1,
+        "seed": 20706009,
+        "steps": 416,
+        "winner": 2
+      },
+      {
+        "candidate": 3,
+        "human": 2,
+        "seed": 20706010,
+        "steps": 356,
+        "winner": 3
+      },
+      {
+        "candidate": 0,
+        "human": 3,
+        "seed": 20706011,
+        "steps": 280,
+        "winner": 0
+      },
+      {
+        "candidate": 1,
+        "human": 0,
+        "seed": 20706012,
+        "steps": 381,
+        "winner": 1
+      },
+      {
+        "candidate": 2,
+        "human": 1,
+        "seed": 20706013,
+        "steps": 497,
+        "winner": 2
+      },
+      {
+        "candidate": 3,
+        "human": 2,
+        "seed": 20706014,
+        "steps": 445,
+        "winner": 2
+      },
+      {
+        "candidate": 0,
+        "human": 3,
+        "seed": 20706015,
+        "steps": 408,
+        "winner": 0
+      }
+    ],
+    "model_bytes": 1148
+  },
+  "objective": "Train guarded completion of a turn witness versus the same first move with greedy continuation.",
+  "pages_revision": "fdcfec95c391485a3c0bce576522c85616fb5e38",
+  "pages_tree": "280b5f8668720f7260e185833a8d4686a4a2ff4a",
+  "panels": {
+    "conservative": [
+      20671000,
+      108,
+      "conservative"
+    ],
+    "fit_mixed": [
+      20651000,
+      24,
+      "strong"
+    ],
+    "fit_strict": [
+      20652000,
+      18,
+      "conservative"
+    ],
+    "mirror": [
+      20681000,
+      256,
+      "mirror"
+    ],
+    "screen": [
+      20661000,
+      108,
+      "strong"
+    ],
+    "strong": [
+      20691000,
+      756,
+      "strong"
+    ]
+  },
+  "pilot": [
+    20647000,
+    36,
+    12
+  ],
+  "pilot_results": {
+    "0.08": {
+      "action_difference": 10,
+      "cases": 33,
+      "point_gain": 6,
+      "reached_commit": 31,
+      "reached_greedy": 21,
+      "suffix_steps": 43
+    },
+    "0.4": {
+      "action_difference": 8,
+      "cases": 26,
+      "point_gain": 6,
+      "reached_commit": 24,
+      "reached_greedy": 16,
+      "suffix_steps": 35
+    }
+  },
+  "pilot_trace_diagnostic": {
+    "commit_equivalent_endpoint": 1,
+    "commit_exact_order": 30,
+    "commit_missed_endpoint": 2,
+    "exposures": 45,
+    "greedy_equivalent_endpoint": 1,
+    "greedy_exact_order": 20,
+    "greedy_missed_endpoint": 12
+  },
+  "row_schema": {
+    "audit": [
+      "seed",
+      "order_mod_6",
+      "focal_seat",
+      "regime",
+      "policy_metrics"
+    ],
+    "panels": [
+      "seed",
+      "wins",
+      "games",
+      "unfinished",
+      "summed_final_focal_vp"
+    ],
+    "pilot": [
+      "seed",
+      "order_mod_6",
+      "focal_seat",
+      "usable_witnesses",
+      "one_sampled_witness_paired_outcomes"
+    ]
+  },
+  "ruleset": "classic-knight-preroll-v1",
+  "scope": "Root-only experiment; deployed Pages unchanged until independently promoted.",
+  "selected_weight": 0.08,
+  "simulator_sha256": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+  "strong_opponents": [
+    "planning-robust-evolution-70",
+    "graph-imitation",
+    "planning"
+  ],
+  "tests": {
+    "command": "python -m unittest discover",
+    "elapsed_seconds": 30.641,
+    "ran": 730,
+    "skipped": 1
+  },
+  "weights": [
+    0.08,
+    0.4
+  ]
+}
