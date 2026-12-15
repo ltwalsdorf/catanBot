@@ -1,0 +1,174 @@
+{
+  "experiment": 224,
+  "incumbent": "planning-robust-evolution-70",
+  "incumbent_sha256": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+  "revision": "7c7aeb6fb8a6f2672d42367db98126edb6760e99",
+  "simulator_sha256": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+  "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+  "ruleset": "classic-knight-preroll-v1",
+  "caps": [
+    0.05,
+    0.25,
+    0.5
+  ],
+  "panels": {
+    "fit": [
+      24349000,
+      60,
+      "strong"
+    ],
+    "strict_fit": [
+      24350000,
+      36,
+      "conservative"
+    ],
+    "screen": [
+      24351000,
+      108,
+      "strong"
+    ],
+    "conservative": [
+      24352000,
+      36,
+      "conservative"
+    ],
+    "mirror": [
+      24353000,
+      256,
+      "mirror"
+    ],
+    "strong": [
+      24354000,
+      756,
+      "strong"
+    ]
+  },
+  "pilot_seed": 24347000,
+  "design": "Only override off-turn affordable 1:1 reject/counter from the active rival to accept when the exact exchange strictly enlarges own funded legal city/settlement types; preserve all owned funded options and guard near-win and proof states. Price conditional active-maker probability of newly funding a legal point build, given ability to pay the exact quoted bundle. Own-only matched arm changes all qualifying menus. Pilot requires at least eight independent boards each adding acceptance vs live and vetoing acceptance vs own-only in both markets. Fit must have nonnegative paired wins vs both controls in each market and positive combined gain. Formal panels untouched and natural dice.",
+  "candidate": null,
+  "opportunities": {
+    "ordinary": {
+      "cases": 1,
+      "distinct_games": 1,
+      "censored": 0,
+      "caps": {
+        "0.05": {
+          "add_games": 1,
+          "add_boards": 1,
+          "veto_games": 0,
+          "veto_boards": 0
+        },
+        "0.25": {
+          "add_games": 1,
+          "add_boards": 1,
+          "veto_games": 0,
+          "veto_boards": 0
+        },
+        "0.5": {
+          "add_games": 1,
+          "add_boards": 1,
+          "veto_games": 0,
+          "veto_boards": 0
+        }
+      }
+    },
+    "conservative": {
+      "cases": 0,
+      "distinct_games": 0,
+      "censored": 0,
+      "caps": {
+        "0.05": {
+          "add_games": 0,
+          "add_boards": 0,
+          "veto_games": 0,
+          "veto_boards": 0
+        },
+        "0.25": {
+          "add_games": 0,
+          "add_boards": 0,
+          "veto_games": 0,
+          "veto_boards": 0
+        },
+        "0.5": {
+          "add_games": 0,
+          "add_boards": 0,
+          "veto_games": 0,
+          "veto_boards": 0
+        }
+      }
+    }
+  },
+  "diagnostic_candidate": {
+    "parameters": {
+      "production": 1.9129395,
+      "diversity": 1.2762725,
+      "city_resources": 0.3416097,
+      "road_value": 0.9825945,
+      "road_reserve": 0.9155768,
+      "buy_value": 1.8662432,
+      "army": 0.7981126,
+      "road_award": 0.4234426,
+      "trade": 0.8806976,
+      "trade_rival": 0.1920841,
+      "robber": 0.4632402
+    },
+    "snake": {
+      "forecast": 1.25084,
+      "synergy": 0.46095,
+      "road": 0.05037,
+      "city": 1.61618,
+      "port": 0.28155,
+      "floor": 0.07579
+    },
+    "cards": {
+      "monopoly": 0,
+      "plenty": 1.55416,
+      "knight": 0.00788
+    },
+    "counteroffer": {
+      "counter": 2,
+      "risk": 0.3,
+      "urgency": 0.1,
+      "breadth": 0
+    },
+    "monopoly": {
+      "conversion": 1.45536,
+      "denial": 0.82973,
+      "surplus": 0.15845,
+      "patience": 3.91876,
+      "early": 1.62195
+    },
+    "trade_premium": {
+      "minimum": 1.08527,
+      "premium": 0.34115,
+      "opening": 2.31123,
+      "scarcity": 0.90677,
+      "protection": 1.58656
+    },
+    "trade_defense": {
+      "loss": 14,
+      "own_build": 0,
+      "opponent": 0,
+      "immediate_threat": 0,
+      "reserve": 0
+    },
+    "architecture": "planning-fair-build-v1",
+    "commit_finish": {
+      "trade": true,
+      "knight": true,
+      "deep": true,
+      "budget": 670
+    },
+    "winning_offer": {
+      "max_pay": 3,
+      "min_close": 0.12
+    },
+    "experiment": "https://github.com/ltwalsdorf/catanBot/blob/6e03e73ffb621157887a25adedabcd7ddc8eda2a/experiments/challenger-70-robust-evolution.json",
+    "fair_build_cap": 0.25
+  },
+  "decision": "reject: pilot coverage did not support a matched risk guard",
+  "raw": {
+    "path": "experiments/challenger-224-fair-build.boards.json.gz",
+    "sha256": "d35993a8231581758122c7cf1c259743191a0f58623fd9e76ad2126466f8c012"
+  }
+}

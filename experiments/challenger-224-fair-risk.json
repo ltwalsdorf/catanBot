@@ -1,0 +1,161 @@
+{
+  "training_offers": 834,
+  "weights": {
+    "public_only": [
+      -2.1939704319257274,
+      -0.003851969348283267,
+      0.9127130114055709,
+      -0.4441815132483326,
+      0.8541440681908814,
+      -0.18487584735629864
+    ],
+    "conditional_posterior": [
+      -2.3120096612815972,
+      -0.10539967294113907,
+      0.4517007440449042,
+      -0.47695813849043683,
+      0.49272707845616764,
+      -0.15080475408690727,
+      2.5960599539551037
+    ]
+  },
+  "results": {
+    "conservative": {
+      "census": {
+        "broadens": 25,
+        "broadens_accept": 25,
+        "broadens_counter": 0,
+        "broadens_reject": 0,
+        "fair_incoming": 1513,
+        "payable": 1494,
+        "policy_menu": 0
+      },
+      "by_reply": {
+        "accept": {
+          "all": 371,
+          "new_rival_recipe_if_confirmed": 81
+        },
+        "counter": {
+          "all": 488,
+          "new_rival_recipe_if_confirmed": 111
+        },
+        "reject": {
+          "all": 635,
+          "new_rival_recipe_if_confirmed": 74
+        }
+      },
+      "held_offers": 492,
+      "covered": 492,
+      "positives": 82,
+      "brier": {
+        "public_only": 0.1232725306150581,
+        "conditional_posterior": 0.040945587461025015
+      },
+      "raw_posterior": 0.011028065287802018,
+      "by_opponent": {
+        "incumbent": {
+          "n": 89,
+          "positives": 15,
+          "public_only": 0.12028521447873464,
+          "conditional_posterior": 0.03668441745123311,
+          "raw_posterior": 0.004691536837633514
+        },
+        "graph": {
+          "n": 210,
+          "positives": 32,
+          "public_only": 0.11400680418299086,
+          "conditional_posterior": 0.03660783875687399,
+          "raw_posterior": 0.006227120972228295
+        },
+        "frozen": {
+          "n": 193,
+          "positives": 35,
+          "public_only": 0.13473197976980894,
+          "conditional_posterior": 0.04763041315399493,
+          "raw_posterior": 0.01917391678176823
+        }
+      },
+      "board_weighted_reduction": 0.08126379611323001,
+      "board_bootstrap_ci95": [
+        0.06754359474928584,
+        0.09576054332076264
+      ],
+      "censored_games": 0
+    },
+    "ordinary": {
+      "census": {
+        "broadens": 9,
+        "broadens_accept": 9,
+        "broadens_counter": 0,
+        "broadens_reject": 0,
+        "fair_incoming": 1292,
+        "payable": 1269,
+        "policy_menu": 0
+      },
+      "by_reply": {
+        "accept": {
+          "all": 256,
+          "new_rival_recipe_if_confirmed": 41
+        },
+        "counter": {
+          "all": 372,
+          "new_rival_recipe_if_confirmed": 75
+        },
+        "reject": {
+          "all": 641,
+          "new_rival_recipe_if_confirmed": 64
+        }
+      },
+      "held_offers": 435,
+      "covered": 435,
+      "positives": 56,
+      "brier": {
+        "public_only": 0.10095852729488886,
+        "conditional_posterior": 0.033143828710011286
+      },
+      "raw_posterior": 0.007128872163401418,
+      "by_opponent": {
+        "incumbent": {
+          "n": 99,
+          "positives": 15,
+          "public_only": 0.11267749126184283,
+          "conditional_posterior": 0.03380932440730129,
+          "raw_posterior": 0.0042170311519673835
+        },
+        "graph": {
+          "n": 175,
+          "positives": 19,
+          "public_only": 0.09183113445762663,
+          "conditional_posterior": 0.03163476181679964,
+          "raw_posterior": 0.0066601014370245145
+        },
+        "frozen": {
+          "n": 161,
+          "positives": 22,
+          "public_only": 0.10367353545509037,
+          "conditional_posterior": 0.03437490096019964,
+          "raw_posterior": 0.009428916494133886
+        }
+      },
+      "board_weighted_reduction": 0.06848369708921741,
+      "board_bootstrap_ci95": [
+        0.05378422752805052,
+        0.0853096172289467
+      ],
+      "censored_games": 0
+    }
+  },
+  "experiment": "224-fair-risk",
+  "diagnostic_only": true,
+  "seed": 24356000,
+  "boards": 36,
+  "fit_boards": 24,
+  "incumbent": "planning-robust-evolution-70",
+  "incumbent_sha256": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+  "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+  "design": "Inspect every natural, payable incoming 1:1 from the active rival, whether accepted, rejected, or countered. Label immediate increase in the rival's funded legal point recipes from the actual postulated exchange, not its eventual execution. Ridge logistic models share complete-case train and held rows; include the offer-conditioned hand-posterior feature only in the full model. Fit first 24 ordinary boards, test last 12 in each market. Small clustered retrospective diagnostic, no fitted playing policy.",
+  "raw": {
+    "path": "experiments/challenger-224-fair-risk.boards.json.gz",
+    "sha256": "0501a7547e262fc6920c18f56de17628be8cbc69fec2d85d4cd7e7db0a0a8bf2"
+  }
+}
