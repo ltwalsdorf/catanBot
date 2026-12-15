@@ -1,0 +1,503 @@
+{
+  "audit": {},
+  "audit_seed": 23301000,
+  "candidate": null,
+  "clock_control": {
+    "architecture": "planning-quote-staleness-v1",
+    "cards": {
+      "knight": 0.00788,
+      "monopoly": 0,
+      "plenty": 1.55416
+    },
+    "commit_finish": {
+      "budget": 670,
+      "deep": true,
+      "knight": true,
+      "trade": true
+    },
+    "counteroffer": {
+      "breadth": 0,
+      "counter": 2,
+      "risk": 0.3,
+      "urgency": 0.1
+    },
+    "experiment": "https://github.com/ltwalsdorf/catanBot/blob/6e03e73ffb621157887a25adedabcd7ddc8eda2a/experiments/challenger-70-robust-evolution.json",
+    "monopoly": {
+      "conversion": 1.45536,
+      "denial": 0.82973,
+      "early": 1.62195,
+      "patience": 3.91876,
+      "surplus": 0.15845
+    },
+    "parameters": {
+      "army": 0.7981126,
+      "buy_value": 1.8662432,
+      "city_resources": 0.3416097,
+      "diversity": 1.2762725,
+      "production": 1.9129395,
+      "road_award": 0.4234426,
+      "road_reserve": 0.9155768,
+      "road_value": 0.9825945,
+      "robber": 0.4632402,
+      "trade": 0.8806976,
+      "trade_rival": 0.1920841
+    },
+    "quote_staleness": {
+      "style": "clock",
+      "weight": 2.4
+    },
+    "snake": {
+      "city": 1.61618,
+      "floor": 0.07579,
+      "forecast": 1.25084,
+      "port": 0.28155,
+      "road": 0.05037,
+      "synergy": 0.46095
+    },
+    "trade_defense": {
+      "immediate_threat": 0,
+      "loss": 14,
+      "opponent": 0,
+      "own_build": 0,
+      "reserve": 0
+    },
+    "trade_premium": {
+      "minimum": 1.08527,
+      "opening": 2.31123,
+      "premium": 0.34115,
+      "protection": 1.58656,
+      "scarcity": 0.90677
+    },
+    "winning_offer": {
+      "max_pay": 3,
+      "min_close": 0.12
+    }
+  },
+  "contrast_games": {
+    "0.8": 1,
+    "2.4": 3,
+    "5.0": 2
+  },
+  "decision": "reject: insufficient frozen-position contrast",
+  "descriptive_confirmation_audit": {
+    "mixed": {
+      "clock": {
+        "bank": 169,
+        "confirmed": 252,
+        "negative": 0,
+        "net_cards": 198,
+        "positive": 125,
+        "won": 20
+      },
+      "incumbent": {
+        "bank": 178,
+        "confirmed": 262,
+        "negative": 1,
+        "net_cards": 210,
+        "positive": 135,
+        "won": 21
+      },
+      "paired_games": 48,
+      "resource": {
+        "bank": 166,
+        "confirmed": 262,
+        "negative": 0,
+        "net_cards": 206,
+        "positive": 132,
+        "won": 20
+      }
+    },
+    "strict": {
+      "clock": {
+        "bank": 246,
+        "confirmed": 169,
+        "negative": 2,
+        "net_cards": -4,
+        "positive": 0,
+        "won": 11
+      },
+      "incumbent": {
+        "bank": 251,
+        "confirmed": 166,
+        "negative": 3,
+        "net_cards": -6,
+        "positive": 0,
+        "won": 13
+      },
+      "paired_games": 48,
+      "resource": {
+        "bank": 244,
+        "confirmed": 169,
+        "negative": 2,
+        "net_cards": -4,
+        "positive": 0,
+        "won": 11
+      }
+    }
+  },
+  "design": "Rerank ordinary inherited offers only. A recipient\u2019s rejection of identical or more generous terms from the same maker decays if resource evidence changes: affected public resource events increment per-card epochs; unknown theft or discards invalidate conservatively. Fixed-clock rejection control differs only in validity/decay. Winning quotes and other phases unaffected.",
+  "diagnostic_candidate": {
+    "architecture": "planning-quote-staleness-v1",
+    "cards": {
+      "knight": 0.00788,
+      "monopoly": 0,
+      "plenty": 1.55416
+    },
+    "commit_finish": {
+      "budget": 670,
+      "deep": true,
+      "knight": true,
+      "trade": true
+    },
+    "counteroffer": {
+      "breadth": 0,
+      "counter": 2,
+      "risk": 0.3,
+      "urgency": 0.1
+    },
+    "experiment": "https://github.com/ltwalsdorf/catanBot/blob/6e03e73ffb621157887a25adedabcd7ddc8eda2a/experiments/challenger-70-robust-evolution.json",
+    "monopoly": {
+      "conversion": 1.45536,
+      "denial": 0.82973,
+      "early": 1.62195,
+      "patience": 3.91876,
+      "surplus": 0.15845
+    },
+    "parameters": {
+      "army": 0.7981126,
+      "buy_value": 1.8662432,
+      "city_resources": 0.3416097,
+      "diversity": 1.2762725,
+      "production": 1.9129395,
+      "road_award": 0.4234426,
+      "road_reserve": 0.9155768,
+      "road_value": 0.9825945,
+      "robber": 0.4632402,
+      "trade": 0.8806976,
+      "trade_rival": 0.1920841
+    },
+    "quote_staleness": {
+      "style": "resource",
+      "weight": 2.4
+    },
+    "snake": {
+      "city": 1.61618,
+      "floor": 0.07579,
+      "forecast": 1.25084,
+      "port": 0.28155,
+      "road": 0.05037,
+      "synergy": 0.46095
+    },
+    "trade_defense": {
+      "immediate_threat": 0,
+      "loss": 14,
+      "opponent": 0,
+      "own_build": 0,
+      "reserve": 0
+    },
+    "trade_premium": {
+      "minimum": 1.08527,
+      "opening": 2.31123,
+      "premium": 0.34115,
+      "protection": 1.58656,
+      "scarcity": 0.90677
+    },
+    "winning_offer": {
+      "max_pay": 3,
+      "min_close": 0.12
+    }
+  },
+  "experiment": 213,
+  "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+  "incumbent": "planning-robust-evolution-70",
+  "incumbent_config": {
+    "architecture": "planning-winning-offer-v1",
+    "cards": {
+      "knight": 0.00788,
+      "monopoly": 0,
+      "plenty": 1.55416
+    },
+    "commit_finish": {
+      "budget": 670,
+      "deep": true,
+      "knight": true,
+      "trade": true
+    },
+    "counteroffer": {
+      "breadth": 0,
+      "counter": 2,
+      "risk": 0.3,
+      "urgency": 0.1
+    },
+    "experiment": "https://github.com/ltwalsdorf/catanBot/blob/6e03e73ffb621157887a25adedabcd7ddc8eda2a/experiments/challenger-70-robust-evolution.json",
+    "monopoly": {
+      "conversion": 1.45536,
+      "denial": 0.82973,
+      "early": 1.62195,
+      "patience": 3.91876,
+      "surplus": 0.15845
+    },
+    "parameters": {
+      "army": 0.7981126,
+      "buy_value": 1.8662432,
+      "city_resources": 0.3416097,
+      "diversity": 1.2762725,
+      "production": 1.9129395,
+      "road_award": 0.4234426,
+      "road_reserve": 0.9155768,
+      "road_value": 0.9825945,
+      "robber": 0.4632402,
+      "trade": 0.8806976,
+      "trade_rival": 0.1920841
+    },
+    "snake": {
+      "city": 1.61618,
+      "floor": 0.07579,
+      "forecast": 1.25084,
+      "port": 0.28155,
+      "road": 0.05037,
+      "synergy": 0.46095
+    },
+    "trade_defense": {
+      "immediate_threat": 0,
+      "loss": 14,
+      "opponent": 0,
+      "own_build": 0,
+      "reserve": 0
+    },
+    "trade_premium": {
+      "minimum": 1.08527,
+      "opening": 2.31123,
+      "premium": 0.34115,
+      "protection": 1.58656,
+      "scarcity": 0.90677
+    },
+    "winning_offer": {
+      "max_pay": 3,
+      "min_close": 0.12
+    }
+  },
+  "incumbent_config_sha256": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+  "native": {
+    "candidate_actions": {
+      "accept": 23,
+      "bank": 92,
+      "buy": 72,
+      "city": 30,
+      "confirm": 43,
+      "counter": 46,
+      "discard": 16,
+      "end": 305,
+      "knight": 36,
+      "monopoly": 3,
+      "offer": 220,
+      "plenty": 5,
+      "quote_adjustments": 80,
+      "quote_menus": 66,
+      "reject": 68,
+      "road": 168,
+      "roads": 10,
+      "robber": 82,
+      "roll": 316,
+      "settlement": 73
+    },
+    "diagnostic_only": true,
+    "games": [
+      {
+        "candidate": 1,
+        "human": 0,
+        "seed": 23306000,
+        "steps": 399,
+        "winner": 1
+      },
+      {
+        "candidate": 2,
+        "human": 1,
+        "seed": 23306001,
+        "steps": 364,
+        "winner": 2
+      },
+      {
+        "candidate": 3,
+        "human": 2,
+        "seed": 23306002,
+        "steps": 429,
+        "winner": 3
+      },
+      {
+        "candidate": 0,
+        "human": 3,
+        "seed": 23306003,
+        "steps": 441,
+        "winner": 3
+      },
+      {
+        "candidate": 1,
+        "human": 0,
+        "seed": 23306004,
+        "steps": 312,
+        "winner": 3
+      },
+      {
+        "candidate": 2,
+        "human": 1,
+        "seed": 23306005,
+        "steps": 505,
+        "winner": 2
+      },
+      {
+        "candidate": 3,
+        "human": 2,
+        "seed": 23306006,
+        "steps": 291,
+        "winner": 3
+      },
+      {
+        "candidate": 0,
+        "human": 3,
+        "seed": 23306007,
+        "steps": 265,
+        "winner": 0
+      },
+      {
+        "candidate": 1,
+        "human": 0,
+        "seed": 23306008,
+        "steps": 489,
+        "winner": 1
+      },
+      {
+        "candidate": 2,
+        "human": 1,
+        "seed": 23306009,
+        "steps": 551,
+        "winner": 0
+      },
+      {
+        "candidate": 3,
+        "human": 2,
+        "seed": 23306010,
+        "steps": 498,
+        "winner": 3
+      },
+      {
+        "candidate": 0,
+        "human": 3,
+        "seed": 23306011,
+        "steps": 299,
+        "winner": 0
+      },
+      {
+        "candidate": 1,
+        "human": 0,
+        "seed": 23306012,
+        "steps": 425,
+        "winner": 1
+      },
+      {
+        "candidate": 2,
+        "human": 1,
+        "seed": 23306013,
+        "steps": 401,
+        "winner": 2
+      },
+      {
+        "candidate": 3,
+        "human": 2,
+        "seed": 23306014,
+        "steps": 501,
+        "winner": 3
+      },
+      {
+        "candidate": 0,
+        "human": 3,
+        "seed": 23306015,
+        "steps": 392,
+        "winner": 1
+      }
+    ],
+    "model_bytes": 1157
+  },
+  "objective": "Tune quote memory against the resource events that invalidate a refusal.",
+  "pages_revision": "02fff90b180a24517ef37cf2a3afe621f83aa39f",
+  "pages_tree": "280b5f8668720f7260e185833a8d4686a4a2ff4a",
+  "panels": {
+    "conservative": [
+      23271000,
+      108,
+      "conservative"
+    ],
+    "fit_mixed": [
+      23251000,
+      24,
+      "strong"
+    ],
+    "fit_strict": [
+      23252000,
+      18,
+      "conservative"
+    ],
+    "mirror": [
+      23281000,
+      256,
+      "mirror"
+    ],
+    "screen": [
+      23261000,
+      108,
+      "strong"
+    ],
+    "strong": [
+      23291000,
+      756,
+      "strong"
+    ]
+  },
+  "pilot": [
+    23247000,
+    24,
+    12
+  ],
+  "pilot_counts": {
+    "0.8": {
+      "clock_only": 17,
+      "common_edit": 24,
+      "resource_only": 1,
+      "untouched": 937
+    },
+    "2.4": {
+      "clock_only": 30,
+      "common_edit": 29,
+      "different_edits": 1,
+      "resource_only": 2,
+      "untouched": 917
+    },
+    "5.0": {
+      "clock_only": 40,
+      "common_edit": 37,
+      "resource_only": 2,
+      "untouched": 900
+    }
+  },
+  "raw_board_data": "challenger-213-quote-staleness.boards.json.gz",
+  "raw_board_sha256": "b6f767ea87760a513b8eed1f61ea922048b311d82cdde5511c1193c082c8a932",
+  "results": "At weight 2.4, only three of 96 pilot games had resource-aware edits that were not the incumbent action and differed from clock-only memory. In 30 eligible quotes clock-only edited but resource-aware kept the incumbent choice, and 29 edits were shared. Resource-aware recovery from clock-only vetoes is not counted as an additional changed incumbent action. No win-rate fit or qualification.",
+  "ruleset": "classic-knight-preroll-v1",
+  "selected_weight": 2.4,
+  "simulator_sha256": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+  "strong_opponents": [
+    "planning-robust-evolution-70",
+    "graph-imitation",
+    "planning"
+  ],
+  "units": {
+    "failures": 0,
+    "run": 792,
+    "skipped": 1
+  },
+  "weights": [
+    0.8,
+    2.4,
+    5.0
+  ]
+}
