@@ -1,0 +1,518 @@
+{
+  "audit_replay": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 python audit_opening_sequence.py --pages docs --report /tmp/ch220-check.json --output /tmp/ch220-audit.json --workers 7",
+  "candidate": null,
+  "contrast_games": {
+    "1.5": 0,
+    "4.0": 1,
+    "7.0": 2
+  },
+  "decision": "reject: insufficient frozen-position contrast",
+  "design": "On the second starting settlement only, compare the exact chance of holding a paid road by roll four and combined road and settlement recipes by roll eight versus multiplying the same marginal probabilities. Both arms include exact starting cards, shared 2d6 payouts, projected geometry for one paid road followed by a legal site, and incumbent draft scores. Ignore future rival placement, trades, robber, and other spending; this is a bounded affordability model.",
+  "diagnostic_candidate": {
+    "architecture": "planning-opening-sequence-v1",
+    "cards": {
+      "knight": 0.00788,
+      "monopoly": 0,
+      "plenty": 1.55416
+    },
+    "commit_finish": {
+      "budget": 670,
+      "deep": true,
+      "knight": true,
+      "trade": true
+    },
+    "counteroffer": {
+      "breadth": 0,
+      "counter": 2,
+      "risk": 0.3,
+      "urgency": 0.1
+    },
+    "experiment": "https://github.com/ltwalsdorf/catanBot/blob/6e03e73ffb621157887a25adedabcd7ddc8eda2a/experiments/challenger-70-robust-evolution.json",
+    "monopoly": {
+      "conversion": 1.45536,
+      "denial": 0.82973,
+      "early": 1.62195,
+      "patience": 3.91876,
+      "surplus": 0.15845
+    },
+    "opening_sequence": {
+      "mode": "joint",
+      "weight": 7.0
+    },
+    "parameters": {
+      "army": 0.7981126,
+      "buy_value": 1.8662432,
+      "city_resources": 0.3416097,
+      "diversity": 1.2762725,
+      "production": 1.9129395,
+      "road_award": 0.4234426,
+      "road_reserve": 0.9155768,
+      "road_value": 0.9825945,
+      "robber": 0.4632402,
+      "trade": 0.8806976,
+      "trade_rival": 0.1920841
+    },
+    "snake": {
+      "city": 1.61618,
+      "floor": 0.07579,
+      "forecast": 1.25084,
+      "port": 0.28155,
+      "road": 0.05037,
+      "synergy": 0.46095
+    },
+    "trade_defense": {
+      "immediate_threat": 0,
+      "loss": 14,
+      "opponent": 0,
+      "own_build": 0,
+      "reserve": 0
+    },
+    "trade_premium": {
+      "minimum": 1.08527,
+      "opening": 2.31123,
+      "premium": 0.34115,
+      "protection": 1.58656,
+      "scarcity": 0.90677
+    },
+    "winning_offer": {
+      "max_pay": 3,
+      "min_close": 0.12
+    }
+  },
+  "early_build_audit": {
+    "conservative": {
+      "changed_second_drafts": {
+        "incumbent": 0,
+        "independent": 3,
+        "joint": 3
+      },
+      "totals": {
+        "incumbent": {
+          "games": 48,
+          "road_by_4": 15,
+          "road_settlement_sequence_by_8": 2,
+          "settlement_by_16": 10,
+          "settlement_by_8": 2,
+          "win": 18
+        },
+        "independent": {
+          "games": 48,
+          "road_by_4": 17,
+          "road_settlement_sequence_by_8": 2,
+          "settlement_by_16": 10,
+          "settlement_by_8": 2,
+          "win": 17
+        },
+        "joint": {
+          "games": 48,
+          "road_by_4": 17,
+          "road_settlement_sequence_by_8": 2,
+          "settlement_by_16": 10,
+          "settlement_by_8": 2,
+          "win": 17
+        }
+      }
+    },
+    "ordinary": {
+      "changed_second_drafts": {
+        "incumbent": 0,
+        "independent": 4,
+        "joint": 6
+      },
+      "totals": {
+        "incumbent": {
+          "games": 48,
+          "road_by_4": 21,
+          "road_settlement_sequence_by_8": 5,
+          "settlement_by_16": 13,
+          "settlement_by_8": 6,
+          "win": 18
+        },
+        "independent": {
+          "games": 48,
+          "road_by_4": 22,
+          "road_settlement_sequence_by_8": 5,
+          "settlement_by_16": 13,
+          "settlement_by_8": 6,
+          "win": 17
+        },
+        "joint": {
+          "games": 48,
+          "road_by_4": 21,
+          "road_settlement_sequence_by_8": 5,
+          "settlement_by_16": 14,
+          "settlement_by_8": 7,
+          "win": 17
+        }
+      }
+    }
+  },
+  "eligible_game_count": 139,
+  "eligible_menus": 139,
+  "experiment": 220,
+  "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+  "incumbent": "planning-robust-evolution-70",
+  "incumbent_config": {
+    "architecture": "planning-winning-offer-v1",
+    "cards": {
+      "knight": 0.00788,
+      "monopoly": 0,
+      "plenty": 1.55416
+    },
+    "commit_finish": {
+      "budget": 670,
+      "deep": true,
+      "knight": true,
+      "trade": true
+    },
+    "counteroffer": {
+      "breadth": 0,
+      "counter": 2,
+      "risk": 0.3,
+      "urgency": 0.1
+    },
+    "experiment": "https://github.com/ltwalsdorf/catanBot/blob/6e03e73ffb621157887a25adedabcd7ddc8eda2a/experiments/challenger-70-robust-evolution.json",
+    "monopoly": {
+      "conversion": 1.45536,
+      "denial": 0.82973,
+      "early": 1.62195,
+      "patience": 3.91876,
+      "surplus": 0.15845
+    },
+    "parameters": {
+      "army": 0.7981126,
+      "buy_value": 1.8662432,
+      "city_resources": 0.3416097,
+      "diversity": 1.2762725,
+      "production": 1.9129395,
+      "road_award": 0.4234426,
+      "road_reserve": 0.9155768,
+      "road_value": 0.9825945,
+      "robber": 0.4632402,
+      "trade": 0.8806976,
+      "trade_rival": 0.1920841
+    },
+    "snake": {
+      "city": 1.61618,
+      "floor": 0.07579,
+      "forecast": 1.25084,
+      "port": 0.28155,
+      "road": 0.05037,
+      "synergy": 0.46095
+    },
+    "trade_defense": {
+      "immediate_threat": 0,
+      "loss": 14,
+      "opponent": 0,
+      "own_build": 0,
+      "reserve": 0
+    },
+    "trade_premium": {
+      "minimum": 1.08527,
+      "opening": 2.31123,
+      "premium": 0.34115,
+      "protection": 1.58656,
+      "scarcity": 0.90677
+    },
+    "winning_offer": {
+      "max_pay": 3,
+      "min_close": 0.12
+    }
+  },
+  "incumbent_config_sha256": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+  "independent_control": {
+    "architecture": "planning-opening-sequence-v1",
+    "cards": {
+      "knight": 0.00788,
+      "monopoly": 0,
+      "plenty": 1.55416
+    },
+    "commit_finish": {
+      "budget": 670,
+      "deep": true,
+      "knight": true,
+      "trade": true
+    },
+    "counteroffer": {
+      "breadth": 0,
+      "counter": 2,
+      "risk": 0.3,
+      "urgency": 0.1
+    },
+    "experiment": "https://github.com/ltwalsdorf/catanBot/blob/6e03e73ffb621157887a25adedabcd7ddc8eda2a/experiments/challenger-70-robust-evolution.json",
+    "monopoly": {
+      "conversion": 1.45536,
+      "denial": 0.82973,
+      "early": 1.62195,
+      "patience": 3.91876,
+      "surplus": 0.15845
+    },
+    "opening_sequence": {
+      "mode": "independent",
+      "weight": 7.0
+    },
+    "parameters": {
+      "army": 0.7981126,
+      "buy_value": 1.8662432,
+      "city_resources": 0.3416097,
+      "diversity": 1.2762725,
+      "production": 1.9129395,
+      "road_award": 0.4234426,
+      "road_reserve": 0.9155768,
+      "road_value": 0.9825945,
+      "robber": 0.4632402,
+      "trade": 0.8806976,
+      "trade_rival": 0.1920841
+    },
+    "snake": {
+      "city": 1.61618,
+      "floor": 0.07579,
+      "forecast": 1.25084,
+      "port": 0.28155,
+      "road": 0.05037,
+      "synergy": 0.46095
+    },
+    "trade_defense": {
+      "immediate_threat": 0,
+      "loss": 14,
+      "opponent": 0,
+      "own_build": 0,
+      "reserve": 0
+    },
+    "trade_premium": {
+      "minimum": 1.08527,
+      "opening": 2.31123,
+      "premium": 0.34115,
+      "protection": 1.58656,
+      "scarcity": 0.90677
+    },
+    "winning_offer": {
+      "max_pay": 3,
+      "min_close": 0.12
+    }
+  },
+  "interpretation": "The frozen coverage gate was not met. At weight 7, twelve shared edits and only two games with a joint move different from both comparators. Fresh descriptive replay found no change in the count of an actual paid road by roll four then paid settlement by roll eight. Neither projected geometry nor a build event proves the specific projected road caused that settlement. No fit or promotion panels.",
+  "objective": "Test exact funding of a paid road followed by a third settlement during setup.",
+  "pages_revision": "9fd60302b05af6e2f027db86e2ba3d0a743dc4ff",
+  "pages_tree": "280b5f8668720f7260e185833a8d4686a4a2ff4a",
+  "panels": {
+    "conservative": [
+      23971000,
+      108,
+      "conservative"
+    ],
+    "fit_mixed": [
+      23951000,
+      24,
+      "strong"
+    ],
+    "fit_strict": [
+      23952000,
+      18,
+      "conservative"
+    ],
+    "mirror": [
+      23981000,
+      256,
+      "mirror"
+    ],
+    "screen": [
+      23961000,
+      108,
+      "strong"
+    ],
+    "strong": [
+      23991000,
+      756,
+      "strong"
+    ]
+  },
+  "pilot": [
+    23947000,
+    36,
+    12
+  ],
+  "pilot_counts": {
+    "1.5": {
+      "independent_only": 1,
+      "untouched": 138
+    },
+    "4.0": {
+      "common_edit": 5,
+      "independent_only": 1,
+      "joint_only": 1,
+      "untouched": 132
+    },
+    "7.0": {
+      "common_edit": 12,
+      "different_edits": 1,
+      "joint_only": 1,
+      "untouched": 125
+    }
+  },
+  "pilot_games": 144,
+  "raw_data": {
+    "path": "experiments/challenger-220-opening-sequence-boards.json.gz",
+    "sha256": "3b17231a67d774d8f6c3bf67211ee75a95e28c65d8a744eacdd5ce606424abb1"
+  },
+  "replay": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 python train_opening_sequence.py --pages docs --output /tmp/ch220-check.json --workers 7",
+  "ruleset": "classic-knight-preroll-v1",
+  "selected_weight": 7.0,
+  "simulator_sha256": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+  "staged_native": {
+    "candidate_actions": {
+      "accept": 20,
+      "bank": 79,
+      "buy": 73,
+      "city": 29,
+      "confirm": 48,
+      "counter": 28,
+      "discard": 15,
+      "end": 266,
+      "knight": 29,
+      "monopoly": 7,
+      "offer": 190,
+      "placement_edits": 3,
+      "placement_menus": 16,
+      "plenty": 7,
+      "reject": 78,
+      "road": 122,
+      "roads": 6,
+      "robber": 73,
+      "roll": 274,
+      "settlement": 64
+    },
+    "diagnostic_only": true,
+    "games": [
+      {
+        "candidate": 1,
+        "human": 0,
+        "seed": 24006000,
+        "steps": 327,
+        "winner": 1
+      },
+      {
+        "candidate": 2,
+        "human": 1,
+        "seed": 24006001,
+        "steps": 406,
+        "winner": 2
+      },
+      {
+        "candidate": 3,
+        "human": 2,
+        "seed": 24006002,
+        "steps": 419,
+        "winner": 0
+      },
+      {
+        "candidate": 0,
+        "human": 3,
+        "seed": 24006003,
+        "steps": 181,
+        "winner": 0
+      },
+      {
+        "candidate": 1,
+        "human": 0,
+        "seed": 24006004,
+        "steps": 240,
+        "winner": 1
+      },
+      {
+        "candidate": 2,
+        "human": 1,
+        "seed": 24006005,
+        "steps": 263,
+        "winner": 1
+      },
+      {
+        "candidate": 3,
+        "human": 2,
+        "seed": 24006006,
+        "steps": 277,
+        "winner": 1
+      },
+      {
+        "candidate": 0,
+        "human": 3,
+        "seed": 24006007,
+        "steps": 451,
+        "winner": 0
+      },
+      {
+        "candidate": 1,
+        "human": 0,
+        "seed": 24006008,
+        "steps": 356,
+        "winner": 2
+      },
+      {
+        "candidate": 2,
+        "human": 1,
+        "seed": 24006009,
+        "steps": 353,
+        "winner": 3
+      },
+      {
+        "candidate": 3,
+        "human": 2,
+        "seed": 24006010,
+        "steps": 508,
+        "winner": 3
+      },
+      {
+        "candidate": 0,
+        "human": 3,
+        "seed": 24006011,
+        "steps": 421,
+        "winner": 0
+      },
+      {
+        "candidate": 1,
+        "human": 0,
+        "seed": 24006012,
+        "steps": 315,
+        "winner": 1
+      },
+      {
+        "candidate": 2,
+        "human": 1,
+        "seed": 24006013,
+        "steps": 325,
+        "winner": 2
+      },
+      {
+        "candidate": 3,
+        "human": 2,
+        "seed": 24006014,
+        "steps": 492,
+        "winner": 2
+      },
+      {
+        "candidate": 0,
+        "human": 3,
+        "seed": 24006015,
+        "steps": 339,
+        "winner": 2
+      }
+    ],
+    "model_bytes": 1155
+  },
+  "strong_opponents": [
+    "planning-robust-evolution-70",
+    "graph-imitation",
+    "planning"
+  ],
+  "tests": {
+    "command": "python -m unittest discover",
+    "discovered": 818,
+    "result": "passed",
+    "skipped": 1
+  },
+  "weights": [
+    1.5,
+    4.0,
+    7.0
+  ]
+}
