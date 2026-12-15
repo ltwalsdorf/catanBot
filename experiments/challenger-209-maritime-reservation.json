@@ -1,0 +1,444 @@
+{
+  "audit": {},
+  "audit_seed": 22901000,
+  "candidate": null,
+  "contrast_games": {
+    "0.8": 3,
+    "2.4": 7,
+    "5.0": 9
+  },
+  "decision": "reject: insufficient frozen-position contrast",
+  "design": "Discount existing premium offers and counters when posterior-supported counterparties can buy the same card from actual bank stock for a better combination of retained build readiness and hand size. Compare to matched 4:1-only treatment and untouched champion. Exact single-resource bank payment; condition on visible offered payments and affordable premium. No bargaining or late-game proof changes.",
+  "diagnostic_candidate": {
+    "architecture": "planning-maritime-reservation-v1",
+    "cards": {
+      "knight": 0.00788,
+      "monopoly": 0,
+      "plenty": 1.55416
+    },
+    "commit_finish": {
+      "budget": 670,
+      "deep": true,
+      "knight": true,
+      "trade": true
+    },
+    "counteroffer": {
+      "breadth": 0,
+      "counter": 2,
+      "risk": 0.3,
+      "urgency": 0.1
+    },
+    "experiment": "https://github.com/ltwalsdorf/catanBot/blob/6e03e73ffb621157887a25adedabcd7ddc8eda2a/experiments/challenger-70-robust-evolution.json",
+    "maritime_reservation": {
+      "bank": "ports",
+      "weight": 5.0
+    },
+    "monopoly": {
+      "conversion": 1.45536,
+      "denial": 0.82973,
+      "early": 1.62195,
+      "patience": 3.91876,
+      "surplus": 0.15845
+    },
+    "parameters": {
+      "army": 0.7981126,
+      "buy_value": 1.8662432,
+      "city_resources": 0.3416097,
+      "diversity": 1.2762725,
+      "production": 1.9129395,
+      "road_award": 0.4234426,
+      "road_reserve": 0.9155768,
+      "road_value": 0.9825945,
+      "robber": 0.4632402,
+      "trade": 0.8806976,
+      "trade_rival": 0.1920841
+    },
+    "snake": {
+      "city": 1.61618,
+      "floor": 0.07579,
+      "forecast": 1.25084,
+      "port": 0.28155,
+      "road": 0.05037,
+      "synergy": 0.46095
+    },
+    "trade_defense": {
+      "immediate_threat": 0,
+      "loss": 14,
+      "opponent": 0,
+      "own_build": 0,
+      "reserve": 0
+    },
+    "trade_premium": {
+      "minimum": 1.08527,
+      "opening": 2.31123,
+      "premium": 0.34115,
+      "protection": 1.58656,
+      "scarcity": 0.90677
+    },
+    "winning_offer": {
+      "max_pay": 3,
+      "min_close": 0.12
+    }
+  },
+  "experiment": 209,
+  "four_control": {
+    "architecture": "planning-maritime-reservation-v1",
+    "cards": {
+      "knight": 0.00788,
+      "monopoly": 0,
+      "plenty": 1.55416
+    },
+    "commit_finish": {
+      "budget": 670,
+      "deep": true,
+      "knight": true,
+      "trade": true
+    },
+    "counteroffer": {
+      "breadth": 0,
+      "counter": 2,
+      "risk": 0.3,
+      "urgency": 0.1
+    },
+    "experiment": "https://github.com/ltwalsdorf/catanBot/blob/6e03e73ffb621157887a25adedabcd7ddc8eda2a/experiments/challenger-70-robust-evolution.json",
+    "maritime_reservation": {
+      "bank": "four",
+      "weight": 5.0
+    },
+    "monopoly": {
+      "conversion": 1.45536,
+      "denial": 0.82973,
+      "early": 1.62195,
+      "patience": 3.91876,
+      "surplus": 0.15845
+    },
+    "parameters": {
+      "army": 0.7981126,
+      "buy_value": 1.8662432,
+      "city_resources": 0.3416097,
+      "diversity": 1.2762725,
+      "production": 1.9129395,
+      "road_award": 0.4234426,
+      "road_reserve": 0.9155768,
+      "road_value": 0.9825945,
+      "robber": 0.4632402,
+      "trade": 0.8806976,
+      "trade_rival": 0.1920841
+    },
+    "snake": {
+      "city": 1.61618,
+      "floor": 0.07579,
+      "forecast": 1.25084,
+      "port": 0.28155,
+      "road": 0.05037,
+      "synergy": 0.46095
+    },
+    "trade_defense": {
+      "immediate_threat": 0,
+      "loss": 14,
+      "opponent": 0,
+      "own_build": 0,
+      "reserve": 0
+    },
+    "trade_premium": {
+      "minimum": 1.08527,
+      "opening": 2.31123,
+      "premium": 0.34115,
+      "protection": 1.58656,
+      "scarcity": 0.90677
+    },
+    "winning_offer": {
+      "max_pay": 3,
+      "min_close": 0.12
+    }
+  },
+  "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+  "incumbent": "planning-robust-evolution-70",
+  "incumbent_config": {
+    "architecture": "planning-winning-offer-v1",
+    "cards": {
+      "knight": 0.00788,
+      "monopoly": 0,
+      "plenty": 1.55416
+    },
+    "commit_finish": {
+      "budget": 670,
+      "deep": true,
+      "knight": true,
+      "trade": true
+    },
+    "counteroffer": {
+      "breadth": 0,
+      "counter": 2,
+      "risk": 0.3,
+      "urgency": 0.1
+    },
+    "experiment": "https://github.com/ltwalsdorf/catanBot/blob/6e03e73ffb621157887a25adedabcd7ddc8eda2a/experiments/challenger-70-robust-evolution.json",
+    "monopoly": {
+      "conversion": 1.45536,
+      "denial": 0.82973,
+      "early": 1.62195,
+      "patience": 3.91876,
+      "surplus": 0.15845
+    },
+    "parameters": {
+      "army": 0.7981126,
+      "buy_value": 1.8662432,
+      "city_resources": 0.3416097,
+      "diversity": 1.2762725,
+      "production": 1.9129395,
+      "road_award": 0.4234426,
+      "road_reserve": 0.9155768,
+      "road_value": 0.9825945,
+      "robber": 0.4632402,
+      "trade": 0.8806976,
+      "trade_rival": 0.1920841
+    },
+    "snake": {
+      "city": 1.61618,
+      "floor": 0.07579,
+      "forecast": 1.25084,
+      "port": 0.28155,
+      "road": 0.05037,
+      "synergy": 0.46095
+    },
+    "trade_defense": {
+      "immediate_threat": 0,
+      "loss": 14,
+      "opponent": 0,
+      "own_build": 0,
+      "reserve": 0
+    },
+    "trade_premium": {
+      "minimum": 1.08527,
+      "opening": 2.31123,
+      "premium": 0.34115,
+      "protection": 1.58656,
+      "scarcity": 0.90677
+    },
+    "winning_offer": {
+      "max_pay": 3,
+      "min_close": 0.12
+    }
+  },
+  "incumbent_config_sha256": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+  "native": {
+    "candidate_actions": {
+      "accept": 39,
+      "bank": 85,
+      "buy": 94,
+      "city": 20,
+      "confirm": 51,
+      "counter": 40,
+      "discard": 18,
+      "end": 303,
+      "knight": 53,
+      "monopoly": 8,
+      "offer": 210,
+      "plenty": 6,
+      "premium_adjustments": 76,
+      "premium_menus": 28,
+      "reject": 115,
+      "road": 142,
+      "roads": 8,
+      "robber": 99,
+      "roll": 310,
+      "settlement": 73
+    },
+    "diagnostic_only": true,
+    "games": [
+      {
+        "candidate": 1,
+        "human": 0,
+        "seed": 22906000,
+        "steps": 490,
+        "winner": 2
+      },
+      {
+        "candidate": 2,
+        "human": 1,
+        "seed": 22906001,
+        "steps": 351,
+        "winner": 0
+      },
+      {
+        "candidate": 3,
+        "human": 2,
+        "seed": 22906002,
+        "steps": 506,
+        "winner": 2
+      },
+      {
+        "candidate": 0,
+        "human": 3,
+        "seed": 22906003,
+        "steps": 369,
+        "winner": 1
+      },
+      {
+        "candidate": 1,
+        "human": 0,
+        "seed": 22906004,
+        "steps": 367,
+        "winner": 1
+      },
+      {
+        "candidate": 2,
+        "human": 1,
+        "seed": 22906005,
+        "steps": 347,
+        "winner": 2
+      },
+      {
+        "candidate": 3,
+        "human": 2,
+        "seed": 22906006,
+        "steps": 418,
+        "winner": 1
+      },
+      {
+        "candidate": 0,
+        "human": 3,
+        "seed": 22906007,
+        "steps": 309,
+        "winner": 0
+      },
+      {
+        "candidate": 1,
+        "human": 0,
+        "seed": 22906008,
+        "steps": 551,
+        "winner": 3
+      },
+      {
+        "candidate": 2,
+        "human": 1,
+        "seed": 22906009,
+        "steps": 460,
+        "winner": 2
+      },
+      {
+        "candidate": 3,
+        "human": 2,
+        "seed": 22906010,
+        "steps": 311,
+        "winner": 3
+      },
+      {
+        "candidate": 0,
+        "human": 3,
+        "seed": 22906011,
+        "steps": 376,
+        "winner": 3
+      },
+      {
+        "candidate": 1,
+        "human": 0,
+        "seed": 22906012,
+        "steps": 476,
+        "winner": 1
+      },
+      {
+        "candidate": 2,
+        "human": 1,
+        "seed": 22906013,
+        "steps": 395,
+        "winner": 2
+      },
+      {
+        "candidate": 3,
+        "human": 2,
+        "seed": 22906014,
+        "steps": 395,
+        "winner": 1
+      },
+      {
+        "candidate": 0,
+        "human": 3,
+        "seed": 22906015,
+        "steps": 373,
+        "winner": 1
+      }
+    ],
+    "model_bytes": 1163
+  },
+  "objective": "Tune premiums against a counterparty\u2019s same-resource maritime alternative.",
+  "pages_revision": "76f4488ee451663b92a870dd9a815e0a8681c175",
+  "pages_tree": "280b5f8668720f7260e185833a8d4686a4a2ff4a",
+  "panels": {
+    "conservative": [
+      22871000,
+      108,
+      "conservative"
+    ],
+    "fit_mixed": [
+      22851000,
+      24,
+      "strong"
+    ],
+    "fit_strict": [
+      22852000,
+      18,
+      "conservative"
+    ],
+    "mirror": [
+      22881000,
+      256,
+      "mirror"
+    ],
+    "screen": [
+      22861000,
+      108,
+      "strong"
+    ],
+    "strong": [
+      22891000,
+      756,
+      "strong"
+    ]
+  },
+  "pilot": [
+    22847000,
+    24,
+    12
+  ],
+  "pilot_counts": {
+    "0.8": {
+      "common_edit": 7,
+      "ports_only": 3,
+      "untouched": 4087
+    },
+    "2.4": {
+      "common_edit": 10,
+      "ports_only": 7,
+      "untouched": 4080
+    },
+    "5.0": {
+      "common_edit": 14,
+      "ports_only": 9,
+      "untouched": 4074
+    }
+  },
+  "raw_board_data": "challenger-209-maritime-reservation.boards.json.gz",
+  "raw_board_sha256": "08949d0cdbc7508e1a319104d88c8f55315f9a68d7c7ed3ea41861a0f180a058",
+  "release": false,
+  "results": "At the maximum preregistered weight, the actual-port treatment made nine decisions the 4:1 control did not, and both changed 14 other decisions relative to the incumbent. Only 9 of 96 games had a distinct port edit, below the 12-game floor. This frozen pilot does not measure completed trades or win-rate gains. No fit or qualification started.",
+  "ruleset": "classic-knight-preroll-v1",
+  "selected_weight": 5.0,
+  "simulator_sha256": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+  "strong_opponents": [
+    "planning-robust-evolution-70",
+    "graph-imitation",
+    "planning"
+  ],
+  "units": {
+    "failures": 0,
+    "run": 783,
+    "skipped": 1
+  },
+  "weights": [
+    0.8,
+    2.4,
+    5.0
+  ]
+}
