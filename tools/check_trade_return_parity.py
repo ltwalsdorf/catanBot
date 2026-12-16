@@ -1,4 +1,8 @@
 """Verify exact incumbent trajectories while collecting unreweighted quote menus."""
+from pathlib import Path as _RepoPath
+import sys as _repo_sys
+_repo_sys.path.insert(0, str(_RepoPath(__file__).resolve().parents[1]))
+import training as _training
 from collections import Counter
 from hashlib import sha256
 import json

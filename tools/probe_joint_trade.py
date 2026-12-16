@@ -1,4 +1,8 @@
 """Quantify how often true shared-roll terms affect anchored quote scores."""
+from pathlib import Path as _RepoPath
+import sys as _repo_sys
+_repo_sys.path.insert(0, str(_RepoPath(__file__).resolve().parents[1]))
+import training as _training
 from argparse import ArgumentParser
 from collections import Counter
 from concurrent.futures import ProcessPoolExecutor

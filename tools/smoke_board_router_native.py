@@ -21,7 +21,7 @@ def main():
     source.write_text(source.read_text().replace("from planning_winning_offer import policy",
                                                 "from planning_board_router import policy"))
     champion=json.loads((a.pages/"models/planning-robust-evolution-70.json").read_text())
-    pilot=json.loads((root/"experiments/challenger-200-build-horizon.json").read_text())["diagnostic_candidate"]
+    pilot=json.loads((root/"experiments/challengers/200/challenger-200-build-horizon.json").read_text())["diagnostic_candidate"]
     sys.path.insert(0,str(runtime))
     bg=import_module("browser_game")
     Bot=import_module("weighted_bot").WeightedBot

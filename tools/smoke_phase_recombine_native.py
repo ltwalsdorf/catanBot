@@ -1,4 +1,8 @@
 """Run the actual Play request interface with the staged native Python runtime."""
+from pathlib import Path as _RepoPath
+import sys as _repo_sys
+_repo_sys.path.insert(0, str(_RepoPath(__file__).resolve().parents[1]))
+import training as _training
 import argparse
 from collections import Counter
 from importlib import import_module
@@ -23,7 +27,7 @@ def main():
     cfg=pop[label]
     copytree(a.pages/"runtime",a.stage/"runtime")
     for name in ("planning_phase_recombine.py","planning_opening_flex.py","planning_piece_liquidity.py","planning_discard_route.py","planning_road_frontier.py","planning_discard_horizon.py","planning_opening_sequence.py","planning_opening_cashflow.py"):
-        copy2(name,a.stage/"runtime"/name)
+        copy2(_training.source(name),a.stage/"runtime"/name)
     browser=a.stage/"runtime/browser_game.py"
     browser.write_text(browser.read_text().replace("from planning_winning_offer import policy","from planning_phase_recombine import policy"))
     a.model.write_text(json.dumps(cfg,sort_keys=True,separators=(",",":"))+"\n")

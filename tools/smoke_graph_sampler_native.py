@@ -1,4 +1,8 @@
 """Exercise the patched tensor code through staged native Play requests."""
+from pathlib import Path as _RepoPath
+import sys as _repo_sys
+_repo_sys.path.insert(0, str(_RepoPath(__file__).resolve().parents[1]))
+import training as _training
 import argparse
 from importlib import import_module
 import json

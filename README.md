@@ -4,9 +4,17 @@ See [MISSION.md](MISSION.md) for the project milestones.
 
 ## Live site and training
 
-The public [View and Play site](https://ltwalsdorf.github.io/catanBot/) is served by GitHub Pages from `main`, folder `/docs`. The site has its own [release and calibration notes](docs/PAGES.md). Changes to training code and reports belong on `main` outside `docs/`; write new experiments to [`experiments/`](experiments/). A training commit does not add a bot to the live catalog. Only validated releases change the site models, View history, or Play rankings.
+The public [View, Play, and Model site](https://ltwalsdorf.github.io/catanBot/) is served by GitHub Pages from `main`, folder `/docs`. The site has its own [release and calibration notes](docs/PAGES.md). Changes to training code and reports belong on `main` outside `docs/`; store each candidate’s reports and checkpoints in its own folder under [`experiments/challengers/`](experiments/challengers/) and training code under [`training/`](training/). A training commit does not add a bot to the live catalog. Only validated releases change the site models, View history, or Play rankings.
 
 The original dashboard files are kept in [`legacy-dashboard/`](legacy-dashboard/) for reference.
+
+## Repository layout
+
+- **[training/jobs](training/jobs)**: training entry points. Run from the repo root with `python -m training train_first_port_road --help`.
+- **[training/policies](training/policies)**: candidate policies, separate from the shipped simulator and planner.
+- **[training/evaluation](training/evaluation)** and **[training/tests](training/tests)**: audits, fitting helpers, and tests. `python -m unittest discover` still runs the suite.
+- **[experiments/challengers](experiments/challengers)**: one folder per challenger containing its weights or fitted configuration, benchmark reports, and any archived logs or datasets. See [the archive guide](experiments/README.md).
+- **[docs/models](docs/models)**: published checkpoints Play actually loads. Old release links stay valid through pinned commits.
 
 ## Four-player simulator
 
@@ -92,9 +100,9 @@ Use Python 3.12 and the optional PyTorch CPU dependency. The simulator and its t
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install --index-url https://download.pytorch.org/whl/cpu "torch==2.15.0"
 .\.venv\Scripts\python.exe -m unittest
-.\.venv\Scripts\python.exe train_ppo.py train --updates 2 --batch-actions 1024 --checkpoint checkpoints/ppo-smoke.pt
-.\.venv\Scripts\python.exe train_ppo.py evaluate --checkpoint checkpoints/ppo-smoke.pt --opponent planning --seeds 2
-.\.venv\Scripts\python.exe train_ppo.py evaluate --checkpoint checkpoints/ppo-smoke.pt --opponent road --seeds 2
+.\.venv\Scripts\python.exe -m training train_ppo train --updates 2 --batch-actions 1024 --checkpoint checkpoints/ppo-smoke.pt
+.\.venv\Scripts\python.exe -m training train_ppo evaluate --checkpoint checkpoints/ppo-smoke.pt --opponent planning --seeds 2
+.\.venv\Scripts\python.exe -m training train_ppo evaluate --checkpoint checkpoints/ppo-smoke.pt --opponent road --seeds 2
 ```
 
 The smoke run with training seed 100000 collected 2,197 learner decisions across 28 completed games, with 173 completed trades involving the learner and zero learner wins. The saved checkpoint completed all 24 evaluation games on seeds 200000 and 200001, with 205 completed trades involving PPO and zero PPO wins. These runs verify the training, trade, checkpoint, and evaluation paths. Beating the frozen benchmark remains the Step 4 completion criterion.
@@ -104,11 +112,11 @@ The smoke run with training seed 100000 collected 2,197 learner decisions across
 The imitation command collects legal moves from the road-aware weighted bot and teaches the masked policy to select the same action type and details. It also trains the value head on each demonstration game's discounted win outcome. The PPO fine-tune loads that checkpoint and gathers its own moves. One game in three uses frozen neural opponents so the learner has a chance to see winning trajectories. The remaining games mix a frozen neural opponent with weighted opponents.
 
 ```powershell
-.\.venv\Scripts\python.exe train_ppo.py imitate --games 160 --epochs 10 --checkpoint checkpoints/imitation.pt
-.\.venv\Scripts\python.exe train_ppo.py evaluate --checkpoint checkpoints/imitation.pt --opponent planning --seed 400000 --seeds 12
-.\.venv\Scripts\python.exe train_ppo.py train --initialize-from checkpoints/imitation.pt --updates 4 --batch-actions 4096 --learning-rate 0.0001 --seed 500000 --checkpoint checkpoints/ppo-warm.pt
-.\.venv\Scripts\python.exe train_ppo.py evaluate --checkpoint checkpoints/ppo-warm.pt --opponent planning --seed 400000 --seeds 12
-.\.venv\Scripts\python.exe train_ppo.py evaluate --checkpoint checkpoints/ppo-warm.pt --reference-checkpoint checkpoints/imitation.pt --seed 410000 --seeds 12
+.\.venv\Scripts\python.exe -m training train_ppo imitate --games 160 --epochs 10 --checkpoint checkpoints/imitation.pt
+.\.venv\Scripts\python.exe -m training train_ppo evaluate --checkpoint checkpoints/imitation.pt --opponent planning --seed 400000 --seeds 12
+.\.venv\Scripts\python.exe -m training train_ppo train --initialize-from checkpoints/imitation.pt --updates 4 --batch-actions 4096 --learning-rate 0.0001 --seed 500000 --checkpoint checkpoints/ppo-warm.pt
+.\.venv\Scripts\python.exe -m training train_ppo evaluate --checkpoint checkpoints/ppo-warm.pt --opponent planning --seed 400000 --seeds 12
+.\.venv\Scripts\python.exe -m training train_ppo evaluate --checkpoint checkpoints/ppo-warm.pt --reference-checkpoint checkpoints/imitation.pt --seed 410000 --seeds 12
 ```
 
 Use `--opponent road` with the same seeds to compare against the road-aware weighted bot.
@@ -129,12 +137,12 @@ The audit uses a shadow road-aware bot to score the same positions visited by th
 The trade-feature model adds the exchange's effect on each build cost and the best estimated value and positive-value share of each available exchange type. The inputs use the actual bank or port rate and the tracker when estimating whether another player can fulfill an offer. The feature flag changes what the model sees while preserving the existing action masks. Earlier checkpoints still load with their original features.
 
 ```powershell
-.\.venv\Scripts\python.exe diagnose_ppo.py checkpoints/ppo-warm.pt
-.\.venv\Scripts\python.exe diagnose_ppo.py checkpoints/imitation.pt
-.\.venv\Scripts\python.exe train_ppo.py imitate --trade-features --games 160 --epochs 10 --checkpoint checkpoints/imitation-trade.pt
-.\.venv\Scripts\python.exe diagnose_ppo.py checkpoints/imitation-trade.pt
-.\.venv\Scripts\python.exe train_ppo.py evaluate --checkpoint checkpoints/imitation-trade.pt --opponent planning --seed 400000 --seeds 12
-.\.venv\Scripts\python.exe train_ppo.py evaluate --checkpoint checkpoints/imitation-trade.pt --reference-checkpoint checkpoints/imitation.pt --seed 430000 --seeds 12
+.\.venv\Scripts\python.exe -m training diagnose_ppo checkpoints/ppo-warm.pt
+.\.venv\Scripts\python.exe -m training diagnose_ppo checkpoints/imitation.pt
+.\.venv\Scripts\python.exe -m training train_ppo imitate --trade-features --games 160 --epochs 10 --checkpoint checkpoints/imitation-trade.pt
+.\.venv\Scripts\python.exe -m training diagnose_ppo checkpoints/imitation-trade.pt
+.\.venv\Scripts\python.exe -m training train_ppo evaluate --checkpoint checkpoints/imitation-trade.pt --opponent planning --seed 400000 --seeds 12
+.\.venv\Scripts\python.exe -m training train_ppo evaluate --checkpoint checkpoints/imitation-trade.pt --reference-checkpoint checkpoints/imitation.pt --seed 430000 --seeds 12
 ```
 
 Use `--opponent road` with the same benchmark seeds for the road-aware comparison. The feature experiment used the same 32,075 demonstrations and ten epochs as the initial imitation run.
@@ -153,7 +161,7 @@ On a separate 72-game panel, the trade-feature checkpoint beat the original imit
 Run the five-matchup benchmark with the local imitation and trade-feature checkpoints. Each matchup uses 504 fresh seeds and all six two-versus-two seat assignments, for 3,024 games per matchup. The report records checkpoint hashes, per-seed win counts, any unfinished games, and 95% intervals that account for games sharing a seed. The script saves completed blocks and resumes when the same output path, seeds, and checkpoints are supplied.
 
 ```powershell
-.\.venv\Scripts\python.exe benchmark_ppo.py --workers 7
+.\.venv\Scripts\python.exe -m training benchmark_ppo --workers 7
 ```
 
 The default report is `checkpoints/trade-benchmark.json`. Both policies are evaluated against the same weighted opponents on the same seed blocks.
@@ -173,9 +181,9 @@ The full benchmark completed all 15,120 games on seeds 700000 through 700503. Ea
 The road-feature policy adds inputs for each legal road. They identify newly reachable settlement sites and the extra roads needed to reach them, estimate the best site's value, and show how the placement changes the longest connected route. Award and immediate-win indicators use the simulator's Longest Road rules. The action-type head also receives a summary of the best available road options.
 
 ```powershell
-.\.venv\Scripts\python.exe train_ppo.py imitate --trade-features --road-features --games 160 --epochs 10 --checkpoint checkpoints/imitation-trade-road.pt
-.\.venv\Scripts\python.exe diagnose_ppo.py checkpoints/imitation-trade-road.pt
-.\.venv\Scripts\python.exe benchmark_ppo.py --road-checkpoint checkpoints/imitation-trade-road.pt --workers 7
+.\.venv\Scripts\python.exe -m training train_ppo imitate --trade-features --road-features --games 160 --epochs 10 --checkpoint checkpoints/imitation-trade-road.pt
+.\.venv\Scripts\python.exe -m training diagnose_ppo checkpoints/imitation-trade-road.pt
+.\.venv\Scripts\python.exe -m training benchmark_ppo --road-checkpoint checkpoints/imitation-trade-road.pt --workers 7
 ```
 
 The imitation run reused the 32,075 expert decisions and ten epochs from the trade experiment. The benchmark uses fresh seeds 800000 through 800503, with all six seat assignments for each of three matchups. The road-and-trade checkpoint plays the frozen planning bot, the road-aware weighted bot, and the trade-only checkpoint. The resumable raw report is `checkpoints/road-benchmark.json`.
@@ -195,9 +203,9 @@ Against the weighted bots, the previous trade-only benchmark on independent seed
 For each legal opening settlement, the policy sees production by resource for the site and for its combined openings, resources the site adds to its existing production, and the cards granted by a second placement. It also sees how many nearby settlement sites a starting road could open and the best discounted production along those routes. The existing action mask enforces placement rules.
 
 ```powershell
-.\.venv\Scripts\python.exe train_ppo.py imitate --trade-features --road-features --opening-features --games 160 --epochs 10 --checkpoint checkpoints/imitation-trade-road-opening.pt
-.\.venv\Scripts\python.exe diagnose_ppo.py checkpoints/imitation-trade-road-opening.pt
-.\.venv\Scripts\python.exe benchmark_ppo.py --opening-checkpoint checkpoints/imitation-trade-road-opening.pt --workers 7
+.\.venv\Scripts\python.exe -m training train_ppo imitate --trade-features --road-features --opening-features --games 160 --epochs 10 --checkpoint checkpoints/imitation-trade-road-opening.pt
+.\.venv\Scripts\python.exe -m training diagnose_ppo checkpoints/imitation-trade-road-opening.pt
+.\.venv\Scripts\python.exe -m training benchmark_ppo --opening-checkpoint checkpoints/imitation-trade-road-opening.pt --workers 7
 ```
 
 The run used the same 32,075 expert decisions and ten epochs as the road-feature experiment. Each matchup uses seeds 900000 through 900503 and all six seat assignments. The raw report is `checkpoints/opening-benchmark.json`.
@@ -217,7 +225,7 @@ The prior checkpoint won 30.5% against frozen planning and 26.7% against the roa
 Use `--batch-size 12` to keep up to 12 games active per worker and score neural turns together. Each game keeps independent bot random generators and the simulator still validates every move. Batch size 1 uses serial inference. Batched runs use a separate report filename by default and record their batch size in the report.
 
 ```powershell
-.\.venv\Scripts\python.exe benchmark_ppo.py --opening-checkpoint checkpoints/imitation-trade-road-opening.pt --workers 7 --batch-size 12
+.\.venv\Scripts\python.exe -m training benchmark_ppo --opening-checkpoint checkpoints/imitation-trade-road-opening.pt --workers 7 --batch-size 12
 ```
 
 In a local timing comparison using seven configured workers and seeds 900000 through 900023, both modes completed the same 432 games across the three opening matchups. Serial inference took 97.3 seconds and batches of 12 took 76.7 seconds, a 21.2% reduction in wall time. The modes matched on each seed's win, completion, and trade counts, including the results in the original opening benchmark report. A regression test also compares individual actions and emitted events on seeded games.
@@ -227,8 +235,8 @@ In a local timing comparison using seven configured workers and seeds 900000 thr
 The policy already receives expected resource counts. The belief feature experiment also gives it the chance that each rival can afford a settlement, city, or development card. For each eligible robber target, it sees the probability of drawing each resource and the expected improvement to its own build plan. All of these inputs come from that player's resource tracker and visible board.
 
 ```powershell
-.\.venv\Scripts\python.exe train_ppo.py imitate --trade-features --road-features --opening-features --belief-features --games 160 --epochs 10 --checkpoint checkpoints/imitation-opponent-beliefs.pt
-.\.venv\Scripts\python.exe benchmark_ppo.py --belief-checkpoint checkpoints/imitation-opponent-beliefs.pt --workers 7 --batch-size 12
+.\.venv\Scripts\python.exe -m training train_ppo imitate --trade-features --road-features --opening-features --belief-features --games 160 --epochs 10 --checkpoint checkpoints/imitation-opponent-beliefs.pt
+.\.venv\Scripts\python.exe -m training benchmark_ppo --belief-checkpoint checkpoints/imitation-opponent-beliefs.pt --workers 7 --batch-size 12
 ```
 
 The training setup uses the same road-aware teacher and training seeds as the opening experiment. The benchmark uses 504 fresh seeds from 1000000 through 1000503 and all six seat assignments for each matchup. The report is `checkpoints/opponent-belief-benchmark-batch12.json`.
@@ -250,8 +258,8 @@ For future policy comparisons, use `--candidate-seats 1` to evaluate one copy of
 Use a decision audit to check the behavior being changed. For the hand-probability experiment, the robber audit compared both checkpoints on the same positions, conditioning on tiles with multiple eligible victims. Across 600 such tiles in 134 positions, estimated build progress from the candidate's victim choice averaged 0.3639 versus 0.3406 for the opening checkpoint.
 
 ```powershell
-.\.venv\Scripts\python.exe diagnose_ppo.py checkpoints/imitation-opponent-beliefs.pt --robber-reference checkpoints/imitation-trade-road-opening.pt --candidate-seats 1 --seed 1110000 --seeds 6
-.\.venv\Scripts\python.exe benchmark_ppo.py --stage screen --candidate-checkpoint checkpoints/imitation-opponent-beliefs.pt --control-checkpoint checkpoints/imitation-trade-road-opening.pt --workers 7 --batch-size 12
+.\.venv\Scripts\python.exe -m training diagnose_ppo checkpoints/imitation-opponent-beliefs.pt --robber-reference checkpoints/imitation-trade-road-opening.pt --candidate-seats 1 --seed 1110000 --seeds 6
+.\.venv\Scripts\python.exe -m training benchmark_ppo --stage screen --candidate-checkpoint checkpoints/imitation-opponent-beliefs.pt --control-checkpoint checkpoints/imitation-trade-road-opening.pt --workers 7 --batch-size 12
 ```
 
 The screen plays 400 games per checkpoint against frozen planning, with one candidate or control bot and three weighted bots. Both checkpoints play each of the 100 seeds in all four seats. The report pairs wins by board seed and gives an interval for the win-share difference. A screen with a positive lower 95% bound warrants the larger promotion test. Close results remain inconclusive.
@@ -265,8 +273,8 @@ The hand-probability checkpoint won 80/400 games (20.0%) in the screen. The open
 Use `--training-opponent planning` to fine-tune with one learner against three frozen planning bots. The learner rotates seats and receives a reward of one for a win and zero otherwise. Four updates at a learning rate of `0.0001` collected 16,605 learner decisions and 45 wins across 167 training games.
 
 ```powershell
-.\.venv\Scripts\python.exe train_ppo.py train --initialize-from checkpoints/imitation-trade-road-opening.pt --training-opponent planning --updates 4 --batch-actions 4096 --learning-rate 0.0001 --seed 1400000 --checkpoint checkpoints/ppo-opening-vs-planning.pt
-.\.venv\Scripts\python.exe benchmark_ppo.py --stage screen --candidate-checkpoint checkpoints/ppo-opening-vs-planning.pt --control-checkpoint checkpoints/imitation-trade-road-opening.pt --seed 1401000 --workers 7 --batch-size 12
+.\.venv\Scripts\python.exe -m training train_ppo train --initialize-from checkpoints/imitation-trade-road-opening.pt --training-opponent planning --updates 4 --batch-actions 4096 --learning-rate 0.0001 --seed 1400000 --checkpoint checkpoints/ppo-opening-vs-planning.pt
+.\.venv\Scripts\python.exe -m training benchmark_ppo --stage screen --candidate-checkpoint checkpoints/ppo-opening-vs-planning.pt --control-checkpoint checkpoints/imitation-trade-road-opening.pt --seed 1401000 --workers 7 --batch-size 12
 ```
 
 On the 100 held-out seeds with four seat rotations each, the fine-tuned checkpoint won 92/400 games (23.00%) and the starting checkpoint won 93/400 (23.25%). The paired difference was -0.25 percentage points, with a 95% interval of -4.0 to +3.5 points. The opening imitation checkpoint remains the reference. The candidate skipped the promotion benchmark because the interval included zero.
@@ -276,10 +284,10 @@ On the 100 held-out seeds with four seat rotations each, the fine-tuned checkpoi
 Generate six independent copies of the opening imitation checkpoint. Each mutation adds Gaussian noise to the parameters that control action selection, with a standard deviation of 2.5%, 5%, or 10% of each tensor's root mean square weight. There are two draws at each scale. The value head is preserved. The first mutation uses seed 1499000, and the other five use the next five seeds.
 
 ```powershell
-.\.venv\Scripts\python.exe mutate_ppo.py checkpoints/imitation-trade-road-opening.pt checkpoints/neuroevolution-01 --seed 1499000
+.\.venv\Scripts\python.exe -m training mutate_ppo checkpoints/imitation-trade-road-opening.pt checkpoints/neuroevolution-01 --seed 1499000
 $mutationArguments = foreach ($index in 1..6) { '--candidate-checkpoint'; "checkpoints/neuroevolution-01/mutation-$index.pt" }
-.\.venv\Scripts\python.exe benchmark_ppo.py --stage screen @mutationArguments --control-checkpoint checkpoints/imitation-trade-road-opening.pt --seed 1500000 --workers 7 --batch-size 12 --output checkpoints/neuroevolution-01/screen.json
-.\.venv\Scripts\python.exe benchmark_ppo.py --stage promotion --candidate-checkpoint checkpoints/neuroevolution-01/mutation-1.pt --control-checkpoint checkpoints/imitation-trade-road-opening.pt --seed 1510000 --workers 9 --batch-size 12 --output checkpoints/neuroevolution-01/confirmation.json
+.\.venv\Scripts\python.exe -m training benchmark_ppo --stage screen @mutationArguments --control-checkpoint checkpoints/imitation-trade-road-opening.pt --seed 1500000 --workers 7 --batch-size 12 --output checkpoints/neuroevolution-01/screen.json
+.\.venv\Scripts\python.exe -m training benchmark_ppo --stage promotion --candidate-checkpoint checkpoints/neuroevolution-01/mutation-1.pt --control-checkpoint checkpoints/imitation-trade-road-opening.pt --seed 1510000 --workers 9 --batch-size 12 --output checkpoints/neuroevolution-01/confirmation.json
 ```
 
 The screen evaluated the parent and all six variants against three frozen planning bots on the same 100 boards from all four seats. The top-scoring candidate advanced to a 3,024-game comparison on fresh boards.
@@ -301,10 +309,10 @@ Mutation 1 won 629/3,024 games (20.80%) in confirmation. The parent won 628/3,02
 Each update starts from the previous checkpoint and tests 12 pairs of opposite Gaussian perturbations. Noise uses 5% of the root mean square weight of each policy tensor. Each pair plays both variants against three frozen planning bots on the same 32 boards from all four seats. The update weights each direction by the difference in its two win rates, using a learning rate of `0.10`. Each round uses new board and mutation seeds and completes 3,072 training games. The value head is preserved.
 
 ```powershell
-.\.venv\Scripts\python.exe evolve_ppo.py checkpoints/imitation-trade-road-opening.pt checkpoints/evolution-strategies-01 --rounds 3 --pairs 12 --seeds 32 --workers 9 --batch-size 12
+.\.venv\Scripts\python.exe -m training evolve_ppo checkpoints/imitation-trade-road-opening.pt checkpoints/evolution-strategies-01 --rounds 3 --pairs 12 --seeds 32 --workers 9 --batch-size 12
 $candidates = foreach ($round in 1..3) { '--candidate-checkpoint'; "checkpoints/evolution-strategies-01/round-$round.pt" }
-.\.venv\Scripts\python.exe benchmark_ppo.py --stage screen @candidates --control-checkpoint checkpoints/imitation-trade-road-opening.pt --seed 1610000 --workers 9 --batch-size 12 --output checkpoints/evolution-strategies-01/screen.json
-.\.venv\Scripts\python.exe benchmark_ppo.py --stage promotion --candidate-checkpoint checkpoints/evolution-strategies-01/round-1.pt --control-checkpoint checkpoints/imitation-trade-road-opening.pt --seed 1620000 --workers 9 --batch-size 12 --output checkpoints/evolution-strategies-01/confirmation.json
+.\.venv\Scripts\python.exe -m training benchmark_ppo --stage screen @candidates --control-checkpoint checkpoints/imitation-trade-road-opening.pt --seed 1610000 --workers 9 --batch-size 12 --output checkpoints/evolution-strategies-01/screen.json
+.\.venv\Scripts\python.exe -m training benchmark_ppo --stage promotion --candidate-checkpoint checkpoints/evolution-strategies-01/round-1.pt --control-checkpoint checkpoints/imitation-trade-road-opening.pt --seed 1620000 --workers 9 --batch-size 12 --output checkpoints/evolution-strategies-01/confirmation.json
 ```
 
 The training reports record all four seat rotations and checkpoint hashes. Re-running with the same arguments resumes from the last saved block. The screen plays 400 games per checkpoint on a separate set of shared board seeds. The strongest evolved checkpoint advances to a fresh 3,024-game comparison against the original checkpoint.
@@ -327,7 +335,7 @@ Each generation creates three challengers from the current checkpoint. Each chal
 The opening checkpoint first plays 1,000 games against three frozen planning bots. After ten generations, both the final checkpoint and the opening checkpoint play 1,000 games each against the same frozen opponents on a fresh matched board panel. A 95% interval for their win-rate difference is calculated across board seeds.
 
 ```powershell
-.\.venv\Scripts\python.exe tournament_evolution.py checkpoints/imitation-trade-road-opening.pt checkpoints/tournament-evolution-01 --generations 10 --seeds 250 --workers 9 --batch-size 24
+.\.venv\Scripts\python.exe -m training tournament_evolution checkpoints/imitation-trade-road-opening.pt checkpoints/tournament-evolution-01 --generations 10 --seeds 250 --workers 9 --batch-size 24
 ```
 
 The output directory saves every generation's winner alongside its mutation settings and per-board results. The same command resumes saved panels.
@@ -354,8 +362,8 @@ The graph encoder passes messages between resource tiles, intersections, and roa
 Save a randomly initialized graph checkpoint and play a seeded panel against the planning bot. This exercises inference, checkpoint loading, and trading with untrained weights.
 
 ```powershell
-.\.venv\Scripts\python.exe train_ppo.py init-graph --seed 0 --checkpoint checkpoints/graph-untrained.pt
-.\.venv\Scripts\python.exe train_ppo.py evaluate --checkpoint checkpoints/graph-untrained.pt --opponent planning --seeds 1
+.\.venv\Scripts\python.exe -m training train_ppo init-graph --seed 0 --checkpoint checkpoints/graph-untrained.pt
+.\.venv\Scripts\python.exe -m training train_ppo evaluate --checkpoint checkpoints/graph-untrained.pt --opponent planning --seeds 1
 ```
 
 ## Main-turn strategy reranker
@@ -365,9 +373,9 @@ The reranker compares legal builds, development-card purchases, trades, and wait
 The collector samples one decision per board from games driven by graph imitation or frozen planning. It tests each nominated move under matched future seeds, follows its goal briefly, and then lets the frozen policies finish the game. The trainer holds out whole boards and uses scoring builds and award ownership as auxiliary prediction targets.
 
 ```powershell
-.\.venv\Scripts\python.exe strategy_training.py collect --workers 8
-.\.venv\Scripts\python.exe strategy_training.py train
-.\.venv\Scripts\python.exe benchmark_ppo.py --stage promotion --weighted-opponent tournament --candidate-checkpoint checkpoints/graph-strategy.pt --candidate-checkpoint checkpoints/graph-imitation.pt --seed 1850000 --workers 8 --batch-size 12 --timing-seeds 12 --output checkpoints/graph-strategy-tournament.json
+.\.venv\Scripts\python.exe -m training strategy_training collect --workers 8
+.\.venv\Scripts\python.exe -m training strategy_training train
+.\.venv\Scripts\python.exe -m training benchmark_ppo --stage promotion --weighted-opponent tournament --candidate-checkpoint checkpoints/graph-strategy.pt --candidate-checkpoint checkpoints/graph-imitation.pt --seed 1850000 --workers 8 --batch-size 12 --timing-seeds 12 --output checkpoints/graph-strategy-tournament.json
 ```
 
 The first run used 23,160 continuations from 500 positions. On 756 fresh tournament boards, the reranker won 253/3,024 games (8.37%), the graph imitation checkpoint won 1,346/3,024 (44.51%), and frozen planning won 1,528/3,024 (50.53%). The reranker trailed the graph by 36.14 percentage points, with a paired 95% interval of 34.17 to 38.12 points behind. In a separate 96-game decision sample, the reranker ended the turn at 280 of 681 decisions with a city available and at 273 of 1,185 decisions with a development-card purchase available.
