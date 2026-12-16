@@ -16,6 +16,7 @@ def main():
     p.add_argument("--model",type=Path,required=True)
     p.add_argument("--output",type=Path,required=True)
     p.add_argument("--seed",type=int,default=25453000)
+    p.add_argument("--reference",choices=("separate","incumbent"),default="separate")
     a=p.parse_args()
     r=json.loads(a.report.read_text())
     root=Path(__file__).resolve().parents[1]
@@ -76,7 +77,7 @@ def main():
                     _,view=sim.decision()
                     if view.phase=="main" and 3<=view.scores[view.seat]<=7:
                         shadow=deepcopy(candidate)
-                        shadow.trade_joint_budget=(False,shadow.trade_joint_budget[1])
+                        shadow.trade_joint_budget=(False,0. if a.reference=="incumbent" else shadow.trade_joint_budget[1])
                         reference=shadow.choose(view)
                 s=send(op="advance")
                 assert len(sim.actions)==n+1
@@ -92,6 +93,6 @@ def main():
                             tally[f"{reference.kind}->{chosen.kind}"]+=1
     assert len(results)==16
     assert tally["matched_menus"]>50
-    a.output.write_text(json.dumps({"diagnostic_only":r.get("decision")!="promote","profile":cfg["trade_joint_budget"],"games":results,"model_bytes":a.model.stat().st_size,"candidate_actions":tally},indent=2)+"\n")
+    a.output.write_text(json.dumps({"diagnostic_only":r.get("decision")!="promote","profile":cfg["trade_joint_budget"],"reference":a.reference,"games":results,"model_bytes":a.model.stat().st_size,"candidate_actions":tally},indent=2)+"\n")
 
 if __name__=="__main__":main()

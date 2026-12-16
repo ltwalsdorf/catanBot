@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "panel": {
+    "revision": "1bf99fd72930b986bb6cddb74319b767583b82c3",
+    "seed": 2184000000,
+    "opponents": [
+      "planning",
+      "planning",
+      "planning"
+    ],
+    "seatRotations": 4,
+    "boards": 48,
+    "reference": 0.25,
+    "intervalMethod": "Approximate 95% normal interval across board-level win shares"
+  },
+  "models": {
+    "planning-separate-trade-budget-236": {
+      "rank": 1,
+      "wins": 124,
+      "games": 192,
+      "winRate": 0.6458333333333334,
+      "order": 1,
+      "ci95": [
+        0.582518549749,
+        0.7091481169176668
+      ]
+    }
+  },
+  "scope": "selected subset",
+  "diagnostic_only": true,
+  "published": false
+}
