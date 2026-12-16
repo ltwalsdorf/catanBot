@@ -1,0 +1,152 @@
+{
+  "diagnostic_only": true,
+  "architecture": "planning-winning-offer-v1",
+  "parameters": {
+    "production": 1.6138798,
+    "diversity": 1.4977197,
+    "city_resources": 0.2853364,
+    "road_value": 1.1763792,
+    "road_reserve": 0.7959642,
+    "buy_value": 1.5903076,
+    "army": 0.7981126,
+    "road_award": 0.5223918,
+    "trade": 0.8806976,
+    "trade_rival": 0.1920841,
+    "robber": 0.5714893
+  },
+  "games": [
+    {
+      "seed": 27255300,
+      "human": 0,
+      "candidate": 1,
+      "winner": 1,
+      "steps": 463
+    },
+    {
+      "seed": 27255301,
+      "human": 1,
+      "candidate": 2,
+      "winner": 2,
+      "steps": 313
+    },
+    {
+      "seed": 27255302,
+      "human": 2,
+      "candidate": 3,
+      "winner": 3,
+      "steps": 254
+    },
+    {
+      "seed": 27255303,
+      "human": 3,
+      "candidate": 0,
+      "winner": 2,
+      "steps": 373
+    },
+    {
+      "seed": 27255304,
+      "human": 0,
+      "candidate": 1,
+      "winner": 2,
+      "steps": 447
+    },
+    {
+      "seed": 27255305,
+      "human": 1,
+      "candidate": 2,
+      "winner": 1,
+      "steps": 289
+    },
+    {
+      "seed": 27255306,
+      "human": 2,
+      "candidate": 3,
+      "winner": 2,
+      "steps": 364
+    },
+    {
+      "seed": 27255307,
+      "human": 3,
+      "candidate": 0,
+      "winner": 0,
+      "steps": 280
+    },
+    {
+      "seed": 27255308,
+      "human": 0,
+      "candidate": 1,
+      "winner": 1,
+      "steps": 342
+    },
+    {
+      "seed": 27255309,
+      "human": 1,
+      "candidate": 2,
+      "winner": 3,
+      "steps": 263
+    },
+    {
+      "seed": 27255310,
+      "human": 2,
+      "candidate": 3,
+      "winner": 0,
+      "steps": 370
+    },
+    {
+      "seed": 27255311,
+      "human": 3,
+      "candidate": 0,
+      "winner": 0,
+      "steps": 564
+    },
+    {
+      "seed": 27255312,
+      "human": 0,
+      "candidate": 1,
+      "winner": 1,
+      "steps": 425
+    },
+    {
+      "seed": 27255313,
+      "human": 1,
+      "candidate": 2,
+      "winner": 0,
+      "steps": 315
+    },
+    {
+      "seed": 27255314,
+      "human": 2,
+      "candidate": 3,
+      "winner": 3,
+      "steps": 467
+    },
+    {
+      "seed": 27255315,
+      "human": 3,
+      "candidate": 0,
+      "winner": 0,
+      "steps": 288
+    }
+  ],
+  "model_bytes": 1122,
+  "candidate_actions": {
+    "settlement": 66,
+    "road": 133,
+    "roll": 287,
+    "offer": 185,
+    "end": 279,
+    "counter": 42,
+    "bank": 52,
+    "buy": 67,
+    "accept": 30,
+    "confirm": 36,
+    "knight": 35,
+    "robber": 83,
+    "discard": 14,
+    "reject": 86,
+    "roads": 4,
+    "monopoly": 2,
+    "city": 22,
+    "plenty": 7
+  }
+}
