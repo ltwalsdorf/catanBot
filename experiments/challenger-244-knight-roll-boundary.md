@@ -1,0 +1,9 @@
+# Challenger 244: the eighth card before a natural seven
+
+**Rejected at fit; no release.** When the incumbent would already play a pre-roll Knight, compare its one-roll recipe-readiness benefit with rolling first. Project the incumbent's preferred legal robber location and a public-information theft distribution. For non-seven rolls both arms include the stolen card and the changed production hex. On a seven, the exact variant adds the stolen resource before the compulsory discard; the matched nominal arm uses the pre-theft hand there. The estimate uses the best single next recipe plus a remaining-card term; it is not a forecast of later trades, future dev-card timing, or subsequent robber placements. Same-turn Army award, endgame, and proof decisions are protected.
+
+All five profiles (incumbent, exact and nominal at weights 12 and 28) won 89/216 ordinary and 43/120 strict, with identical board-level summaries. All 1,680 games finished, natural dice, four focal seats and six rival orders of exact Robust Evolution 70, Graph Imitation and Frozen Planning. No formal release gates opened.
+
+Independent activation audit, seed 26353500: 96 complete exact anchor source games, 207 screened anchor Knight menus, 76 reached the overlay. Sixteen had exactly seven cards. Accounting for a forced discard made the one-roll forecast negative in just one of those 16; the nominal version was never negative. Even at weight 28 this single negative forecast did not outweigh the incumbent's preference for playing now, so neither arm changed an action. There were no edited positions to replay. Do not reinterpret or tune the fit as evidence of a delayed-Knight benefit.
+
+The native actual Play request loop finished 16 games at all four human seats with legal actions and private opponent hands; 64 broadly screened pre-roll menus and zero exact-versus-nominal changes at weight 12. Model 1,162 bytes. 916 Python tests, one skip. No release files changed.
