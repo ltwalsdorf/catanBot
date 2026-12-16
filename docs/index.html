@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="description" content="Track catanBot model benchmarks and play a four-player game against your choice of three bots.">
+<meta name="description" content="See how catanBot chooses moves, track its training progress, and play against three bots.">
 <meta name="theme-color" content="#182b22">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <title>catanBot | Training lab</title>
@@ -15,6 +15,7 @@
 <link rel="stylesheet" href="./play.css">
 <link rel="stylesheet" href="./table-look.css">
 <link rel="stylesheet" href="./table-controls.css">
+<link rel="stylesheet" href="./model.css">
 <script type="module" src="./app.js"></script>
 </head>
 <body>
@@ -26,10 +27,97 @@
   <nav class="tabbar" role="tablist" aria-label="catanBot workspace">
     <button id="view-tab" type="button" role="tab" aria-controls="view-panel">View <span>Model progress</span></button>
     <button id="play-tab" type="button" role="tab" aria-controls="play">Play <span>Challenge the bots</span></button>
+    <button id="model-tab" type="button" role="tab" aria-controls="model-panel">Model <span>How it works</span></button>
   </nav>
   <section id="view-panel" role="tabpanel" aria-labelledby="view-tab" tabindex="0"></section>
   <section id="play" role="tabpanel" aria-labelledby="play-tab" tabindex="0" hidden></section>
-  <noscript>Enable JavaScript to view model benchmarks or play a game.</noscript>
+  <section id="model-panel" role="tabpanel" aria-labelledby="model-tab" tabindex="0" hidden>
+    <header class="model-hero">
+      <div>
+        <p class="model-kicker">MODEL WALKTHROUGH <span>·</span> ROBUST EVOLUTION 70</p>
+        <h1>How the bot picks a move</h1>
+        <p>It scores moves with weighted rules, then uses lookahead for decisions like winning this turn. It uses the board’s connections, but it isn’t a graph neural network.</p>
+      </div>
+      <svg class="model-boardmark" viewBox="0 0 220 138" width="220" height="138" aria-hidden="true">
+        <path d="M35 69 62 22h54l27 47-27 47H62z M116 22h54l27 47-27 47h-54l27-47z" fill="none" stroke="currentColor" stroke-width="1.6"/>
+        <path d="M35 69 62 116h54l27-47h54" fill="none" stroke="#f1c76c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="35" cy="69" r="7" fill="#f1c76c"/><circle cx="143" cy="69" r="7" fill="#f1c76c"/><circle cx="197" cy="69" r="7" fill="#f1c76c"/>
+        <path d="M62 22v-9l10-7 10 7v9" fill="none" stroke="#e4efdb" stroke-width="3" stroke-linejoin="round"/>
+      </svg>
+    </header>
+
+    <section class="model-flow" aria-labelledby="model-flow-title">
+      <h2 id="model-flow-title">From board to move</h2>
+      <ol class="model-steps">
+        <li class="model-step">
+          <span class="model-num" aria-hidden="true">01</span>
+          <div><h3>Read the position</h3><p>Look at the board, its own hand, and public information about opponents. The rules determine which moves are legal.</p></div>
+        </li>
+        <li class="model-step">
+          <span class="model-num" aria-hidden="true">02</span>
+          <div><h3>Can a checked sequence win now?</h3><p>In the right position, the bot looks for a legal series of actions that reaches 10 points this turn.</p></div>
+        </li>
+      </ol>
+      <div class="model-branches">
+        <article class="model-branch model-yes">
+          <p class="model-flag">YES · A WINNING SEQUENCE WAS FOUND</p>
+          <h3>Follow the sequence</h3>
+          <p>For example, trade with the bank, then build the city that gets to 10.</p>
+        </article>
+        <article class="model-branch">
+          <p class="model-flag">OTHERWISE · KEEP PLAYING</p>
+          <h3>Score the options</h3>
+          <p>Multiply factors by their weights and add up the score. Different moves use different factors. Card timing and trade rules also affect the choice.</p>
+        </article>
+      </div>
+      <p class="model-loop"><strong>Make a move.</strong> If the game or turn continues, evaluate the new position.</p>
+    </section>
+
+    <section class="model-example" aria-labelledby="model-example-title">
+      <div class="model-example-intro">
+        <p class="model-kicker">WORKED EXAMPLE</p>
+        <h2 id="model-example-title">Build a road or buy a development card?</h2>
+        <p>Suppose both moves are legal and there’s no same-turn win. These are made-up inputs using the bot’s real weights. Move scores are calculated before rounding and are not victory points.</p>
+      </div>
+      <div class="model-scorecards">
+        <article class="model-scorecard">
+          <h3>Build a road</h3>
+          <dl>
+            <div><dt>Access to future settlements</dt><dd>+3.14</dd></div>
+            <div><dt>Base cost for a road</dt><dd>−0.65</dd></div>
+            <div><dt>Materials diverted from another build</dt><dd>−0.46</dd></div>
+          </dl>
+          <p class="model-total">Move score <strong>2.04</strong></p>
+        </article>
+        <article class="model-scorecard model-best">
+          <h3>Buy a development card</h3>
+          <dl>
+            <div><dt>Base value of a card</dt><dd>+1.87</dd></div>
+            <div><dt>Army and production adjustment</dt><dd>+0.48</dd></div>
+          </dl>
+          <p class="model-total">Move score <strong>2.35</strong></p>
+        </article>
+      </div>
+      <details class="model-example-more">
+        <summary>What would make the road win instead?</summary>
+        <p>If the road opened a better settlement site, its access contribution could rise from 3.14 to 3.64. With the same costs, it would score about 2.53 and beat the card in this example.</p>
+      </details>
+    </section>
+
+    <section class="model-training" aria-labelledby="model-training-title">
+      <div>
+        <h2 id="model-training-title">Where the weights come from</h2>
+        <p>Different weights and decision rules are tested in simulated games. A challenger that looks promising is checked on fresh boards against strong bots before it is released.</p>
+        <p>These weights are numbers attached to explicit factors. Graph Imitation, listed separately on Play, is the neural-network opponent.</p>
+      </div>
+      <ul class="model-links">
+        <li><a href="#/">See the training results</a></li>
+        <li><a href="#/play">Play against the bots</a></li>
+        <li><a href="./models/planning-robust-evolution-70.json">Read the model weights (JSON)</a></li>
+      </ul>
+    </section>
+  </section>
+  <noscript>Enable JavaScript to switch tabs or play a game.</noscript>
 </main>
 <footer class="frame foot"><span>Independent Catan research project</span><a href="https://github.com/ltwalsdorf/catanBot/tree/main/training-data/graph-strategy-reranker-2026-12-09">Training data and benchmark reports</a></footer>
 </body>
