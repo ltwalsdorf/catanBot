@@ -1,0 +1,225 @@
+{
+  "dataset_sha256": "4da43a5f2db4ddc61b2008fbafe862eeb0fe0b607a3b3c31505af86303f92198",
+  "features": [
+    "price",
+    "buyer_cards",
+    "buyer_bank_rate",
+    "affordability",
+    "improves_project",
+    "expected_project_gain",
+    "own_project_gain",
+    "own_score",
+    "buyer_score",
+    "turn",
+    "same_resource_payment"
+  ],
+  "fit_positive_contexts": 254,
+  "ordinary_hold_positive_contexts": 100,
+  "decision": "eligible for separate terminal experiments only",
+  "model": {
+    "baseline": {
+      "coef": [
+        -0.22163360618864641,
+        0.5612647983058529,
+        0.04879269783412449
+      ],
+      "intercept": -2.1610879350465675,
+      "center": [
+        2.4725796568627376,
+        4.791360294117638,
+        3.7408088235294663
+      ],
+      "scale": [
+        0.4992475586142023,
+        1.9173258958185515,
+        0.5345662826164586
+      ]
+    },
+    "closure": {
+      "coef": [
+        -0.1419101050278565,
+        -0.06506419231530047,
+        0.047465863370535245,
+        1.0293347633028527,
+        0.8404940984249939,
+        0.2544029272590301,
+        -0.017374459117791764,
+        -0.07110951979363853,
+        0.05483202191807542,
+        -0.0020920772779787424,
+        0.10781126970144704
+      ],
+      "intercept": -3.3657087775246937,
+      "center": [
+        2.4725796568627376,
+        4.791360294117638,
+        3.7408088235294663,
+        0.3533363839455323,
+        0.15589127548963297,
+        0.16379162488794483,
+        1.1654265812227738,
+        4.4871323529411855,
+        3.7518382352941106,
+        41.61397058823543,
+        1.2627144607843084
+      ],
+      "scale": [
+        0.4992475586142023,
+        1.9173258958185515,
+        0.5345662826164586,
+        0.4619046486800865,
+        0.34702101360869847,
+        0.7105415235819726,
+        1.795288308615841,
+        1.6676583653911767,
+        1.5414005769228474,
+        18.0613707576749,
+        0.4813374792778533
+      ]
+    }
+  },
+  "ordinary_hold": {
+    "baseline": {
+      "brier": 0.10357540934747382,
+      "log_loss": 0.3459401668377284,
+      "average_precision": 0.2828361521597234,
+      "predicted_mean": 0.1158360539369078,
+      "actual_mean": 0.12886597938144329,
+      "top_contexts": 38,
+      "top_exact": 15
+    },
+    "closure": {
+      "brier": 0.0600813750377288,
+      "log_loss": 0.19005098015521474,
+      "average_precision": 0.6701723956505724,
+      "predicted_mean": 0.12259011410189491,
+      "actual_mean": 0.12886597938144329,
+      "top_contexts": 38,
+      "top_exact": 27
+    },
+    "board_mean_brier_gain": 0.046922527772455036,
+    "board_bootstrap_brier_gain_95": [
+      0.031451718990920696,
+      0.06186011800804876
+    ]
+  },
+  "strict_diagnostic": {
+    "baseline": {
+      "brier": 0.021864246400306393,
+      "log_loss": 0.13966293056336213,
+      "average_precision": null,
+      "predicted_mean": 0.1261722483617439,
+      "actual_mean": 0.0,
+      "top_contexts": 42,
+      "top_exact": 0
+    },
+    "closure": {
+      "brier": 0.0721333513109292,
+      "log_loss": 0.20749884044205577,
+      "average_precision": null,
+      "predicted_mean": 0.1373466061868694,
+      "actual_mean": 0.0,
+      "top_contexts": 42,
+      "top_exact": 0
+    },
+    "board_mean_brier_gain": -0.05324609712057022,
+    "board_bootstrap_brier_gain_95": [
+      -0.06586022250415921,
+      -0.042575622882533436
+    ]
+  },
+  "descriptive_subgroups": {
+    "new_terms/2": {
+      "positions": 388,
+      "quotes": 388,
+      "exact": 50,
+      "baseline": {
+        "brier": 0.10122407375127974,
+        "log_loss": 0.33918996604434076,
+        "average_precision": 0.29781106615040853,
+        "predicted_mean": 0.1379816159105487,
+        "actual_mean": 0.12886597938144329,
+        "top_contexts": 38,
+        "top_exact": 15
+      },
+      "learned": {
+        "brier": 0.06907218714045875,
+        "log_loss": 0.21690367105592268,
+        "average_precision": 0.5941969175442527,
+        "predicted_mean": 0.12743603057307606,
+        "actual_mean": 0.12886597938144329,
+        "top_contexts": 38,
+        "top_exact": 25
+      }
+    },
+    "new_terms/3": {
+      "positions": 352,
+      "quotes": 352,
+      "exact": 9,
+      "baseline": {
+        "brier": 0.028357832984741385,
+        "log_loss": 0.144125617547509,
+        "average_precision": 0.18360012307380727,
+        "predicted_mean": 0.1004895776450692,
+        "actual_mean": 0.02556818181818182,
+        "top_contexts": 35,
+        "top_exact": 6
+      },
+      "learned": {
+        "brier": 0.011090448532490261,
+        "log_loss": 0.04861712785720342,
+        "average_precision": 0.7028218694885362,
+        "predicted_mean": 0.03871087325689146,
+        "actual_mean": 0.02556818181818182,
+        "top_contexts": 35,
+        "top_exact": 8
+      }
+    },
+    "natural_terms/2": {
+      "positions": 47,
+      "quotes": 47,
+      "exact": 25,
+      "baseline": {
+        "brier": 0.414215260439002,
+        "log_loss": 1.2003031006919143,
+        "average_precision": 0.5971955670591517,
+        "predicted_mean": 0.12222545962301955,
+        "actual_mean": 0.5319148936170213,
+        "top_contexts": 4,
+        "top_exact": 2
+      },
+      "learned": {
+        "brier": 0.15645121269411122,
+        "log_loss": 0.4840897661446895,
+        "average_precision": 0.8739735001342217,
+        "predicted_mean": 0.400143748277068,
+        "actual_mean": 0.5319148936170213,
+        "top_contexts": 4,
+        "top_exact": 3
+      }
+    },
+    "natural_terms/3": {
+      "positions": 90,
+      "quotes": 90,
+      "exact": 52,
+      "baseline": {
+        "brier": 0.4401949381651239,
+        "log_loss": 1.25165072975248,
+        "average_precision": 0.5950696120454364,
+        "predicted_mean": 0.13639629871551182,
+        "actual_mean": 0.5777777777777777,
+        "top_contexts": 9,
+        "top_exact": 6
+      },
+      "learned": {
+        "brier": 0.288211358603929,
+        "log_loss": 0.825217778112978,
+        "average_precision": 0.6706650888407837,
+        "predicted_mean": 0.49083918197960075,
+        "actual_mean": 0.5777777777777777,
+        "top_contexts": 9,
+        "top_exact": 7
+      }
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "seed": 30747000,
+  "head": "a37ce65954e54d8088d271e145fb4d6792d1decf",
+  "champion_sha256": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+  "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+  "dataset_sha256": "4da43a5f2db4ddc61b2008fbafe862eeb0fe0b607a3b3c31505af86303f92198",
+  "features": [
+    "price",
+    "buyer_cards",
+    "buyer_bank_rate",
+    "affordability",
+    "improves_project",
+    "expected_project_gain",
+    "own_project_gain",
+    "own_score",
+    "buyer_score",
+    "turn",
+    "same_resource_payment"
+  ],
+  "summary": {
+    "fit": {
+      "games": 288,
+      "boards": 72,
+      "contexts": 1088,
+      "quotes": 2450,
+      "exact": 335,
+      "positive_contexts": 254,
+      "confirmed_any": 335,
+      "accepted": 335
+    },
+    "ordinary_hold": {
+      "games": 96,
+      "boards": 24,
+      "contexts": 388,
+      "quotes": 877,
+      "exact": 136,
+      "positive_contexts": 100,
+      "confirmed_any": 136,
+      "accepted": 136
+    },
+    "strict_hold": {
+      "games": 96,
+      "boards": 24,
+      "contexts": 420,
+      "quotes": 969,
+      "exact": 0,
+      "positive_contexts": 0,
+      "confirmed_any": 0,
+      "accepted": 0
+    }
+  }
+}
