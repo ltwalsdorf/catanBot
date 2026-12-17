@@ -1,0 +1,121 @@
+{
+  "meta": {
+    "seed": 34247000,
+    "boards": 36,
+    "tapes": 4,
+    "champion_sha256": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator_sha256": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "source_sha256": "f2a881bf07264a8cfe0651490a4b4a1b7dbe8cf54165cf10dfa527f92572dc4b",
+    "base": "af4a5632cfc93663653da76c28f0212f99d8e7eb"
+  },
+  "gate": {
+    "fit_census": {
+      "expand": {
+        "ordinary": {
+          "positions": 138,
+          "boards": 36,
+          "varying_features": 10
+        },
+        "strict": {
+          "positions": 135,
+          "boards": 36,
+          "varying_features": 10
+        }
+      },
+      "reserve": {
+        "ordinary": {
+          "positions": 139,
+          "boards": 36,
+          "varying_features": 10
+        },
+        "strict": {
+          "positions": 141,
+          "boards": 36,
+          "varying_features": 10
+        }
+      }
+    },
+    "hold_census": {
+      "expand": {
+        "ordinary": {
+          "positions": 134,
+          "boards": 36,
+          "varying_features": 11
+        },
+        "strict": {
+          "positions": 140,
+          "boards": 36,
+          "varying_features": 8
+        }
+      },
+      "reserve": {
+        "ordinary": {
+          "positions": 139,
+          "boards": 36,
+          "varying_features": 11
+        },
+        "strict": {
+          "positions": 142,
+          "boards": 36,
+          "varying_features": 10
+        }
+      }
+    },
+    "directions": [
+      "reserve",
+      "expand"
+    ]
+  },
+  "census_sha256": "2ca7477298f5fec0dcd7e0c27a188be2562b66d2b4618f5295d022b16e3db086",
+  "labelled": true,
+  "diagnostic_pass": false,
+  "rollouts_sha256": "65b6170a5406ae9ccc7baa597075e28629e10efea19b0af0d4d5afb8e0d6eefd",
+  "model_sha256": "304129dd616adb215a750a8f7259a1ed969d83d85153f65c1a4641853ca1c13f",
+  "hold": {
+    "ordinary": {
+      "counts": {
+        "windows": 24,
+        "edits": 3,
+        "incumbent": 44,
+        "first_only": 43,
+        "bundle": 40,
+        "learned": 45
+      },
+      "halves": [
+        {
+          "n": 48,
+          "incumbent": 20,
+          "learned": 22
+        },
+        {
+          "n": 48,
+          "incumbent": 24,
+          "learned": 23
+        }
+      ]
+    },
+    "strict": {
+      "counts": {
+        "windows": 24,
+        "edits": 3,
+        "incumbent": 37,
+        "first_only": 35,
+        "bundle": 35,
+        "learned": 36
+      },
+      "halves": [
+        {
+          "n": 48,
+          "incumbent": 17,
+          "learned": 17
+        },
+        {
+          "n": 48,
+          "incumbent": 20,
+          "learned": 19
+        }
+      ]
+    }
+  }
+}
