@@ -1,0 +1,281 @@
+{
+  "meta": {
+    "source_manifest_sha256": "3b0e40c9d658fe26cc6413f76688cf11774f6f3fa862587876918805a7bd5a00",
+    "source_census_sha256": "8beaefcd6926b4be3721b952404ac95c5d164c3cccde665684673c5966d5b38f",
+    "budget": {
+      "fit": 8,
+      "hold": 6
+    },
+    "tapes": 4,
+    "schedule_sha256": "f6562bb41b05186e4c73742754e3317fc3da2910a3adff88346169c49fb5bc9c",
+    "seed": 33747000,
+    "base": "43dba3d0bc8d34e049df5afcdb8e06aacf549d08",
+    "source_sha256": "fc122e3308ed7a30671b4bdd6d062ebd5ffe268ef753689c18c0f14657a67266"
+  },
+  "labels": {
+    "fit": "35c6eda66ede3829fa22d3ff7bf4e0a7c5d5b3902e03f69671b78931f17b2f2d",
+    "hold": "f0374ee411e50bfb63cc705b601f7d70e73b7cc0a550fe3fe33439331624248f"
+  },
+  "model_sha256": "e50fc86713afec9493253aefa394a599eec99d17003e5e2159e72c6538d5c608",
+  "results": {
+    "fit": {
+      "ordinary": {
+        "halves": [
+          {
+            "n": 128,
+            "incumbent": 56,
+            "control": 58,
+            "context": 62
+          },
+          {
+            "n": 128,
+            "incumbent": 55,
+            "control": 54,
+            "context": 51
+          }
+        ],
+        "bands": {
+          "3-4": {
+            "n": 128,
+            "incumbent": 49,
+            "control": 48,
+            "context": 54
+          },
+          "5-7": {
+            "n": 128,
+            "incumbent": 62,
+            "control": 64,
+            "context": 59
+          }
+        },
+        "edits": {
+          "control": 22,
+          "context": 19
+        },
+        "changes": {
+          "control": {
+            "settlement>buy": 14,
+            "road>bank": 6,
+            "end>bank": 1,
+            "road>buy": 1
+          },
+          "context": {
+            "city>buy": 1,
+            "settlement>buy": 8,
+            "settlement>bank": 3,
+            "road>bank": 3,
+            "end>bank": 1,
+            "bank>buy": 1,
+            "road>buy": 1,
+            "city>bank": 1
+          }
+        },
+        "board_count": 32,
+        "board_bootstrap_95": {
+          "control": [
+            -0.041666666666666664,
+            0.046610169491525424
+          ],
+          "context": [
+            -0.01893939393939394,
+            0.03676470588235294
+          ]
+        }
+      },
+      "strict": {
+        "halves": [
+          {
+            "n": 128,
+            "incumbent": 53,
+            "control": 53,
+            "context": 61
+          },
+          {
+            "n": 128,
+            "incumbent": 32,
+            "control": 37,
+            "context": 39
+          }
+        ],
+        "bands": {
+          "3-4": {
+            "n": 128,
+            "incumbent": 44,
+            "control": 43,
+            "context": 50
+          },
+          "5-7": {
+            "n": 128,
+            "incumbent": 41,
+            "control": 47,
+            "context": 50
+          }
+        },
+        "edits": {
+          "control": 27,
+          "context": 25
+        },
+        "changes": {
+          "control": {
+            "settlement>buy": 13,
+            "road>bank": 7,
+            "end>bank": 6,
+            "road>buy": 1
+          },
+          "context": {
+            "settlement>buy": 7,
+            "end>bank": 3,
+            "road>buy": 1,
+            "settlement>end": 2,
+            "city>buy": 4,
+            "road>bank": 5,
+            "city>bank": 1,
+            "bank>buy": 1,
+            "road>end": 1
+          }
+        },
+        "board_count": 32,
+        "board_bootstrap_95": {
+          "control": [
+            -0.024626241052874625,
+            0.06767050040355124
+          ],
+          "context": [
+            0.027363816352739725,
+            0.09523809523809523
+          ]
+        }
+      }
+    },
+    "hold": {
+      "ordinary": {
+        "halves": [
+          {
+            "n": 96,
+            "incumbent": 32,
+            "control": 33,
+            "context": 31
+          },
+          {
+            "n": 96,
+            "incumbent": 38,
+            "control": 39,
+            "context": 40
+          }
+        ],
+        "bands": {
+          "3-4": {
+            "n": 96,
+            "incumbent": 34,
+            "control": 38,
+            "context": 38
+          },
+          "5-7": {
+            "n": 96,
+            "incumbent": 36,
+            "control": 34,
+            "context": 33
+          }
+        },
+        "edits": {
+          "control": 14,
+          "context": 16
+        },
+        "changes": {
+          "control": {
+            "settlement>buy": 7,
+            "end>bank": 4,
+            "road>buy": 1,
+            "road>bank": 2
+          },
+          "context": {
+            "city>bank": 1,
+            "settlement>bank": 2,
+            "end>bank": 3,
+            "settlement>buy": 3,
+            "bank>buy": 3,
+            "city>buy": 2,
+            "road>buy": 1,
+            "road>bank": 1
+          }
+        },
+        "board_count": 30,
+        "board_bootstrap_95": {
+          "control": [
+            -0.031878626692456474,
+            0.05102040816326531
+          ],
+          "context": [
+            -0.03723404255319149,
+            0.04456845238095238
+          ]
+        }
+      },
+      "strict": {
+        "halves": [
+          {
+            "n": 96,
+            "incumbent": 34,
+            "control": 31,
+            "context": 32
+          },
+          {
+            "n": 96,
+            "incumbent": 30,
+            "control": 28,
+            "context": 29
+          }
+        ],
+        "bands": {
+          "3-4": {
+            "n": 96,
+            "incumbent": 27,
+            "control": 23,
+            "context": 25
+          },
+          "5-7": {
+            "n": 96,
+            "incumbent": 37,
+            "control": 36,
+            "context": 36
+          }
+        },
+        "edits": {
+          "control": 18,
+          "context": 22
+        },
+        "changes": {
+          "control": {
+            "road>buy": 1,
+            "settlement>buy": 9,
+            "road>bank": 6,
+            "end>bank": 2
+          },
+          "context": {
+            "bank>buy": 1,
+            "road>buy": 1,
+            "settlement>buy": 8,
+            "city>buy": 3,
+            "road>bank": 4,
+            "city>bank": 1,
+            "road>end": 1,
+            "settlement>bank": 1,
+            "end>bank": 2
+          }
+        },
+        "board_count": 34,
+        "board_bootstrap_95": {
+          "control": [
+            -0.052083333333333336,
+            -0.005208333333333333
+          ],
+          "context": [
+            -0.05,
+            0.022222222222222223
+          ]
+        }
+      }
+    }
+  },
+  "diagnostic_pass": false
+}
