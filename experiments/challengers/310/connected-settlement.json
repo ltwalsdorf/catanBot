@@ -1,0 +1,279 @@
+{
+  "meta": {
+    "champion": "planning-robust-evolution-70",
+    "champion_sha256": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator_sha256": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "source_sha256": "7079b74c320a726a52978a41b19d0c618493dc996f3563d156240416d05de509",
+    "base": "e05d0e741d0a169882a2554fcaf4c0a8cd21cb58",
+    "seed": 32947000,
+    "fit": 36,
+    "hold": 36,
+    "tapes": 6
+  },
+  "fit": {
+    "ordinary": {
+      "scheduled": 144,
+      "opportunities": 70,
+      "positions": 11,
+      "support": {
+        "settlement->settlement": 11
+      },
+      "halves": [
+        {
+          "n": 33,
+          "edits": 3,
+          "incumbent": 13,
+          "expert": 12,
+          "ranked": 14,
+          "rank_net": 1,
+          "expert_net": -1,
+          "early_cards": [
+            208,
+            192
+          ],
+          "maritime_trades": [
+            18,
+            20
+          ],
+          "discount_savings": [
+            7,
+            26
+          ]
+        },
+        {
+          "n": 33,
+          "edits": 3,
+          "incumbent": 17,
+          "expert": 15,
+          "ranked": 19,
+          "rank_net": 2,
+          "expert_net": -2,
+          "early_cards": [
+            190,
+            174
+          ],
+          "maritime_trades": [
+            15,
+            20
+          ],
+          "discount_savings": [
+            7,
+            27
+          ]
+        }
+      ],
+      "goal_support": {
+        "port": 9,
+        "deny": 2
+      },
+      "slot_support": {
+        "settlement": 11
+      },
+      "scheduled_goals": {
+        "port": 48,
+        "deny": 48,
+        "diversify": 48
+      }
+    },
+    "strict": {
+      "scheduled": 144,
+      "opportunities": 65,
+      "positions": 11,
+      "support": {
+        "settlement->settlement": 11
+      },
+      "halves": [
+        {
+          "n": 33,
+          "edits": 2,
+          "incumbent": 10,
+          "expert": 10,
+          "ranked": 10,
+          "rank_net": 0,
+          "expert_net": 0,
+          "early_cards": [
+            236,
+            215
+          ],
+          "maritime_trades": [
+            15,
+            22
+          ],
+          "discount_savings": [
+            8,
+            26
+          ]
+        },
+        {
+          "n": 33,
+          "edits": 2,
+          "incumbent": 8,
+          "expert": 9,
+          "ranked": 8,
+          "rank_net": 0,
+          "expert_net": 1,
+          "early_cards": [
+            229,
+            217
+          ],
+          "maritime_trades": [
+            12,
+            14
+          ],
+          "discount_savings": [
+            5,
+            15
+          ]
+        }
+      ],
+      "goal_support": {
+        "port": 9,
+        "deny": 2
+      },
+      "slot_support": {
+        "settlement": 11
+      },
+      "scheduled_goals": {
+        "port": 48,
+        "deny": 48,
+        "diversify": 48
+      }
+    }
+  },
+  "hold": {
+    "ordinary": {
+      "scheduled": 144,
+      "opportunities": 71,
+      "positions": 10,
+      "support": {
+        "settlement->settlement": 10
+      },
+      "halves": [
+        {
+          "n": 30,
+          "edits": 4,
+          "incumbent": 18,
+          "expert": 20,
+          "ranked": 17,
+          "rank_net": -1,
+          "expert_net": 2,
+          "early_cards": [
+            215,
+            204
+          ],
+          "maritime_trades": [
+            13,
+            19
+          ],
+          "discount_savings": [
+            12,
+            24
+          ]
+        },
+        {
+          "n": 30,
+          "edits": 4,
+          "incumbent": 19,
+          "expert": 22,
+          "ranked": 21,
+          "rank_net": 2,
+          "expert_net": 3,
+          "early_cards": [
+            205,
+            206
+          ],
+          "maritime_trades": [
+            9,
+            13
+          ],
+          "discount_savings": [
+            13,
+            19
+          ]
+        }
+      ],
+      "goal_support": {
+        "port": 8,
+        "deny": 2
+      },
+      "slot_support": {
+        "settlement": 10
+      },
+      "scheduled_goals": {
+        "port": 48,
+        "deny": 48,
+        "diversify": 48
+      }
+    },
+    "strict": {
+      "scheduled": 144,
+      "opportunities": 77,
+      "positions": 11,
+      "support": {
+        "settlement->settlement": 11
+      },
+      "halves": [
+        {
+          "n": 33,
+          "edits": 1,
+          "incumbent": 15,
+          "expert": 11,
+          "ranked": 16,
+          "rank_net": 1,
+          "expert_net": -4,
+          "early_cards": [
+            263,
+            270
+          ],
+          "maritime_trades": [
+            38,
+            43
+          ],
+          "discount_savings": [
+            41,
+            53
+          ]
+        },
+        {
+          "n": 33,
+          "edits": 1,
+          "incumbent": 15,
+          "expert": 18,
+          "ranked": 15,
+          "rank_net": 0,
+          "expert_net": 3,
+          "early_cards": [
+            268,
+            262
+          ],
+          "maritime_trades": [
+            38,
+            38
+          ],
+          "discount_savings": [
+            49,
+            48
+          ]
+        }
+      ],
+      "goal_support": {
+        "port": 8,
+        "deny": 2,
+        "diversify": 1
+      },
+      "slot_support": {
+        "settlement": 11
+      },
+      "scheduled_goals": {
+        "port": 48,
+        "deny": 48,
+        "diversify": 48
+      }
+    }
+  },
+  "has_goal_support": false,
+  "pass_diagnostic": false,
+  "model_sha256": "4165ce1e64ac27a674e634a739cfd7dbb7fff68efec83d7ad40e94664b2ddaee",
+  "raw_sha256": "41c3b9b99a94ef21e479bf4e99a04def611d6d6178f728e5e8cb0b1b5050e16c"
+}

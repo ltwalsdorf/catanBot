@@ -1,0 +1,1468 @@
+{
+  "meta": {
+    "champion": "planning-robust-evolution-70",
+    "champion_sha256": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator_sha256": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "source_sha256": "7079b74c320a726a52978a41b19d0c618493dc996f3563d156240416d05de509",
+    "base": "e05d0e741d0a169882a2554fcaf4c0a8cd21cb58",
+    "seed": 32951000,
+    "fit": 18,
+    "hold": 36,
+    "tapes": 6
+  },
+  "rows": [
+    {
+      "seed": 32951000,
+      "seat": 0,
+      "strict": false,
+      "order": 0,
+      "goal": "port",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 0
+    },
+    {
+      "seed": 32951000,
+      "seat": 1,
+      "strict": false,
+      "order": 0,
+      "goal": "deny",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 0
+    },
+    {
+      "seed": 32951000,
+      "seat": 2,
+      "strict": false,
+      "order": 0,
+      "goal": "diversify",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 2
+    },
+    {
+      "seed": 32951000,
+      "seat": 3,
+      "strict": false,
+      "order": 0,
+      "goal": "port",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 0
+    },
+    {
+      "seed": 32951000,
+      "seat": 0,
+      "strict": true,
+      "order": 0,
+      "goal": "port",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 0
+    },
+    {
+      "seed": 32951000,
+      "seat": 1,
+      "strict": true,
+      "order": 0,
+      "goal": "deny",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 0
+    },
+    {
+      "seed": 32951000,
+      "seat": 2,
+      "strict": true,
+      "order": 0,
+      "goal": "diversify",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 0
+    },
+    {
+      "seed": 32951000,
+      "seat": 3,
+      "strict": true,
+      "order": 0,
+      "goal": "port",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 0
+    },
+    {
+      "seed": 32951001,
+      "seat": 0,
+      "strict": false,
+      "order": 1,
+      "goal": "port",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 0
+    },
+    {
+      "seed": 32951001,
+      "seat": 1,
+      "strict": false,
+      "order": 1,
+      "goal": "deny",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 1
+    },
+    {
+      "seed": 32951001,
+      "seat": 2,
+      "strict": false,
+      "order": 1,
+      "goal": "diversify",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 1
+    },
+    {
+      "seed": 32951001,
+      "seat": 3,
+      "strict": false,
+      "order": 1,
+      "goal": "port",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 0
+    },
+    {
+      "seed": 32951001,
+      "seat": 0,
+      "strict": true,
+      "order": 1,
+      "goal": "port",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 0
+    },
+    {
+      "seed": 32951001,
+      "seat": 1,
+      "strict": true,
+      "order": 1,
+      "goal": "deny",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 3
+    },
+    {
+      "seed": 32951001,
+      "seat": 2,
+      "strict": true,
+      "order": 1,
+      "goal": "diversify",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 2
+    },
+    {
+      "seed": 32951001,
+      "seat": 3,
+      "strict": true,
+      "order": 1,
+      "goal": "port",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 0
+    },
+    {
+      "seed": 32951002,
+      "seat": 0,
+      "strict": false,
+      "order": 2,
+      "goal": "port",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 1
+    },
+    {
+      "seed": 32951002,
+      "seat": 1,
+      "strict": false,
+      "order": 2,
+      "goal": "deny",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 2
+    },
+    {
+      "seed": 32951002,
+      "seat": 2,
+      "strict": false,
+      "order": 2,
+      "goal": "diversify",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 1
+    },
+    {
+      "seed": 32951002,
+      "seat": 3,
+      "strict": false,
+      "order": 2,
+      "goal": "port",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 0
+    },
+    {
+      "seed": 32951002,
+      "seat": 0,
+      "strict": true,
+      "order": 2,
+      "goal": "port",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 1
+    },
+    {
+      "seed": 32951002,
+      "seat": 1,
+      "strict": true,
+      "order": 2,
+      "goal": "deny",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 1
+    },
+    {
+      "seed": 32951002,
+      "seat": 2,
+      "strict": true,
+      "order": 2,
+      "goal": "diversify",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 0
+    },
+    {
+      "seed": 32951002,
+      "seat": 3,
+      "strict": true,
+      "order": 2,
+      "goal": "port",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 1
+    },
+    {
+      "seed": 32951003,
+      "seat": 0,
+      "strict": false,
+      "order": 3,
+      "goal": "port",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 0
+    },
+    {
+      "seed": 32951003,
+      "seat": 1,
+      "strict": false,
+      "order": 3,
+      "goal": "deny",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 1
+    },
+    {
+      "seed": 32951003,
+      "seat": 2,
+      "strict": false,
+      "order": 3,
+      "goal": "diversify",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 1
+    },
+    {
+      "seed": 32951003,
+      "seat": 3,
+      "strict": false,
+      "order": 3,
+      "goal": "port",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 1
+    },
+    {
+      "seed": 32951003,
+      "seat": 0,
+      "strict": true,
+      "order": 3,
+      "goal": "port",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 0
+    },
+    {
+      "seed": 32951003,
+      "seat": 1,
+      "strict": true,
+      "order": 3,
+      "goal": "deny",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 1
+    },
+    {
+      "seed": 32951003,
+      "seat": 2,
+      "strict": true,
+      "order": 3,
+      "goal": "diversify",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 1
+    },
+    {
+      "seed": 32951003,
+      "seat": 3,
+      "strict": true,
+      "order": 3,
+      "goal": "port",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 0
+    },
+    {
+      "seed": 32951004,
+      "seat": 0,
+      "strict": false,
+      "order": 4,
+      "goal": "port",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 0
+    },
+    {
+      "seed": 32951004,
+      "seat": 1,
+      "strict": false,
+      "order": 4,
+      "goal": "deny",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 2
+    },
+    {
+      "seed": 32951004,
+      "seat": 2,
+      "strict": false,
+      "order": 4,
+      "goal": "diversify",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 0
+    },
+    {
+      "seed": 32951004,
+      "seat": 3,
+      "strict": false,
+      "order": 4,
+      "goal": "port",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 0
+    },
+    {
+      "seed": 32951004,
+      "seat": 0,
+      "strict": true,
+      "order": 4,
+      "goal": "port",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 1
+    },
+    {
+      "seed": 32951004,
+      "seat": 1,
+      "strict": true,
+      "order": 4,
+      "goal": "deny",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 0
+    },
+    {
+      "seed": 32951004,
+      "seat": 2,
+      "strict": true,
+      "order": 4,
+      "goal": "diversify",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 0
+    },
+    {
+      "seed": 32951004,
+      "seat": 3,
+      "strict": true,
+      "order": 4,
+      "goal": "port",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 0
+    },
+    {
+      "seed": 32951005,
+      "seat": 0,
+      "strict": false,
+      "order": 5,
+      "goal": "port",
+      "slot": "settlement",
+      "position": {
+        "gain": 0.06944444444444445
+      },
+      "eligible": 1
+    },
+    {
+      "seed": 32951005,
+      "seat": 1,
+      "strict": false,
+      "order": 5,
+      "goal": "deny",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 0
+    },
+    {
+      "seed": 32951005,
+      "seat": 2,
+      "strict": false,
+      "order": 5,
+      "goal": "diversify",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 1
+    },
+    {
+      "seed": 32951005,
+      "seat": 3,
+      "strict": false,
+      "order": 5,
+      "goal": "port",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 1
+    },
+    {
+      "seed": 32951005,
+      "seat": 0,
+      "strict": true,
+      "order": 5,
+      "goal": "port",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 0
+    },
+    {
+      "seed": 32951005,
+      "seat": 1,
+      "strict": true,
+      "order": 5,
+      "goal": "deny",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 0
+    },
+    {
+      "seed": 32951005,
+      "seat": 2,
+      "strict": true,
+      "order": 5,
+      "goal": "diversify",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 0
+    },
+    {
+      "seed": 32951005,
+      "seat": 3,
+      "strict": true,
+      "order": 5,
+      "goal": "port",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 0
+    },
+    {
+      "seed": 32951006,
+      "seat": 0,
+      "strict": false,
+      "order": 0,
+      "goal": "deny",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 1
+    },
+    {
+      "seed": 32951006,
+      "seat": 1,
+      "strict": false,
+      "order": 0,
+      "goal": "diversify",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 1
+    },
+    {
+      "seed": 32951006,
+      "seat": 2,
+      "strict": false,
+      "order": 0,
+      "goal": "port",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 0
+    },
+    {
+      "seed": 32951006,
+      "seat": 3,
+      "strict": false,
+      "order": 0,
+      "goal": "deny",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 1
+    },
+    {
+      "seed": 32951006,
+      "seat": 0,
+      "strict": true,
+      "order": 0,
+      "goal": "deny",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 0
+    },
+    {
+      "seed": 32951006,
+      "seat": 1,
+      "strict": true,
+      "order": 0,
+      "goal": "diversify",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 1
+    },
+    {
+      "seed": 32951006,
+      "seat": 2,
+      "strict": true,
+      "order": 0,
+      "goal": "port",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 0
+    },
+    {
+      "seed": 32951006,
+      "seat": 3,
+      "strict": true,
+      "order": 0,
+      "goal": "deny",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 1
+    },
+    {
+      "seed": 32951007,
+      "seat": 0,
+      "strict": false,
+      "order": 1,
+      "goal": "deny",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 2
+    },
+    {
+      "seed": 32951007,
+      "seat": 1,
+      "strict": false,
+      "order": 1,
+      "goal": "diversify",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 1
+    },
+    {
+      "seed": 32951007,
+      "seat": 2,
+      "strict": false,
+      "order": 1,
+      "goal": "port",
+      "slot": "settlement",
+      "position": {
+        "gain": 0.06249999999999999
+      },
+      "eligible": 1
+    },
+    {
+      "seed": 32951007,
+      "seat": 3,
+      "strict": false,
+      "order": 1,
+      "goal": "deny",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 1
+    },
+    {
+      "seed": 32951007,
+      "seat": 0,
+      "strict": true,
+      "order": 1,
+      "goal": "deny",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 1
+    },
+    {
+      "seed": 32951007,
+      "seat": 1,
+      "strict": true,
+      "order": 1,
+      "goal": "diversify",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 3
+    },
+    {
+      "seed": 32951007,
+      "seat": 2,
+      "strict": true,
+      "order": 1,
+      "goal": "port",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 0
+    },
+    {
+      "seed": 32951007,
+      "seat": 3,
+      "strict": true,
+      "order": 1,
+      "goal": "deny",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 0
+    },
+    {
+      "seed": 32951008,
+      "seat": 0,
+      "strict": false,
+      "order": 2,
+      "goal": "deny",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 0
+    },
+    {
+      "seed": 32951008,
+      "seat": 1,
+      "strict": false,
+      "order": 2,
+      "goal": "diversify",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 1
+    },
+    {
+      "seed": 32951008,
+      "seat": 2,
+      "strict": false,
+      "order": 2,
+      "goal": "port",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 1
+    },
+    {
+      "seed": 32951008,
+      "seat": 3,
+      "strict": false,
+      "order": 2,
+      "goal": "deny",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 0
+    },
+    {
+      "seed": 32951008,
+      "seat": 0,
+      "strict": true,
+      "order": 2,
+      "goal": "deny",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 0
+    },
+    {
+      "seed": 32951008,
+      "seat": 1,
+      "strict": true,
+      "order": 2,
+      "goal": "diversify",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 1
+    },
+    {
+      "seed": 32951008,
+      "seat": 2,
+      "strict": true,
+      "order": 2,
+      "goal": "port",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 1
+    },
+    {
+      "seed": 32951008,
+      "seat": 3,
+      "strict": true,
+      "order": 2,
+      "goal": "deny",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 1
+    },
+    {
+      "seed": 32951009,
+      "seat": 0,
+      "strict": false,
+      "order": 3,
+      "goal": "deny",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 0
+    },
+    {
+      "seed": 32951009,
+      "seat": 1,
+      "strict": false,
+      "order": 3,
+      "goal": "diversify",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 2
+    },
+    {
+      "seed": 32951009,
+      "seat": 2,
+      "strict": false,
+      "order": 3,
+      "goal": "port",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 0
+    },
+    {
+      "seed": 32951009,
+      "seat": 3,
+      "strict": false,
+      "order": 3,
+      "goal": "deny",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 1
+    },
+    {
+      "seed": 32951009,
+      "seat": 0,
+      "strict": true,
+      "order": 3,
+      "goal": "deny",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 0
+    },
+    {
+      "seed": 32951009,
+      "seat": 1,
+      "strict": true,
+      "order": 3,
+      "goal": "diversify",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 2
+    },
+    {
+      "seed": 32951009,
+      "seat": 2,
+      "strict": true,
+      "order": 3,
+      "goal": "port",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 0
+    },
+    {
+      "seed": 32951009,
+      "seat": 3,
+      "strict": true,
+      "order": 3,
+      "goal": "deny",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 1
+    },
+    {
+      "seed": 32951010,
+      "seat": 0,
+      "strict": false,
+      "order": 4,
+      "goal": "deny",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 0
+    },
+    {
+      "seed": 32951010,
+      "seat": 1,
+      "strict": false,
+      "order": 4,
+      "goal": "diversify",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 0
+    },
+    {
+      "seed": 32951010,
+      "seat": 2,
+      "strict": false,
+      "order": 4,
+      "goal": "port",
+      "slot": "settlement",
+      "position": {
+        "gain": 0.027777777777777776
+      },
+      "eligible": 1
+    },
+    {
+      "seed": 32951010,
+      "seat": 3,
+      "strict": false,
+      "order": 4,
+      "goal": "deny",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 1
+    },
+    {
+      "seed": 32951010,
+      "seat": 0,
+      "strict": true,
+      "order": 4,
+      "goal": "deny",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 0
+    },
+    {
+      "seed": 32951010,
+      "seat": 1,
+      "strict": true,
+      "order": 4,
+      "goal": "diversify",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 0
+    },
+    {
+      "seed": 32951010,
+      "seat": 2,
+      "strict": true,
+      "order": 4,
+      "goal": "port",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 0
+    },
+    {
+      "seed": 32951010,
+      "seat": 3,
+      "strict": true,
+      "order": 4,
+      "goal": "deny",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 2
+    },
+    {
+      "seed": 32951011,
+      "seat": 0,
+      "strict": false,
+      "order": 5,
+      "goal": "deny",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 0
+    },
+    {
+      "seed": 32951011,
+      "seat": 1,
+      "strict": false,
+      "order": 5,
+      "goal": "diversify",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 0
+    },
+    {
+      "seed": 32951011,
+      "seat": 2,
+      "strict": false,
+      "order": 5,
+      "goal": "port",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 0
+    },
+    {
+      "seed": 32951011,
+      "seat": 3,
+      "strict": false,
+      "order": 5,
+      "goal": "deny",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 1
+    },
+    {
+      "seed": 32951011,
+      "seat": 0,
+      "strict": true,
+      "order": 5,
+      "goal": "deny",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 0
+    },
+    {
+      "seed": 32951011,
+      "seat": 1,
+      "strict": true,
+      "order": 5,
+      "goal": "diversify",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 1
+    },
+    {
+      "seed": 32951011,
+      "seat": 2,
+      "strict": true,
+      "order": 5,
+      "goal": "port",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 0
+    },
+    {
+      "seed": 32951011,
+      "seat": 3,
+      "strict": true,
+      "order": 5,
+      "goal": "deny",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 1
+    },
+    {
+      "seed": 32951012,
+      "seat": 0,
+      "strict": false,
+      "order": 0,
+      "goal": "diversify",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 2
+    },
+    {
+      "seed": 32951012,
+      "seat": 1,
+      "strict": false,
+      "order": 0,
+      "goal": "port",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 0
+    },
+    {
+      "seed": 32951012,
+      "seat": 2,
+      "strict": false,
+      "order": 0,
+      "goal": "deny",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 0
+    },
+    {
+      "seed": 32951012,
+      "seat": 3,
+      "strict": false,
+      "order": 0,
+      "goal": "diversify",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 0
+    },
+    {
+      "seed": 32951012,
+      "seat": 0,
+      "strict": true,
+      "order": 0,
+      "goal": "diversify",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 1
+    },
+    {
+      "seed": 32951012,
+      "seat": 1,
+      "strict": true,
+      "order": 0,
+      "goal": "port",
+      "slot": "settlement",
+      "position": {
+        "gain": 0.034722222222222224
+      },
+      "eligible": 1
+    },
+    {
+      "seed": 32951012,
+      "seat": 2,
+      "strict": true,
+      "order": 0,
+      "goal": "deny",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 0
+    },
+    {
+      "seed": 32951012,
+      "seat": 3,
+      "strict": true,
+      "order": 0,
+      "goal": "diversify",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 1
+    },
+    {
+      "seed": 32951013,
+      "seat": 0,
+      "strict": false,
+      "order": 1,
+      "goal": "diversify",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 1
+    },
+    {
+      "seed": 32951013,
+      "seat": 1,
+      "strict": false,
+      "order": 1,
+      "goal": "port",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 1
+    },
+    {
+      "seed": 32951013,
+      "seat": 2,
+      "strict": false,
+      "order": 1,
+      "goal": "deny",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 1
+    },
+    {
+      "seed": 32951013,
+      "seat": 3,
+      "strict": false,
+      "order": 1,
+      "goal": "diversify",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 0
+    },
+    {
+      "seed": 32951013,
+      "seat": 0,
+      "strict": true,
+      "order": 1,
+      "goal": "diversify",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 1
+    },
+    {
+      "seed": 32951013,
+      "seat": 1,
+      "strict": true,
+      "order": 1,
+      "goal": "port",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 0
+    },
+    {
+      "seed": 32951013,
+      "seat": 2,
+      "strict": true,
+      "order": 1,
+      "goal": "deny",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 0
+    },
+    {
+      "seed": 32951013,
+      "seat": 3,
+      "strict": true,
+      "order": 1,
+      "goal": "diversify",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 0
+    },
+    {
+      "seed": 32951014,
+      "seat": 0,
+      "strict": false,
+      "order": 2,
+      "goal": "diversify",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 0
+    },
+    {
+      "seed": 32951014,
+      "seat": 1,
+      "strict": false,
+      "order": 2,
+      "goal": "port",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 2
+    },
+    {
+      "seed": 32951014,
+      "seat": 2,
+      "strict": false,
+      "order": 2,
+      "goal": "deny",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 0
+    },
+    {
+      "seed": 32951014,
+      "seat": 3,
+      "strict": false,
+      "order": 2,
+      "goal": "diversify",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 0
+    },
+    {
+      "seed": 32951014,
+      "seat": 0,
+      "strict": true,
+      "order": 2,
+      "goal": "diversify",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 0
+    },
+    {
+      "seed": 32951014,
+      "seat": 1,
+      "strict": true,
+      "order": 2,
+      "goal": "port",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 2
+    },
+    {
+      "seed": 32951014,
+      "seat": 2,
+      "strict": true,
+      "order": 2,
+      "goal": "deny",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 0
+    },
+    {
+      "seed": 32951014,
+      "seat": 3,
+      "strict": true,
+      "order": 2,
+      "goal": "diversify",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 0
+    },
+    {
+      "seed": 32951015,
+      "seat": 0,
+      "strict": false,
+      "order": 3,
+      "goal": "diversify",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 1
+    },
+    {
+      "seed": 32951015,
+      "seat": 1,
+      "strict": false,
+      "order": 3,
+      "goal": "port",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 0
+    },
+    {
+      "seed": 32951015,
+      "seat": 2,
+      "strict": false,
+      "order": 3,
+      "goal": "deny",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 0
+    },
+    {
+      "seed": 32951015,
+      "seat": 3,
+      "strict": false,
+      "order": 3,
+      "goal": "diversify",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 0
+    },
+    {
+      "seed": 32951015,
+      "seat": 0,
+      "strict": true,
+      "order": 3,
+      "goal": "diversify",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 0
+    },
+    {
+      "seed": 32951015,
+      "seat": 1,
+      "strict": true,
+      "order": 3,
+      "goal": "port",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 0
+    },
+    {
+      "seed": 32951015,
+      "seat": 2,
+      "strict": true,
+      "order": 3,
+      "goal": "deny",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 0
+    },
+    {
+      "seed": 32951015,
+      "seat": 3,
+      "strict": true,
+      "order": 3,
+      "goal": "diversify",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 0
+    },
+    {
+      "seed": 32951016,
+      "seat": 0,
+      "strict": false,
+      "order": 4,
+      "goal": "diversify",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 1
+    },
+    {
+      "seed": 32951016,
+      "seat": 1,
+      "strict": false,
+      "order": 4,
+      "goal": "port",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 1
+    },
+    {
+      "seed": 32951016,
+      "seat": 2,
+      "strict": false,
+      "order": 4,
+      "goal": "deny",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 1
+    },
+    {
+      "seed": 32951016,
+      "seat": 3,
+      "strict": false,
+      "order": 4,
+      "goal": "diversify",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 1
+    },
+    {
+      "seed": 32951016,
+      "seat": 0,
+      "strict": true,
+      "order": 4,
+      "goal": "diversify",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 0
+    },
+    {
+      "seed": 32951016,
+      "seat": 1,
+      "strict": true,
+      "order": 4,
+      "goal": "port",
+      "slot": "settlement",
+      "position": {
+        "gain": 0.05555555555555555
+      },
+      "eligible": 1
+    },
+    {
+      "seed": 32951016,
+      "seat": 2,
+      "strict": true,
+      "order": 4,
+      "goal": "deny",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 1
+    },
+    {
+      "seed": 32951016,
+      "seat": 3,
+      "strict": true,
+      "order": 4,
+      "goal": "diversify",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 0
+    },
+    {
+      "seed": 32951017,
+      "seat": 0,
+      "strict": false,
+      "order": 5,
+      "goal": "diversify",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 0
+    },
+    {
+      "seed": 32951017,
+      "seat": 1,
+      "strict": false,
+      "order": 5,
+      "goal": "port",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 0
+    },
+    {
+      "seed": 32951017,
+      "seat": 2,
+      "strict": false,
+      "order": 5,
+      "goal": "deny",
+      "slot": "settlement",
+      "position": {
+        "gain": 1.0
+      },
+      "eligible": 1
+    },
+    {
+      "seed": 32951017,
+      "seat": 3,
+      "strict": false,
+      "order": 5,
+      "goal": "diversify",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 0
+    },
+    {
+      "seed": 32951017,
+      "seat": 0,
+      "strict": true,
+      "order": 5,
+      "goal": "diversify",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 1
+    },
+    {
+      "seed": 32951017,
+      "seat": 1,
+      "strict": true,
+      "order": 5,
+      "goal": "port",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 2
+    },
+    {
+      "seed": 32951017,
+      "seat": 2,
+      "strict": true,
+      "order": 5,
+      "goal": "deny",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 0
+    },
+    {
+      "seed": 32951017,
+      "seat": 3,
+      "strict": true,
+      "order": 5,
+      "goal": "diversify",
+      "slot": "settlement",
+      "position": null,
+      "eligible": 1
+    }
+  ]
+}
