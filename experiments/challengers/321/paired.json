@@ -1,0 +1,136 @@
+{
+  "meta": {
+    "seed": 34047000,
+    "boards": 24,
+    "tapes": 4,
+    "cap": 4,
+    "fit_sha256": "35c6eda66ede3829fa22d3ff7bf4e0a7c5d5b3902e03f69671b78931f17b2f2d",
+    "champion_sha256": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator_sha256": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "source_sha256": "ba61acaefc1571cb64a8e7dce1ebe97047bc16a2c0081e5bc50e61efa4f35ca7",
+    "base": "29704bc749277fe6c206788ad23fb10dc28d188d"
+  },
+  "counts": {
+    "hold": {
+      "false": {
+        "3-4:point": 0,
+        "3-4:road": 52,
+        "3-4:buy": 46,
+        "3-4:bank": 69,
+        "3-4:end": 95,
+        "5-7:point": 0,
+        "5-7:road": 67,
+        "5-7:buy": 47,
+        "5-7:bank": 76,
+        "5-7:end": 90
+      },
+      "true": {
+        "3-4:point": 0,
+        "3-4:road": 57,
+        "3-4:buy": 42,
+        "3-4:bank": 67,
+        "3-4:end": 94,
+        "5-7:point": 0,
+        "5-7:road": 59,
+        "5-7:buy": 44,
+        "5-7:bank": 75,
+        "5-7:end": 87
+      }
+    }
+  },
+  "metrics": {
+    "ordinary": {
+      "n": 128,
+      "board_count": 21,
+      "halves": [
+        {
+          "incumbent": 32,
+          "pooled": 29,
+          "joint_mean": 29,
+          "worst_regime": 28
+        },
+        {
+          "incumbent": 30,
+          "pooled": 29,
+          "joint_mean": 27,
+          "worst_regime": 29
+        }
+      ],
+      "wins": {
+        "incumbent": 62,
+        "pooled": 58,
+        "joint_mean": 56,
+        "worst_regime": 57
+      },
+      "edits": {
+        "incumbent": 0,
+        "pooled": 11,
+        "joint_mean": 12,
+        "worst_regime": 6
+      },
+      "board_bootstrap_95": {
+        "pooled": [
+          -0.08870967741935484,
+          0.008333333333333333
+        ],
+        "joint_mean": [
+          -0.10833333333333334,
+          0.0
+        ],
+        "worst_regime": [
+          -0.09166666666666666,
+          0.0
+        ]
+      }
+    },
+    "strict": {
+      "n": 128,
+      "board_count": 21,
+      "halves": [
+        {
+          "incumbent": 24,
+          "pooled": 22,
+          "joint_mean": 22,
+          "worst_regime": 22
+        },
+        {
+          "incumbent": 29,
+          "pooled": 25,
+          "joint_mean": 25,
+          "worst_regime": 25
+        }
+      ],
+      "wins": {
+        "incumbent": 53,
+        "pooled": 47,
+        "joint_mean": 47,
+        "worst_regime": 47
+      },
+      "edits": {
+        "incumbent": 0,
+        "pooled": 10,
+        "joint_mean": 10,
+        "worst_regime": 9
+      },
+      "board_bootstrap_95": {
+        "pooled": [
+          -0.11581387362637363,
+          0.0
+        ],
+        "joint_mean": [
+          -0.11581387362637363,
+          0.0
+        ],
+        "worst_regime": [
+          -0.11581387362637363,
+          0.0
+        ]
+      }
+    }
+  },
+  "diagnostic_pass": false,
+  "census_sha256": "91909b6b805bf7382530e9368682eb1a627696f0d8642fb117f1b51d55cc0e5b",
+  "model_sha256": "cd7c62d979bb6002a60e32c753feab811af9e07d8f8401dbd49d63840539cab9",
+  "rollout_sha256": "f01eb733307369215998395ba9c9711a6a086bc95e01d4db6aecf496045af41e"
+}
