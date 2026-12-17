@@ -1,0 +1,991 @@
+{
+  "meta": {
+    "seed": 33947000,
+    "boards": 24,
+    "tapes": 4,
+    "budget": {
+      "fit": 5,
+      "hold": 4
+    },
+    "champion": "planning-robust-evolution-70",
+    "champion_sha256": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator_sha256": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "source_sha256": "e2877d6d3f9710bb72945d66fe358d22546948ad474c0922bbf2b821aa13e16e",
+    "base": "3bf40252b412f506626018d65d40edeb0195c066"
+  },
+  "counts": {
+    "fit": {
+      "false": {
+        "3-4:point": 0,
+        "3-4:road": 61,
+        "3-4:buy": 40,
+        "3-4:bank": 62,
+        "3-4:end": 96,
+        "5-7:point": 0,
+        "5-7:road": 69,
+        "5-7:buy": 52,
+        "5-7:bank": 77,
+        "5-7:end": 92
+      },
+      "true": {
+        "3-4:point": 0,
+        "3-4:road": 54,
+        "3-4:buy": 40,
+        "3-4:bank": 73,
+        "3-4:end": 96,
+        "5-7:point": 0,
+        "5-7:road": 67,
+        "5-7:buy": 42,
+        "5-7:bank": 76,
+        "5-7:end": 89
+      }
+    },
+    "hold": {
+      "false": {
+        "3-4:point": 0,
+        "3-4:road": 64,
+        "3-4:buy": 43,
+        "3-4:bank": 64,
+        "3-4:end": 93,
+        "5-7:point": 0,
+        "5-7:road": 70,
+        "5-7:buy": 48,
+        "5-7:bank": 80,
+        "5-7:end": 89
+      },
+      "true": {
+        "3-4:point": 0,
+        "3-4:road": 56,
+        "3-4:buy": 36,
+        "3-4:bank": 62,
+        "3-4:end": 92,
+        "5-7:point": 0,
+        "5-7:road": 56,
+        "5-7:buy": 42,
+        "5-7:bank": 66,
+        "5-7:end": 81
+      }
+    }
+  },
+  "digests": {
+    "census": "c644d87c5a38f8f2f4f531632ee55b7d804ed5df2ee7289b1d2cf0b851a32753",
+    "fit": "2ec59e963a41e49291a3cc306e518b7f8265e0015736761dd59818a224461f39",
+    "hold": "190d65a0eac94239b410b23e92c37a054dbcbde73484f51f199e47e34dcc3843"
+  },
+  "model_sha256": "5e9855d64628744e90edc9a5b1d384b29e02eb42e219fd289f67d506ab18c82d",
+  "summaries": {
+    "fit": {
+      "ordinary": {
+        "counts": {
+          "paired": 356,
+          "exit_comparable": 356,
+          "exit_material": 307,
+          "exit_same_focal_economy": 32,
+          "exit_same_paid_counts": 48,
+          "next_comparable": 356,
+          "next_material": 307,
+          "next_different_sites": 280,
+          "next_same_focal_economy": 31
+        },
+        "directions": {
+          "city>buy": {
+            "paired": 20,
+            "exit_comparable": 20,
+            "exit_material": 20,
+            "exit_same_focal_economy": 0,
+            "exit_same_paid_counts": 0,
+            "next_comparable": 20,
+            "next_material": 20,
+            "next_different_sites": 20,
+            "next_same_focal_economy": 0
+          },
+          "city>bank": {
+            "paired": 24,
+            "exit_comparable": 24,
+            "exit_material": 24,
+            "exit_same_focal_economy": 0,
+            "exit_same_paid_counts": 0,
+            "next_comparable": 24,
+            "next_material": 24,
+            "next_different_sites": 24,
+            "next_same_focal_economy": 0
+          },
+          "city>end": {
+            "paired": 28,
+            "exit_comparable": 28,
+            "exit_material": 28,
+            "exit_same_focal_economy": 0,
+            "exit_same_paid_counts": 0,
+            "next_comparable": 28,
+            "next_material": 28,
+            "next_different_sites": 28,
+            "next_same_focal_economy": 0
+          },
+          "settlement>road": {
+            "paired": 48,
+            "exit_comparable": 48,
+            "exit_material": 44,
+            "exit_same_focal_economy": 4,
+            "exit_same_paid_counts": 16,
+            "next_comparable": 48,
+            "next_material": 44,
+            "next_different_sites": 44,
+            "next_same_focal_economy": 4
+          },
+          "settlement>buy": {
+            "paired": 32,
+            "exit_comparable": 32,
+            "exit_material": 20,
+            "exit_same_focal_economy": 12,
+            "exit_same_paid_counts": 12,
+            "next_comparable": 32,
+            "next_material": 20,
+            "next_different_sites": 20,
+            "next_same_focal_economy": 12
+          },
+          "settlement>end": {
+            "paired": 48,
+            "exit_comparable": 48,
+            "exit_material": 48,
+            "exit_same_focal_economy": 0,
+            "exit_same_paid_counts": 0,
+            "next_comparable": 48,
+            "next_material": 48,
+            "next_different_sites": 48,
+            "next_same_focal_economy": 0
+          },
+          "buy>bank": {
+            "paired": 12,
+            "exit_comparable": 12,
+            "exit_material": 10,
+            "exit_same_focal_economy": 0,
+            "exit_same_paid_counts": 0,
+            "next_comparable": 12,
+            "next_material": 12,
+            "next_different_sites": 8,
+            "next_same_focal_economy": 0
+          },
+          "buy>end": {
+            "paired": 36,
+            "exit_comparable": 36,
+            "exit_material": 36,
+            "exit_same_focal_economy": 0,
+            "exit_same_paid_counts": 0,
+            "next_comparable": 36,
+            "next_material": 32,
+            "next_different_sites": 12,
+            "next_same_focal_economy": 0
+          },
+          "end>road": {
+            "paired": 4,
+            "exit_comparable": 4,
+            "exit_material": 4,
+            "exit_same_focal_economy": 0,
+            "exit_same_paid_counts": 0,
+            "next_comparable": 4,
+            "next_material": 4,
+            "next_different_sites": 4,
+            "next_same_focal_economy": 0
+          },
+          "end>bank": {
+            "paired": 12,
+            "exit_comparable": 12,
+            "exit_material": 0,
+            "exit_same_focal_economy": 0,
+            "exit_same_paid_counts": 0,
+            "next_comparable": 12,
+            "next_material": 2,
+            "next_different_sites": 0,
+            "next_same_focal_economy": 0
+          },
+          "road>bank": {
+            "paired": 8,
+            "exit_comparable": 8,
+            "exit_material": 8,
+            "exit_same_focal_economy": 0,
+            "exit_same_paid_counts": 0,
+            "next_comparable": 8,
+            "next_material": 8,
+            "next_different_sites": 8,
+            "next_same_focal_economy": 0
+          },
+          "road>end": {
+            "paired": 16,
+            "exit_comparable": 16,
+            "exit_material": 16,
+            "exit_same_focal_economy": 0,
+            "exit_same_paid_counts": 0,
+            "next_comparable": 16,
+            "next_material": 16,
+            "next_different_sites": 16,
+            "next_same_focal_economy": 0
+          },
+          "settlement>bank": {
+            "paired": 20,
+            "exit_comparable": 20,
+            "exit_material": 20,
+            "exit_same_focal_economy": 0,
+            "exit_same_paid_counts": 0,
+            "next_comparable": 20,
+            "next_material": 20,
+            "next_different_sites": 20,
+            "next_same_focal_economy": 0
+          },
+          "road>buy": {
+            "paired": 12,
+            "exit_comparable": 12,
+            "exit_material": 4,
+            "exit_same_focal_economy": 8,
+            "exit_same_paid_counts": 8,
+            "next_comparable": 12,
+            "next_material": 4,
+            "next_different_sites": 4,
+            "next_same_focal_economy": 8
+          },
+          "bank>road": {
+            "paired": 8,
+            "exit_comparable": 8,
+            "exit_material": 8,
+            "exit_same_focal_economy": 0,
+            "exit_same_paid_counts": 0,
+            "next_comparable": 8,
+            "next_material": 8,
+            "next_different_sites": 8,
+            "next_same_focal_economy": 0
+          },
+          "bank>end": {
+            "paired": 16,
+            "exit_comparable": 16,
+            "exit_material": 13,
+            "exit_same_focal_economy": 0,
+            "exit_same_paid_counts": 0,
+            "next_comparable": 16,
+            "next_material": 13,
+            "next_different_sites": 12,
+            "next_same_focal_economy": 0
+          },
+          "buy>road": {
+            "paired": 8,
+            "exit_comparable": 8,
+            "exit_material": 0,
+            "exit_same_focal_economy": 8,
+            "exit_same_paid_counts": 8,
+            "next_comparable": 8,
+            "next_material": 0,
+            "next_different_sites": 0,
+            "next_same_focal_economy": 7
+          },
+          "city>road": {
+            "paired": 4,
+            "exit_comparable": 4,
+            "exit_material": 4,
+            "exit_same_focal_economy": 0,
+            "exit_same_paid_counts": 4,
+            "next_comparable": 4,
+            "next_material": 4,
+            "next_different_sites": 4,
+            "next_same_focal_economy": 0
+          }
+        },
+        "brier": {
+          "constant": 0.11882851595604434,
+          "family": 0.09477594298578035,
+          "context": 0.07205058177409446
+        },
+        "mean_forecast": {
+          "constant": 0.8508287292817713,
+          "family": 0.8428731743656813,
+          "context": 0.8510163666693642
+        }
+      },
+      "strict": {
+        "counts": {
+          "paired": 396,
+          "exit_comparable": 389,
+          "exit_material": 314,
+          "exit_same_focal_economy": 51,
+          "exit_same_paid_counts": 63,
+          "next_comparable": 368,
+          "next_material": 309,
+          "next_different_sites": 276,
+          "next_same_focal_economy": 38,
+          "censored_by_terminal": 28
+        },
+        "directions": {
+          "road>buy": {
+            "paired": 4,
+            "exit_comparable": 4,
+            "exit_material": 0,
+            "exit_same_focal_economy": 4,
+            "exit_same_paid_counts": 4,
+            "next_comparable": 4,
+            "next_material": 0,
+            "next_different_sites": 0,
+            "next_same_focal_economy": 3
+          },
+          "road>end": {
+            "paired": 20,
+            "exit_comparable": 20,
+            "exit_material": 20,
+            "exit_same_focal_economy": 0,
+            "exit_same_paid_counts": 0,
+            "next_comparable": 20,
+            "next_material": 20,
+            "next_different_sites": 20,
+            "next_same_focal_economy": 0
+          },
+          "city>buy": {
+            "paired": 20,
+            "exit_comparable": 20,
+            "exit_material": 16,
+            "exit_same_focal_economy": 4,
+            "exit_same_paid_counts": 4,
+            "next_comparable": 20,
+            "next_material": 16,
+            "next_different_sites": 16,
+            "next_same_focal_economy": 4
+          },
+          "city>bank": {
+            "paired": 28,
+            "exit_comparable": 28,
+            "exit_material": 20,
+            "exit_same_focal_economy": 4,
+            "exit_same_paid_counts": 4,
+            "next_comparable": 28,
+            "next_material": 23,
+            "next_different_sites": 20,
+            "next_same_focal_economy": 2
+          },
+          "city>end": {
+            "paired": 32,
+            "exit_comparable": 32,
+            "exit_material": 32,
+            "exit_same_focal_economy": 0,
+            "exit_same_paid_counts": 0,
+            "next_comparable": 32,
+            "next_material": 32,
+            "next_different_sites": 32,
+            "next_same_focal_economy": 0
+          },
+          "settlement>road": {
+            "paired": 56,
+            "exit_comparable": 55,
+            "exit_material": 55,
+            "exit_same_focal_economy": 0,
+            "exit_same_paid_counts": 4,
+            "next_comparable": 53,
+            "next_material": 53,
+            "next_different_sites": 53,
+            "next_same_focal_economy": 0,
+            "censored_by_terminal": 3
+          },
+          "settlement>buy": {
+            "paired": 40,
+            "exit_comparable": 39,
+            "exit_material": 28,
+            "exit_same_focal_economy": 11,
+            "exit_same_paid_counts": 11,
+            "next_comparable": 37,
+            "next_material": 28,
+            "next_different_sites": 28,
+            "next_same_focal_economy": 7,
+            "censored_by_terminal": 3
+          },
+          "settlement>end": {
+            "paired": 56,
+            "exit_comparable": 55,
+            "exit_material": 55,
+            "exit_same_focal_economy": 0,
+            "exit_same_paid_counts": 0,
+            "next_comparable": 53,
+            "next_material": 53,
+            "next_different_sites": 53,
+            "next_same_focal_economy": 0,
+            "censored_by_terminal": 3
+          },
+          "settlement>bank": {
+            "paired": 28,
+            "exit_comparable": 24,
+            "exit_material": 24,
+            "exit_same_focal_economy": 0,
+            "exit_same_paid_counts": 4,
+            "next_comparable": 22,
+            "next_material": 20,
+            "next_different_sites": 18,
+            "next_same_focal_economy": 0,
+            "censored_by_terminal": 6
+          },
+          "end>bank": {
+            "paired": 12,
+            "exit_comparable": 12,
+            "exit_material": 4,
+            "exit_same_focal_economy": 0,
+            "exit_same_paid_counts": 0,
+            "next_comparable": 9,
+            "next_material": 3,
+            "next_different_sites": 1,
+            "next_same_focal_economy": 0,
+            "censored_by_terminal": 3
+          },
+          "buy>bank": {
+            "paired": 20,
+            "exit_comparable": 20,
+            "exit_material": 4,
+            "exit_same_focal_economy": 4,
+            "exit_same_paid_counts": 4,
+            "next_comparable": 17,
+            "next_material": 10,
+            "next_different_sites": 0,
+            "next_same_focal_economy": 1,
+            "censored_by_terminal": 3
+          },
+          "buy>end": {
+            "paired": 32,
+            "exit_comparable": 32,
+            "exit_material": 32,
+            "exit_same_focal_economy": 0,
+            "exit_same_paid_counts": 0,
+            "next_comparable": 26,
+            "next_material": 26,
+            "next_different_sites": 11,
+            "next_same_focal_economy": 0,
+            "censored_by_terminal": 6
+          },
+          "bank>road": {
+            "paired": 4,
+            "exit_comparable": 4,
+            "exit_material": 0,
+            "exit_same_focal_economy": 4,
+            "exit_same_paid_counts": 4,
+            "next_comparable": 4,
+            "next_material": 0,
+            "next_different_sites": 0,
+            "next_same_focal_economy": 4
+          },
+          "bank>buy": {
+            "paired": 8,
+            "exit_comparable": 8,
+            "exit_material": 8,
+            "exit_same_focal_economy": 0,
+            "exit_same_paid_counts": 0,
+            "next_comparable": 8,
+            "next_material": 8,
+            "next_different_sites": 8,
+            "next_same_focal_economy": 0
+          },
+          "bank>end": {
+            "paired": 8,
+            "exit_comparable": 8,
+            "exit_material": 8,
+            "exit_same_focal_economy": 0,
+            "exit_same_paid_counts": 0,
+            "next_comparable": 8,
+            "next_material": 8,
+            "next_different_sites": 8,
+            "next_same_focal_economy": 0
+          },
+          "buy>road": {
+            "paired": 12,
+            "exit_comparable": 12,
+            "exit_material": 4,
+            "exit_same_focal_economy": 8,
+            "exit_same_paid_counts": 12,
+            "next_comparable": 11,
+            "next_material": 4,
+            "next_different_sites": 4,
+            "next_same_focal_economy": 7,
+            "censored_by_terminal": 1
+          },
+          "city>road": {
+            "paired": 12,
+            "exit_comparable": 12,
+            "exit_material": 4,
+            "exit_same_focal_economy": 8,
+            "exit_same_paid_counts": 8,
+            "next_comparable": 12,
+            "next_material": 5,
+            "next_different_sites": 4,
+            "next_same_focal_economy": 6
+          },
+          "road>bank": {
+            "paired": 4,
+            "exit_comparable": 4,
+            "exit_material": 0,
+            "exit_same_focal_economy": 4,
+            "exit_same_paid_counts": 4,
+            "next_comparable": 4,
+            "next_material": 0,
+            "next_different_sites": 0,
+            "next_same_focal_economy": 4
+          }
+        },
+        "brier": {
+          "constant": 0.13474606272304293,
+          "family": 0.11033463736100062,
+          "context": 0.08049289895470542
+        },
+        "mean_forecast": {
+          "constant": 0.8508287292817714,
+          "family": 0.8534373153421161,
+          "context": 0.8327550187589384
+        }
+      }
+    },
+    "hold": {
+      "ordinary": {
+        "counts": {
+          "paired": 296,
+          "exit_comparable": 296,
+          "exit_material": 247,
+          "exit_same_focal_economy": 16,
+          "exit_same_paid_counts": 20,
+          "next_comparable": 288,
+          "next_material": 258,
+          "next_different_sites": 229,
+          "next_same_focal_economy": 16,
+          "censored_by_terminal": 8
+        },
+        "directions": {
+          "bank>buy": {
+            "paired": 16,
+            "exit_comparable": 16,
+            "exit_material": 16,
+            "exit_same_focal_economy": 0,
+            "exit_same_paid_counts": 0,
+            "next_comparable": 16,
+            "next_material": 16,
+            "next_different_sites": 16,
+            "next_same_focal_economy": 0
+          },
+          "bank>end": {
+            "paired": 24,
+            "exit_comparable": 24,
+            "exit_material": 20,
+            "exit_same_focal_economy": 0,
+            "exit_same_paid_counts": 0,
+            "next_comparable": 24,
+            "next_material": 22,
+            "next_different_sites": 20,
+            "next_same_focal_economy": 0
+          },
+          "settlement>road": {
+            "paired": 48,
+            "exit_comparable": 48,
+            "exit_material": 48,
+            "exit_same_focal_economy": 0,
+            "exit_same_paid_counts": 4,
+            "next_comparable": 46,
+            "next_material": 46,
+            "next_different_sites": 46,
+            "next_same_focal_economy": 0,
+            "censored_by_terminal": 2
+          },
+          "settlement>buy": {
+            "paired": 32,
+            "exit_comparable": 32,
+            "exit_material": 26,
+            "exit_same_focal_economy": 4,
+            "exit_same_paid_counts": 4,
+            "next_comparable": 30,
+            "next_material": 25,
+            "next_different_sites": 22,
+            "next_same_focal_economy": 4,
+            "censored_by_terminal": 2
+          },
+          "settlement>bank": {
+            "paired": 16,
+            "exit_comparable": 16,
+            "exit_material": 8,
+            "exit_same_focal_economy": 0,
+            "exit_same_paid_counts": 0,
+            "next_comparable": 15,
+            "next_material": 9,
+            "next_different_sites": 7,
+            "next_same_focal_economy": 0,
+            "censored_by_terminal": 1
+          },
+          "settlement>end": {
+            "paired": 48,
+            "exit_comparable": 48,
+            "exit_material": 48,
+            "exit_same_focal_economy": 0,
+            "exit_same_paid_counts": 0,
+            "next_comparable": 47,
+            "next_material": 47,
+            "next_different_sites": 47,
+            "next_same_focal_economy": 0,
+            "censored_by_terminal": 1
+          },
+          "end>bank": {
+            "paired": 12,
+            "exit_comparable": 12,
+            "exit_material": 0,
+            "exit_same_focal_economy": 0,
+            "exit_same_paid_counts": 0,
+            "next_comparable": 11,
+            "next_material": 9,
+            "next_different_sites": 0,
+            "next_same_focal_economy": 0,
+            "censored_by_terminal": 1
+          },
+          "city>buy": {
+            "paired": 12,
+            "exit_comparable": 12,
+            "exit_material": 8,
+            "exit_same_focal_economy": 4,
+            "exit_same_paid_counts": 4,
+            "next_comparable": 12,
+            "next_material": 8,
+            "next_different_sites": 8,
+            "next_same_focal_economy": 4
+          },
+          "city>bank": {
+            "paired": 20,
+            "exit_comparable": 20,
+            "exit_material": 16,
+            "exit_same_focal_economy": 0,
+            "exit_same_paid_counts": 0,
+            "next_comparable": 20,
+            "next_material": 17,
+            "next_different_sites": 16,
+            "next_same_focal_economy": 0
+          },
+          "city>end": {
+            "paired": 24,
+            "exit_comparable": 24,
+            "exit_material": 24,
+            "exit_same_focal_economy": 0,
+            "exit_same_paid_counts": 0,
+            "next_comparable": 24,
+            "next_material": 24,
+            "next_different_sites": 24,
+            "next_same_focal_economy": 0
+          },
+          "buy>bank": {
+            "paired": 4,
+            "exit_comparable": 4,
+            "exit_material": 1,
+            "exit_same_focal_economy": 0,
+            "exit_same_paid_counts": 0,
+            "next_comparable": 4,
+            "next_material": 4,
+            "next_different_sites": 0,
+            "next_same_focal_economy": 0
+          },
+          "buy>end": {
+            "paired": 8,
+            "exit_comparable": 8,
+            "exit_material": 8,
+            "exit_same_focal_economy": 0,
+            "exit_same_paid_counts": 0,
+            "next_comparable": 8,
+            "next_material": 8,
+            "next_different_sites": 0,
+            "next_same_focal_economy": 0
+          },
+          "road>bank": {
+            "paired": 8,
+            "exit_comparable": 8,
+            "exit_material": 4,
+            "exit_same_focal_economy": 4,
+            "exit_same_paid_counts": 4,
+            "next_comparable": 8,
+            "next_material": 4,
+            "next_different_sites": 4,
+            "next_same_focal_economy": 4
+          },
+          "road>end": {
+            "paired": 12,
+            "exit_comparable": 12,
+            "exit_material": 12,
+            "exit_same_focal_economy": 0,
+            "exit_same_paid_counts": 0,
+            "next_comparable": 12,
+            "next_material": 12,
+            "next_different_sites": 12,
+            "next_same_focal_economy": 0
+          },
+          "end>road": {
+            "paired": 4,
+            "exit_comparable": 4,
+            "exit_material": 4,
+            "exit_same_focal_economy": 0,
+            "exit_same_paid_counts": 0,
+            "censored_by_terminal": 1,
+            "next_comparable": 3,
+            "next_material": 3,
+            "next_different_sites": 3,
+            "next_same_focal_economy": 0
+          },
+          "city>road": {
+            "paired": 4,
+            "exit_comparable": 4,
+            "exit_material": 0,
+            "exit_same_focal_economy": 4,
+            "exit_same_paid_counts": 4,
+            "next_comparable": 4,
+            "next_material": 0,
+            "next_different_sites": 0,
+            "next_same_focal_economy": 4
+          },
+          "bank>road": {
+            "paired": 4,
+            "exit_comparable": 4,
+            "exit_material": 4,
+            "exit_same_focal_economy": 0,
+            "exit_same_paid_counts": 0,
+            "next_comparable": 4,
+            "next_material": 4,
+            "next_different_sites": 4,
+            "next_same_focal_economy": 0
+          }
+        },
+        "brier": {
+          "constant": 0.0953413866080602,
+          "family": 0.10105027035500287,
+          "context": 0.09014063359691717
+        },
+        "mean_forecast": {
+          "constant": 0.8508287292817712,
+          "family": 0.8548984934134087,
+          "context": 0.8570718145456085
+        }
+      },
+      "strict": {
+        "counts": {
+          "paired": 268,
+          "exit_comparable": 268,
+          "exit_material": 205,
+          "exit_same_focal_economy": 24,
+          "exit_same_paid_counts": 36,
+          "next_comparable": 248,
+          "next_material": 194,
+          "next_different_sites": 166,
+          "next_same_focal_economy": 24,
+          "censored_by_terminal": 20
+        },
+        "directions": {
+          "city>buy": {
+            "paired": 24,
+            "exit_comparable": 24,
+            "exit_material": 16,
+            "exit_same_focal_economy": 8,
+            "exit_same_paid_counts": 8,
+            "next_comparable": 21,
+            "next_material": 13,
+            "next_different_sites": 13,
+            "next_same_focal_economy": 8,
+            "censored_by_terminal": 3
+          },
+          "city>bank": {
+            "paired": 28,
+            "exit_comparable": 28,
+            "exit_material": 16,
+            "exit_same_focal_economy": 4,
+            "exit_same_paid_counts": 8,
+            "next_comparable": 25,
+            "next_material": 13,
+            "next_different_sites": 13,
+            "next_same_focal_economy": 5,
+            "censored_by_terminal": 3
+          },
+          "city>end": {
+            "paired": 28,
+            "exit_comparable": 28,
+            "exit_material": 28,
+            "exit_same_focal_economy": 0,
+            "exit_same_paid_counts": 0,
+            "next_comparable": 24,
+            "next_material": 24,
+            "next_different_sites": 24,
+            "next_same_focal_economy": 0,
+            "censored_by_terminal": 4
+          },
+          "bank>buy": {
+            "paired": 8,
+            "exit_comparable": 8,
+            "exit_material": 8,
+            "exit_same_focal_economy": 0,
+            "exit_same_paid_counts": 0,
+            "next_comparable": 8,
+            "next_material": 8,
+            "next_different_sites": 8,
+            "next_same_focal_economy": 0
+          },
+          "bank>end": {
+            "paired": 20,
+            "exit_comparable": 20,
+            "exit_material": 13,
+            "exit_same_focal_economy": 0,
+            "exit_same_paid_counts": 0,
+            "next_comparable": 20,
+            "next_material": 15,
+            "next_different_sites": 12,
+            "next_same_focal_economy": 0
+          },
+          "settlement>road": {
+            "paired": 28,
+            "exit_comparable": 28,
+            "exit_material": 28,
+            "exit_same_focal_economy": 0,
+            "exit_same_paid_counts": 4,
+            "next_comparable": 27,
+            "next_material": 27,
+            "next_different_sites": 27,
+            "next_same_focal_economy": 0,
+            "censored_by_terminal": 1
+          },
+          "settlement>bank": {
+            "paired": 12,
+            "exit_comparable": 12,
+            "exit_material": 8,
+            "exit_same_focal_economy": 0,
+            "exit_same_paid_counts": 4,
+            "next_comparable": 11,
+            "next_material": 8,
+            "next_different_sites": 8,
+            "next_same_focal_economy": 1,
+            "censored_by_terminal": 1
+          },
+          "settlement>end": {
+            "paired": 28,
+            "exit_comparable": 28,
+            "exit_material": 28,
+            "exit_same_focal_economy": 0,
+            "exit_same_paid_counts": 0,
+            "next_comparable": 27,
+            "next_material": 27,
+            "next_different_sites": 27,
+            "next_same_focal_economy": 0,
+            "censored_by_terminal": 1
+          },
+          "buy>road": {
+            "paired": 4,
+            "exit_comparable": 4,
+            "exit_material": 4,
+            "exit_same_focal_economy": 0,
+            "exit_same_paid_counts": 0,
+            "next_comparable": 4,
+            "next_material": 4,
+            "next_different_sites": 4,
+            "next_same_focal_economy": 0
+          },
+          "buy>end": {
+            "paired": 20,
+            "exit_comparable": 20,
+            "exit_material": 20,
+            "exit_same_focal_economy": 0,
+            "exit_same_paid_counts": 0,
+            "next_comparable": 17,
+            "next_material": 14,
+            "next_different_sites": 0,
+            "next_same_focal_economy": 0,
+            "censored_by_terminal": 3
+          },
+          "end>bank": {
+            "paired": 16,
+            "exit_comparable": 16,
+            "exit_material": 4,
+            "exit_same_focal_economy": 0,
+            "exit_same_paid_counts": 0,
+            "next_comparable": 16,
+            "next_material": 8,
+            "next_different_sites": 0,
+            "next_same_focal_economy": 0
+          },
+          "road>end": {
+            "paired": 16,
+            "exit_comparable": 16,
+            "exit_material": 16,
+            "exit_same_focal_economy": 0,
+            "exit_same_paid_counts": 0,
+            "next_comparable": 16,
+            "next_material": 16,
+            "next_different_sites": 16,
+            "next_same_focal_economy": 0
+          },
+          "road>bank": {
+            "paired": 4,
+            "exit_comparable": 4,
+            "exit_material": 0,
+            "exit_same_focal_economy": 0,
+            "exit_same_paid_counts": 0,
+            "next_comparable": 4,
+            "next_material": 2,
+            "next_different_sites": 0,
+            "next_same_focal_economy": 0
+          },
+          "settlement>buy": {
+            "paired": 8,
+            "exit_comparable": 8,
+            "exit_material": 4,
+            "exit_same_focal_economy": 0,
+            "exit_same_paid_counts": 0,
+            "next_comparable": 7,
+            "next_material": 4,
+            "next_different_sites": 3,
+            "next_same_focal_economy": 0,
+            "censored_by_terminal": 1
+          },
+          "road>buy": {
+            "paired": 4,
+            "exit_comparable": 4,
+            "exit_material": 0,
+            "exit_same_focal_economy": 4,
+            "exit_same_paid_counts": 4,
+            "next_comparable": 4,
+            "next_material": 0,
+            "next_different_sites": 0,
+            "next_same_focal_economy": 4
+          },
+          "bank>road": {
+            "paired": 4,
+            "exit_comparable": 4,
+            "exit_material": 0,
+            "exit_same_focal_economy": 4,
+            "exit_same_paid_counts": 4,
+            "next_comparable": 4,
+            "next_material": 0,
+            "next_different_sites": 0,
+            "next_same_focal_economy": 4
+          },
+          "buy>bank": {
+            "paired": 4,
+            "exit_comparable": 4,
+            "exit_material": 4,
+            "exit_same_focal_economy": 0,
+            "exit_same_paid_counts": 0,
+            "next_comparable": 4,
+            "next_material": 4,
+            "next_different_sites": 4,
+            "next_same_focal_economy": 0
+          },
+          "city>road": {
+            "paired": 12,
+            "exit_comparable": 12,
+            "exit_material": 8,
+            "exit_same_focal_economy": 4,
+            "exit_same_paid_counts": 4,
+            "next_comparable": 9,
+            "next_material": 7,
+            "next_different_sites": 7,
+            "next_same_focal_economy": 2,
+            "censored_by_terminal": 3
+          }
+        },
+        "brier": {
+          "constant": 0.17503232108201125,
+          "family": 0.159597626261242,
+          "context": 0.17389605263285218
+        },
+        "mean_forecast": {
+          "constant": 0.850828729281771,
+          "family": 0.8441643034269507,
+          "context": 0.8360745374393826
+        }
+      }
+    }
+  },
+  "terminal_win_labels": false
+}
