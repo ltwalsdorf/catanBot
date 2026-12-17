@@ -1,0 +1,129 @@
+{
+  "scheduled": {
+    "fit/city/ordinary": 18,
+    "fit/city/strict": 18,
+    "fit/economic/ordinary": 18,
+    "fit/economic/strict": 18,
+    "fit/settlement/ordinary": 18,
+    "fit/settlement/strict": 18,
+    "fit/trade/ordinary": 18,
+    "fit/trade/strict": 18,
+    "hold/city/ordinary": 6,
+    "hold/city/strict": 6,
+    "hold/economic/ordinary": 6,
+    "hold/economic/strict": 6,
+    "hold/settlement/ordinary": 6,
+    "hold/settlement/strict": 6,
+    "hold/trade/ordinary": 6,
+    "hold/trade/strict": 6
+  },
+  "realized": {
+    "fit/city/ordinary": 11,
+    "fit/city/strict": 10,
+    "fit/economic/ordinary": 18,
+    "fit/economic/strict": 18,
+    "fit/settlement/ordinary": 16,
+    "fit/settlement/strict": 17,
+    "fit/trade/ordinary": 18,
+    "fit/trade/strict": 18,
+    "hold/city/ordinary": 3,
+    "hold/city/strict": 3,
+    "hold/economic/ordinary": 6,
+    "hold/economic/strict": 6,
+    "hold/settlement/ordinary": 6,
+    "hold/settlement/strict": 4,
+    "hold/trade/ordinary": 5,
+    "hold/trade/strict": 6
+  },
+  "held": {
+    "hold/city/ordinary": {
+      "pairs": 30,
+      "agree_in_nonzero_halves": 6,
+      "nonzero_halves": 11,
+      "mean_prediction_error": 0.011162290022270782,
+      "reranks": 0,
+      "rerank_split_lift": [
+        null,
+        null
+      ]
+    },
+    "hold/city/strict": {
+      "pairs": 18,
+      "agree_in_nonzero_halves": 4,
+      "nonzero_halves": 7,
+      "mean_prediction_error": 0.004831936536702021,
+      "reranks": 0,
+      "rerank_split_lift": [
+        null,
+        null
+      ]
+    },
+    "hold/economic/ordinary": {
+      "pairs": 8,
+      "agree_in_nonzero_halves": 3,
+      "nonzero_halves": 3,
+      "mean_prediction_error": 0.04541455408496127,
+      "reranks": 0,
+      "rerank_split_lift": [
+        null,
+        null
+      ]
+    },
+    "hold/economic/strict": {
+      "pairs": 6,
+      "agree_in_nonzero_halves": 0,
+      "nonzero_halves": 4,
+      "mean_prediction_error": 0.0032137490599868823,
+      "reranks": 0,
+      "rerank_split_lift": [
+        null,
+        null
+      ]
+    },
+    "hold/settlement/ordinary": {
+      "pairs": 41,
+      "agree_in_nonzero_halves": 7,
+      "nonzero_halves": 9,
+      "mean_prediction_error": 0.01527710479113046,
+      "reranks": 0,
+      "rerank_split_lift": [
+        null,
+        null
+      ]
+    },
+    "hold/settlement/strict": {
+      "pairs": 36,
+      "agree_in_nonzero_halves": 6,
+      "nonzero_halves": 10,
+      "mean_prediction_error": 0.009257406992027295,
+      "reranks": 0,
+      "rerank_split_lift": [
+        null,
+        null
+      ]
+    },
+    "hold/trade/ordinary": {
+      "pairs": 5,
+      "agree_in_nonzero_halves": 1,
+      "nonzero_halves": 2,
+      "mean_prediction_error": 0.006700337321188297,
+      "reranks": 0,
+      "rerank_split_lift": [
+        null,
+        null
+      ]
+    },
+    "hold/trade/strict": {
+      "pairs": 6,
+      "agree_in_nonzero_halves": 0,
+      "nonzero_halves": 0,
+      "mean_prediction_error": 0.008083635095739566,
+      "reranks": 0,
+      "rerank_split_lift": [
+        null,
+        null
+      ]
+    }
+  },
+  "dataset_sha256": "38d93f8d961045002987bcabcd8b399e90b2ebcdeaf17b8ac7e1d33f13e537c7"
+}
