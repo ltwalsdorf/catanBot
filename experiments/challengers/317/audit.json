@@ -1,0 +1,471 @@
+{
+  "board_disjoint": true,
+  "balanced": true,
+  "label_free_gate": true,
+  "terminal_branches": 1344,
+  "held_by_direction": {
+    "accept>reject": {
+      "compact": {
+        "ordinary": {
+          "scheduled": 12,
+          "opportunities": 12,
+          "positions": 12,
+          "support": {
+            "accept->reject": 12
+          },
+          "halves": [
+            {
+              "n": 36,
+              "edits": 10,
+              "incumbent": 11,
+              "expert": 10,
+              "ranked": 11,
+              "rank_net": 0,
+              "expert_net": -1
+            },
+            {
+              "n": 36,
+              "edits": 10,
+              "incumbent": 14,
+              "expert": 11,
+              "ranked": 11,
+              "rank_net": -3,
+              "expert_net": -3
+            }
+          ]
+        },
+        "strict": {
+          "scheduled": 12,
+          "opportunities": 12,
+          "positions": 12,
+          "support": {
+            "accept->reject": 12
+          },
+          "halves": [
+            {
+              "n": 36,
+              "edits": 10,
+              "incumbent": 15,
+              "expert": 15,
+              "ranked": 13,
+              "rank_net": -2,
+              "expert_net": 0
+            },
+            {
+              "n": 36,
+              "edits": 10,
+              "incumbent": 14,
+              "expert": 10,
+              "ranked": 11,
+              "rank_net": -3,
+              "expert_net": -4
+            }
+          ]
+        }
+      },
+      "context": {
+        "ordinary": {
+          "scheduled": 12,
+          "opportunities": 12,
+          "positions": 12,
+          "support": {
+            "accept->reject": 12
+          },
+          "halves": [
+            {
+              "n": 36,
+              "edits": 5,
+              "incumbent": 11,
+              "expert": 10,
+              "ranked": 10,
+              "rank_net": -1,
+              "expert_net": -1
+            },
+            {
+              "n": 36,
+              "edits": 5,
+              "incumbent": 14,
+              "expert": 11,
+              "ranked": 14,
+              "rank_net": 0,
+              "expert_net": -3
+            }
+          ]
+        },
+        "strict": {
+          "scheduled": 12,
+          "opportunities": 12,
+          "positions": 12,
+          "support": {
+            "accept->reject": 12
+          },
+          "halves": [
+            {
+              "n": 36,
+              "edits": 9,
+              "incumbent": 15,
+              "expert": 15,
+              "ranked": 14,
+              "rank_net": -1,
+              "expert_net": 0
+            },
+            {
+              "n": 36,
+              "edits": 9,
+              "incumbent": 14,
+              "expert": 10,
+              "ranked": 12,
+              "rank_net": -2,
+              "expert_net": -4
+            }
+          ]
+        }
+      }
+    },
+    "counter>reject": {
+      "compact": {
+        "ordinary": {
+          "scheduled": 12,
+          "opportunities": 12,
+          "positions": 12,
+          "support": {
+            "counter->reject": 12
+          },
+          "halves": [
+            {
+              "n": 36,
+              "edits": 11,
+              "incumbent": 14,
+              "expert": 14,
+              "ranked": 14,
+              "rank_net": 0,
+              "expert_net": 0
+            },
+            {
+              "n": 36,
+              "edits": 11,
+              "incumbent": 13,
+              "expert": 15,
+              "ranked": 15,
+              "rank_net": 2,
+              "expert_net": 2
+            }
+          ]
+        },
+        "strict": {
+          "scheduled": 12,
+          "opportunities": 12,
+          "positions": 12,
+          "support": {
+            "counter->reject": 12
+          },
+          "halves": [
+            {
+              "n": 36,
+              "edits": 9,
+              "incumbent": 19,
+              "expert": 13,
+              "ranked": 15,
+              "rank_net": -4,
+              "expert_net": -6
+            },
+            {
+              "n": 36,
+              "edits": 9,
+              "incumbent": 16,
+              "expert": 17,
+              "ranked": 16,
+              "rank_net": 0,
+              "expert_net": 1
+            }
+          ]
+        }
+      },
+      "context": {
+        "ordinary": {
+          "scheduled": 12,
+          "opportunities": 12,
+          "positions": 12,
+          "support": {
+            "counter->reject": 12
+          },
+          "halves": [
+            {
+              "n": 36,
+              "edits": 9,
+              "incumbent": 14,
+              "expert": 14,
+              "ranked": 15,
+              "rank_net": 1,
+              "expert_net": 0
+            },
+            {
+              "n": 36,
+              "edits": 9,
+              "incumbent": 13,
+              "expert": 15,
+              "ranked": 14,
+              "rank_net": 1,
+              "expert_net": 2
+            }
+          ]
+        },
+        "strict": {
+          "scheduled": 12,
+          "opportunities": 12,
+          "positions": 12,
+          "support": {
+            "counter->reject": 12
+          },
+          "halves": [
+            {
+              "n": 36,
+              "edits": 9,
+              "incumbent": 19,
+              "expert": 13,
+              "ranked": 14,
+              "rank_net": -5,
+              "expert_net": -6
+            },
+            {
+              "n": 36,
+              "edits": 9,
+              "incumbent": 16,
+              "expert": 17,
+              "ranked": 17,
+              "rank_net": 1,
+              "expert_net": 1
+            }
+          ]
+        }
+      }
+    }
+  },
+  "held_closure": {
+    "ordinary": {
+      "accept>reject": {
+        "positions": 12,
+        "futures": 72,
+        "closures": [
+          72,
+          0
+        ],
+        "construction_order": [
+          "city",
+          "settlement",
+          "road",
+          "buy"
+        ],
+        "paid_construction": {
+          "focal": [
+            [
+              3,
+              14,
+              19,
+              27
+            ],
+            [
+              13,
+              8,
+              22,
+              19
+            ]
+          ],
+          "maker": [
+            [
+              0,
+              12,
+              6,
+              36
+            ],
+            [
+              0,
+              6,
+              18,
+              0
+            ]
+          ]
+        }
+      },
+      "counter>reject": {
+        "positions": 12,
+        "futures": 72,
+        "closures": [
+          24,
+          0
+        ],
+        "construction_order": [
+          "city",
+          "settlement",
+          "road",
+          "buy"
+        ],
+        "paid_construction": {
+          "focal": [
+            [
+              4,
+              20,
+              9,
+              30
+            ],
+            [
+              4,
+              17,
+              15,
+              27
+            ]
+          ],
+          "maker": [
+            [
+              6,
+              6,
+              18,
+              12
+            ],
+            [
+              0,
+              6,
+              6,
+              18
+            ]
+          ]
+        }
+      }
+    },
+    "strict": {
+      "accept>reject": {
+        "positions": 12,
+        "futures": 72,
+        "closures": [
+          72,
+          0
+        ],
+        "construction_order": [
+          "city",
+          "settlement",
+          "road",
+          "buy"
+        ],
+        "paid_construction": {
+          "focal": [
+            [
+              5,
+              10,
+              11,
+              25
+            ],
+            [
+              5,
+              3,
+              15,
+              12
+            ]
+          ],
+          "maker": [
+            [
+              1,
+              6,
+              18,
+              36
+            ],
+            [
+              1,
+              0,
+              14,
+              4
+            ]
+          ]
+        }
+      },
+      "counter>reject": {
+        "positions": 12,
+        "futures": 72,
+        "closures": [
+          0,
+          0
+        ],
+        "construction_order": [
+          "city",
+          "settlement",
+          "road",
+          "buy"
+        ],
+        "paid_construction": {
+          "focal": [
+            [
+              3,
+              2,
+              26,
+              32
+            ],
+            [
+              3,
+              2,
+              26,
+              32
+            ]
+          ],
+          "maker": [
+            [
+              0,
+              0,
+              6,
+              6
+            ],
+            [
+              0,
+              0,
+              6,
+              6
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "held_by_regime": {
+    "ordinary": {
+      "order": [
+        "context",
+        "compact",
+        "always_alternate"
+      ],
+      "bootstrap_95": [
+        [
+          -0.034482758620689655,
+          0.045454545454545456
+        ],
+        [
+          -0.05555555555555555,
+          0.041666666666666664
+        ],
+        [
+          -0.0784313725490196,
+          0.04861111111111111
+        ]
+      ]
+    },
+    "strict": {
+      "order": [
+        "context",
+        "compact",
+        "always_alternate"
+      ],
+      "bootstrap_95": [
+        [
+          -0.12962962962962962,
+          0.031746031746031744
+        ],
+        [
+          -0.1349206349206349,
+          0.0
+        ],
+        [
+          -0.14492753623188406,
+          0.022222222222222223
+        ]
+      ]
+    }
+  },
+  "count_only_preflight_reproduced": true
+}

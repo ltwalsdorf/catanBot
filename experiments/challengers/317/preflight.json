@@ -1,0 +1,81 @@
+{
+  "meta": {
+    "seed": 33647000,
+    "boards": 36,
+    "tapes": 6,
+    "directions": [
+      "accept>reject",
+      "counter>reject"
+    ],
+    "base": "84d291acbf937020b3615db83d4f016bd78b63e4",
+    "champion": "planning-robust-evolution-70",
+    "champion_sha256": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator_sha256": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "source_sha256": "032d45df59f29b9e6e32b4934bef07886ea04485d0576e6c7506e8d02cb344b9"
+  },
+  "gate": {
+    "fit_census": {
+      "accept>reject": {
+        "ordinary": {
+          "positions": 118,
+          "boards": 36,
+          "varying_features": 1
+        },
+        "strict": {
+          "positions": 125,
+          "boards": 36,
+          "varying_features": 1
+        }
+      },
+      "counter>reject": {
+        "ordinary": {
+          "positions": 139,
+          "boards": 36,
+          "varying_features": 7
+        },
+        "strict": {
+          "positions": 142,
+          "boards": 36,
+          "varying_features": 7
+        }
+      }
+    },
+    "hold_census": {
+      "accept>reject": {
+        "ordinary": {
+          "positions": 111,
+          "boards": 36,
+          "varying_features": 1
+        },
+        "strict": {
+          "positions": 125,
+          "boards": 36,
+          "varying_features": 1
+        }
+      },
+      "counter>reject": {
+        "ordinary": {
+          "positions": 141,
+          "boards": 36,
+          "varying_features": 7
+        },
+        "strict": {
+          "positions": 141,
+          "boards": 36,
+          "varying_features": 7
+        }
+      }
+    },
+    "directions": [
+      "counter>reject"
+    ],
+    "preassigned": [
+      "accept>reject",
+      "counter>reject"
+    ]
+  },
+  "census_sha256": "d1eb77a11e8dcd229fd278d162ab42b32e0dde2a5f16f2197155eaa6d516ea79",
+  "opened_terminal_rollouts": false,
+  "diagnostic_pass": false
+}
