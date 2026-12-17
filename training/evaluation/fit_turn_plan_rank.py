@@ -71,7 +71,12 @@ def main():
     a=p.parse_args()
     report=json.loads(a.dataset.read_bytes())
     raw=a.dataset.with_suffix(".labels.json.gz").read_bytes()
-    if sha256(raw).hexdigest()!=report["dataset_sha256"] or tuple(report["features"])!=NAMES:
+    if report.get("design")=="disagreement-v1":
+        from collect_turn_plan_disagreements import COMPACT
+        schema=COMPACT
+    else:
+        schema=NAMES
+    if sha256(raw).hexdigest()!=report["dataset_sha256"] or tuple(report["features"])!=schema:
         raise ValueError("Unverified turn-plan data")
     rows=json.loads(gzip.decompress(raw))
     eligible=list(examples(rows))
@@ -79,7 +84,7 @@ def main():
     held=[e for e in eligible if e[0]["fold"]=="held"]
     if {e[0]["seed"] for e in train}&{e[0]["seed"] for e in held}:
         raise ValueError("Board overlap")
-    out=dict(dataset_sha256=report["dataset_sha256"],features=NAMES,
+    out=dict(dataset_sha256=report["dataset_sha256"],features=schema,
         targets=["terminal_vs_incumbent","terminal_vs_first_only","near_vs_incumbent","near_vs_first_only"],
         eligible=len(eligible),sampled=sum(bool(r["position"]) for r in rows),
         dataset_summary={"development":measure(train),"held":measure(held)},

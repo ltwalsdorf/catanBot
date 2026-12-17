@@ -1,0 +1,140 @@
+{
+  "seed": 31147000,
+  "design": "disagreement-v1",
+  "tapes": 8,
+  "features": [
+    "bank_point",
+    "road_point",
+    "port_bank",
+    "bank_road",
+    "own_vp",
+    "rival_vp",
+    "hand",
+    "turn",
+    "score_first",
+    "score_second",
+    "score_anchor",
+    "bank_discount",
+    "road_gain",
+    "next_is_build",
+    "next_is_end"
+  ],
+  "groups": {
+    "development/ordinary/bank_point": {
+      "scanned": 626,
+      "scheduled": 36,
+      "realized": 11,
+      "agree": 29,
+      "disagree": 27
+    },
+    "development/ordinary/road_point": {
+      "scanned": 789,
+      "scheduled": 36,
+      "realized": 5,
+      "agree": 5,
+      "disagree": 7
+    },
+    "development/ordinary/port_bank": {
+      "scanned": 659,
+      "scheduled": 36,
+      "realized": 6,
+      "disagree": 36,
+      "agree": 4
+    },
+    "development/ordinary/bank_road": {
+      "scanned": 340,
+      "disagree": 103,
+      "scheduled": 36,
+      "realized": 30,
+      "agree": 17
+    },
+    "held/ordinary/bank_road": {
+      "scanned": 104,
+      "disagree": 38,
+      "scheduled": 12,
+      "realized": 11,
+      "agree": 5
+    },
+    "held/ordinary/bank_point": {
+      "scanned": 241,
+      "agree": 6,
+      "disagree": 5,
+      "scheduled": 12,
+      "realized": 3,
+      "protected": 2
+    },
+    "held/ordinary/road_point": {
+      "scanned": 229,
+      "scheduled": 12,
+      "realized": 2,
+      "disagree": 4
+    },
+    "held/ordinary/port_bank": {
+      "scanned": 272,
+      "disagree": 11,
+      "scheduled": 12,
+      "realized": 3,
+      "agree": 1
+    },
+    "development/strict/bank_point": {
+      "scanned": 717,
+      "scheduled": 36,
+      "realized": 13,
+      "disagree": 27,
+      "agree": 28
+    },
+    "development/strict/road_point": {
+      "scanned": 917,
+      "scheduled": 36,
+      "realized": 4,
+      "disagree": 8
+    },
+    "development/strict/port_bank": {
+      "scanned": 873,
+      "scheduled": 36,
+      "realized": 5,
+      "disagree": 26,
+      "agree": 2
+    },
+    "development/strict/bank_road": {
+      "scanned": 260,
+      "disagree": 111,
+      "scheduled": 36,
+      "realized": 33,
+      "agree": 16
+    },
+    "held/strict/bank_road": {
+      "scanned": 98,
+      "disagree": 61,
+      "agree": 9,
+      "scheduled": 12,
+      "realized": 11
+    },
+    "held/strict/bank_point": {
+      "scanned": 259,
+      "scheduled": 12,
+      "realized": 4,
+      "agree": 16,
+      "disagree": 5
+    },
+    "held/strict/road_point": {
+      "scanned": 276,
+      "agree": 3,
+      "scheduled": 12,
+      "realized": 2,
+      "disagree": 4
+    },
+    "held/strict/port_bank": {
+      "scanned": 238,
+      "disagree": 24,
+      "scheduled": 12,
+      "realized": 5
+    }
+  },
+  "source_games": 384,
+  "champion_sha256": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+  "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+  "head": "b7342cda46abe8ddf2be20f35cd90b9f4e0e82e6",
+  "simulator_sha256": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+  "dataset_sha256": "0a8c012f0a07462bf4ef8a891d323864901ff70fcd9c4abe69c2dda3aa2f0a07"
+}
