@@ -1,0 +1,452 @@
+{
+  "board_disjoint": true,
+  "balanced": true,
+  "label_free_gate": true,
+  "terminal_branches": 1344,
+  "held_by_direction": {
+    "accept>reject": {
+      "compact": {
+        "ordinary": {
+          "scheduled": 0,
+          "opportunities": 0,
+          "positions": 0,
+          "support": {},
+          "halves": [
+            {
+              "n": 0,
+              "edits": 0,
+              "incumbent": 0,
+              "expert": 0,
+              "ranked": 0,
+              "rank_net": 0,
+              "expert_net": 0
+            },
+            {
+              "n": 0,
+              "edits": 0,
+              "incumbent": 0,
+              "expert": 0,
+              "ranked": 0,
+              "rank_net": 0,
+              "expert_net": 0
+            }
+          ]
+        },
+        "strict": {
+          "scheduled": 0,
+          "opportunities": 0,
+          "positions": 0,
+          "support": {},
+          "halves": [
+            {
+              "n": 0,
+              "edits": 0,
+              "incumbent": 0,
+              "expert": 0,
+              "ranked": 0,
+              "rank_net": 0,
+              "expert_net": 0
+            },
+            {
+              "n": 0,
+              "edits": 0,
+              "incumbent": 0,
+              "expert": 0,
+              "ranked": 0,
+              "rank_net": 0,
+              "expert_net": 0
+            }
+          ]
+        }
+      },
+      "context": {
+        "ordinary": {
+          "scheduled": 0,
+          "opportunities": 0,
+          "positions": 0,
+          "support": {},
+          "halves": [
+            {
+              "n": 0,
+              "edits": 0,
+              "incumbent": 0,
+              "expert": 0,
+              "ranked": 0,
+              "rank_net": 0,
+              "expert_net": 0
+            },
+            {
+              "n": 0,
+              "edits": 0,
+              "incumbent": 0,
+              "expert": 0,
+              "ranked": 0,
+              "rank_net": 0,
+              "expert_net": 0
+            }
+          ]
+        },
+        "strict": {
+          "scheduled": 0,
+          "opportunities": 0,
+          "positions": 0,
+          "support": {},
+          "halves": [
+            {
+              "n": 0,
+              "edits": 0,
+              "incumbent": 0,
+              "expert": 0,
+              "ranked": 0,
+              "rank_net": 0,
+              "expert_net": 0
+            },
+            {
+              "n": 0,
+              "edits": 0,
+              "incumbent": 0,
+              "expert": 0,
+              "ranked": 0,
+              "rank_net": 0,
+              "expert_net": 0
+            }
+          ]
+        }
+      }
+    },
+    "reject>accept": {
+      "compact": {
+        "ordinary": {
+          "scheduled": 12,
+          "opportunities": 12,
+          "positions": 12,
+          "support": {
+            "reject->accept": 12
+          },
+          "halves": [
+            {
+              "n": 36,
+              "edits": 0,
+              "incumbent": 12,
+              "expert": 8,
+              "ranked": 12,
+              "rank_net": 0,
+              "expert_net": -4
+            },
+            {
+              "n": 36,
+              "edits": 0,
+              "incumbent": 15,
+              "expert": 15,
+              "ranked": 15,
+              "rank_net": 0,
+              "expert_net": 0
+            }
+          ]
+        },
+        "strict": {
+          "scheduled": 12,
+          "opportunities": 12,
+          "positions": 12,
+          "support": {
+            "reject->accept": 12
+          },
+          "halves": [
+            {
+              "n": 36,
+              "edits": 2,
+              "incumbent": 10,
+              "expert": 15,
+              "ranked": 12,
+              "rank_net": 2,
+              "expert_net": 5
+            },
+            {
+              "n": 36,
+              "edits": 2,
+              "incumbent": 15,
+              "expert": 13,
+              "ranked": 15,
+              "rank_net": 0,
+              "expert_net": -2
+            }
+          ]
+        }
+      },
+      "context": {
+        "ordinary": {
+          "scheduled": 12,
+          "opportunities": 12,
+          "positions": 12,
+          "support": {
+            "reject->accept": 12
+          },
+          "halves": [
+            {
+              "n": 36,
+              "edits": 0,
+              "incumbent": 12,
+              "expert": 8,
+              "ranked": 12,
+              "rank_net": 0,
+              "expert_net": -4
+            },
+            {
+              "n": 36,
+              "edits": 0,
+              "incumbent": 15,
+              "expert": 15,
+              "ranked": 15,
+              "rank_net": 0,
+              "expert_net": 0
+            }
+          ]
+        },
+        "strict": {
+          "scheduled": 12,
+          "opportunities": 12,
+          "positions": 12,
+          "support": {
+            "reject->accept": 12
+          },
+          "halves": [
+            {
+              "n": 36,
+              "edits": 1,
+              "incumbent": 10,
+              "expert": 15,
+              "ranked": 10,
+              "rank_net": 0,
+              "expert_net": 5
+            },
+            {
+              "n": 36,
+              "edits": 1,
+              "incumbent": 15,
+              "expert": 13,
+              "ranked": 15,
+              "rank_net": 0,
+              "expert_net": -2
+            }
+          ]
+        }
+      }
+    },
+    "counter>accept": {
+      "compact": {
+        "ordinary": {
+          "scheduled": 12,
+          "opportunities": 12,
+          "positions": 12,
+          "support": {
+            "counter->accept": 12
+          },
+          "halves": [
+            {
+              "n": 36,
+              "edits": 6,
+              "incumbent": 18,
+              "expert": 14,
+              "ranked": 19,
+              "rank_net": 1,
+              "expert_net": -4
+            },
+            {
+              "n": 36,
+              "edits": 6,
+              "incumbent": 18,
+              "expert": 14,
+              "ranked": 13,
+              "rank_net": -5,
+              "expert_net": -4
+            }
+          ]
+        },
+        "strict": {
+          "scheduled": 12,
+          "opportunities": 12,
+          "positions": 12,
+          "support": {
+            "counter->accept": 12
+          },
+          "halves": [
+            {
+              "n": 36,
+              "edits": 5,
+              "incumbent": 12,
+              "expert": 13,
+              "ranked": 13,
+              "rank_net": 1,
+              "expert_net": 1
+            },
+            {
+              "n": 36,
+              "edits": 5,
+              "incumbent": 9,
+              "expert": 7,
+              "ranked": 6,
+              "rank_net": -3,
+              "expert_net": -2
+            }
+          ]
+        }
+      },
+      "context": {
+        "ordinary": {
+          "scheduled": 12,
+          "opportunities": 12,
+          "positions": 12,
+          "support": {
+            "counter->accept": 12
+          },
+          "halves": [
+            {
+              "n": 36,
+              "edits": 8,
+              "incumbent": 18,
+              "expert": 14,
+              "ranked": 16,
+              "rank_net": -2,
+              "expert_net": -4
+            },
+            {
+              "n": 36,
+              "edits": 8,
+              "incumbent": 18,
+              "expert": 14,
+              "ranked": 16,
+              "rank_net": -2,
+              "expert_net": -4
+            }
+          ]
+        },
+        "strict": {
+          "scheduled": 12,
+          "opportunities": 12,
+          "positions": 12,
+          "support": {
+            "counter->accept": 12
+          },
+          "halves": [
+            {
+              "n": 36,
+              "edits": 9,
+              "incumbent": 12,
+              "expert": 13,
+              "ranked": 15,
+              "rank_net": 3,
+              "expert_net": 1
+            },
+            {
+              "n": 36,
+              "edits": 9,
+              "incumbent": 9,
+              "expert": 7,
+              "ranked": 7,
+              "rank_net": -2,
+              "expert_net": -2
+            }
+          ]
+        }
+      }
+    }
+  },
+  "held_closure": {
+    "ordinary": {
+      "accept>reject": {
+        "positions": 0,
+        "futures": 0,
+        "closures": [
+          0,
+          0
+        ]
+      },
+      "reject>accept": {
+        "positions": 12,
+        "futures": 72,
+        "closures": [
+          0,
+          36
+        ]
+      },
+      "counter>accept": {
+        "positions": 12,
+        "futures": 72,
+        "closures": [
+          18,
+          72
+        ]
+      }
+    },
+    "strict": {
+      "accept>reject": {
+        "positions": 0,
+        "futures": 0,
+        "closures": [
+          0,
+          0
+        ]
+      },
+      "reject>accept": {
+        "positions": 12,
+        "futures": 72,
+        "closures": [
+          0,
+          48
+        ]
+      },
+      "counter>accept": {
+        "positions": 12,
+        "futures": 72,
+        "closures": [
+          6,
+          72
+        ]
+      }
+    }
+  },
+  "held_by_regime": {
+    "ordinary": {
+      "order": [
+        "context",
+        "compact",
+        "always_alternate"
+      ],
+      "bootstrap_95": [
+        [
+          -0.0763888888888889,
+          0.025
+        ],
+        [
+          -0.06349206349206349,
+          0.007575757575757576
+        ],
+        [
+          -0.15612399193548387,
+          -0.00980392156862745
+        ]
+      ]
+    },
+    "strict": {
+      "order": [
+        "context",
+        "compact",
+        "always_alternate"
+      ],
+      "bootstrap_95": [
+        [
+          -0.058823529411764705,
+          0.06666666666666667
+        ],
+        [
+          -0.04,
+          0.04
+        ],
+        [
+          -0.07971014492753623,
+          0.10526315789473684
+        ]
+      ]
+    }
+  }
+}

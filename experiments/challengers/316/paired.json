@@ -1,0 +1,349 @@
+{
+  "meta": {
+    "seed": 33547000,
+    "boards": 36,
+    "tapes": 6,
+    "directions": [
+      "accept>reject",
+      "reject>accept",
+      "counter>accept"
+    ],
+    "base": "ad5ff39aeeeac58c3474bfb2495aec5da68ed5fc",
+    "champion": "planning-robust-evolution-70",
+    "champion_sha256": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator_sha256": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "source_sha256": "f0ccb47aee5af0f2b352b7cc6f42e46a4549a766265eab2b9868b0e6b2f426b1"
+  },
+  "gate": {
+    "fit_census": {
+      "accept>reject": {
+        "ordinary": {
+          "positions": 119,
+          "boards": 36,
+          "varying_features": 1
+        },
+        "strict": {
+          "positions": 129,
+          "boards": 36,
+          "varying_features": 1
+        }
+      },
+      "counter>accept": {
+        "ordinary": {
+          "positions": 138,
+          "boards": 36,
+          "varying_features": 8
+        },
+        "strict": {
+          "positions": 142,
+          "boards": 36,
+          "varying_features": 8
+        }
+      },
+      "reject>accept": {
+        "ordinary": {
+          "positions": 142,
+          "boards": 36,
+          "varying_features": 6
+        },
+        "strict": {
+          "positions": 144,
+          "boards": 36,
+          "varying_features": 6
+        }
+      }
+    },
+    "hold_census": {
+      "accept>reject": {
+        "ordinary": {
+          "positions": 117,
+          "boards": 36,
+          "varying_features": 8
+        },
+        "strict": {
+          "positions": 135,
+          "boards": 36,
+          "varying_features": 1
+        }
+      },
+      "counter>accept": {
+        "ordinary": {
+          "positions": 139,
+          "boards": 36,
+          "varying_features": 8
+        },
+        "strict": {
+          "positions": 142,
+          "boards": 36,
+          "varying_features": 8
+        }
+      },
+      "reject>accept": {
+        "ordinary": {
+          "positions": 141,
+          "boards": 36,
+          "varying_features": 6
+        },
+        "strict": {
+          "positions": 144,
+          "boards": 36,
+          "varying_features": 6
+        }
+      }
+    },
+    "directions": [
+      "reject>accept",
+      "counter>accept"
+    ]
+  },
+  "census_sha256": "2605925923aa452667a93fcf5064c6fa3ec6d0e5d8010b66c7b55c45d3d95268",
+  "opened_terminal_rollouts": true,
+  "diagnostic_pass": false,
+  "fit": {
+    "compact": {
+      "ordinary": {
+        "scheduled": 32,
+        "opportunities": 32,
+        "positions": 32,
+        "support": {
+          "reject->accept": 16,
+          "counter->accept": 16
+        },
+        "halves": [
+          {
+            "n": 96,
+            "edits": 3,
+            "incumbent": 34,
+            "expert": 40,
+            "ranked": 37,
+            "rank_net": 3,
+            "expert_net": 6
+          },
+          {
+            "n": 96,
+            "edits": 3,
+            "incumbent": 40,
+            "expert": 30,
+            "ranked": 40,
+            "rank_net": 0,
+            "expert_net": -10
+          }
+        ]
+      },
+      "strict": {
+        "scheduled": 32,
+        "opportunities": 32,
+        "positions": 32,
+        "support": {
+          "reject->accept": 16,
+          "counter->accept": 16
+        },
+        "halves": [
+          {
+            "n": 96,
+            "edits": 8,
+            "incumbent": 33,
+            "expert": 36,
+            "ranked": 38,
+            "rank_net": 5,
+            "expert_net": 3
+          },
+          {
+            "n": 96,
+            "edits": 8,
+            "incumbent": 37,
+            "expert": 30,
+            "ranked": 36,
+            "rank_net": -1,
+            "expert_net": -7
+          }
+        ]
+      }
+    },
+    "context": {
+      "ordinary": {
+        "scheduled": 32,
+        "opportunities": 32,
+        "positions": 32,
+        "support": {
+          "reject->accept": 16,
+          "counter->accept": 16
+        },
+        "halves": [
+          {
+            "n": 96,
+            "edits": 10,
+            "incumbent": 34,
+            "expert": 40,
+            "ranked": 41,
+            "rank_net": 7,
+            "expert_net": 6
+          },
+          {
+            "n": 96,
+            "edits": 10,
+            "incumbent": 40,
+            "expert": 30,
+            "ranked": 38,
+            "rank_net": -2,
+            "expert_net": -10
+          }
+        ]
+      },
+      "strict": {
+        "scheduled": 32,
+        "opportunities": 32,
+        "positions": 32,
+        "support": {
+          "reject->accept": 16,
+          "counter->accept": 16
+        },
+        "halves": [
+          {
+            "n": 96,
+            "edits": 11,
+            "incumbent": 33,
+            "expert": 36,
+            "ranked": 40,
+            "rank_net": 7,
+            "expert_net": 3
+          },
+          {
+            "n": 96,
+            "edits": 11,
+            "incumbent": 37,
+            "expert": 30,
+            "ranked": 36,
+            "rank_net": -1,
+            "expert_net": -7
+          }
+        ]
+      }
+    }
+  },
+  "hold": {
+    "compact": {
+      "ordinary": {
+        "scheduled": 24,
+        "opportunities": 24,
+        "positions": 24,
+        "support": {
+          "reject->accept": 12,
+          "counter->accept": 12
+        },
+        "halves": [
+          {
+            "n": 72,
+            "edits": 6,
+            "incumbent": 30,
+            "expert": 22,
+            "ranked": 31,
+            "rank_net": 1,
+            "expert_net": -8
+          },
+          {
+            "n": 72,
+            "edits": 6,
+            "incumbent": 33,
+            "expert": 29,
+            "ranked": 28,
+            "rank_net": -5,
+            "expert_net": -4
+          }
+        ]
+      },
+      "strict": {
+        "scheduled": 24,
+        "opportunities": 24,
+        "positions": 24,
+        "support": {
+          "reject->accept": 12,
+          "counter->accept": 12
+        },
+        "halves": [
+          {
+            "n": 72,
+            "edits": 7,
+            "incumbent": 22,
+            "expert": 28,
+            "ranked": 25,
+            "rank_net": 3,
+            "expert_net": 6
+          },
+          {
+            "n": 72,
+            "edits": 7,
+            "incumbent": 24,
+            "expert": 20,
+            "ranked": 21,
+            "rank_net": -3,
+            "expert_net": -4
+          }
+        ]
+      }
+    },
+    "context": {
+      "ordinary": {
+        "scheduled": 24,
+        "opportunities": 24,
+        "positions": 24,
+        "support": {
+          "reject->accept": 12,
+          "counter->accept": 12
+        },
+        "halves": [
+          {
+            "n": 72,
+            "edits": 8,
+            "incumbent": 30,
+            "expert": 22,
+            "ranked": 28,
+            "rank_net": -2,
+            "expert_net": -8
+          },
+          {
+            "n": 72,
+            "edits": 8,
+            "incumbent": 33,
+            "expert": 29,
+            "ranked": 31,
+            "rank_net": -2,
+            "expert_net": -4
+          }
+        ]
+      },
+      "strict": {
+        "scheduled": 24,
+        "opportunities": 24,
+        "positions": 24,
+        "support": {
+          "reject->accept": 12,
+          "counter->accept": 12
+        },
+        "halves": [
+          {
+            "n": 72,
+            "edits": 10,
+            "incumbent": 22,
+            "expert": 28,
+            "ranked": 25,
+            "rank_net": 3,
+            "expert_net": 6
+          },
+          {
+            "n": 72,
+            "edits": 10,
+            "incumbent": 24,
+            "expert": 20,
+            "ranked": 22,
+            "rank_net": -2,
+            "expert_net": -4
+          }
+        ]
+      }
+    }
+  },
+  "model_sha256": "be052eadbc6062e7b75ebe6227003650a0e1202999a8094bf8919f0695e2a97b",
+  "rollout_sha256": "004183306e283776a459f900d33ab6c49bd8fd125004dba1a0e5770a56687939"
+}
