@@ -1,0 +1,220 @@
+{
+  "meta": {
+    "head": "2732d8c09936a9275b2b497ba051cb4331cca28d",
+    "incumbent": "planning-robust-evolution-70",
+    "incumbent_sha256": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "seed": 31647000,
+    "fit_boards_per_regime": 144,
+    "ordinary_held_boards": 108,
+    "strict_held_boards": 48,
+    "source_sha256": "9927750e972f0fdd909cdcc9a4b32b8ef5b0b394ef5744b14c286f3f4401d905",
+    "shared_actor_sha256": "58aa66e2cdc43977d27785d387f5b8e549f7b9bbb137dee44d82d27c7405ff65",
+    "policy_sha256": "b5c9a1316a15cf1111ef94a4e5355693312a41f1a0fb4cd7ced2722c30092f41",
+    "simulator_sha256": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54"
+  },
+  "outcome": {
+    "ordinary": {
+      "arms": {
+        "candidate": {
+          "games": 432,
+          "wins": 174,
+          "eligible": 949,
+          "changes": 175,
+          "by_family": {
+            "settlement\u2192road": 51,
+            "city\u2192bank": 13,
+            "settlement\u2192buy": 29,
+            "city\u2192buy": 9,
+            "city\u2192city": 24,
+            "settlement\u2192settlement": 16,
+            "city\u2192road": 4,
+            "settlement\u2192bank": 16,
+            "road\u2192buy": 4,
+            "buy\u2192bank": 2,
+            "road\u2192bank": 1,
+            "buy\u2192road": 5,
+            "bank\u2192road": 1
+          },
+          "offered_by_family": {
+            "settlement\u2192bank": 259,
+            "settlement\u2192road": 530,
+            "settlement\u2192settlement": 217,
+            "settlement\u2192buy": 298,
+            "city\u2192buy": 187,
+            "city\u2192road": 70,
+            "city\u2192city": 277,
+            "city\u2192bank": 257,
+            "city\u2192settlement": 17,
+            "buy\u2192bank": 62,
+            "buy\u2192road": 62,
+            "road\u2192buy": 16,
+            "road\u2192bank": 16,
+            "bank\u2192buy": 8,
+            "bank\u2192road": 8
+          }
+        },
+        "explore": {
+          "games": 432,
+          "wins": 174,
+          "eligible": 948,
+          "changes": 175,
+          "by_family": {
+            "settlement\u2192road": 47,
+            "city\u2192bank": 13,
+            "settlement\u2192buy": 30,
+            "city\u2192buy": 10,
+            "settlement\u2192settlement": 18,
+            "city\u2192city": 23,
+            "settlement\u2192bank": 18,
+            "road\u2192buy": 4,
+            "buy\u2192bank": 2,
+            "road\u2192bank": 1,
+            "buy\u2192road": 5,
+            "city\u2192road": 3,
+            "bank\u2192road": 1
+          },
+          "offered_by_family": {
+            "settlement\u2192bank": 259,
+            "settlement\u2192road": 530,
+            "settlement\u2192settlement": 217,
+            "settlement\u2192buy": 297,
+            "city\u2192buy": 187,
+            "city\u2192road": 70,
+            "city\u2192city": 276,
+            "city\u2192bank": 256,
+            "city\u2192settlement": 17,
+            "buy\u2192bank": 62,
+            "buy\u2192road": 62,
+            "road\u2192buy": 16,
+            "road\u2192bank": 16,
+            "bank\u2192buy": 8,
+            "bank\u2192road": 8
+          }
+        },
+        "incumbent": {
+          "games": 432,
+          "wins": 179,
+          "eligible": 0,
+          "changes": 0,
+          "by_family": {},
+          "offered_by_family": {}
+        }
+      },
+      "vs_incumbent": {
+        "gain": -0.011574074074074073,
+        "ci95": [
+          -0.0368580638673487,
+          0.013709915719200553
+        ]
+      },
+      "vs_untrained_exploration": {
+        "gain": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "strict": {
+      "arms": {
+        "candidate": {
+          "games": 192,
+          "wins": 67,
+          "eligible": 371,
+          "changes": 68,
+          "by_family": {
+            "city\u2192buy": 5,
+            "buy\u2192bank": 2,
+            "settlement\u2192road": 19,
+            "settlement\u2192buy": 12,
+            "city\u2192bank": 11,
+            "city\u2192city": 4,
+            "settlement\u2192bank": 7,
+            "settlement\u2192settlement": 7,
+            "city\u2192road": 1
+          },
+          "offered_by_family": {
+            "settlement\u2192buy": 102,
+            "settlement\u2192road": 197,
+            "city\u2192buy": 70,
+            "city\u2192bank": 114,
+            "city\u2192city": 116,
+            "settlement\u2192bank": 93,
+            "buy\u2192bank": 33,
+            "buy\u2192road": 33,
+            "city\u2192road": 21,
+            "settlement\u2192settlement": 91,
+            "city\u2192settlement": 1,
+            "road\u2192buy": 4,
+            "road\u2192bank": 4,
+            "bank\u2192buy": 1,
+            "bank\u2192road": 1
+          }
+        },
+        "explore": {
+          "games": 192,
+          "wins": 67,
+          "eligible": 371,
+          "changes": 68,
+          "by_family": {
+            "city\u2192buy": 5,
+            "buy\u2192bank": 2,
+            "settlement\u2192road": 19,
+            "settlement\u2192buy": 12,
+            "city\u2192bank": 11,
+            "city\u2192city": 4,
+            "settlement\u2192bank": 7,
+            "settlement\u2192settlement": 7,
+            "city\u2192road": 1
+          },
+          "offered_by_family": {
+            "settlement\u2192buy": 102,
+            "settlement\u2192road": 197,
+            "city\u2192buy": 70,
+            "city\u2192bank": 114,
+            "city\u2192city": 116,
+            "settlement\u2192bank": 93,
+            "buy\u2192bank": 33,
+            "buy\u2192road": 33,
+            "city\u2192road": 21,
+            "settlement\u2192settlement": 91,
+            "city\u2192settlement": 1,
+            "road\u2192buy": 4,
+            "road\u2192bank": 4,
+            "bank\u2192buy": 1,
+            "bank\u2192road": 1
+          }
+        },
+        "incumbent": {
+          "games": 192,
+          "wins": 68,
+          "eligible": 0,
+          "changes": 0,
+          "by_family": {},
+          "offered_by_family": {}
+        }
+      },
+      "vs_incumbent": {
+        "gain": -0.005208333333333333,
+        "ci95": [
+          -0.032462211942288766,
+          0.0220455452756221
+        ]
+      },
+      "vs_untrained_exploration": {
+        "gain": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "training_games": 1152,
+  "held_games": 1872,
+  "training_choices": 2341,
+  "training_deviations": 442,
+  "raw_sha256": "05c76e073d526dac64dd0bbd808d240d0a083c5636fe18a76ed13e587d191efb",
+  "model_sha256": "8dc021618188071f70288cc71640dd1867d4be17858c221ad000cb0f68833557"
+}
