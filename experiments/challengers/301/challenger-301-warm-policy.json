@@ -1,0 +1,102 @@
+{
+  "meta": {
+    "seed": 32047000,
+    "fit_boards": 48,
+    "ordinary": 24,
+    "strict": 24,
+    "head": "9b0e18e2a466648d0d8510c5abaf765c7e39bce2",
+    "config_sha256": {
+      "planning-robust-evolution-70": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+      "planning-winning-offer-55": "1e0844bfed5568fd444b9f3dbd3ab07636f748bf4e95538d2d86e722f8e03a6d"
+    },
+    "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "source_sha256": "0d418f560c21f62c2cda847d99d977ef6fef25a2f05ff90ab7920e7ea31f39bb",
+    "simulator_sha256": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54"
+  },
+  "fit_games": 3072,
+  "held_games": 1536,
+  "outcome": {
+    "ordinary": {
+      "boards": 24,
+      "selector_games_per_arm": 384,
+      "selected_contexts": {
+        "planning-robust-evolution-70": 84,
+        "planning-winning-offer-55": 12
+      },
+      "frozen_model_halves": [
+        {
+          "fixed_wins": [
+            75,
+            79
+          ],
+          "selector_wins": 78,
+          "vs_incumbent": 3,
+          "vs_fixed_best": -1,
+          "games_per_arm": 192
+        },
+        {
+          "fixed_wins": [
+            75,
+            83
+          ],
+          "selector_wins": 74,
+          "vs_incumbent": -1,
+          "vs_fixed_best": -9,
+          "games_per_arm": 192
+        }
+      ],
+      "across_board_replication_correlation": -0.12154310870109934,
+      "first_half_switch_boards": 8,
+      "second_half_net_wins_on_first_half_selected": 4,
+      "first_half_net_wins_on_selected": 11,
+      "total_net_wins_by_half": [
+        4,
+        8
+      ],
+      "nonzero_both_halves": 8,
+      "same_sign_nonzero_boards": 5
+    },
+    "strict": {
+      "boards": 24,
+      "selector_games_per_arm": 384,
+      "selected_contexts": {
+        "planning-robust-evolution-70": 89,
+        "planning-winning-offer-55": 7
+      },
+      "frozen_model_halves": [
+        {
+          "fixed_wins": [
+            64,
+            62
+          ],
+          "selector_wins": 64,
+          "vs_incumbent": 0,
+          "vs_fixed_best": 2,
+          "games_per_arm": 192
+        },
+        {
+          "fixed_wins": [
+            66,
+            68
+          ],
+          "selector_wins": 66,
+          "vs_incumbent": 0,
+          "vs_fixed_best": -2,
+          "games_per_arm": 192
+        }
+      ],
+      "across_board_replication_correlation": 0.240715444526613,
+      "first_half_switch_boards": 5,
+      "second_half_net_wins_on_first_half_selected": 1,
+      "first_half_net_wins_on_selected": 6,
+      "total_net_wins_by_half": [
+        -2,
+        2
+      ],
+      "nonzero_both_halves": 8,
+      "same_sign_nonzero_boards": 4
+    }
+  },
+  "model_sha256": "e76539b95c653f86ffbaa0550871d665c8444bf84cc7d751acb538f7e86acb3f",
+  "raw_sha256": "2195260deab13bdda833a7ff124e9127e207c975dbb10052b0b003b29d114a47"
+}
