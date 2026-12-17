@@ -1,0 +1,132 @@
+{
+  "meta": {
+    "head": "920f15f5911a1f1bb853f70e8c00f44933b2c1e6",
+    "incumbent": "planning-robust-evolution-70",
+    "incumbent_sha256": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "seed": 31747000,
+    "fit_boards_per_regime": 144,
+    "ordinary_held_boards": 108,
+    "strict_held_boards": 48,
+    "source_sha256": "56ea1816ecf56d15050825e73720c252ba766e43290ad284a7edd5428c548114",
+    "shared_actor_sha256": "58aa66e2cdc43977d27785d387f5b8e549f7b9bbb137dee44d82d27c7405ff65",
+    "policy_sha256": "596472669244103d65c3213f1897c6bae348da0b6746716e0e08bc16ac21cab9",
+    "simulator_sha256": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54"
+  },
+  "outcome": {
+    "ordinary": {
+      "arms": {
+        "candidate": {
+          "games": 432,
+          "wins": 190,
+          "eligible": 432,
+          "changes": 151,
+          "by_family": {
+            "first": 76,
+            "return": 75
+          },
+          "offered_by_family": {
+            "first": 648,
+            "return": 648
+          }
+        },
+        "explore": {
+          "games": 432,
+          "wins": 190,
+          "eligible": 432,
+          "changes": 151,
+          "by_family": {
+            "first": 76,
+            "return": 75
+          },
+          "offered_by_family": {
+            "first": 648,
+            "return": 648
+          }
+        },
+        "incumbent": {
+          "games": 432,
+          "wins": 190,
+          "eligible": 0,
+          "changes": 0,
+          "by_family": {},
+          "offered_by_family": {}
+        }
+      },
+      "vs_incumbent": {
+        "gain": 0.0,
+        "ci95": [
+          -0.035891214813601996,
+          0.035891214813601996
+        ]
+      },
+      "vs_untrained_exploration": {
+        "gain": 0.0,
+        "ci95": [
+          -0.0064462524767048435,
+          0.0064462524767048435
+        ]
+      }
+    },
+    "strict": {
+      "arms": {
+        "candidate": {
+          "games": 192,
+          "wins": 63,
+          "eligible": 192,
+          "changes": 56,
+          "by_family": {
+            "first": 29,
+            "return": 27
+          },
+          "offered_by_family": {
+            "first": 288,
+            "return": 288
+          }
+        },
+        "explore": {
+          "games": 192,
+          "wins": 63,
+          "eligible": 192,
+          "changes": 56,
+          "by_family": {
+            "first": 29,
+            "return": 27
+          },
+          "offered_by_family": {
+            "first": 288,
+            "return": 288
+          }
+        },
+        "incumbent": {
+          "games": 192,
+          "wins": 63,
+          "eligible": 0,
+          "changes": 0,
+          "by_family": {},
+          "offered_by_family": {}
+        }
+      },
+      "vs_incumbent": {
+        "gain": 0.0,
+        "ci95": [
+          -0.04613616910072595,
+          0.04613616910072595
+        ]
+      },
+      "vs_untrained_exploration": {
+        "gain": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "training_games": 1152,
+  "held_games": 1872,
+  "training_choices": 1152,
+  "training_deviations": 390,
+  "raw_sha256": "a115df03ba08264ac346b1cf53e449161a1163a624842609c89ab9ee0566800c",
+  "model_sha256": "d68be1286d256c3de08c167e2a9fdaff7e85ae81c3bcd858849d34f658cb25b8"
+}
