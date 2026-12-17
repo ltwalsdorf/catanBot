@@ -1,0 +1,402 @@
+{
+  "diagnostics": {
+    "ordinary/incoming/2": {
+      "positions": 94,
+      "distinct_boards": 24,
+      "pairs": 752,
+      "anchor_wins": 264,
+      "alternative_wins": 273,
+      "anchor_accept_events": 320,
+      "alternative_accept_events": 40,
+      "anchor_confirmed": 320,
+      "alternative_confirmed": 40,
+      "alternative_exact": 40,
+      "net_card_delta": -96,
+      "near_build_delta": 32,
+      "terminal_delta_halves": [
+        0.03723404255319149,
+        -0.013297872340425532
+      ]
+    },
+    "ordinary/incoming/3": {
+      "positions": 84,
+      "distinct_boards": 24,
+      "pairs": 672,
+      "anchor_wins": 242,
+      "alternative_wins": 241,
+      "anchor_accept_events": 296,
+      "alternative_accept_events": 8,
+      "anchor_confirmed": 296,
+      "alternative_confirmed": 8,
+      "alternative_exact": 8,
+      "net_card_delta": -120,
+      "near_build_delta": 27,
+      "terminal_delta_halves": [
+        0.026785714285714284,
+        -0.02976190476190476
+      ]
+    },
+    "ordinary/outgoing/0": {
+      "positions": 95,
+      "distinct_boards": 24,
+      "pairs": 760,
+      "anchor_wins": 300,
+      "alternative_wins": 289,
+      "anchor_accept_events": 144,
+      "alternative_accept_events": 0,
+      "anchor_confirmed": 144,
+      "alternative_confirmed": 0,
+      "alternative_exact": 0,
+      "net_card_delta": -72,
+      "near_build_delta": -88,
+      "terminal_delta_halves": [
+        -0.018421052631578946,
+        -0.010526315789473684
+      ]
+    },
+    "strict/incoming/2": {
+      "positions": 94,
+      "distinct_boards": 24,
+      "pairs": 752,
+      "anchor_wins": 315,
+      "alternative_wins": 308,
+      "anchor_accept_events": 184,
+      "alternative_accept_events": 0,
+      "anchor_confirmed": 184,
+      "alternative_confirmed": 0,
+      "alternative_exact": 0,
+      "net_card_delta": 0,
+      "near_build_delta": -12,
+      "terminal_delta_halves": [
+        -0.005319148936170213,
+        -0.013297872340425532
+      ]
+    },
+    "strict/incoming/3": {
+      "positions": 88,
+      "distinct_boards": 24,
+      "pairs": 704,
+      "anchor_wins": 301,
+      "alternative_wins": 293,
+      "anchor_accept_events": 184,
+      "alternative_accept_events": 0,
+      "anchor_confirmed": 184,
+      "alternative_confirmed": 0,
+      "alternative_exact": 0,
+      "net_card_delta": 0,
+      "near_build_delta": -12,
+      "terminal_delta_halves": [
+        -0.008522727272727272,
+        -0.014204545454545454
+      ]
+    },
+    "strict/outgoing/0": {
+      "positions": 96,
+      "distinct_boards": 24,
+      "pairs": 768,
+      "anchor_wins": 311,
+      "alternative_wins": 296,
+      "anchor_accept_events": 104,
+      "alternative_accept_events": 0,
+      "anchor_confirmed": 104,
+      "alternative_confirmed": 0,
+      "alternative_exact": 0,
+      "net_card_delta": 0,
+      "near_build_delta": -56,
+      "terminal_delta_halves": [
+        -0.0078125,
+        -0.03125
+      ]
+    }
+  },
+  "scheduled_stage_coverage": {
+    "ordinary/0/0": [
+      8,
+      16,
+      24,
+      32
+    ],
+    "ordinary/0/1": [
+      8,
+      16,
+      24,
+      32
+    ],
+    "ordinary/0/2": [
+      8,
+      16,
+      24,
+      32
+    ],
+    "ordinary/0/3": [
+      8,
+      16,
+      24,
+      32
+    ],
+    "ordinary/0/4": [
+      8,
+      16,
+      24,
+      32
+    ],
+    "ordinary/0/5": [
+      8,
+      16,
+      24,
+      32
+    ],
+    "ordinary/1/0": [
+      8,
+      16,
+      24,
+      32
+    ],
+    "ordinary/1/1": [
+      8,
+      16,
+      24,
+      32
+    ],
+    "ordinary/1/2": [
+      8,
+      16,
+      24,
+      32
+    ],
+    "ordinary/1/3": [
+      8,
+      16,
+      24,
+      32
+    ],
+    "ordinary/1/4": [
+      8,
+      16,
+      24,
+      32
+    ],
+    "ordinary/1/5": [
+      8,
+      16,
+      24,
+      32
+    ],
+    "ordinary/2/0": [
+      8,
+      16,
+      24,
+      32
+    ],
+    "ordinary/2/1": [
+      8,
+      16,
+      24,
+      32
+    ],
+    "ordinary/2/2": [
+      8,
+      16,
+      24,
+      32
+    ],
+    "ordinary/2/3": [
+      8,
+      16,
+      24,
+      32
+    ],
+    "ordinary/2/4": [
+      8,
+      16,
+      24,
+      32
+    ],
+    "ordinary/2/5": [
+      8,
+      16,
+      24,
+      32
+    ],
+    "ordinary/3/0": [
+      8,
+      16,
+      24,
+      32
+    ],
+    "ordinary/3/1": [
+      8,
+      16,
+      24,
+      32
+    ],
+    "ordinary/3/2": [
+      8,
+      16,
+      24,
+      32
+    ],
+    "ordinary/3/3": [
+      8,
+      16,
+      24,
+      32
+    ],
+    "ordinary/3/4": [
+      8,
+      16,
+      24,
+      32
+    ],
+    "ordinary/3/5": [
+      8,
+      16,
+      24,
+      32
+    ],
+    "strict/0/0": [
+      8,
+      16,
+      24,
+      32
+    ],
+    "strict/0/1": [
+      8,
+      16,
+      24,
+      32
+    ],
+    "strict/0/2": [
+      8,
+      16,
+      24,
+      32
+    ],
+    "strict/0/3": [
+      8,
+      16,
+      24,
+      32
+    ],
+    "strict/0/4": [
+      8,
+      16,
+      24,
+      32
+    ],
+    "strict/0/5": [
+      8,
+      16,
+      24,
+      32
+    ],
+    "strict/1/0": [
+      8,
+      16,
+      24,
+      32
+    ],
+    "strict/1/1": [
+      8,
+      16,
+      24,
+      32
+    ],
+    "strict/1/2": [
+      8,
+      16,
+      24,
+      32
+    ],
+    "strict/1/3": [
+      8,
+      16,
+      24,
+      32
+    ],
+    "strict/1/4": [
+      8,
+      16,
+      24,
+      32
+    ],
+    "strict/1/5": [
+      8,
+      16,
+      24,
+      32
+    ],
+    "strict/2/0": [
+      8,
+      16,
+      24,
+      32
+    ],
+    "strict/2/1": [
+      8,
+      16,
+      24,
+      32
+    ],
+    "strict/2/2": [
+      8,
+      16,
+      24,
+      32
+    ],
+    "strict/2/3": [
+      8,
+      16,
+      24,
+      32
+    ],
+    "strict/2/4": [
+      8,
+      16,
+      24,
+      32
+    ],
+    "strict/2/5": [
+      8,
+      16,
+      24,
+      32
+    ],
+    "strict/3/0": [
+      8,
+      16,
+      24,
+      32
+    ],
+    "strict/3/1": [
+      8,
+      16,
+      24,
+      32
+    ],
+    "strict/3/2": [
+      8,
+      16,
+      24,
+      32
+    ],
+    "strict/3/3": [
+      8,
+      16,
+      24,
+      32
+    ],
+    "strict/3/4": [
+      8,
+      16,
+      24,
+      32
+    ],
+    "strict/3/5": [
+      8,
+      16,
+      24,
+      32
+    ]
+  }
+}
