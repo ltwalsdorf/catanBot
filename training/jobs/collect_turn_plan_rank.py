@@ -58,13 +58,24 @@ def menu(g,b,v,family):
     return first,second,vector
 
 
-def replay(sim,seat,actions,key):
+def set_trading_regime(sim,seat,strict):
+    # Reuse the same underlying bots (and their observation state). Existing
+    # bound observers still feed those same objects through the wrapper.
+    for i,bot in enumerate(sim.bots):
+        if i!=seat:
+            base=bot.bot if isinstance(bot,core.Conservative) else bot
+            sim.bots[i]=core.Conservative(base) if strict else base
+
+
+def replay(sim,seat,actions,key,strict=None):
     memo={}
     for bot in sim.bots:
         model=getattr(getattr(bot,"bot",bot),"model",None)
         if model is not None:
             memo[id(model)]=model
     sim=deepcopy(sim,memo)
+    if strict is not None:
+        set_trading_regime(sim,seat,strict)
     g=sim.game
     g.dice=dice(key)
     start=g.turn

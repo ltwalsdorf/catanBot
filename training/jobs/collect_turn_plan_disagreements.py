@@ -12,6 +12,7 @@ from subprocess import check_output
 from collect_turn_plan_rank import init, replay, POINT, TAPES
 from fit_dense_value import CONTROL, PIN
 from run import Simulation
+from simulator import Action
 import train_discard_horizon as core
 from train_planning_v2 import save
 import validate_strong as standard
@@ -92,7 +93,7 @@ def nominate(sim,b,v,anchor,family,counts):
 
 
 def job(j):
-    seed,i,seat,strict=j
+    seed,i,seat,strict,matched=j
     order=i%6
     family=FAMILIES[(i//6+seat+order)%4]
     minimum=(8,16,24,32)[(i//6+seat)%4]
@@ -125,6 +126,16 @@ def job(j):
                 if any(z["second"]!=(natural.kind,natural.args) for z in arms["first_only"]["labels"]):
                     raise ValueError("Disagreement snapshot did not match terminal replay")
                 row["position"]=dict(turn=v.turn,features=x,arms=arms)
+                if matched:
+                    flipped={}
+                    for name,arm in arms.items():
+                        first_moves=tuple(Action(k,args) for k,args in arm["plan"])
+                        if (not strict,first_moves) not in cache:
+                            cache[not strict,first_moves]=[replay(sim,seat,first_moves,k,strict=not strict) for k in keys]
+                        flipped[name]=dict(plan=arm["plan"],labels=cache[not strict,first_moves])
+                    if any(z["second"]!=(natural.kind,natural.args) for z in flipped["first_only"]["labels"]):
+                        raise ValueError("Immediate focal natural move changed across regimes")
+                    row["position"]["flipped"]=flipped
         sim.advance(a)
     raise RuntimeError("Incomplete source")
 
@@ -133,6 +144,8 @@ def main():
     p=ArgumentParser(description=__doc__)
     p.add_argument("--output",type=Path,required=True)
     p.add_argument("--workers",type=int,default=7)
+    p.add_argument("--seed",type=int,default=SEED)
+    p.add_argument("--matched",action="store_true")
     a=p.parse_args()
     d=Path("docs")
     ids={r["id"]:r for r in json.loads((d/"bots.json").read_bytes())}
@@ -140,7 +153,8 @@ def main():
     graph=(d/ids["graph-imitation"]["path"]).read_bytes()
     if sha256(champ).hexdigest()!=PIN:
         raise ValueError("Unexpected incumbent")
-    jobs=[(SEED+1000*int(strict)+i,i,s,strict) for strict in (False,True) for i in range(48) for s in range(4)]
+    jobs=([(a.seed+i,i,s,bool((i//6+i%6)%2),True) for i in range(48) for s in range(4)] if a.matched else
+          [(a.seed+1000*int(strict)+i,i,s,strict,False) for strict in (False,True) for i in range(48) for s in range(4)])
     rows=[]
     with ProcessPoolExecutor(a.workers,initializer=init,initargs=(str(d/"runtime"),json.loads(champ),graph)) as ex:
         for row in ex.map(job,jobs,chunksize=1):
@@ -156,7 +170,7 @@ def main():
         counts=groups.setdefault(k,Counter())
         counts.update(r["counts"])
         counts.update(dict(scheduled=1,realized=int(r["position"] is not None)))
-    report=dict(seed=SEED,design="disagreement-v1",tapes=TAPES,features=COMPACT,groups=groups,
+    report=dict(seed=a.seed,design="matched-regimes-v1" if a.matched else "disagreement-v1",tapes=TAPES,features=COMPACT,groups=groups,
                 source_games=len(rows),champion_sha256=PIN,graph_sha256=sha256(graph).hexdigest(),
                 head=check_output(["git","rev-parse","HEAD"],text=True).strip(),
                 simulator_sha256=sha256(Path("simulator.py").read_bytes()).hexdigest(),
