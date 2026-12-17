@@ -1,0 +1,425 @@
+{
+  "meta": {
+    "seed": 34447000,
+    "boards": 60,
+    "tapes": 6,
+    "champion_sha256": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator_sha256": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "source_sha256": "74c14e78c7537684e09c448c7fe96b09c7db7894dc993f28599a471d588d4482",
+    "base": "f798a2cc44272865269fb4bc181ae75d7c893f4c"
+  },
+  "gate": {
+    "counts": {
+      "fit": {
+        "False": {
+          "first": 216,
+          "runner": 44,
+          "later": 133
+        },
+        "True": {
+          "first": 224,
+          "runner": 40,
+          "later": 129
+        }
+      },
+      "hold": {
+        "False": {
+          "first": 219,
+          "runner": 46,
+          "later": 138
+        },
+        "True": {
+          "first": 218,
+          "runner": 38,
+          "later": 132
+        }
+      }
+    },
+    "fit_blocks": {
+      "runner": {
+        "False": [
+          "close:expand:bank>end",
+          "close:expand:road>bank",
+          "close:expand:road>end",
+          "close:reserve:bank>buy",
+          "close:reserve:bank>end",
+          "trailing:expand:road>end",
+          "trailing:reserve:bank>end",
+          "trailing:reserve:road>end"
+        ],
+        "True": [
+          "close:expand:bank>road",
+          "close:expand:road>end",
+          "close:reserve:bank>buy",
+          "close:reserve:bank>end",
+          "close:reserve:bank>road",
+          "close:reserve:road>end",
+          "trailing:expand:bank>end",
+          "trailing:expand:road>end",
+          "trailing:reserve:bank>end"
+        ]
+      },
+      "later": {
+        "False": [
+          "close:expand:bank>buy",
+          "close:expand:bank>end",
+          "close:expand:bank>road",
+          "close:expand:buy>end",
+          "close:expand:end>bank",
+          "close:expand:end>road",
+          "close:expand:road>bank",
+          "close:expand:road>end",
+          "close:reserve:bank>buy",
+          "close:reserve:bank>end",
+          "close:reserve:buy>bank",
+          "close:reserve:buy>end",
+          "close:reserve:end>bank",
+          "close:reserve:road>bank",
+          "close:reserve:road>end",
+          "trailing:expand:bank>buy",
+          "trailing:expand:bank>end",
+          "trailing:expand:buy>end",
+          "trailing:expand:end>bank",
+          "trailing:expand:road>bank",
+          "trailing:expand:road>end",
+          "trailing:reserve:bank>buy",
+          "trailing:reserve:bank>end",
+          "trailing:reserve:buy>end",
+          "trailing:reserve:end>bank",
+          "trailing:reserve:road>bank",
+          "trailing:reserve:road>end"
+        ],
+        "True": [
+          "close:expand:bank>buy",
+          "close:expand:bank>end",
+          "close:expand:bank>road",
+          "close:expand:buy>end",
+          "close:expand:end>bank",
+          "close:expand:end>road",
+          "close:expand:road>bank",
+          "close:expand:road>end",
+          "close:reserve:bank>buy",
+          "close:reserve:bank>end",
+          "close:reserve:buy>bank",
+          "close:reserve:buy>end",
+          "close:reserve:end>bank",
+          "close:reserve:end>road",
+          "close:reserve:road>bank",
+          "close:reserve:road>end",
+          "trailing:expand:bank>buy",
+          "trailing:expand:bank>end",
+          "trailing:expand:buy>end",
+          "trailing:expand:road>end",
+          "trailing:reserve:bank>buy",
+          "trailing:reserve:bank>end",
+          "trailing:reserve:buy>end",
+          "trailing:reserve:road>bank",
+          "trailing:reserve:road>end"
+        ]
+      }
+    },
+    "pairs": {
+      "runner": {
+        "fit": {
+          "False": {
+            "close:expand:bank>end": 2,
+            "close:expand:road>bank": 1,
+            "close:expand:road>end": 2,
+            "close:reserve:bank>buy": 2,
+            "close:reserve:bank>end": 2,
+            "trailing:expand:road>end": 1,
+            "trailing:reserve:bank>end": 1,
+            "trailing:reserve:road>end": 1
+          },
+          "True": {
+            "close:expand:bank>road": 2,
+            "close:expand:road>end": 2,
+            "close:reserve:bank>buy": 1,
+            "close:reserve:bank>end": 2,
+            "close:reserve:bank>road": 1,
+            "close:reserve:road>end": 1,
+            "trailing:expand:bank>end": 1,
+            "trailing:expand:road>end": 1,
+            "trailing:reserve:bank>end": 1
+          }
+        },
+        "hold": {
+          "False": {
+            "close:expand:bank>end": 1,
+            "close:expand:road>bank": 1,
+            "close:expand:road>end": 2,
+            "close:reserve:bank>buy": 1,
+            "close:reserve:bank>end": 1,
+            "trailing:expand:road>end": 1,
+            "trailing:reserve:bank>end": 1
+          },
+          "True": {
+            "close:expand:bank>road": 1,
+            "close:expand:road>end": 1,
+            "close:reserve:bank>buy": 1,
+            "close:reserve:bank>end": 1,
+            "close:reserve:bank>road": 1,
+            "close:reserve:road>end": 1,
+            "trailing:expand:bank>end": 1,
+            "trailing:expand:road>end": 1
+          }
+        }
+      },
+      "later": {
+        "fit": {
+          "False": {
+            "close:expand:bank>buy": 1,
+            "close:expand:bank>end": 1,
+            "close:expand:bank>road": 1,
+            "close:expand:buy>end": 1,
+            "close:expand:end>bank": 1,
+            "close:expand:end>road": 1,
+            "close:expand:road>bank": 1,
+            "close:expand:road>end": 1,
+            "close:reserve:bank>buy": 1,
+            "close:reserve:bank>end": 1,
+            "close:reserve:buy>bank": 1,
+            "close:reserve:buy>end": 1
+          },
+          "True": {
+            "close:expand:bank>buy": 1,
+            "close:expand:bank>end": 1,
+            "close:expand:bank>road": 1,
+            "close:expand:buy>end": 1,
+            "close:expand:end>road": 1,
+            "close:expand:road>bank": 1,
+            "close:expand:road>end": 1,
+            "close:reserve:bank>buy": 1,
+            "close:reserve:bank>end": 1,
+            "close:reserve:buy>bank": 1,
+            "close:reserve:buy>end": 1,
+            "close:reserve:end>bank": 1
+          }
+        },
+        "hold": {
+          "False": {
+            "close:expand:bank>buy": 1,
+            "close:expand:bank>end": 1,
+            "close:expand:bank>road": 1,
+            "close:expand:buy>end": 1,
+            "close:expand:end>bank": 1,
+            "close:expand:end>road": 1,
+            "close:expand:road>bank": 1,
+            "close:expand:road>end": 1
+          },
+          "True": {
+            "close:expand:bank>buy": 1,
+            "close:expand:bank>end": 1,
+            "close:expand:bank>road": 1,
+            "close:expand:buy>end": 1,
+            "close:expand:end>bank": 1,
+            "close:expand:end>road": 1,
+            "close:expand:road>bank": 1,
+            "close:expand:road>end": 1
+          }
+        }
+      }
+    }
+  },
+  "census_sha256": "61aa740ada3603cbcce51c669eb2431d61342df0e0caa5e4d5d6978e10eda0d9",
+  "diagnostics": {
+    "runner": {
+      "hold": {
+        "ordinary": {
+          "first": {
+            "edits": {
+              "compact": 2,
+              "context": 1
+            },
+            "halves": [
+              {
+                "n": 24,
+                "incumbent": 10,
+                "always": 10,
+                "compact": 10,
+                "context": 11
+              },
+              {
+                "n": 24,
+                "incumbent": 6,
+                "always": 10,
+                "compact": 8,
+                "context": 6
+              }
+            ]
+          },
+          "runner": {
+            "edits": {
+              "compact": 5,
+              "context": 4
+            },
+            "halves": [
+              {
+                "n": 24,
+                "incumbent": 8,
+                "always": 9,
+                "compact": 7,
+                "context": 7
+              },
+              {
+                "n": 24,
+                "incumbent": 8,
+                "always": 8,
+                "compact": 8,
+                "context": 8
+              }
+            ]
+          }
+        },
+        "strict": {
+          "first": {
+            "edits": {
+              "compact": 2,
+              "context": 2
+            },
+            "halves": [
+              {
+                "n": 24,
+                "incumbent": 11,
+                "always": 10,
+                "compact": 11,
+                "context": 11
+              },
+              {
+                "n": 24,
+                "incumbent": 9,
+                "always": 11,
+                "compact": 10,
+                "context": 10
+              }
+            ]
+          },
+          "runner": {
+            "edits": {
+              "compact": 1,
+              "context": 1
+            },
+            "halves": [
+              {
+                "n": 24,
+                "incumbent": 10,
+                "always": 8,
+                "compact": 10,
+                "context": 10
+              },
+              {
+                "n": 24,
+                "incumbent": 11,
+                "always": 10,
+                "compact": 11,
+                "context": 11
+              }
+            ]
+          }
+        }
+      },
+      "model_sha256": "6e98aa59333d6855c257117e87caa5a6817bc503ed0997eff55feca3ce558485",
+      "rollout_sha256": "57a058e7e8efa964532eced04213ff0d76f56dbc7bcfeda27d7b604466c2ae92"
+    },
+    "later": {
+      "hold": {
+        "ordinary": {
+          "first": {
+            "edits": {
+              "compact": 3,
+              "context": 3
+            },
+            "halves": [
+              {
+                "n": 24,
+                "incumbent": 11,
+                "always": 7,
+                "compact": 9,
+                "context": 9
+              },
+              {
+                "n": 24,
+                "incumbent": 10,
+                "always": 8,
+                "compact": 10,
+                "context": 10
+              }
+            ]
+          },
+          "later": {
+            "edits": {
+              "compact": 2,
+              "context": 2
+            },
+            "halves": [
+              {
+                "n": 24,
+                "incumbent": 13,
+                "always": 13,
+                "compact": 11,
+                "context": 11
+              },
+              {
+                "n": 24,
+                "incumbent": 16,
+                "always": 12,
+                "compact": 15,
+                "context": 15
+              }
+            ]
+          }
+        },
+        "strict": {
+          "first": {
+            "edits": {
+              "compact": 3,
+              "context": 1
+            },
+            "halves": [
+              {
+                "n": 24,
+                "incumbent": 6,
+                "always": 4,
+                "compact": 4,
+                "context": 6
+              },
+              {
+                "n": 24,
+                "incumbent": 5,
+                "always": 6,
+                "compact": 5,
+                "context": 6
+              }
+            ]
+          },
+          "later": {
+            "edits": {
+              "compact": 5,
+              "context": 5
+            },
+            "halves": [
+              {
+                "n": 24,
+                "incumbent": 9,
+                "always": 9,
+                "compact": 9,
+                "context": 9
+              },
+              {
+                "n": 24,
+                "incumbent": 5,
+                "always": 7,
+                "compact": 5,
+                "context": 5
+              }
+            ]
+          }
+        }
+      },
+      "model_sha256": "8eee65267522249544379511008c4e81744a5129e51f4fc0f66f67ecf84a70ba",
+      "rollout_sha256": "f637d5e38b0de317a308fcef602b9eb4dd7f1f937b5723f1024f930d54d9cd9a"
+    }
+  },
+  "diagnostic_pass": false
+}
