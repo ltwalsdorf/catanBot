@@ -1,0 +1,495 @@
+{
+  "labels_sha256": "1769c5817e1e1771e49b1113c5fe5492713c0a72f57ff058569235bce6bf6f30",
+  "choosers": {
+    "shallow": [
+      null,
+      2
+    ],
+    "deep": [
+      null,
+      8
+    ],
+    "budget_depth": [
+      2,
+      4
+    ],
+    "budget_breadth": [
+      4,
+      2
+    ]
+  },
+  "audit_tape_intervals": [
+    [
+      8,
+      12
+    ],
+    [
+      12,
+      16
+    ]
+  ],
+  "audit": {
+    "shallow": {
+      "ordinary/fit": {
+        "contexts": 56,
+        "boards": 18,
+        "edits": 19,
+        "compared_rollouts": 448,
+        "net_wins_by_half": [
+          -7,
+          0
+        ],
+        "net_vs_shallow_by_half": [
+          0,
+          0
+        ],
+        "lift_pp": -1.5625,
+        "paired_board_bootstrap_95": [
+          -4.30327868852459,
+          1.3392857142857142
+        ],
+        "switched_families": {
+          "settlement\u2192end": 3,
+          "city\u2192city": 3,
+          "buy\u2192end": 3,
+          "city\u2192end": 1,
+          "city\u2192bank": 1,
+          "settlement\u2192settlement": 1,
+          "settlement\u2192road": 2,
+          "settlement\u2192buy": 1,
+          "end\u2192bank": 1,
+          "road\u2192bank": 1,
+          "bank\u2192end": 2
+        }
+      },
+      "ordinary/hold": {
+        "contexts": 16,
+        "boards": 6,
+        "edits": 3,
+        "compared_rollouts": 128,
+        "net_wins_by_half": [
+          -2,
+          2
+        ],
+        "net_vs_shallow_by_half": [
+          0,
+          0
+        ],
+        "lift_pp": 0.0,
+        "paired_board_bootstrap_95": [
+          -2.0833333333333335,
+          2.5
+        ],
+        "switched_families": {
+          "settlement\u2192settlement": 1,
+          "city\u2192end": 1,
+          "settlement\u2192bank": 1
+        }
+      },
+      "strict/fit": {
+        "contexts": 54,
+        "boards": 18,
+        "edits": 21,
+        "compared_rollouts": 432,
+        "net_wins_by_half": [
+          -6,
+          -4
+        ],
+        "net_vs_shallow_by_half": [
+          0,
+          0
+        ],
+        "lift_pp": -2.314814814814815,
+        "paired_board_bootstrap_95": [
+          -5.803571428571429,
+          0.9090909090909091
+        ],
+        "switched_families": {
+          "road\u2192end": 3,
+          "city\u2192city": 2,
+          "settlement\u2192end": 4,
+          "end\u2192bank": 2,
+          "settlement\u2192road": 2,
+          "settlement\u2192buy": 1,
+          "buy\u2192end": 3,
+          "settlement\u2192settlement": 2,
+          "city\u2192road": 1,
+          "city\u2192end": 1
+        }
+      },
+      "strict/hold": {
+        "contexts": 21,
+        "boards": 6,
+        "edits": 7,
+        "compared_rollouts": 168,
+        "net_wins_by_half": [
+          -2,
+          3
+        ],
+        "net_vs_shallow_by_half": [
+          0,
+          0
+        ],
+        "lift_pp": 0.5952380952380952,
+        "paired_board_bootstrap_95": [
+          -4.166666666666667,
+          6.25
+        ],
+        "switched_families": {
+          "city\u2192end": 2,
+          "city\u2192city": 1,
+          "settlement\u2192buy": 3,
+          "city\u2192buy": 1
+        }
+      }
+    },
+    "deep": {
+      "ordinary/fit": {
+        "contexts": 56,
+        "boards": 18,
+        "edits": 27,
+        "compared_rollouts": 448,
+        "net_wins_by_half": [
+          -6,
+          4
+        ],
+        "net_vs_shallow_by_half": [
+          1,
+          4
+        ],
+        "lift_pp": -0.44642857142857145,
+        "paired_board_bootstrap_95": [
+          -2.8225806451612905,
+          2.0089285714285716
+        ],
+        "switched_families": {
+          "settlement\u2192end": 5,
+          "city\u2192buy": 2,
+          "buy\u2192end": 4,
+          "bank\u2192end": 2,
+          "road\u2192end": 2,
+          "city\u2192city": 2,
+          "settlement\u2192settlement": 1,
+          "settlement\u2192road": 6,
+          "settlement\u2192buy": 2,
+          "end\u2192bank": 1
+        }
+      },
+      "ordinary/hold": {
+        "contexts": 16,
+        "boards": 6,
+        "edits": 8,
+        "compared_rollouts": 128,
+        "net_wins_by_half": [
+          -4,
+          5
+        ],
+        "net_vs_shallow_by_half": [
+          -2,
+          3
+        ],
+        "lift_pp": 0.78125,
+        "paired_board_bootstrap_95": [
+          -5.0,
+          7.5
+        ],
+        "switched_families": {
+          "settlement\u2192settlement": 1,
+          "road\u2192end": 1,
+          "settlement\u2192road": 2,
+          "bank\u2192end": 1,
+          "city\u2192end": 1,
+          "settlement\u2192bank": 1,
+          "city\u2192city": 1
+        }
+      },
+      "strict/fit": {
+        "contexts": 54,
+        "boards": 18,
+        "edits": 26,
+        "compared_rollouts": 432,
+        "net_wins_by_half": [
+          -2,
+          -10
+        ],
+        "net_vs_shallow_by_half": [
+          4,
+          -6
+        ],
+        "lift_pp": -2.7777777777777777,
+        "paired_board_bootstrap_95": [
+          -6.712962962962963,
+          0.7075471698113207
+        ],
+        "switched_families": {
+          "settlement\u2192end": 4,
+          "road\u2192end": 3,
+          "city\u2192city": 4,
+          "settlement\u2192road": 5,
+          "end\u2192bank": 1,
+          "settlement\u2192buy": 1,
+          "buy\u2192end": 4,
+          "city\u2192road": 1,
+          "city\u2192buy": 1,
+          "bank\u2192end": 1,
+          "settlement\u2192settlement": 1
+        }
+      },
+      "strict/hold": {
+        "contexts": 21,
+        "boards": 6,
+        "edits": 8,
+        "compared_rollouts": 168,
+        "net_wins_by_half": [
+          -1,
+          -1
+        ],
+        "net_vs_shallow_by_half": [
+          1,
+          -4
+        ],
+        "lift_pp": -1.1904761904761905,
+        "paired_board_bootstrap_95": [
+          -5.208333333333333,
+          2.272727272727273
+        ],
+        "switched_families": {
+          "city\u2192end": 1,
+          "city\u2192buy": 1,
+          "city\u2192city": 3,
+          "buy\u2192end": 1,
+          "settlement\u2192settlement": 1,
+          "settlement\u2192buy": 1
+        }
+      }
+    },
+    "budget_depth": {
+      "ordinary/fit": {
+        "contexts": 27,
+        "boards": 15,
+        "edits": 7,
+        "compared_rollouts": 216,
+        "net_wins_by_half": [
+          -3,
+          0
+        ],
+        "net_vs_shallow_by_half": [
+          2,
+          1
+        ],
+        "lift_pp": -1.3888888888888888,
+        "paired_board_bootstrap_95": [
+          -6.451612903225806,
+          3.125
+        ],
+        "switched_families": {
+          "city\u2192city": 4,
+          "settlement\u2192buy": 2,
+          "settlement\u2192settlement": 1
+        }
+      },
+      "ordinary/hold": {
+        "contexts": 6,
+        "boards": 5,
+        "edits": 1,
+        "compared_rollouts": 48,
+        "net_wins_by_half": [
+          0,
+          1
+        ],
+        "net_vs_shallow_by_half": [
+          2,
+          -1
+        ],
+        "lift_pp": 2.0833333333333335,
+        "paired_board_bootstrap_95": [
+          0.0,
+          7.5
+        ],
+        "switched_families": {
+          "settlement\u2192settlement": 1
+        }
+      },
+      "strict/fit": {
+        "contexts": 28,
+        "boards": 16,
+        "edits": 7,
+        "compared_rollouts": 224,
+        "net_wins_by_half": [
+          -5,
+          2
+        ],
+        "net_vs_shallow_by_half": [
+          3,
+          7
+        ],
+        "lift_pp": -1.3392857142857142,
+        "paired_board_bootstrap_95": [
+          -5.803571428571429,
+          3.7037037037037037
+        ],
+        "switched_families": {
+          "city\u2192city": 2,
+          "settlement\u2192settlement": 3,
+          "settlement\u2192buy": 1,
+          "settlement\u2192road": 1
+        }
+      },
+      "strict/hold": {
+        "contexts": 11,
+        "boards": 6,
+        "edits": 3,
+        "compared_rollouts": 88,
+        "net_wins_by_half": [
+          2,
+          0
+        ],
+        "net_vs_shallow_by_half": [
+          4,
+          -6
+        ],
+        "lift_pp": 2.272727272727273,
+        "paired_board_bootstrap_95": [
+          0.0,
+          4.166666666666667
+        ],
+        "switched_families": {
+          "city\u2192buy": 1,
+          "settlement\u2192settlement": 1,
+          "settlement\u2192buy": 1
+        }
+      }
+    },
+    "budget_breadth": {
+      "ordinary/fit": {
+        "contexts": 27,
+        "boards": 15,
+        "edits": 8,
+        "compared_rollouts": 216,
+        "net_wins_by_half": [
+          -3,
+          1
+        ],
+        "net_vs_shallow_by_half": [
+          2,
+          2
+        ],
+        "lift_pp": -0.9259259259259259,
+        "paired_board_bootstrap_95": [
+          -5.555555555555555,
+          3.0
+        ],
+        "switched_families": {
+          "settlement\u2192end": 3,
+          "city\u2192city": 3,
+          "settlement\u2192settlement": 1,
+          "settlement\u2192buy": 1
+        }
+      },
+      "ordinary/hold": {
+        "contexts": 6,
+        "boards": 5,
+        "edits": 2,
+        "compared_rollouts": 48,
+        "net_wins_by_half": [
+          -2,
+          2
+        ],
+        "net_vs_shallow_by_half": [
+          0,
+          0
+        ],
+        "lift_pp": 0.0,
+        "paired_board_bootstrap_95": [
+          -6.25,
+          6.25
+        ],
+        "switched_families": {
+          "settlement\u2192settlement": 1,
+          "settlement\u2192bank": 1
+        }
+      },
+      "strict/fit": {
+        "contexts": 28,
+        "boards": 16,
+        "edits": 13,
+        "compared_rollouts": 224,
+        "net_wins_by_half": [
+          -8,
+          -5
+        ],
+        "net_vs_shallow_by_half": [
+          0,
+          0
+        ],
+        "lift_pp": -5.803571428571429,
+        "paired_board_bootstrap_95": [
+          -11.25,
+          -0.5434782608695652
+        ],
+        "switched_families": {
+          "city\u2192city": 2,
+          "settlement\u2192road": 2,
+          "settlement\u2192buy": 1,
+          "settlement\u2192end": 3,
+          "settlement\u2192settlement": 2,
+          "city\u2192road": 1,
+          "buy\u2192end": 1,
+          "city\u2192end": 1
+        }
+      },
+      "strict/hold": {
+        "contexts": 11,
+        "boards": 6,
+        "edits": 5,
+        "compared_rollouts": 88,
+        "net_wins_by_half": [
+          -2,
+          6
+        ],
+        "net_vs_shallow_by_half": [
+          0,
+          0
+        ],
+        "lift_pp": 4.545454545454546,
+        "paired_board_bootstrap_95": [
+          -2.5,
+          12.5
+        ],
+        "switched_families": {
+          "settlement\u2192buy": 3,
+          "city\u2192end": 1,
+          "city\u2192buy": 1
+        }
+      }
+    }
+  },
+  "equal_budget_eight_branch_comparison": {
+    "ordinary/fit": {
+      "contexts": 27,
+      "disagreements": 4,
+      "net_depth_minus_breadth_half_1": 0,
+      "net_depth_minus_breadth_half_2": -1
+    },
+    "ordinary/hold": {
+      "contexts": 6,
+      "disagreements": 1,
+      "net_depth_minus_breadth_half_1": 2,
+      "net_depth_minus_breadth_half_2": -1
+    },
+    "strict/fit": {
+      "contexts": 28,
+      "disagreements": 9,
+      "net_depth_minus_breadth_half_1": 3,
+      "net_depth_minus_breadth_half_2": 7
+    },
+    "strict/hold": {
+      "contexts": 11,
+      "disagreements": 5,
+      "net_depth_minus_breadth_half_1": 4,
+      "net_depth_minus_breadth_half_2": -6
+    }
+  },
+  "teacher_gate": false,
+  "gate": "8 edits per held regime; positive both independent halves vs incumbent; nonnegative both vs shallow"
+}
