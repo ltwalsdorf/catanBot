@@ -1,0 +1,47 @@
+{
+  "fit_boards": 36,
+  "held_boards": 36,
+  "total_continuations": 1008,
+  "held_diagnostics": {
+    "ordinary": {
+      "rank_mse": 0.022756746435229028,
+      "neutral_mse": 0.022569444444444448,
+      "board_bootstrap_95_intervals": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          -0.06597222222222222,
+          0.08559782608695651
+        ]
+      ],
+      "interval_order": [
+        "frozen_ranker",
+        "always_expert"
+      ],
+      "conditional_on_disagreement": true
+    },
+    "strict": {
+      "rank_mse": 0.020165562417009092,
+      "neutral_mse": 0.021505376344086023,
+      "board_bootstrap_95_intervals": [
+        [
+          -0.015625,
+          0.016129032258064516
+        ],
+        [
+          -0.08333333333333333,
+          -0.005555555555555556
+        ]
+      ],
+      "interval_order": [
+        "frozen_ranker",
+        "always_expert"
+      ],
+      "conditional_on_disagreement": true
+    }
+  },
+  "has_goal_support": true,
+  "diagnostic_pass": false
+}

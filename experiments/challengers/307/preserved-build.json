@@ -1,0 +1,303 @@
+{
+  "meta": {
+    "champion": "planning-robust-evolution-70",
+    "champion_sha256": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator_sha256": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "source_sha256": "01e7aea21aa60a5c015471170cfff189f9d717022cdce650609f2010a8298eb9",
+    "base": "1ebba6ed46770c3f8ef2dcbd1dee9e2e884df152",
+    "seed": 32647000,
+    "fit": 36,
+    "hold": 36,
+    "tapes": 6
+  },
+  "fit": {
+    "ordinary": {
+      "scheduled": 144,
+      "opportunities": 85,
+      "positions": 18,
+      "support": {
+        "settlement->road": 2,
+        "city->road": 4,
+        "city->bank": 5,
+        "settlement->bank": 5,
+        "settlement->buy": 2
+      },
+      "halves": [
+        {
+          "n": 54,
+          "edits": 3,
+          "incumbent": 27,
+          "expert": 27,
+          "ranked": 28,
+          "rank_net": 1,
+          "expert_net": 0,
+          "early_points": [
+            82,
+            79
+          ],
+          "exact_site": [
+            54,
+            51
+          ],
+          "same_turn_both": [
+            27,
+            51
+          ]
+        },
+        {
+          "n": 54,
+          "edits": 3,
+          "incumbent": 29,
+          "expert": 22,
+          "ranked": 29,
+          "rank_net": 0,
+          "expert_net": -7,
+          "early_points": [
+            85,
+            83
+          ],
+          "exact_site": [
+            54,
+            51
+          ],
+          "same_turn_both": [
+            27,
+            51
+          ]
+        }
+      ],
+      "goal_support": {
+        "settlement": 9,
+        "city": 9
+      },
+      "slot_support": {
+        "road": 6,
+        "bank": 10,
+        "buy": 2
+      },
+      "scheduled_goals": {
+        "city": 72,
+        "settlement": 72
+      },
+      "nonpreserving_seen": 50
+    },
+    "strict": {
+      "scheduled": 144,
+      "opportunities": 70,
+      "positions": 19,
+      "support": {
+        "settlement->buy": 4,
+        "city->buy": 1,
+        "settlement->road": 4,
+        "settlement->bank": 3,
+        "city->bank": 7
+      },
+      "halves": [
+        {
+          "n": 57,
+          "edits": 6,
+          "incumbent": 20,
+          "expert": 17,
+          "ranked": 21,
+          "rank_net": 1,
+          "expert_net": -3,
+          "early_points": [
+            74,
+            68
+          ],
+          "exact_site": [
+            57,
+            57
+          ],
+          "same_turn_both": [
+            24,
+            57
+          ]
+        },
+        {
+          "n": 57,
+          "edits": 6,
+          "incumbent": 23,
+          "expert": 19,
+          "ranked": 23,
+          "rank_net": 0,
+          "expert_net": -4,
+          "early_points": [
+            77,
+            74
+          ],
+          "exact_site": [
+            57,
+            57
+          ],
+          "same_turn_both": [
+            24,
+            57
+          ]
+        }
+      ],
+      "goal_support": {
+        "settlement": 11,
+        "city": 8
+      },
+      "slot_support": {
+        "buy": 5,
+        "road": 4,
+        "bank": 10
+      },
+      "scheduled_goals": {
+        "city": 72,
+        "settlement": 72
+      },
+      "nonpreserving_seen": 43
+    }
+  },
+  "hold": {
+    "ordinary": {
+      "scheduled": 144,
+      "opportunities": 81,
+      "positions": 16,
+      "support": {
+        "settlement->road": 5,
+        "city->road": 3,
+        "settlement->bank": 4,
+        "city->bank": 2,
+        "settlement->buy": 1,
+        "city->buy": 1
+      },
+      "halves": [
+        {
+          "n": 48,
+          "edits": 2,
+          "incumbent": 24,
+          "expert": 24,
+          "ranked": 24,
+          "rank_net": 0,
+          "expert_net": 0,
+          "early_points": [
+            56,
+            57
+          ],
+          "exact_site": [
+            48,
+            48
+          ],
+          "same_turn_both": [
+            27,
+            48
+          ]
+        },
+        {
+          "n": 48,
+          "edits": 2,
+          "incumbent": 23,
+          "expert": 24,
+          "ranked": 23,
+          "rank_net": 0,
+          "expert_net": 1,
+          "early_points": [
+            59,
+            59
+          ],
+          "exact_site": [
+            48,
+            48
+          ],
+          "same_turn_both": [
+            27,
+            48
+          ]
+        }
+      ],
+      "goal_support": {
+        "settlement": 10,
+        "city": 6
+      },
+      "slot_support": {
+        "road": 8,
+        "bank": 6,
+        "buy": 2
+      },
+      "scheduled_goals": {
+        "city": 72,
+        "settlement": 72
+      },
+      "nonpreserving_seen": 45
+    },
+    "strict": {
+      "scheduled": 144,
+      "opportunities": 85,
+      "positions": 31,
+      "support": {
+        "city->road": 7,
+        "settlement->road": 5,
+        "city->bank": 5,
+        "settlement->bank": 10,
+        "settlement->buy": 4
+      },
+      "halves": [
+        {
+          "n": 93,
+          "edits": 7,
+          "incumbent": 43,
+          "expert": 38,
+          "ranked": 43,
+          "rank_net": 0,
+          "expert_net": -5,
+          "early_points": [
+            131,
+            121
+          ],
+          "exact_site": [
+            93,
+            90
+          ],
+          "same_turn_both": [
+            45,
+            90
+          ]
+        },
+        {
+          "n": 93,
+          "edits": 7,
+          "incumbent": 45,
+          "expert": 42,
+          "ranked": 45,
+          "rank_net": 0,
+          "expert_net": -3,
+          "early_points": [
+            125,
+            113
+          ],
+          "exact_site": [
+            93,
+            90
+          ],
+          "same_turn_both": [
+            45,
+            90
+          ]
+        }
+      ],
+      "goal_support": {
+        "city": 12,
+        "settlement": 19
+      },
+      "slot_support": {
+        "road": 12,
+        "bank": 15,
+        "buy": 4
+      },
+      "scheduled_goals": {
+        "city": 72,
+        "settlement": 72
+      },
+      "nonpreserving_seen": 47
+    }
+  },
+  "has_goal_support": true,
+  "pass_diagnostic": false,
+  "model_sha256": "8b3d96b07ec4e23ff64f9fb5b7a9b6458667dd8056720ce77bb364ac0b3faf41",
+  "raw_sha256": "2612245d6ececa161c7ef68154eee2d833c580ba57739a72ba8fd771fcc7f782"
+}
