@@ -1,0 +1,330 @@
+{
+  "board_disjoint": true,
+  "balanced": true,
+  "label_free_gate": true,
+  "terminal_branches": 1344,
+  "held_by_direction": {
+    "city>bank": {
+      "compact": {
+        "ordinary": {
+          "scheduled": 12,
+          "opportunities": 12,
+          "positions": 12,
+          "support": {
+            "city->bank": 12
+          },
+          "halves": [
+            {
+              "n": 36,
+              "edits": 2,
+              "incumbent": 17,
+              "expert": 15,
+              "ranked": 17,
+              "rank_net": 0,
+              "expert_net": -2
+            },
+            {
+              "n": 36,
+              "edits": 2,
+              "incumbent": 16,
+              "expert": 12,
+              "ranked": 16,
+              "rank_net": 0,
+              "expert_net": -4
+            }
+          ]
+        },
+        "strict": {
+          "scheduled": 12,
+          "opportunities": 12,
+          "positions": 12,
+          "support": {
+            "city->bank": 12
+          },
+          "halves": [
+            {
+              "n": 36,
+              "edits": 3,
+              "incumbent": 13,
+              "expert": 11,
+              "ranked": 11,
+              "rank_net": -2,
+              "expert_net": -2
+            },
+            {
+              "n": 36,
+              "edits": 3,
+              "incumbent": 15,
+              "expert": 13,
+              "ranked": 14,
+              "rank_net": -1,
+              "expert_net": -2
+            }
+          ]
+        }
+      },
+      "maritime": {
+        "ordinary": {
+          "scheduled": 12,
+          "opportunities": 12,
+          "positions": 12,
+          "support": {
+            "city->bank": 12
+          },
+          "halves": [
+            {
+              "n": 36,
+              "edits": 4,
+              "incumbent": 17,
+              "expert": 15,
+              "ranked": 15,
+              "rank_net": -2,
+              "expert_net": -2
+            },
+            {
+              "n": 36,
+              "edits": 4,
+              "incumbent": 16,
+              "expert": 12,
+              "ranked": 13,
+              "rank_net": -3,
+              "expert_net": -4
+            }
+          ]
+        },
+        "strict": {
+          "scheduled": 12,
+          "opportunities": 12,
+          "positions": 12,
+          "support": {
+            "city->bank": 12
+          },
+          "halves": [
+            {
+              "n": 36,
+              "edits": 3,
+              "incumbent": 13,
+              "expert": 11,
+              "ranked": 12,
+              "rank_net": -1,
+              "expert_net": -2
+            },
+            {
+              "n": 36,
+              "edits": 3,
+              "incumbent": 15,
+              "expert": 13,
+              "ranked": 16,
+              "rank_net": 1,
+              "expert_net": -2
+            }
+          ]
+        }
+      }
+    },
+    "settlement>bank": {
+      "compact": {
+        "ordinary": {
+          "scheduled": 12,
+          "opportunities": 12,
+          "positions": 12,
+          "support": {
+            "settlement->bank": 12
+          },
+          "halves": [
+            {
+              "n": 36,
+              "edits": 4,
+              "incumbent": 19,
+              "expert": 13,
+              "ranked": 18,
+              "rank_net": -1,
+              "expert_net": -6
+            },
+            {
+              "n": 36,
+              "edits": 4,
+              "incumbent": 20,
+              "expert": 17,
+              "ranked": 21,
+              "rank_net": 1,
+              "expert_net": -3
+            }
+          ]
+        },
+        "strict": {
+          "scheduled": 12,
+          "opportunities": 12,
+          "positions": 12,
+          "support": {
+            "settlement->bank": 12
+          },
+          "halves": [
+            {
+              "n": 36,
+              "edits": 5,
+              "incumbent": 12,
+              "expert": 12,
+              "ranked": 13,
+              "rank_net": 1,
+              "expert_net": 0
+            },
+            {
+              "n": 36,
+              "edits": 5,
+              "incumbent": 14,
+              "expert": 7,
+              "ranked": 14,
+              "rank_net": 0,
+              "expert_net": -7
+            }
+          ]
+        }
+      },
+      "maritime": {
+        "ordinary": {
+          "scheduled": 12,
+          "opportunities": 12,
+          "positions": 12,
+          "support": {
+            "settlement->bank": 12
+          },
+          "halves": [
+            {
+              "n": 36,
+              "edits": 3,
+              "incumbent": 19,
+              "expert": 13,
+              "ranked": 19,
+              "rank_net": 0,
+              "expert_net": -6
+            },
+            {
+              "n": 36,
+              "edits": 3,
+              "incumbent": 20,
+              "expert": 17,
+              "ranked": 22,
+              "rank_net": 2,
+              "expert_net": -3
+            }
+          ]
+        },
+        "strict": {
+          "scheduled": 12,
+          "opportunities": 12,
+          "positions": 12,
+          "support": {
+            "settlement->bank": 12
+          },
+          "halves": [
+            {
+              "n": 36,
+              "edits": 2,
+              "incumbent": 12,
+              "expert": 12,
+              "ranked": 10,
+              "rank_net": -2,
+              "expert_net": 0
+            },
+            {
+              "n": 36,
+              "edits": 2,
+              "incumbent": 14,
+              "expert": 7,
+              "ranked": 12,
+              "rank_net": -2,
+              "expert_net": -7
+            }
+          ]
+        }
+      }
+    }
+  },
+  "held_timing": {
+    "ordinary": {
+      "0": {
+        "positions": 12,
+        "futures": 72,
+        "any_same_turn": 24,
+        "original_same_turn": 6,
+        "any_by_next_own_turn": 40,
+        "original_by_next_own_turn": 26,
+        "next_own_started": 66
+      },
+      "1": {
+        "positions": 12,
+        "futures": 72,
+        "any_same_turn": 72,
+        "original_same_turn": 72,
+        "any_by_next_own_turn": 72,
+        "original_by_next_own_turn": 72,
+        "next_own_started": 56
+      }
+    },
+    "strict": {
+      "0": {
+        "positions": 18,
+        "futures": 108,
+        "any_same_turn": 24,
+        "original_same_turn": 12,
+        "any_by_next_own_turn": 51,
+        "original_by_next_own_turn": 36,
+        "next_own_started": 108
+      },
+      "1": {
+        "positions": 6,
+        "futures": 36,
+        "any_same_turn": 36,
+        "original_same_turn": 36,
+        "any_by_next_own_turn": 36,
+        "original_by_next_own_turn": 36,
+        "next_own_started": 36
+      }
+    }
+  },
+  "held_by_regime": {
+    "ordinary": {
+      "order": [
+        "maritime",
+        "compact",
+        "always_convert"
+      ],
+      "bootstrap_95": [
+        [
+          -0.08333333333333333,
+          0.03508771929824561
+        ],
+        [
+          -0.04,
+          0.038461538461538464
+        ],
+        [
+          -0.21244775339602925,
+          -0.00641025641025641
+        ]
+      ]
+    },
+    "strict": {
+      "order": [
+        "maritime",
+        "compact",
+        "always_convert"
+      ],
+      "bootstrap_95": [
+        [
+          -0.10555555555555556,
+          0.018518518518518517
+        ],
+        [
+          -0.075,
+          0.037037037037037035
+        ],
+        [
+          -0.1746031746031746,
+          0.022041062801932368
+        ]
+      ]
+    }
+  }
+}
