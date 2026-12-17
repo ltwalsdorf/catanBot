@@ -1,0 +1,13 @@
+# Challenger 285: near-term proposals with a terminal guard
+
+Freeze both coefficient vectors from Challenger 284. This experiment does not refit a head, reuse its held-out boards, or change the previous economic move menu. Eligible moves must predict at least +0.25 two-lap relative VP versus the incumbent's move, and at least −0.01 terminal win probability difference. Choose the largest eligible two-lap gain; break ties by menu order. If none qualifies, follow the incumbent. Domestic trades and certified wins remain untouched. Report a short-only comparator at the same threshold for diagnosis, not for promotion.
+
+Use a single new ordinary and trade-resistant source cohort at seed band 30447000, 24 independent board seeds per regime with all four seats. The collector uses 16 common IID dice tapes for the incumbent move and each legal alternative. All rows are out of sample for this experiment regardless of the collector's preassigned fold field. Each source game supplies at most one sampled position. Publish the frequency of actual reranks, their actions, and matched effect on two-lap position and eventual win, including two preassigned eight-tape halves. Source-regime summaries average over edited contexts, not over all games, and are not estimates of full-policy win lift.
+
+Proceed to the separate whole-game screen only if there are at least 12 distinct edited boards in each regime, and near-term effect is positive and terminal effect nonnegative in each half and regime. The 108-board screen, strict-trader diagnostic, 256-board champion mirror and 756-board strong holdout retain the existing incumbent, lineup pairing, seat/order balancing, and full-game release thresholds. No publication on a diagnostic alone.
+
+## Result
+
+The independent cohort completed 192 source games and 7,744 matched continuations across 165 realized decision menus. Neither frozen policy passed the near-term proposal threshold on any of the 118 economic menus (60 ordinary, 58 trade-resistant), so the audit cannot estimate an effect among edits. The other 47 menus were incoming trade contexts kept for the original collector's balanced design; neither policy changes those decisions. The terminal guard was never reached on the independent cohort. This rules out sufficient evidence for this frozen cutoff, not the existence of useful near-term moves.
+
+The frozen policy separately completed all 16 native Play smoke games with legal and private-state-safe requests. It made five reranks there, in a different lineup of simple bots, so the zero edit count on the audit is not evidence of a wiring failure. No formal champion screen was run. Robust Evolution 70 remains live. The full unit suite completed 1,044 tests with one skip.

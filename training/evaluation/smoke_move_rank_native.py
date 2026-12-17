@@ -21,14 +21,16 @@ def main():
     p.add_argument("--model",type=Path,required=True)
     p.add_argument("--output",type=Path,required=True)
     p.add_argument("--seed",type=int,default=30355300)
+    p.add_argument("--module",choices=("planning_move_rank_stratified","planning_move_rank_short_proposal"),
+                   default="planning_move_rank_stratified")
     a=p.parse_args()
     r=json.loads(a.report.read_text())
     cfg=r.get("candidate") or r["diagnostic_candidate"]
     copytree(a.pages/"runtime",a.stage/"runtime")
-    for name in ("planning_move_rank_stratified.py","planning_move_rank.py","planning_action_value.py"):
+    for name in sorted({"planning_move_rank_stratified.py","planning_move_rank.py","planning_action_value.py",a.module+".py"}):
         copy2(source(name),a.stage/"runtime"/name)
     browser=a.stage/"runtime/browser_game.py"
-    browser.write_text(browser.read_text().replace("from planning_winning_offer import policy","from planning_move_rank_stratified import policy"))
+    browser.write_text(browser.read_text().replace("from planning_winning_offer import policy",f"from {a.module} import policy"))
     a.model.write_text(json.dumps(cfg,sort_keys=True,separators=(",",":"))+"\n")
     assert a.model.stat().st_size<=8192
     sys.path.insert(0,str(a.stage/"runtime"))
@@ -50,7 +52,7 @@ def main():
         assert vars(candidate.policy)==cfg["parameters"]
         assert candidate.finish[-1]==cfg["commit_finish"]["budget"]
         assert candidate.max_pay==cfg["winning_offer"]["max_pay"]
-        assert type(candidate).__module__=="planning_move_rank_stratified"
+        assert type(candidate).__module__==a.module
         for k,component in (("snake",candidate.lookahead),("cards",candidate.cards),("counteroffer",candidate.deal),
                             ("monopoly",candidate.mono),("trade_premium",candidate.premium),("trade_defense",candidate.trade_defense)):
             assert vars(component)==cfg[k]
