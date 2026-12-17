@@ -1,0 +1,99 @@
+{
+  "meta": {
+    "model_sha256": "de706b1cc750828bd1c5b2322e660e472d7b35dc23b3119045923d3ba59792e7",
+    "seed": 32147000,
+    "head": "7fc343567c52e509ea126d32c612e348517ce806",
+    "ordinary": 108,
+    "strict": 48,
+    "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "source_sha256": "a643ca11542051aefa0168b43c36feb12242bf5f1b46520c85972d9e4a149b89",
+    "simulator_sha256": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54"
+  },
+  "raw_sha256": "de3cca21703b50324c6ec75e770842fe812ab29e6e5dfc351fc6751e6cdcb958",
+  "games": 1872,
+  "passed_initial_screen": false,
+  "outcomes": {
+    "ordinary": {
+      "arms": {
+        "incumbent": {
+          "games": 432,
+          "wins": 169,
+          "incomplete": 0,
+          "switch_turns": {}
+        },
+        "warm_switch": {
+          "games": 432,
+          "wins": 160,
+          "incomplete": 0,
+          "switch_turns": {
+            "12": 108,
+            "13": 108,
+            "14": 108,
+            "15": 108
+          }
+        },
+        "fixed_winning_offer": {
+          "games": 432,
+          "wins": 168,
+          "incomplete": 0,
+          "switch_turns": {}
+        }
+      },
+      "vs_incumbent": {
+        "gain": -0.020833333333333332,
+        "ci95": [
+          -0.052495524906506816,
+          0.010828858239840148
+        ]
+      },
+      "vs_fixed_winning_offer": {
+        "gain": -0.018518518518518517,
+        "ci95": [
+          -0.04990303312176108,
+          0.012865996084724045
+        ]
+      }
+    },
+    "strict": {
+      "arms": {
+        "incumbent": {
+          "games": 192,
+          "wins": 72,
+          "incomplete": 0,
+          "switch_turns": {}
+        },
+        "warm_switch": {
+          "games": 192,
+          "wins": 62,
+          "incomplete": 0,
+          "switch_turns": {
+            "12": 48,
+            "13": 48,
+            "14": 48,
+            "15": 48
+          }
+        },
+        "fixed_winning_offer": {
+          "games": 192,
+          "wins": 62,
+          "incomplete": 0,
+          "switch_turns": {}
+        }
+      },
+      "vs_incumbent": {
+        "gain": -0.052083333333333336,
+        "ci95": [
+          -0.12349510894644558,
+          0.019328442279778917
+        ]
+      },
+      "vs_fixed_winning_offer": {
+        "gain": 0.0,
+        "ci95": [
+          -0.058358150749190534,
+          0.058358150749190534
+        ]
+      }
+    }
+  }
+}
