@@ -1,0 +1,121 @@
+{
+  "meta": {
+    "seed": 34147000,
+    "boards": 72,
+    "tapes": 4,
+    "champion_sha256": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator_sha256": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "source_sha256": "aaf726c748b6b44a6c6f067a03fae803315828431cffd0162589311d3d09dfc4",
+    "base": "6081803bf1dafe43d9ec8b9df498f0b4dbca9205"
+  },
+  "gate": {
+    "fit_census": {
+      "bank>point": {
+        "ordinary": {
+          "positions": 13,
+          "boards": 12,
+          "varying_features": 11
+        },
+        "strict": {
+          "positions": 22,
+          "boards": 20,
+          "varying_features": 11
+        }
+      },
+      "road>settlement": {
+        "ordinary": {
+          "positions": 21,
+          "boards": 17,
+          "varying_features": 10
+        },
+        "strict": {
+          "positions": 12,
+          "boards": 12,
+          "varying_features": 9
+        }
+      }
+    },
+    "hold_census": {
+      "bank>point": {
+        "ordinary": {
+          "positions": 16,
+          "boards": 15,
+          "varying_features": 11
+        },
+        "strict": {
+          "positions": 25,
+          "boards": 21,
+          "varying_features": 11
+        }
+      },
+      "road>settlement": {
+        "ordinary": {
+          "positions": 21,
+          "boards": 19,
+          "varying_features": 10
+        },
+        "strict": {
+          "positions": 19,
+          "boards": 15,
+          "varying_features": 10
+        }
+      }
+    },
+    "directions": [
+      "bank>point",
+      "road>settlement"
+    ]
+  },
+  "census_sha256": "dd7e530bd787d9d7f9582639dbaa67520c5a189fb01c5ea34e56cb3bab76bdc2",
+  "labelled": true,
+  "diagnostic_pass": false,
+  "rollouts_sha256": "0e733795e3da9135426ce480a235b312c2560be6982d44bf71bf372fcb9cd5a3",
+  "model_sha256": "6e6dd3da8ffa8b6099b764f18983dad1737433bd9794476aef5359c9679cf376",
+  "hold": {
+    "ordinary": {
+      "counts": {
+        "windows": 24,
+        "edits": 1,
+        "incumbent": 44,
+        "first_only": 46,
+        "bundle": 47,
+        "learned": 44
+      },
+      "halves": [
+        {
+          "n": 48,
+          "incumbent": 20,
+          "learned": 20
+        },
+        {
+          "n": 48,
+          "incumbent": 24,
+          "learned": 24
+        }
+      ]
+    },
+    "strict": {
+      "counts": {
+        "windows": 24,
+        "edits": 0,
+        "incumbent": 50,
+        "first_only": 50,
+        "bundle": 44,
+        "learned": 50
+      },
+      "halves": [
+        {
+          "n": 48,
+          "incumbent": 23,
+          "learned": 23
+        },
+        {
+          "n": 48,
+          "incumbent": 27,
+          "learned": 27
+        }
+      ]
+    }
+  }
+}

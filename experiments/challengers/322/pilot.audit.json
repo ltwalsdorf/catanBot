@@ -1,0 +1,42 @@
+{
+  "board_disjoint": true,
+  "source_evidence": {
+    "fit": {
+      "ordinary": {
+        "possible:bank>point": 16,
+        "retained:bank>point": 4,
+        "stochastic_or_locked": 18,
+        "possible:road>settlement": 13,
+        "retained:road>settlement": 6,
+        "dedup:bank>point": 3
+      },
+      "strict": {
+        "dedup:bank>point": 1,
+        "possible:bank>point": 18,
+        "retained:bank>point": 7,
+        "stochastic_or_locked": 14,
+        "possible:road>settlement": 10,
+        "retained:road>settlement": 7
+      }
+    },
+    "hold": {
+      "ordinary": {
+        "possible:bank>point": 15,
+        "retained:bank>point": 8,
+        "possible:road>settlement": 13,
+        "stochastic_or_locked": 16,
+        "retained:road>settlement": 5,
+        "dedup:bank>point": 1
+      },
+      "strict": {
+        "dedup:bank>point": 4,
+        "possible:bank>point": 22,
+        "retained:bank>point": 6,
+        "stochastic_or_locked": 16,
+        "possible:road>settlement": 7,
+        "retained:road>settlement": 5
+      }
+    }
+  },
+  "terminal_branches": 0
+}

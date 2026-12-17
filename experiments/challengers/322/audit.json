@@ -1,0 +1,46 @@
+{
+  "board_disjoint": true,
+  "source_evidence": {
+    "fit": {
+      "ordinary": {
+        "possible:bank>point": 49,
+        "retained:bank>point": 13,
+        "stochastic_or_locked": 55,
+        "possible:road>settlement": 45,
+        "retained:road>settlement": 21,
+        "dedup:bank>point": 8,
+        "dedup:road>settlement": 1
+      },
+      "strict": {
+        "dedup:bank>point": 9,
+        "possible:bank>point": 62,
+        "retained:bank>point": 22,
+        "stochastic_or_locked": 52,
+        "possible:road>settlement": 30,
+        "retained:road>settlement": 12
+      }
+    },
+    "hold": {
+      "ordinary": {
+        "possible:bank>point": 48,
+        "retained:bank>point": 16,
+        "possible:road>settlement": 40,
+        "stochastic_or_locked": 50,
+        "retained:road>settlement": 21,
+        "dedup:bank>point": 4,
+        "dedup:road>settlement": 1
+      },
+      "strict": {
+        "dedup:bank>point": 9,
+        "possible:bank>point": 59,
+        "retained:bank>point": 25,
+        "stochastic_or_locked": 41,
+        "possible:road>settlement": 30,
+        "retained:road>settlement": 19,
+        "dedup:road>settlement": 1
+      }
+    }
+  },
+  "terminal_branches": 1260,
+  "expanded_without_replacing_pilot": true
+}

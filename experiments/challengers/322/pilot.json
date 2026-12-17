@@ -1,0 +1,70 @@
+{
+  "meta": {
+    "seed": 34147000,
+    "boards": 24,
+    "tapes": 4,
+    "champion_sha256": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator_sha256": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "source_sha256": "aaf726c748b6b44a6c6f067a03fae803315828431cffd0162589311d3d09dfc4",
+    "base": "6081803bf1dafe43d9ec8b9df498f0b4dbca9205"
+  },
+  "gate": {
+    "fit_census": {
+      "bank>point": {
+        "ordinary": {
+          "positions": 4,
+          "boards": 4,
+          "varying_features": 10
+        },
+        "strict": {
+          "positions": 7,
+          "boards": 6,
+          "varying_features": 11
+        }
+      },
+      "road>settlement": {
+        "ordinary": {
+          "positions": 6,
+          "boards": 5,
+          "varying_features": 9
+        },
+        "strict": {
+          "positions": 7,
+          "boards": 7,
+          "varying_features": 9
+        }
+      }
+    },
+    "hold_census": {
+      "bank>point": {
+        "ordinary": {
+          "positions": 8,
+          "boards": 7,
+          "varying_features": 11
+        },
+        "strict": {
+          "positions": 6,
+          "boards": 5,
+          "varying_features": 11
+        }
+      },
+      "road>settlement": {
+        "ordinary": {
+          "positions": 5,
+          "boards": 5,
+          "varying_features": 9
+        },
+        "strict": {
+          "positions": 5,
+          "boards": 5,
+          "varying_features": 8
+        }
+      }
+    },
+    "directions": []
+  },
+  "census_sha256": "1941cb6a10cb4b406ff51f7375e176de358f1f90c286f7870b77dfd2d6ab3d4b",
+  "labelled": false,
+  "diagnostic_pass": false
+}
