@@ -1,0 +1,183 @@
+{
+  "meta": {
+    "head": "6ce2301684f6535c0e794c45392a612fdf96b391",
+    "incumbent": "planning-robust-evolution-70",
+    "incumbent_sha256": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "seed": 31547000,
+    "fit_boards_per_regime": 72,
+    "ordinary_held_boards": 108,
+    "strict_held_boards": 48,
+    "source_sha256": "5b3b21129ef05469a63df92221ab6dcc358a10e63d5413eb4aefae953f0a9dd7",
+    "policy_sha256": "58aa66e2cdc43977d27785d387f5b8e549f7b9bbb137dee44d82d27c7405ff65",
+    "simulator_sha256": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54"
+  },
+  "outcome": {
+    "ordinary": {
+      "arms": {
+        "candidate": {
+          "games": 432,
+          "wins": 169,
+          "eligible": 3705,
+          "changes": 345,
+          "by_family": {
+            "city\u2192bank": 12,
+            "road\u2192end": 53,
+            "buy\u2192end": 58,
+            "settlement\u2192end": 11,
+            "bank\u2192end": 78,
+            "buy\u2192bank": 21,
+            "city\u2192road": 1,
+            "city\u2192end": 13,
+            "road\u2192bank": 13,
+            "end\u2192bank": 35,
+            "bank\u2192road": 7,
+            "settlement\u2192settlement": 4,
+            "city\u2192city": 3,
+            "city\u2192buy": 5,
+            "buy\u2192road": 3,
+            "end\u2192road": 11,
+            "settlement\u2192road": 8,
+            "settlement\u2192bank": 5,
+            "settlement\u2192buy": 2,
+            "bank\u2192buy": 2
+          }
+        },
+        "explore": {
+          "games": 432,
+          "wins": 166,
+          "eligible": 3727,
+          "changes": 367,
+          "by_family": {
+            "city\u2192bank": 11,
+            "road\u2192end": 63,
+            "bank\u2192end": 89,
+            "buy\u2192end": 68,
+            "settlement\u2192end": 14,
+            "buy\u2192bank": 18,
+            "city\u2192road": 1,
+            "city\u2192end": 16,
+            "settlement\u2192road": 10,
+            "road\u2192bank": 10,
+            "end\u2192bank": 27,
+            "bank\u2192road": 9,
+            "settlement\u2192settlement": 4,
+            "city\u2192city": 3,
+            "city\u2192buy": 5,
+            "buy\u2192road": 3,
+            "end\u2192road": 6,
+            "bank\u2192buy": 4,
+            "settlement\u2192buy": 3,
+            "settlement\u2192bank": 3
+          }
+        },
+        "incumbent": {
+          "games": 432,
+          "wins": 175,
+          "eligible": 0,
+          "changes": 0,
+          "by_family": {}
+        }
+      },
+      "vs_incumbent": {
+        "gain": -0.013888888888888888,
+        "ci95": [
+          -0.04469181468633816,
+          0.016914036908560384
+        ]
+      },
+      "vs_untrained_exploration": {
+        "gain": 0.006944444444444444,
+        "ci95": [
+          -0.009437578863616711,
+          0.0233264677525056
+        ]
+      }
+    },
+    "strict": {
+      "arms": {
+        "candidate": {
+          "games": 192,
+          "wins": 57,
+          "eligible": 1729,
+          "changes": 173,
+          "by_family": {
+            "city\u2192city": 4,
+            "road\u2192bank": 4,
+            "end\u2192bank": 16,
+            "buy\u2192end": 32,
+            "bank\u2192end": 49,
+            "road\u2192end": 19,
+            "settlement\u2192road": 5,
+            "city\u2192bank": 3,
+            "buy\u2192bank": 6,
+            "city\u2192end": 8,
+            "end\u2192road": 3,
+            "settlement\u2192buy": 7,
+            "city\u2192buy": 3,
+            "bank\u2192buy": 4,
+            "settlement\u2192bank": 3,
+            "city\u2192road": 2,
+            "bank\u2192road": 2,
+            "settlement\u2192settlement": 1,
+            "settlement\u2192end": 2
+          }
+        },
+        "explore": {
+          "games": 192,
+          "wins": 55,
+          "eligible": 1726,
+          "changes": 186,
+          "by_family": {
+            "city\u2192city": 4,
+            "road\u2192bank": 6,
+            "end\u2192bank": 17,
+            "buy\u2192end": 35,
+            "bank\u2192end": 52,
+            "road\u2192end": 22,
+            "settlement\u2192end": 3,
+            "city\u2192bank": 3,
+            "buy\u2192bank": 6,
+            "city\u2192end": 8,
+            "settlement\u2192buy": 8,
+            "end\u2192road": 2,
+            "settlement\u2192road": 4,
+            "city\u2192buy": 4,
+            "bank\u2192buy": 5,
+            "settlement\u2192bank": 3,
+            "city\u2192road": 2,
+            "bank\u2192road": 1,
+            "settlement\u2192settlement": 1
+          }
+        },
+        "incumbent": {
+          "games": 192,
+          "wins": 70,
+          "eligible": 0,
+          "changes": 0,
+          "by_family": {}
+        }
+      },
+      "vs_incumbent": {
+        "gain": -0.06770833333333333,
+        "ci95": [
+          -0.1176965762625119,
+          -0.017720090404154752
+        ]
+      },
+      "vs_untrained_exploration": {
+        "gain": 0.010416666666666666,
+        "ci95": [
+          -0.003865688455955786,
+          0.024699021789289118
+        ]
+      }
+    }
+  },
+  "training_games": 576,
+  "held_games": 1872,
+  "training_choices": 5222,
+  "training_deviations": 538,
+  "raw_sha256": "1b22dfe003267fb03f7c838c2e39157ab2d6e1374c0594b9c6f252e2343f671b",
+  "model_sha256": "dac06b5100d885e1d49ec6e28a52c3bdc2ade043ac52bccf3c53fc2e157c192b"
+}
