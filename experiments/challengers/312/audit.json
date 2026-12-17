@@ -1,0 +1,162 @@
+{
+  "board_disjoint": true,
+  "balanced": true,
+  "label_free_gate": true,
+  "directions": [
+    "buy>end",
+    "road>end"
+  ],
+  "total_continuations": 1344,
+  "held_by_direction": {
+    "buy>end": {
+      "ordinary": {
+        "scheduled": 12,
+        "opportunities": 12,
+        "positions": 12,
+        "support": {
+          "buy->end": 12
+        },
+        "halves": [
+          {
+            "n": 36,
+            "edits": 3,
+            "incumbent": 19,
+            "expert": 22,
+            "ranked": 23,
+            "rank_net": 4,
+            "expert_net": 3
+          },
+          {
+            "n": 36,
+            "edits": 3,
+            "incumbent": 15,
+            "expert": 22,
+            "ranked": 16,
+            "rank_net": 1,
+            "expert_net": 7
+          }
+        ]
+      },
+      "strict": {
+        "scheduled": 12,
+        "opportunities": 12,
+        "positions": 12,
+        "support": {
+          "buy->end": 12
+        },
+        "halves": [
+          {
+            "n": 36,
+            "edits": 2,
+            "incumbent": 8,
+            "expert": 7,
+            "ranked": 8,
+            "rank_net": 0,
+            "expert_net": -1
+          },
+          {
+            "n": 36,
+            "edits": 2,
+            "incumbent": 6,
+            "expert": 12,
+            "ranked": 6,
+            "rank_net": 0,
+            "expert_net": 6
+          }
+        ]
+      }
+    },
+    "road>end": {
+      "ordinary": {
+        "scheduled": 12,
+        "opportunities": 12,
+        "positions": 12,
+        "support": {
+          "road->end": 12
+        },
+        "halves": [
+          {
+            "n": 36,
+            "edits": 8,
+            "incumbent": 24,
+            "expert": 18,
+            "ranked": 18,
+            "rank_net": -6,
+            "expert_net": -6
+          },
+          {
+            "n": 36,
+            "edits": 8,
+            "incumbent": 21,
+            "expert": 23,
+            "ranked": 22,
+            "rank_net": 1,
+            "expert_net": 2
+          }
+        ]
+      },
+      "strict": {
+        "scheduled": 12,
+        "opportunities": 12,
+        "positions": 12,
+        "support": {
+          "road->end": 12
+        },
+        "halves": [
+          {
+            "n": 36,
+            "edits": 5,
+            "incumbent": 10,
+            "expert": 10,
+            "ranked": 11,
+            "rank_net": 1,
+            "expert_net": 0
+          },
+          {
+            "n": 36,
+            "edits": 5,
+            "incumbent": 8,
+            "expert": 10,
+            "ranked": 10,
+            "rank_net": 2,
+            "expert_net": 2
+          }
+        ]
+      }
+    }
+  },
+  "held_by_regime": {
+    "ordinary": {
+      "order": [
+        "frozen_ranker",
+        "always_alternate"
+      ],
+      "bootstrap_95": [
+        [
+          -0.05555555555555555,
+          0.05357142857142857
+        ],
+        [
+          -0.03547932330827067,
+          0.11904761904761904
+        ]
+      ]
+    },
+    "strict": {
+      "order": [
+        "frozen_ranker",
+        "always_alternate"
+      ],
+      "bootstrap_95": [
+        [
+          0.0,
+          0.046296296296296294
+        ],
+        [
+          -0.01282051282051282,
+          0.11403508771929824
+        ]
+      ]
+    }
+  }
+}
