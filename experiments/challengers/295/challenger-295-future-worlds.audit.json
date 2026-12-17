@@ -1,0 +1,193 @@
+{
+  "labels_sha256": "72f9b4eb9facfcd5b6b8b82b209301318cbf2f51b79bb06964ce0a196d9c2b87",
+  "groups": {
+    "ordinary/fit": {
+      "contexts": 63,
+      "boards": 18,
+      "audit_rollouts": 504,
+      "moves_changed_fixed": 17,
+      "moves_changed_varied": 25,
+      "teacher_disagreements": 29,
+      "varied_vs_anchor": [
+        1,
+        -7
+      ],
+      "fixed_vs_anchor": [
+        5,
+        -2
+      ],
+      "varied_vs_fixed": [
+        -4,
+        -5
+      ],
+      "pair_count": 157,
+      "varied_vs_fixed_board_ci_pp": [
+        -6.653225806451613,
+        2.425373134328358
+      ],
+      "pair_mse_per_context": {
+        "fixed": 0.0634093915343916,
+        "varied": 0.07283399470899476,
+        "neutral": 0.037781084656084644
+      },
+      "disagreements_by_family": {
+        "city\u2192buy": 1,
+        "city\u2192city": 1,
+        "settlement\u2192end": 3,
+        "bank\u2192road": 1,
+        "end\u2192city": 1,
+        "road\u2192end": 3,
+        "settlement\u2192buy": 3,
+        "city\u2192road": 1,
+        "end\u2192settlement": 1,
+        "city\u2192bank": 1,
+        "end\u2192buy": 1,
+        "settlement\u2192settlement": 2,
+        "bank\u2192end": 3,
+        "end\u2192road": 3,
+        "city\u2192end": 1,
+        "settlement\u2192road": 2,
+        "bank\u2192buy": 1
+      }
+    },
+    "ordinary/hold": {
+      "contexts": 19,
+      "boards": 6,
+      "audit_rollouts": 152,
+      "moves_changed_fixed": 6,
+      "moves_changed_varied": 7,
+      "teacher_disagreements": 9,
+      "varied_vs_anchor": [
+        -4,
+        0
+      ],
+      "fixed_vs_anchor": [
+        -4,
+        -3
+      ],
+      "varied_vs_fixed": [
+        0,
+        3
+      ],
+      "pair_count": 47,
+      "varied_vs_fixed_board_ci_pp": [
+        -9.722222222222221,
+        11.30952380952381
+      ],
+      "pair_mse_per_context": {
+        "fixed": 0.06770833333333337,
+        "varied": 0.043585526315789484,
+        "neutral": 0.033168859649122806
+      },
+      "disagreements_by_family": {
+        "city\u2192bank": 2,
+        "end\u2192city": 1,
+        "end\u2192settlement": 2,
+        "buy\u2192end": 1,
+        "settlement\u2192settlement": 1,
+        "city\u2192city": 1,
+        "settlement\u2192end": 1
+      }
+    },
+    "strict/fit": {
+      "contexts": 60,
+      "boards": 18,
+      "audit_rollouts": 480,
+      "moves_changed_fixed": 22,
+      "moves_changed_varied": 25,
+      "teacher_disagreements": 25,
+      "varied_vs_anchor": [
+        1,
+        0
+      ],
+      "fixed_vs_anchor": [
+        -2,
+        5
+      ],
+      "varied_vs_fixed": [
+        3,
+        -5
+      ],
+      "pair_count": 140,
+      "varied_vs_fixed_board_ci_pp": [
+        -3.125,
+        2.6315789473684212
+      ],
+      "pair_mse_per_context": {
+        "fixed": 0.05364583333333336,
+        "varied": 0.0620659722222223,
+        "neutral": 0.04713541666666667
+      },
+      "disagreements_by_family": {
+        "end\u2192buy": 4,
+        "end\u2192city": 1,
+        "road\u2192end": 2,
+        "city\u2192buy": 1,
+        "city\u2192road": 1,
+        "end\u2192bank": 2,
+        "city\u2192end": 2,
+        "end\u2192settlement": 2,
+        "settlement\u2192settlement": 1,
+        "settlement\u2192end": 1,
+        "road\u2192settlement": 1,
+        "settlement\u2192road": 1,
+        "end\u2192road": 1,
+        "buy\u2192end": 1,
+        "bank\u2192end": 2,
+        "city\u2192city": 1,
+        "bank\u2192buy": 1
+      }
+    },
+    "strict/hold": {
+      "contexts": 19,
+      "boards": 6,
+      "audit_rollouts": 152,
+      "moves_changed_fixed": 5,
+      "moves_changed_varied": 5,
+      "teacher_disagreements": 6,
+      "varied_vs_anchor": [
+        3,
+        -4
+      ],
+      "fixed_vs_anchor": [
+        2,
+        3
+      ],
+      "varied_vs_fixed": [
+        1,
+        -7
+      ],
+      "pair_count": 53,
+      "varied_vs_fixed_board_ci_pp": [
+        -8.928571428571429,
+        0.78125
+      ],
+      "pair_mse_per_context": {
+        "fixed": 0.05153508771929828,
+        "varied": 0.07182017543859649,
+        "neutral": 0.041666666666666685
+      },
+      "disagreements_by_family": {
+        "city\u2192city": 1,
+        "end\u2192buy": 1,
+        "settlement\u2192settlement": 1,
+        "city\u2192end": 1,
+        "buy\u2192city": 1,
+        "end\u2192city": 1
+      }
+    }
+  },
+  "teacher_gate": false,
+  "paired_fixed_and_varied_dice": true,
+  "audit_tape_intervals": [
+    [
+      16,
+      20
+    ],
+    [
+      20,
+      24
+    ]
+  ],
+  "gate": "at least eight teacher disagreements in each held regime; positive both audit halves versus anchor and fixed teacher"
+}
