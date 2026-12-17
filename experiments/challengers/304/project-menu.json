@@ -1,0 +1,193 @@
+{
+  "meta": {
+    "champion": "planning-robust-evolution-70",
+    "champion_sha256": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator_sha256": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "source_sha256": "51c148896152b3ebd4f1ae4e22baf0f430ac8bfd519e314d9d0b4ca00c8577b7",
+    "base": "efdab9140aba3a1cafcca65d62462de6e44ffeb3",
+    "seed": 32347000,
+    "fit": 36,
+    "hold": 18,
+    "tapes": 6
+  },
+  "fit": {
+    "ordinary": {
+      "scheduled": 144,
+      "opportunities": 731,
+      "positions": 62,
+      "support": {
+        "buy->bank": 18,
+        "bank->buy": 9,
+        "road->bank": 18,
+        "buy->road": 10,
+        "bank->road": 2,
+        "road->buy": 5
+      },
+      "halves": [
+        {
+          "n": 186,
+          "edits": 21,
+          "incumbent": 104,
+          "expert": 101,
+          "ranked": 105,
+          "rank_net": 1,
+          "expert_net": -3
+        },
+        {
+          "n": 186,
+          "edits": 21,
+          "incumbent": 95,
+          "expert": 86,
+          "ranked": 100,
+          "rank_net": 5,
+          "expert_net": -9
+        }
+      ],
+      "goal_support": {
+        "city": 20,
+        "buy": 29,
+        "settlement": 13
+      },
+      "selected_goal_support": {
+        "city": 48,
+        "settlement": 48,
+        "buy": 48
+      }
+    },
+    "strict": {
+      "scheduled": 144,
+      "opportunities": 727,
+      "positions": 48,
+      "support": {
+        "bank->road": 2,
+        "buy->road": 6,
+        "bank->buy": 12,
+        "buy->bank": 14,
+        "road->bank": 11,
+        "road->buy": 3
+      },
+      "halves": [
+        {
+          "n": 144,
+          "edits": 17,
+          "incumbent": 60,
+          "expert": 65,
+          "ranked": 66,
+          "rank_net": 6,
+          "expert_net": 5
+        },
+        {
+          "n": 144,
+          "edits": 17,
+          "incumbent": 59,
+          "expert": 66,
+          "ranked": 66,
+          "rank_net": 7,
+          "expert_net": 7
+        }
+      ],
+      "goal_support": {
+        "city": 17,
+        "buy": 21,
+        "settlement": 10
+      },
+      "selected_goal_support": {
+        "city": 48,
+        "settlement": 48,
+        "buy": 48
+      }
+    }
+  },
+  "hold": {
+    "ordinary": {
+      "scheduled": 72,
+      "opportunities": 389,
+      "positions": 26,
+      "support": {
+        "bank->buy": 7,
+        "buy->bank": 9,
+        "bank->road": 1,
+        "road->bank": 6,
+        "buy->road": 2,
+        "road->buy": 1
+      },
+      "halves": [
+        {
+          "n": 78,
+          "edits": 9,
+          "incumbent": 24,
+          "expert": 30,
+          "ranked": 28,
+          "rank_net": 4,
+          "expert_net": 6
+        },
+        {
+          "n": 78,
+          "edits": 9,
+          "incumbent": 27,
+          "expert": 38,
+          "ranked": 31,
+          "rank_net": 4,
+          "expert_net": 11
+        }
+      ],
+      "goal_support": {
+        "buy": 10,
+        "city": 9,
+        "settlement": 7
+      },
+      "selected_goal_support": {
+        "city": 24,
+        "settlement": 24,
+        "buy": 24
+      }
+    },
+    "strict": {
+      "scheduled": 72,
+      "opportunities": 338,
+      "positions": 21,
+      "support": {
+        "buy->bank": 8,
+        "road->bank": 5,
+        "road->buy": 3,
+        "buy->road": 1,
+        "bank->buy": 4
+      },
+      "halves": [
+        {
+          "n": 63,
+          "edits": 4,
+          "incumbent": 22,
+          "expert": 20,
+          "ranked": 21,
+          "rank_net": -1,
+          "expert_net": -2
+        },
+        {
+          "n": 63,
+          "edits": 4,
+          "incumbent": 24,
+          "expert": 23,
+          "ranked": 23,
+          "rank_net": -1,
+          "expert_net": -1
+        }
+      ],
+      "goal_support": {
+        "city": 5,
+        "buy": 10,
+        "settlement": 6
+      },
+      "selected_goal_support": {
+        "city": 24,
+        "settlement": 24,
+        "buy": 24
+      }
+    }
+  },
+  "has_goal_support": true,
+  "pass_diagnostic": false,
+  "model_sha256": "3f0683ad5139784d7351af08f08d23af43db56aae8ad488579d53b0a6995bd69",
+  "raw_sha256": "78c86eaf077109fe83b85ada44f3bced87e5db5e8847b6ea2749afd7e3d37575"
+}
