@@ -92,6 +92,7 @@ def main():
     for name in ("fit","data","output"):
         ap.add_argument("--"+name,type=Path,required=True)
     ap.add_argument("--workers",type=int,default=7)
+    ap.add_argument("--seed",type=int,default=SEED)
     a=ap.parse_args()
     fit=a.fit.read_bytes()
     if sha256(fit).hexdigest()!=FIT_PIN:
@@ -111,7 +112,7 @@ def main():
     graph=(d/i["graph-imitation"]["path"]).read_bytes()
     if sha256(champ).hexdigest()!=PIN:
         raise ValueError("Incumbent mismatch")
-    jobs=[(SEED+int(strict)*1000+i,i,s,strict)
+    jobs=[(a.seed+int(strict)*1000+i,i,s,strict)
           for strict in (False,True) for i in range(24) for s in range(4)]
     rows=[]
     with ProcessPoolExecutor(a.workers,initializer=init,initargs=(str(d/"runtime"),json.loads(champ),graph,model,cutoff)) as pool:
@@ -139,7 +140,7 @@ def main():
         and min(primary["tape_halves"])>0 and min(control["tape_halves"])>0
         and floor["cases"]>=16 and min(floor["tape_halves"])>=-.02)
     report=dict(cutoff=cutoff,source_games=len(rows),rollouts=sum(len(g["menu"]["arms"])*TAPES for g in rows if g["menu"]),
-        fit_sha256=FIT_PIN,dataset_sha256=sha256(z.read_bytes()).hexdigest(),tapes=TAPES,seed=SEED,
+        fit_sha256=FIT_PIN,dataset_sha256=sha256(z.read_bytes()).hexdigest(),tapes=TAPES,seed=a.seed,
         champion_sha256=PIN,simulator_sha256=sha256(Path("simulator.py").read_bytes()).hexdigest(),
         head=check_output(["git","rev-parse","HEAD"],text=True).strip(),audit=audit,
         decision="eligible for distinct full-game screen only" if qualified else "insufficient independent terminal evidence")

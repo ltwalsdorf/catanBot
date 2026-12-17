@@ -1,0 +1,149 @@
+{
+  "cutoff": 0.10508682311040884,
+  "source_games": 192,
+  "rollouts": 2912,
+  "fit_sha256": "0be5de926c4362ad6dda0571fb02d9fde7128d2baa0b31ae73c345f12494a4fb",
+  "dataset_sha256": "c845a0d7722e3cd44c278ed8de0d156177f0aecdd8944db9117ec8048201c823",
+  "tapes": 8,
+  "seed": 30947000,
+  "champion_sha256": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+  "simulator_sha256": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+  "head": "74905c962b5d91cb7f77235eee60c64cd411c2c1",
+  "audit": {
+    "ordinary": {
+      "all_incumbent": {
+        "cases": 57,
+        "boards": 23,
+        "pairs": 456,
+        "comparator_wins": 194,
+        "premium_wins": 197,
+        "comparator_confirmed_positions": 28,
+        "premium_exact_positions": 30,
+        "paired_win_delta": 0.006578947368421052,
+        "paired_net_cards": 24,
+        "paired_near_builds": 2,
+        "tape_halves": [
+          0.017543859649122806,
+          -0.0043859649122807015
+        ]
+      },
+      "different_controls": {
+        "cases": 37,
+        "boards": 19,
+        "pairs": 296,
+        "comparator_wins": 106,
+        "premium_wins": 124,
+        "comparator_confirmed_positions": 0,
+        "premium_exact_positions": 23,
+        "paired_win_delta": 0.060810810810810814,
+        "paired_net_cards": 184,
+        "paired_near_builds": 12,
+        "tape_halves": [
+          0.06756756756756757,
+          0.05405405405405406
+        ]
+      },
+      "incumbent_already_reject": {
+        "cases": 20,
+        "boards": 12,
+        "pairs": 160,
+        "comparator_wins": 74,
+        "premium_wins": 73,
+        "comparator_confirmed_positions": 0,
+        "premium_exact_positions": 7,
+        "paired_win_delta": -0.00625,
+        "paired_net_cards": 56,
+        "paired_near_builds": 14,
+        "tape_halves": [
+          -0.025,
+          0.0125
+        ]
+      },
+      "incumbent_not_reject": {
+        "cases": 37,
+        "boards": 19,
+        "pairs": 296,
+        "comparator_wins": 120,
+        "premium_wins": 124,
+        "comparator_confirmed_positions": 28,
+        "premium_exact_positions": 23,
+        "paired_win_delta": 0.013513513513513514,
+        "paired_net_cards": -32,
+        "paired_near_builds": -12,
+        "tape_halves": [
+          0.04054054054054054,
+          -0.013513513513513514
+        ]
+      },
+      "contexts_examined": 330
+    },
+    "strict": {
+      "all_incumbent": {
+        "cases": 76,
+        "boards": 24,
+        "pairs": 608,
+        "comparator_wins": 208,
+        "premium_wins": 209,
+        "comparator_confirmed_positions": 22,
+        "premium_exact_positions": 0,
+        "paired_win_delta": 0.001644736842105263,
+        "paired_net_cards": 0,
+        "paired_near_builds": -29,
+        "tape_halves": [
+          0.006578947368421052,
+          -0.003289473684210526
+        ]
+      },
+      "different_controls": {
+        "cases": 61,
+        "boards": 23,
+        "pairs": 488,
+        "comparator_wins": 156,
+        "premium_wins": 154,
+        "comparator_confirmed_positions": 0,
+        "premium_exact_positions": 0,
+        "paired_win_delta": -0.004098360655737705,
+        "paired_net_cards": 0,
+        "paired_near_builds": 4,
+        "tape_halves": [
+          -0.012295081967213115,
+          0.004098360655737705
+        ]
+      },
+      "incumbent_already_reject": {
+        "cases": 15,
+        "boards": 10,
+        "pairs": 120,
+        "comparator_wins": 56,
+        "premium_wins": 55,
+        "comparator_confirmed_positions": 0,
+        "premium_exact_positions": 0,
+        "paired_win_delta": -0.008333333333333333,
+        "paired_net_cards": 0,
+        "paired_near_builds": 0,
+        "tape_halves": [
+          -0.016666666666666666,
+          0
+        ]
+      },
+      "incumbent_not_reject": {
+        "cases": 61,
+        "boards": 23,
+        "pairs": 488,
+        "comparator_wins": 152,
+        "premium_wins": 154,
+        "comparator_confirmed_positions": 22,
+        "premium_exact_positions": 0,
+        "paired_win_delta": 0.004098360655737705,
+        "paired_net_cards": 0,
+        "paired_near_builds": -29,
+        "tape_halves": [
+          0.012295081967213115,
+          -0.004098360655737705
+        ]
+      },
+      "contexts_examined": 291
+    }
+  },
+  "decision": "insufficient independent terminal evidence"
+}
