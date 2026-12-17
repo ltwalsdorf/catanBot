@@ -1,0 +1,288 @@
+{
+  "board_disjoint": true,
+  "balanced": true,
+  "label_free_gate": true,
+  "terminal_branches": 1344,
+  "held_by_direction": {
+    "city>buy": {
+      "compact": {
+        "ordinary": {
+          "scheduled": 12,
+          "opportunities": 12,
+          "positions": 12,
+          "support": {
+            "city->buy": 12
+          },
+          "halves": [
+            {
+              "n": 36,
+              "edits": 1,
+              "incumbent": 16,
+              "expert": 20,
+              "ranked": 16,
+              "rank_net": 0,
+              "expert_net": 4
+            },
+            {
+              "n": 36,
+              "edits": 1,
+              "incumbent": 12,
+              "expert": 13,
+              "ranked": 11,
+              "rank_net": -1,
+              "expert_net": 1
+            }
+          ]
+        },
+        "strict": {
+          "scheduled": 12,
+          "opportunities": 12,
+          "positions": 12,
+          "support": {
+            "city->buy": 12
+          },
+          "halves": [
+            {
+              "n": 36,
+              "edits": 0,
+              "incumbent": 20,
+              "expert": 22,
+              "ranked": 20,
+              "rank_net": 0,
+              "expert_net": 2
+            },
+            {
+              "n": 36,
+              "edits": 0,
+              "incumbent": 12,
+              "expert": 15,
+              "ranked": 12,
+              "rank_net": 0,
+              "expert_net": 3
+            }
+          ]
+        }
+      },
+      "purchase": {
+        "ordinary": {
+          "scheduled": 12,
+          "opportunities": 12,
+          "positions": 12,
+          "support": {
+            "city->buy": 12
+          },
+          "halves": [
+            {
+              "n": 36,
+              "edits": 2,
+              "incumbent": 16,
+              "expert": 20,
+              "ranked": 16,
+              "rank_net": 0,
+              "expert_net": 4
+            },
+            {
+              "n": 36,
+              "edits": 2,
+              "incumbent": 12,
+              "expert": 13,
+              "ranked": 11,
+              "rank_net": -1,
+              "expert_net": 1
+            }
+          ]
+        },
+        "strict": {
+          "scheduled": 12,
+          "opportunities": 12,
+          "positions": 12,
+          "support": {
+            "city->buy": 12
+          },
+          "halves": [
+            {
+              "n": 36,
+              "edits": 1,
+              "incumbent": 20,
+              "expert": 22,
+              "ranked": 20,
+              "rank_net": 0,
+              "expert_net": 2
+            },
+            {
+              "n": 36,
+              "edits": 1,
+              "incumbent": 12,
+              "expert": 15,
+              "ranked": 12,
+              "rank_net": 0,
+              "expert_net": 3
+            }
+          ]
+        }
+      }
+    },
+    "settlement>buy": {
+      "compact": {
+        "ordinary": {
+          "scheduled": 12,
+          "opportunities": 12,
+          "positions": 12,
+          "support": {
+            "settlement->buy": 12
+          },
+          "halves": [
+            {
+              "n": 36,
+              "edits": 0,
+              "incumbent": 14,
+              "expert": 11,
+              "ranked": 14,
+              "rank_net": 0,
+              "expert_net": -3
+            },
+            {
+              "n": 36,
+              "edits": 0,
+              "incumbent": 15,
+              "expert": 12,
+              "ranked": 15,
+              "rank_net": 0,
+              "expert_net": -3
+            }
+          ]
+        },
+        "strict": {
+          "scheduled": 12,
+          "opportunities": 12,
+          "positions": 12,
+          "support": {
+            "settlement->buy": 12
+          },
+          "halves": [
+            {
+              "n": 36,
+              "edits": 2,
+              "incumbent": 18,
+              "expert": 19,
+              "ranked": 18,
+              "rank_net": 0,
+              "expert_net": 1
+            },
+            {
+              "n": 36,
+              "edits": 2,
+              "incumbent": 15,
+              "expert": 19,
+              "ranked": 17,
+              "rank_net": 2,
+              "expert_net": 4
+            }
+          ]
+        }
+      },
+      "purchase": {
+        "ordinary": {
+          "scheduled": 12,
+          "opportunities": 12,
+          "positions": 12,
+          "support": {
+            "settlement->buy": 12
+          },
+          "halves": [
+            {
+              "n": 36,
+              "edits": 1,
+              "incumbent": 14,
+              "expert": 11,
+              "ranked": 14,
+              "rank_net": 0,
+              "expert_net": -3
+            },
+            {
+              "n": 36,
+              "edits": 1,
+              "incumbent": 15,
+              "expert": 12,
+              "ranked": 15,
+              "rank_net": 0,
+              "expert_net": -3
+            }
+          ]
+        },
+        "strict": {
+          "scheduled": 12,
+          "opportunities": 12,
+          "positions": 12,
+          "support": {
+            "settlement->buy": 12
+          },
+          "halves": [
+            {
+              "n": 36,
+              "edits": 3,
+              "incumbent": 18,
+              "expert": 19,
+              "ranked": 18,
+              "rank_net": 0,
+              "expert_net": 1
+            },
+            {
+              "n": 36,
+              "edits": 3,
+              "incumbent": 15,
+              "expert": 19,
+              "ranked": 17,
+              "rank_net": 2,
+              "expert_net": 4
+            }
+          ]
+        }
+      }
+    }
+  },
+  "held_by_regime": {
+    "ordinary": {
+      "order": [
+        "purchase",
+        "compact",
+        "always_buy"
+      ],
+      "bootstrap_95": [
+        [
+          -0.023809523809523808,
+          0.0
+        ],
+        [
+          -0.023809523809523808,
+          0.0
+        ],
+        [
+          -0.08333333333333333,
+          0.07142857142857142
+        ]
+      ]
+    },
+    "strict": {
+      "order": [
+        "purchase",
+        "compact",
+        "always_buy"
+      ],
+      "bootstrap_95": [
+        [
+          0.0,
+          0.041666666666666664
+        ],
+        [
+          0.0,
+          0.041666666666666664
+        ],
+        [
+          -0.006840277777777778,
+          0.1388888888888889
+        ]
+      ]
+    }
+  }
+}
