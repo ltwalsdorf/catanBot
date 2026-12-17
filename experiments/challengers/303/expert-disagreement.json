@@ -1,0 +1,149 @@
+{
+  "meta": {
+    "seed": 32247000,
+    "fit_boards": 30,
+    "hold_boards": 18,
+    "tapes": 6,
+    "head": "a96a942c1068d933e0330e865d4612c05bca925a",
+    "config_sha256": {
+      "planning-robust-evolution-70": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+      "planning-winning-offer-55": "1e0844bfed5568fd444b9f3dbd3ab07636f748bf4e95538d2d86e722f8e03a6d"
+    },
+    "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator_sha256": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "source_sha256": "195493fe9c58e765586dea5899eda41643f2468a5acccb3c6694f271859fedf6"
+  },
+  "fit": {
+    "ordinary": {
+      "scheduled": 120,
+      "opportunities": 1001,
+      "positions": 31,
+      "support": {
+        "road->road": 16,
+        "road->buy": 4,
+        "road->bank": 5,
+        "city->city": 5,
+        "buy->bank": 1
+      },
+      "halves": [
+        {
+          "n": 93,
+          "edits": 23,
+          "incumbent": 33,
+          "expert": 35,
+          "ranked": 37,
+          "rank_net": 4,
+          "expert_net": 2
+        },
+        {
+          "n": 93,
+          "edits": 23,
+          "incumbent": 36,
+          "expert": 38,
+          "ranked": 39,
+          "rank_net": 3,
+          "expert_net": 2
+        }
+      ]
+    },
+    "strict": {
+      "scheduled": 120,
+      "opportunities": 1013,
+      "positions": 34,
+      "support": {
+        "road->road": 20,
+        "road->bank": 7,
+        "road->buy": 4,
+        "settlement->settlement": 1,
+        "city->city": 2
+      },
+      "halves": [
+        {
+          "n": 102,
+          "edits": 23,
+          "incumbent": 42,
+          "expert": 41,
+          "ranked": 44,
+          "rank_net": 2,
+          "expert_net": -1
+        },
+        {
+          "n": 102,
+          "edits": 23,
+          "incumbent": 38,
+          "expert": 53,
+          "ranked": 51,
+          "rank_net": 13,
+          "expert_net": 15
+        }
+      ]
+    }
+  },
+  "hold": {
+    "ordinary": {
+      "scheduled": 72,
+      "opportunities": 538,
+      "positions": 21,
+      "support": {
+        "road->bank": 4,
+        "road->road": 9,
+        "city->city": 1,
+        "settlement->settlement": 2,
+        "buy->bank": 2,
+        "road->buy": 3
+      },
+      "halves": [
+        {
+          "n": 63,
+          "edits": 17,
+          "incumbent": 29,
+          "expert": 29,
+          "ranked": 29,
+          "rank_net": 0,
+          "expert_net": 0
+        },
+        {
+          "n": 63,
+          "edits": 17,
+          "incumbent": 37,
+          "expert": 33,
+          "ranked": 32,
+          "rank_net": -5,
+          "expert_net": -4
+        }
+      ]
+    },
+    "strict": {
+      "scheduled": 72,
+      "opportunities": 623,
+      "positions": 8,
+      "support": {
+        "road->road": 7,
+        "road->bank": 1
+      },
+      "halves": [
+        {
+          "n": 24,
+          "edits": 4,
+          "incumbent": 8,
+          "expert": 9,
+          "ranked": 8,
+          "rank_net": 0,
+          "expert_net": 1
+        },
+        {
+          "n": 24,
+          "edits": 4,
+          "incumbent": 8,
+          "expert": 7,
+          "ranked": 8,
+          "rank_net": 0,
+          "expert_net": -1
+        }
+      ]
+    }
+  },
+  "pass_diagnostic": false,
+  "raw_sha256": "82b5c0137f81a9788b3200b308144c2b035bf71b9cacccfa956ec4774fab07f0",
+  "model_sha256": "8dbd46ab4837b0cc81343a1a0c79454d4d36373e2f02725a6e4e7bb85026eb35"
+}
