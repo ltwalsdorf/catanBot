@@ -1,0 +1,237 @@
+{
+  "meta": {
+    "seed": 34547000,
+    "boards": 48,
+    "tapes": 6,
+    "teacher": "planning-winning-offer-55",
+    "teacher_sha256": "1e0844bfed5568fd444b9f3dbd3ab07636f748bf4e95538d2d86e722f8e03a6d",
+    "champion_sha256": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator_sha256": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "source_sha256": "0f5a94cbe537ffe42ed3fbe070868c3511b41a3340afea2dfc6ecd3b93f0cd4e",
+    "base": "ca3eb689ca6236154917a1fc1da5936a10fb5f44"
+  },
+  "gate": {
+    "counts": {
+      "fit": {
+        "bank>end": {
+          "strict": {
+            "positions": 1,
+            "boards": 1,
+            "varying_features": 0
+          }
+        },
+        "end>road": {
+          "strict": {
+            "positions": 1,
+            "boards": 1,
+            "varying_features": 0
+          }
+        },
+        "road>bank": {
+          "ordinary": {
+            "positions": 7,
+            "boards": 7,
+            "varying_features": 5
+          },
+          "strict": {
+            "positions": 2,
+            "boards": 2,
+            "varying_features": 3
+          }
+        },
+        "road>buy": {
+          "ordinary": {
+            "positions": 18,
+            "boards": 17,
+            "varying_features": 1
+          },
+          "strict": {
+            "positions": 16,
+            "boards": 14,
+            "varying_features": 2
+          }
+        },
+        "road>end": {
+          "ordinary": {
+            "positions": 18,
+            "boards": 15,
+            "varying_features": 3
+          },
+          "strict": {
+            "positions": 25,
+            "boards": 21,
+            "varying_features": 2
+          }
+        }
+      },
+      "hold": {
+        "buy>bank": {
+          "ordinary": {
+            "positions": 1,
+            "boards": 1,
+            "varying_features": 0
+          }
+        },
+        "end>bank": {
+          "strict": {
+            "positions": 1,
+            "boards": 1,
+            "varying_features": 0
+          }
+        },
+        "end>road": {
+          "ordinary": {
+            "positions": 1,
+            "boards": 1,
+            "varying_features": 0
+          },
+          "strict": {
+            "positions": 1,
+            "boards": 1,
+            "varying_features": 0
+          }
+        },
+        "road>bank": {
+          "ordinary": {
+            "positions": 6,
+            "boards": 6,
+            "varying_features": 4
+          },
+          "strict": {
+            "positions": 2,
+            "boards": 2,
+            "varying_features": 1
+          }
+        },
+        "road>buy": {
+          "ordinary": {
+            "positions": 10,
+            "boards": 9,
+            "varying_features": 2
+          },
+          "strict": {
+            "positions": 8,
+            "boards": 8,
+            "varying_features": 3
+          }
+        },
+        "road>end": {
+          "ordinary": {
+            "positions": 21,
+            "boards": 16,
+            "varying_features": 2
+          },
+          "strict": {
+            "positions": 22,
+            "boards": 16,
+            "varying_features": 2
+          }
+        }
+      }
+    },
+    "directions": [
+      "road>end",
+      "road>buy"
+    ]
+  },
+  "census_sha256": "eeaf1780b1b3379820ec447a23d63a57e789099ab472e3fe7f40fbb93fd6fdde",
+  "labelled": true,
+  "diagnostic_pass": false,
+  "hold": {
+    "ordinary": {
+      "incumbent": {
+        "edits": {
+          "robust": 3,
+          "single": 12
+        },
+        "halves": [
+          {
+            "n": 66,
+            "anchor": 27,
+            "always": 26,
+            "robust": 26,
+            "single": 26
+          },
+          {
+            "n": 66,
+            "anchor": 32,
+            "always": 32,
+            "robust": 32,
+            "single": 35
+          }
+        ]
+      },
+      "predecessor": {
+        "edits": {
+          "robust": 3,
+          "single": 12
+        },
+        "halves": [
+          {
+            "n": 66,
+            "anchor": 25,
+            "always": 27,
+            "robust": 24,
+            "single": 25
+          },
+          {
+            "n": 66,
+            "anchor": 28,
+            "always": 29,
+            "robust": 28,
+            "single": 31
+          }
+        ]
+      }
+    },
+    "strict": {
+      "incumbent": {
+        "edits": {
+          "robust": 6,
+          "single": 15
+        },
+        "halves": [
+          {
+            "n": 57,
+            "anchor": 24,
+            "always": 25,
+            "robust": 24,
+            "single": 26
+          },
+          {
+            "n": 57,
+            "anchor": 25,
+            "always": 21,
+            "robust": 24,
+            "single": 21
+          }
+        ]
+      },
+      "predecessor": {
+        "edits": {
+          "robust": 6,
+          "single": 15
+        },
+        "halves": [
+          {
+            "n": 57,
+            "anchor": 21,
+            "always": 19,
+            "robust": 21,
+            "single": 21
+          },
+          {
+            "n": 57,
+            "anchor": 23,
+            "always": 19,
+            "robust": 22,
+            "single": 22
+          }
+        ]
+      }
+    }
+  },
+  "model_sha256": "64baca0bf759332d3a209385fba142eb47cd098a6f54e2aa6cfc77719862128f",
+  "rollouts_sha256": "38ce2aa6e6173ddd16bc4ac6abf5835b25ba6f139efe811dfb9b8a7192ae51c9"
+}
