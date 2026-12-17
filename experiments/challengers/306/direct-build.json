@@ -1,0 +1,228 @@
+{
+  "meta": {
+    "champion": "planning-robust-evolution-70",
+    "champion_sha256": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator_sha256": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "source_sha256": "4026ba33f2bd057181114b39e525128dfa38463a9f941f1e870239097494421b",
+    "base": "369bacecef88873ad07d1d6873afc3395e681d4f",
+    "seed": 32547000,
+    "fit": 36,
+    "hold": 24,
+    "tapes": 6
+  },
+  "fit": {
+    "ordinary": {
+      "scheduled": 144,
+      "opportunities": 1012,
+      "positions": 3,
+      "support": {
+        "city->settlement": 3
+      },
+      "halves": [
+        {
+          "n": 9,
+          "edits": 0,
+          "incumbent": 5,
+          "expert": 4,
+          "ranked": 5,
+          "rank_net": 0,
+          "expert_net": -1,
+          "always_build": 5,
+          "early_constructions": [
+            21,
+            20,
+            21,
+            21
+          ],
+          "versus_always_build": 0
+        },
+        {
+          "n": 9,
+          "edits": 0,
+          "incumbent": 4,
+          "expert": 3,
+          "ranked": 4,
+          "rank_net": 0,
+          "expert_net": -1,
+          "always_build": 4,
+          "early_constructions": [
+            19,
+            18,
+            19,
+            19
+          ],
+          "versus_always_build": 0
+        }
+      ],
+      "goal_support": {
+        "city": 3
+      },
+      "scheduled_goals": {
+        "city": 72,
+        "settlement": 72
+      }
+    },
+    "strict": {
+      "scheduled": 144,
+      "opportunities": 998,
+      "positions": 1,
+      "support": {
+        "city->settlement": 1
+      },
+      "halves": [
+        {
+          "n": 3,
+          "edits": 0,
+          "incumbent": 1,
+          "expert": 1,
+          "ranked": 1,
+          "rank_net": 0,
+          "expert_net": 0,
+          "always_build": 1,
+          "early_constructions": [
+            3,
+            3,
+            3,
+            3
+          ],
+          "versus_always_build": 0
+        },
+        {
+          "n": 3,
+          "edits": 0,
+          "incumbent": 1,
+          "expert": 1,
+          "ranked": 1,
+          "rank_net": 0,
+          "expert_net": 0,
+          "always_build": 1,
+          "early_constructions": [
+            3,
+            3,
+            3,
+            3
+          ],
+          "versus_always_build": 0
+        }
+      ],
+      "goal_support": {
+        "city": 1
+      },
+      "scheduled_goals": {
+        "city": 72,
+        "settlement": 72
+      }
+    }
+  },
+  "hold": {
+    "ordinary": {
+      "scheduled": 96,
+      "opportunities": 638,
+      "positions": 4,
+      "support": {
+        "city->settlement": 4
+      },
+      "halves": [
+        {
+          "n": 12,
+          "edits": 1,
+          "incumbent": 9,
+          "expert": 9,
+          "ranked": 9,
+          "rank_net": 0,
+          "expert_net": 0,
+          "always_build": 9,
+          "early_constructions": [
+            30,
+            30,
+            30,
+            30
+          ],
+          "versus_always_build": 0
+        },
+        {
+          "n": 12,
+          "edits": 1,
+          "incumbent": 7,
+          "expert": 8,
+          "ranked": 7,
+          "rank_net": 0,
+          "expert_net": 1,
+          "always_build": 7,
+          "early_constructions": [
+            27,
+            27,
+            27,
+            27
+          ],
+          "versus_always_build": 0
+        }
+      ],
+      "goal_support": {
+        "settlement": 2,
+        "city": 2
+      },
+      "scheduled_goals": {
+        "city": 48,
+        "settlement": 48
+      }
+    },
+    "strict": {
+      "scheduled": 96,
+      "opportunities": 592,
+      "positions": 3,
+      "support": {
+        "city->settlement": 3
+      },
+      "halves": [
+        {
+          "n": 9,
+          "edits": 2,
+          "incumbent": 3,
+          "expert": 3,
+          "ranked": 4,
+          "rank_net": 1,
+          "expert_net": 0,
+          "always_build": 3,
+          "early_constructions": [
+            13,
+            14,
+            14,
+            13
+          ],
+          "versus_always_build": 1
+        },
+        {
+          "n": 9,
+          "edits": 2,
+          "incumbent": 4,
+          "expert": 3,
+          "ranked": 3,
+          "rank_net": -1,
+          "expert_net": -1,
+          "always_build": 4,
+          "early_constructions": [
+            14,
+            16,
+            16,
+            14
+          ],
+          "versus_always_build": -1
+        }
+      ],
+      "goal_support": {
+        "city": 1,
+        "settlement": 2
+      },
+      "scheduled_goals": {
+        "city": 48,
+        "settlement": 48
+      }
+    }
+  },
+  "has_goal_support": false,
+  "pass_diagnostic": false,
+  "model_sha256": "f76e42026f992ee01d7460da67bcbd36a239fb8485bdcb60fff7237e1396162f",
+  "raw_sha256": "e52afa16b665d69af5a05d429b835bfc84ebcfcb5f655ecb2fa346a23329c5e3"
+}
