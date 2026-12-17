@@ -1,0 +1,145 @@
+{
+  "meta": {
+    "seed": 34347000,
+    "boards": 36,
+    "tapes": 6,
+    "champion_sha256": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator_sha256": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "source_sha256": "14436cb4eeab40ab7034b7e2dcbfb8b7562b816c11ce87704b28546ab4f9919f",
+    "base": "7f1aad4fefdd7c682e3e41dc40eab87897f2fb54"
+  },
+  "gate": {
+    "fit": {
+      "False": {
+        "close:expand": 120,
+        "close:reserve": 120,
+        "trailing:expand": 54,
+        "trailing:reserve": 54
+      },
+      "True": {
+        "close:expand": 119,
+        "close:reserve": 121,
+        "trailing:expand": 50,
+        "trailing:reserve": 56
+      }
+    },
+    "hold": {
+      "False": {
+        "close:expand": 118,
+        "close:reserve": 117,
+        "trailing:expand": 52,
+        "trailing:reserve": 56
+      },
+      "True": {
+        "close:expand": 123,
+        "close:reserve": 122,
+        "trailing:expand": 61,
+        "trailing:reserve": 58
+      }
+    }
+  },
+  "census_sha256": "34bfc6a16149748acc58758f2415bb85b492929fdd46b931d259c7ff5b2d2d33",
+  "labelled": true,
+  "diagnostic_pass": false,
+  "rollouts_sha256": "9e1f9f0583994ddfd3863cb79a305f77101663208665d5078426868ef999153a",
+  "model_sha256": "ad0eeb957451fd84440170e7ab5d6c75df7cf3bcfd0d6d2a04ecc4b8093bd70b",
+  "hold": {
+    "ordinary": {
+      "close": {
+        "positions": 16,
+        "edits": {
+          "compact": 4,
+          "context": 3
+        },
+        "halves": [
+          {
+            "n": 48,
+            "incumbent": 12,
+            "compact": 12,
+            "context": 13,
+            "always_alt": 15
+          },
+          {
+            "n": 48,
+            "incumbent": 15,
+            "compact": 16,
+            "context": 15,
+            "always_alt": 15
+          }
+        ]
+      },
+      "trailing": {
+        "positions": 16,
+        "edits": {
+          "compact": 2,
+          "context": 2
+        },
+        "halves": [
+          {
+            "n": 48,
+            "incumbent": 13,
+            "compact": 10,
+            "context": 12,
+            "always_alt": 7
+          },
+          {
+            "n": 48,
+            "incumbent": 8,
+            "compact": 8,
+            "context": 9,
+            "always_alt": 5
+          }
+        ]
+      }
+    },
+    "strict": {
+      "close": {
+        "positions": 16,
+        "edits": {
+          "compact": 3,
+          "context": 1
+        },
+        "halves": [
+          {
+            "n": 48,
+            "incumbent": 26,
+            "compact": 25,
+            "context": 26,
+            "always_alt": 26
+          },
+          {
+            "n": 48,
+            "incumbent": 18,
+            "compact": 17,
+            "context": 18,
+            "always_alt": 20
+          }
+        ]
+      },
+      "trailing": {
+        "positions": 16,
+        "edits": {
+          "compact": 5,
+          "context": 5
+        },
+        "halves": [
+          {
+            "n": 48,
+            "incumbent": 5,
+            "compact": 5,
+            "context": 5,
+            "always_alt": 4
+          },
+          {
+            "n": 48,
+            "incumbent": 5,
+            "compact": 6,
+            "context": 6,
+            "always_alt": 5
+          }
+        ]
+      }
+    }
+  }
+}

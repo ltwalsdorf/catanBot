@@ -1,0 +1,58 @@
+{
+  "board_disjoint": true,
+  "coverage": {
+    "fit": {
+      "ordinary": {
+        "global_cross": 137,
+        "later_after_empty_first": 78,
+        "preserved_funded_point": 81,
+        "close:expand:retained": 120,
+        "close:later_selected_census": 105,
+        "close:reserve:retained": 120,
+        "runner_up": 26,
+        "trailing:expand:retained": 54,
+        "trailing:later_selected_census": 40,
+        "trailing:reserve:retained": 54
+      },
+      "strict": {
+        "global_cross": 133,
+        "preserved_funded_point": 84,
+        "close:expand:retained": 119,
+        "close:later_selected_census": 95,
+        "close:reserve:retained": 121,
+        "trailing:expand:retained": 50,
+        "trailing:later_selected_census": 37,
+        "trailing:reserve:retained": 56,
+        "later_after_empty_first": 75,
+        "runner_up": 33
+      }
+    },
+    "hold": {
+      "ordinary": {
+        "global_cross": 136,
+        "trailing:expand:retained": 52,
+        "trailing:later_selected_census": 42,
+        "trailing:reserve:retained": 56,
+        "later_after_empty_first": 77,
+        "preserved_funded_point": 87,
+        "close:expand:retained": 118,
+        "close:later_selected_census": 102,
+        "close:reserve:retained": 117,
+        "runner_up": 33
+      },
+      "strict": {
+        "global_cross": 138,
+        "close:expand:retained": 123,
+        "close:later_selected_census": 112,
+        "close:reserve:retained": 122,
+        "later_after_empty_first": 82,
+        "preserved_funded_point": 77,
+        "trailing:expand:retained": 61,
+        "trailing:later_selected_census": 49,
+        "trailing:reserve:retained": 58,
+        "runner_up": 23
+      }
+    }
+  },
+  "terminal_branches": 1920
+}
