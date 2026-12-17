@@ -1,0 +1,221 @@
+{
+  "meta": {
+    "champion": "planning-robust-evolution-70",
+    "champion_sha256": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator_sha256": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "source_sha256": "0f58827d897964491fec5be06e9baecc23d6476120995bec27deb26688fe8892",
+    "base": "e0fa0894635306a4d515f49642a2bce9c224598d",
+    "seed": 33047000,
+    "fit": 36,
+    "hold": 36,
+    "tapes": 6
+  },
+  "fit": {
+    "ordinary": {
+      "scheduled": 144,
+      "opportunities": 36,
+      "positions": 2,
+      "support": {
+        "buy->road": 2
+      },
+      "halves": [
+        {
+          "n": 6,
+          "edits": 0,
+          "incumbent": 3,
+          "expert": 2,
+          "ranked": 3,
+          "rank_net": 0,
+          "expert_net": -1,
+          "award_by_branch": [
+            [
+              6,
+              1
+            ],
+            [
+              6,
+              1
+            ]
+          ]
+        },
+        {
+          "n": 6,
+          "edits": 0,
+          "incumbent": 3,
+          "expert": 3,
+          "ranked": 3,
+          "rank_net": 0,
+          "expert_net": 0,
+          "award_by_branch": [
+            [
+              6,
+              4
+            ],
+            [
+              6,
+              4
+            ]
+          ]
+        }
+      ],
+      "paid_menus_before_capture": 156
+    },
+    "strict": {
+      "scheduled": 144,
+      "opportunities": 37,
+      "positions": 6,
+      "support": {
+        "road->buy": 2,
+        "buy->road": 4
+      },
+      "halves": [
+        {
+          "n": 18,
+          "edits": 3,
+          "incumbent": 8,
+          "expert": 11,
+          "ranked": 10,
+          "rank_net": 2,
+          "expert_net": 3,
+          "award_by_branch": [
+            [
+              16,
+              9
+            ],
+            [
+              17,
+              10
+            ]
+          ]
+        },
+        {
+          "n": 18,
+          "edits": 3,
+          "incumbent": 10,
+          "expert": 10,
+          "ranked": 11,
+          "rank_net": 1,
+          "expert_net": 0,
+          "award_by_branch": [
+            [
+              16,
+              8
+            ],
+            [
+              17,
+              7
+            ]
+          ]
+        }
+      ],
+      "paid_menus_before_capture": 137
+    }
+  },
+  "hold": {
+    "ordinary": {
+      "scheduled": 144,
+      "opportunities": 37,
+      "positions": 7,
+      "support": {
+        "buy->road": 6,
+        "road->buy": 1
+      },
+      "halves": [
+        {
+          "n": 21,
+          "edits": 3,
+          "incumbent": 11,
+          "expert": 12,
+          "ranked": 11,
+          "rank_net": 0,
+          "expert_net": 1,
+          "award_by_branch": [
+            [
+              14,
+              9
+            ],
+            [
+              17,
+              9
+            ]
+          ]
+        },
+        {
+          "n": 21,
+          "edits": 3,
+          "incumbent": 12,
+          "expert": 10,
+          "ranked": 12,
+          "rank_net": 0,
+          "expert_net": -2,
+          "award_by_branch": [
+            [
+              14,
+              10
+            ],
+            [
+              17,
+              10
+            ]
+          ]
+        }
+      ],
+      "paid_menus_before_capture": 163
+    },
+    "strict": {
+      "scheduled": 144,
+      "opportunities": 34,
+      "positions": 5,
+      "support": {
+        "road->buy": 2,
+        "buy->road": 3
+      },
+      "halves": [
+        {
+          "n": 15,
+          "edits": 2,
+          "incumbent": 11,
+          "expert": 12,
+          "ranked": 12,
+          "rank_net": 1,
+          "expert_net": 1,
+          "award_by_branch": [
+            [
+              12,
+              6
+            ],
+            [
+              13,
+              6
+            ]
+          ]
+        },
+        {
+          "n": 15,
+          "edits": 2,
+          "incumbent": 11,
+          "expert": 11,
+          "ranked": 11,
+          "rank_net": 0,
+          "expert_net": 0,
+          "award_by_branch": [
+            [
+              11,
+              6
+            ],
+            [
+              10,
+              7
+            ]
+          ]
+        }
+      ],
+      "paid_menus_before_capture": 145
+    }
+  },
+  "has_route_support": false,
+  "pass_diagnostic": false,
+  "model_sha256": "00f66fc09f7434457644cf39c2ce888300d3e203a0faa431cbbc11873e4715ac",
+  "raw_sha256": "951c6dfa2f695450304b29980f65172a66504a6bc81902a96a83f1fc84685560"
+}
