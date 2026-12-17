@@ -21,13 +21,17 @@ def main():
     p.add_argument("--model",type=Path,required=True)
     p.add_argument("--output",type=Path,required=True)
     p.add_argument("--seed",type=int,default=30355300)
-    p.add_argument("--module",choices=("planning_move_rank_stratified","planning_move_rank_short_proposal"),
+    p.add_argument("--module",choices=("planning_move_rank_stratified","planning_move_rank_short_proposal",
+                                       "planning_move_rank_coverage"),
                    default="planning_move_rank_stratified")
     a=p.parse_args()
     r=json.loads(a.report.read_text())
     cfg=r.get("candidate") or r["diagnostic_candidate"]
     copytree(a.pages/"runtime",a.stage/"runtime")
-    for name in sorted({"planning_move_rank_stratified.py","planning_move_rank.py","planning_action_value.py",a.module+".py"}):
+    dependencies={"planning_move_rank_stratified.py","planning_move_rank.py","planning_action_value.py",a.module+".py"}
+    if a.module=="planning_move_rank_coverage":
+        dependencies.add("planning_move_rank_short_proposal.py")
+    for name in sorted(dependencies):
         copy2(source(name),a.stage/"runtime"/name)
     browser=a.stage/"runtime/browser_game.py"
     browser.write_text(browser.read_text().replace("from planning_winning_offer import policy",f"from {a.module} import policy"))

@@ -3,17 +3,20 @@ from argparse import ArgumentParser
 from concurrent.futures import ProcessPoolExecutor
 from hashlib import sha256
 import json
+from importlib import import_module
 from pathlib import Path
 
 from fit_dense_value import CONTROL, PIN
-from planning_move_rank_short_proposal import ARCH, policy, settings
 from validate_move_rank_stratified import PANELS
 import train_discard_horizon as core
 from train_planning_v2 import save
 
 
-def init(root, champ, graph):
-    core.policy = policy
+MODULES=("planning_move_rank_short_proposal","planning_move_rank_coverage")
+
+
+def init(root, champ, graph, module):
+    core.policy = import_module(module).policy
     core.init(root, champ, graph)
 
 
@@ -23,7 +26,9 @@ def main():
     p.add_argument("--output",required=True,type=Path)
     p.add_argument("--workers",default=7,type=int)
     p.add_argument("--seed",default=30455000,type=int)
+    p.add_argument("--module",choices=MODULES,default=MODULES[0])
     a=p.parse_args()
+    implementation=import_module(a.module)
     audit=json.loads(a.audit.read_bytes())
     docs=Path("docs")
     catalog={x["id"]:x for x in json.loads((docs/"bots.json").read_bytes())}
@@ -34,9 +39,9 @@ def main():
     graph=(docs/catalog["graph-imitation"]["path"]).read_bytes()
     candidate=audit["candidate"]
     config=candidate["move_rank"]
-    if candidate!=dict(champ,architecture=ARCH,move_rank=config):
+    if candidate!=dict(champ,architecture=implementation.ARCH,move_rank=config):
         raise ValueError("Only frozen rank heads and architecture may differ")
-    settings(config)
+    (implementation.decode if hasattr(implementation,"decode") else implementation.settings)(config)
     meta=dict(candidate=candidate,seed=a.seed,incumbent=CONTROL,incumbent_sha256=PIN,
               strong_opponents=[CONTROL,"graph-imitation","planning"],ruleset="classic-knight-preroll-v1",
               audit_sha256=sha256(a.audit.read_bytes()).hexdigest(),dataset_sha256=audit["dataset_sha256"])
@@ -49,7 +54,7 @@ def main():
     if not audit["eligible_for_screen"]:
         report["decision"]="insufficient independent support for frozen policy"
     else:
-        with ProcessPoolExecutor(a.workers,initializer=init,initargs=(str(docs/"runtime"),champ,graph)) as ex:
+        with ProcessPoolExecutor(a.workers,initializer=init,initargs=(str(docs/"runtime"),champ,graph,a.module)) as ex:
             for name,n,mode,offset in PANELS:
                 s=a.seed+offset
                 if name not in report:
