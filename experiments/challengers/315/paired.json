@@ -1,0 +1,324 @@
+{
+  "meta": {
+    "seed": 33447000,
+    "boards": 36,
+    "tapes": 6,
+    "directions": [
+      "road>bank",
+      "bank>road"
+    ],
+    "base": "bfee0e8e4e007c53ed412cc77fe4e1e3f72f1a77",
+    "champion": "planning-robust-evolution-70",
+    "champion_sha256": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator_sha256": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "source_sha256": "b8270c18054305e7cd8ceb000411a18d65939c8f7d6393afd6d1b8c1a897b86f"
+  },
+  "gate": {
+    "fit_census": {
+      "bank>road": {
+        "ordinary": {
+          "positions": 34,
+          "boards": 25,
+          "varying_features": 8
+        },
+        "strict": {
+          "positions": 38,
+          "boards": 25,
+          "varying_features": 7
+        }
+      },
+      "road>bank": {
+        "ordinary": {
+          "positions": 73,
+          "boards": 31,
+          "varying_features": 8
+        },
+        "strict": {
+          "positions": 74,
+          "boards": 33,
+          "varying_features": 8
+        }
+      }
+    },
+    "hold_census": {
+      "bank>road": {
+        "ordinary": {
+          "positions": 27,
+          "boards": 19,
+          "varying_features": 7
+        },
+        "strict": {
+          "positions": 32,
+          "boards": 24,
+          "varying_features": 8
+        }
+      },
+      "road>bank": {
+        "ordinary": {
+          "positions": 62,
+          "boards": 33,
+          "varying_features": 7
+        },
+        "strict": {
+          "positions": 68,
+          "boards": 34,
+          "varying_features": 8
+        }
+      }
+    },
+    "directions": [
+      "road>bank",
+      "bank>road"
+    ]
+  },
+  "census_sha256": "cf185a63fbe934a6f2bc0800d9d32d9234685a244eb4065a1d665429ed6c8a06",
+  "opened_terminal_rollouts": true,
+  "diagnostic_pass": false,
+  "fit": {
+    "compact": {
+      "ordinary": {
+        "scheduled": 32,
+        "opportunities": 32,
+        "positions": 32,
+        "support": {
+          "road->bank": 16,
+          "bank->road": 16
+        },
+        "halves": [
+          {
+            "n": 96,
+            "edits": 12,
+            "incumbent": 35,
+            "expert": 38,
+            "ranked": 40,
+            "rank_net": 5,
+            "expert_net": 3
+          },
+          {
+            "n": 96,
+            "edits": 12,
+            "incumbent": 33,
+            "expert": 36,
+            "ranked": 40,
+            "rank_net": 7,
+            "expert_net": 3
+          }
+        ]
+      },
+      "strict": {
+        "scheduled": 32,
+        "opportunities": 32,
+        "positions": 32,
+        "support": {
+          "road->bank": 16,
+          "bank->road": 16
+        },
+        "halves": [
+          {
+            "n": 96,
+            "edits": 13,
+            "incumbent": 30,
+            "expert": 25,
+            "ranked": 31,
+            "rank_net": 1,
+            "expert_net": -5
+          },
+          {
+            "n": 96,
+            "edits": 13,
+            "incumbent": 29,
+            "expert": 27,
+            "ranked": 30,
+            "rank_net": 1,
+            "expert_net": -2
+          }
+        ]
+      }
+    },
+    "network": {
+      "ordinary": {
+        "scheduled": 32,
+        "opportunities": 32,
+        "positions": 32,
+        "support": {
+          "road->bank": 16,
+          "bank->road": 16
+        },
+        "halves": [
+          {
+            "n": 96,
+            "edits": 17,
+            "incumbent": 35,
+            "expert": 38,
+            "ranked": 41,
+            "rank_net": 6,
+            "expert_net": 3
+          },
+          {
+            "n": 96,
+            "edits": 17,
+            "incumbent": 33,
+            "expert": 36,
+            "ranked": 40,
+            "rank_net": 7,
+            "expert_net": 3
+          }
+        ]
+      },
+      "strict": {
+        "scheduled": 32,
+        "opportunities": 32,
+        "positions": 32,
+        "support": {
+          "road->bank": 16,
+          "bank->road": 16
+        },
+        "halves": [
+          {
+            "n": 96,
+            "edits": 13,
+            "incumbent": 30,
+            "expert": 25,
+            "ranked": 31,
+            "rank_net": 1,
+            "expert_net": -5
+          },
+          {
+            "n": 96,
+            "edits": 13,
+            "incumbent": 29,
+            "expert": 27,
+            "ranked": 28,
+            "rank_net": -1,
+            "expert_net": -2
+          }
+        ]
+      }
+    }
+  },
+  "hold": {
+    "compact": {
+      "ordinary": {
+        "scheduled": 24,
+        "opportunities": 24,
+        "positions": 24,
+        "support": {
+          "road->bank": 12,
+          "bank->road": 12
+        },
+        "halves": [
+          {
+            "n": 72,
+            "edits": 8,
+            "incumbent": 30,
+            "expert": 35,
+            "ranked": 31,
+            "rank_net": 1,
+            "expert_net": 5
+          },
+          {
+            "n": 72,
+            "edits": 8,
+            "incumbent": 32,
+            "expert": 30,
+            "ranked": 32,
+            "rank_net": 0,
+            "expert_net": -2
+          }
+        ]
+      },
+      "strict": {
+        "scheduled": 24,
+        "opportunities": 24,
+        "positions": 24,
+        "support": {
+          "road->bank": 12,
+          "bank->road": 12
+        },
+        "halves": [
+          {
+            "n": 72,
+            "edits": 6,
+            "incumbent": 33,
+            "expert": 27,
+            "ranked": 35,
+            "rank_net": 2,
+            "expert_net": -6
+          },
+          {
+            "n": 72,
+            "edits": 6,
+            "incumbent": 29,
+            "expert": 30,
+            "ranked": 28,
+            "rank_net": -1,
+            "expert_net": 1
+          }
+        ]
+      }
+    },
+    "network": {
+      "ordinary": {
+        "scheduled": 24,
+        "opportunities": 24,
+        "positions": 24,
+        "support": {
+          "road->bank": 12,
+          "bank->road": 12
+        },
+        "halves": [
+          {
+            "n": 72,
+            "edits": 11,
+            "incumbent": 30,
+            "expert": 35,
+            "ranked": 33,
+            "rank_net": 3,
+            "expert_net": 5
+          },
+          {
+            "n": 72,
+            "edits": 11,
+            "incumbent": 32,
+            "expert": 30,
+            "ranked": 29,
+            "rank_net": -3,
+            "expert_net": -2
+          }
+        ]
+      },
+      "strict": {
+        "scheduled": 24,
+        "opportunities": 24,
+        "positions": 24,
+        "support": {
+          "road->bank": 12,
+          "bank->road": 12
+        },
+        "halves": [
+          {
+            "n": 72,
+            "edits": 5,
+            "incumbent": 33,
+            "expert": 27,
+            "ranked": 35,
+            "rank_net": 2,
+            "expert_net": -6
+          },
+          {
+            "n": 72,
+            "edits": 5,
+            "incumbent": 29,
+            "expert": 30,
+            "ranked": 28,
+            "rank_net": -1,
+            "expert_net": 1
+          }
+        ]
+      }
+    }
+  },
+  "model_sha256": "616c6b23ff2e1d75ee29022e54d0f86e4c72870c72c551287f30723ebeeb5184",
+  "rollout_sha256": "c071d21389b77b36de335f56604905bef9ec290bee2e6f837e4e8546ec953057"
+}

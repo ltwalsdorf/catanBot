@@ -1,0 +1,370 @@
+{
+  "board_disjoint": true,
+  "balanced": true,
+  "label_free_gate": true,
+  "terminal_branches": 1344,
+  "held_by_direction": {
+    "road>bank": {
+      "compact": {
+        "ordinary": {
+          "scheduled": 12,
+          "opportunities": 12,
+          "positions": 12,
+          "support": {
+            "road->bank": 12
+          },
+          "halves": [
+            {
+              "n": 36,
+              "edits": 3,
+              "incumbent": 13,
+              "expert": 15,
+              "ranked": 12,
+              "rank_net": -1,
+              "expert_net": 2
+            },
+            {
+              "n": 36,
+              "edits": 3,
+              "incumbent": 20,
+              "expert": 15,
+              "ranked": 19,
+              "rank_net": -1,
+              "expert_net": -5
+            }
+          ]
+        },
+        "strict": {
+          "scheduled": 12,
+          "opportunities": 12,
+          "positions": 12,
+          "support": {
+            "road->bank": 12
+          },
+          "halves": [
+            {
+              "n": 36,
+              "edits": 6,
+              "incumbent": 16,
+              "expert": 19,
+              "ranked": 18,
+              "rank_net": 2,
+              "expert_net": 3
+            },
+            {
+              "n": 36,
+              "edits": 6,
+              "incumbent": 19,
+              "expert": 18,
+              "ranked": 18,
+              "rank_net": -1,
+              "expert_net": -1
+            }
+          ]
+        }
+      },
+      "network": {
+        "ordinary": {
+          "scheduled": 12,
+          "opportunities": 12,
+          "positions": 12,
+          "support": {
+            "road->bank": 12
+          },
+          "halves": [
+            {
+              "n": 36,
+              "edits": 6,
+              "incumbent": 13,
+              "expert": 15,
+              "ranked": 13,
+              "rank_net": 0,
+              "expert_net": 2
+            },
+            {
+              "n": 36,
+              "edits": 6,
+              "incumbent": 20,
+              "expert": 15,
+              "ranked": 17,
+              "rank_net": -3,
+              "expert_net": -5
+            }
+          ]
+        },
+        "strict": {
+          "scheduled": 12,
+          "opportunities": 12,
+          "positions": 12,
+          "support": {
+            "road->bank": 12
+          },
+          "halves": [
+            {
+              "n": 36,
+              "edits": 5,
+              "incumbent": 16,
+              "expert": 19,
+              "ranked": 18,
+              "rank_net": 2,
+              "expert_net": 3
+            },
+            {
+              "n": 36,
+              "edits": 5,
+              "incumbent": 19,
+              "expert": 18,
+              "ranked": 18,
+              "rank_net": -1,
+              "expert_net": -1
+            }
+          ]
+        }
+      }
+    },
+    "bank>road": {
+      "compact": {
+        "ordinary": {
+          "scheduled": 12,
+          "opportunities": 12,
+          "positions": 12,
+          "support": {
+            "bank->road": 12
+          },
+          "halves": [
+            {
+              "n": 36,
+              "edits": 5,
+              "incumbent": 17,
+              "expert": 20,
+              "ranked": 19,
+              "rank_net": 2,
+              "expert_net": 3
+            },
+            {
+              "n": 36,
+              "edits": 5,
+              "incumbent": 12,
+              "expert": 15,
+              "ranked": 13,
+              "rank_net": 1,
+              "expert_net": 3
+            }
+          ]
+        },
+        "strict": {
+          "scheduled": 12,
+          "opportunities": 12,
+          "positions": 12,
+          "support": {
+            "bank->road": 12
+          },
+          "halves": [
+            {
+              "n": 36,
+              "edits": 0,
+              "incumbent": 17,
+              "expert": 8,
+              "ranked": 17,
+              "rank_net": 0,
+              "expert_net": -9
+            },
+            {
+              "n": 36,
+              "edits": 0,
+              "incumbent": 10,
+              "expert": 12,
+              "ranked": 10,
+              "rank_net": 0,
+              "expert_net": 2
+            }
+          ]
+        }
+      },
+      "network": {
+        "ordinary": {
+          "scheduled": 12,
+          "opportunities": 12,
+          "positions": 12,
+          "support": {
+            "bank->road": 12
+          },
+          "halves": [
+            {
+              "n": 36,
+              "edits": 5,
+              "incumbent": 17,
+              "expert": 20,
+              "ranked": 20,
+              "rank_net": 3,
+              "expert_net": 3
+            },
+            {
+              "n": 36,
+              "edits": 5,
+              "incumbent": 12,
+              "expert": 15,
+              "ranked": 12,
+              "rank_net": 0,
+              "expert_net": 3
+            }
+          ]
+        },
+        "strict": {
+          "scheduled": 12,
+          "opportunities": 12,
+          "positions": 12,
+          "support": {
+            "bank->road": 12
+          },
+          "halves": [
+            {
+              "n": 36,
+              "edits": 0,
+              "incumbent": 17,
+              "expert": 8,
+              "ranked": 17,
+              "rank_net": 0,
+              "expert_net": -9
+            },
+            {
+              "n": 36,
+              "edits": 0,
+              "incumbent": 10,
+              "expert": 12,
+              "ranked": 10,
+              "rank_net": 0,
+              "expert_net": 2
+            }
+          ]
+        }
+      }
+    }
+  },
+  "held_expansion": {
+    "ordinary": {
+      "road>bank": {
+        "positions": 12,
+        "futures": 72,
+        "order": [
+          "settlement",
+          "road_opened_site",
+          "actual_port_discount"
+        ],
+        "road": [
+          32,
+          20,
+          13
+        ],
+        "bank": [
+          24,
+          13,
+          8
+        ]
+      },
+      "bank>road": {
+        "positions": 12,
+        "futures": 72,
+        "order": [
+          "settlement",
+          "road_opened_site",
+          "actual_port_discount"
+        ],
+        "road": [
+          32,
+          11,
+          18
+        ],
+        "bank": [
+          54,
+          7,
+          21
+        ]
+      }
+    },
+    "strict": {
+      "road>bank": {
+        "positions": 12,
+        "futures": 72,
+        "order": [
+          "settlement",
+          "road_opened_site",
+          "actual_port_discount"
+        ],
+        "road": [
+          21,
+          3,
+          6
+        ],
+        "bank": [
+          16,
+          3,
+          5
+        ]
+      },
+      "bank>road": {
+        "positions": 12,
+        "futures": 72,
+        "order": [
+          "settlement",
+          "road_opened_site",
+          "actual_port_discount"
+        ],
+        "road": [
+          36,
+          3,
+          20
+        ],
+        "bank": [
+          53,
+          2,
+          27
+        ]
+      }
+    }
+  },
+  "held_by_regime": {
+    "ordinary": {
+      "order": [
+        "network",
+        "compact",
+        "always_alternate"
+      ],
+      "bootstrap_95": [
+        [
+          -0.06060606060606061,
+          0.050724637681159424
+        ],
+        [
+          -0.05172413793103448,
+          0.05555555555555555
+        ],
+        [
+          -0.06818181818181818,
+          0.1111111111111111
+        ]
+      ]
+    },
+    "strict": {
+      "order": [
+        "network",
+        "compact",
+        "always_alternate"
+      ],
+      "bootstrap_95": [
+        [
+          -0.030864197530864196,
+          0.041666666666666664
+        ],
+        [
+          -0.030864197530864196,
+          0.041666666666666664
+        ],
+        [
+          -0.0873015873015873,
+          0.015151515151515152
+        ]
+      ]
+    }
+  }
+}
