@@ -1,0 +1,237 @@
+{
+  "base": "22e2cc4d52d8d99197db34ded76aacacd9ddf175",
+  "sources": {
+    "319-fit": "35c6eda66ede3829fa22d3ff7bf4e0a7c5d5b3902e03f69671b78931f17b2f2d",
+    "324": "9e1f9f0583994ddfd3863cb79a305f77101663208665d5078426868ef999153a",
+    "325-runner": "57a058e7e8efa964532eced04213ff0d76f56dbc7bcfeda27d7b604466c2ae92",
+    "325-later": "f637d5e38b0de317a308fcef602b9eb4dd7f1f937b5723f1024f930d54d9cd9a",
+    "326": "38ce2aa6e6173ddd16bc4ac6abf5835b25ba6f139efe811dfb9b8a7192ae51c9"
+  },
+  "features": [
+    "turn",
+    "highest_rival_points",
+    "other_cards_total",
+    "source_score",
+    "source_production",
+    "source_settlement_sites",
+    "source_road_sites",
+    "source_cards",
+    "source_discard_excess",
+    "source_port_discount",
+    "source_supply_0",
+    "source_supply_1",
+    "source_supply_2",
+    "source_supply_3",
+    "source_supply_4",
+    "source_cards_0",
+    "source_cards_1",
+    "source_cards_2",
+    "source_cards_3",
+    "source_cards_4",
+    "source_eligible_city",
+    "source_eligible_settlement",
+    "source_eligible_road",
+    "source_eligible_buy",
+    "source_gap_city",
+    "source_gap_settlement",
+    "source_gap_road",
+    "source_gap_buy",
+    "source_funded_city",
+    "source_funded_settlement",
+    "source_funded_road",
+    "source_funded_buy",
+    "delta_score",
+    "delta_production",
+    "delta_settlement_sites",
+    "delta_road_sites",
+    "delta_cards",
+    "delta_discard_excess",
+    "delta_port_discount",
+    "delta_supply_0",
+    "delta_supply_1",
+    "delta_supply_2",
+    "delta_supply_3",
+    "delta_supply_4",
+    "delta_cards_0",
+    "delta_cards_1",
+    "delta_cards_2",
+    "delta_cards_3",
+    "delta_cards_4",
+    "delta_eligible_city",
+    "delta_eligible_settlement",
+    "delta_eligible_road",
+    "delta_eligible_buy",
+    "delta_gap_city",
+    "delta_gap_settlement",
+    "delta_gap_road",
+    "delta_gap_buy",
+    "delta_funded_city",
+    "delta_funded_settlement",
+    "delta_funded_road",
+    "delta_funded_buy",
+    "newly_funded_city",
+    "newly_funded_settlement",
+    "newly_funded_road",
+    "newly_funded_buy",
+    "complete_city",
+    "complete_settlement",
+    "complete_road",
+    "complete_buy",
+    "action_city",
+    "action_settlement",
+    "action_road",
+    "action_buy",
+    "action_bank",
+    "action_end",
+    "incumbent_score_gap"
+  ],
+  "corpus_sha256": "df63b668e90767d5ac2913e68bff79c44c27379a6c2dee2ae2b3a476c5808741",
+  "model_sha256": "3237d6499ffb0503683a00f3af5375ff18b75bd5f02b57089cd4cb77bec25e16",
+  "raw_rows": 551,
+  "deduplicated_rows": 549,
+  "by_archive": {
+    "319": 297,
+    "324": 96,
+    "325": 94,
+    "326": 62
+  },
+  "leave_archive_out": {
+    "319": {
+      "compact": {
+        "ordinary": {
+          "samples": 154,
+          "changes": 0,
+          "mse": 0.06379663628735852,
+          "anchor_mse": 0.06452922077922078,
+          "mean_paired_net": 0.0
+        },
+        "strict": {
+          "samples": 143,
+          "changes": 0,
+          "mse": 0.06004012874248327,
+          "anchor_mse": 0.06031468531468531,
+          "mean_paired_net": 0.0
+        }
+      },
+      "context": {
+        "ordinary": {
+          "samples": 154,
+          "changes": 69,
+          "mse": 0.07522594076920418,
+          "anchor_mse": 0.06452922077922078,
+          "mean_paired_net": -0.01948051948051948
+        },
+        "strict": {
+          "samples": 143,
+          "changes": 63,
+          "mse": 0.06461598509634486,
+          "anchor_mse": 0.06031468531468531,
+          "mean_paired_net": -0.0034965034965034965
+        }
+      }
+    },
+    "324": {
+      "compact": {
+        "ordinary": {
+          "samples": 48,
+          "changes": 0,
+          "mse": 0.03017040980695072,
+          "anchor_mse": 0.030092592592592598,
+          "mean_paired_net": 0.0
+        },
+        "strict": {
+          "samples": 48,
+          "changes": 0,
+          "mse": 0.011930582375485067,
+          "anchor_mse": 0.012731481481481483,
+          "mean_paired_net": 0.0
+        }
+      },
+      "context": {
+        "ordinary": {
+          "samples": 48,
+          "changes": 5,
+          "mse": 0.030825408071036942,
+          "anchor_mse": 0.030092592592592598,
+          "mean_paired_net": -0.003472222222222222
+        },
+        "strict": {
+          "samples": 48,
+          "changes": 6,
+          "mse": 0.013898886936714936,
+          "anchor_mse": 0.012731481481481483,
+          "mean_paired_net": 0.003472222222222222
+        }
+      }
+    },
+    "325": {
+      "compact": {
+        "ordinary": {
+          "samples": 46,
+          "changes": 3,
+          "mse": 0.030016928388496095,
+          "anchor_mse": 0.029589371980676328,
+          "mean_paired_net": 0.003623188405797101
+        },
+        "strict": {
+          "samples": 48,
+          "changes": 2,
+          "mse": 0.03181789506550623,
+          "anchor_mse": 0.02951388888888889,
+          "mean_paired_net": 0.0
+        }
+      },
+      "context": {
+        "ordinary": {
+          "samples": 46,
+          "changes": 7,
+          "mse": 0.03144252131079626,
+          "anchor_mse": 0.029589371980676328,
+          "mean_paired_net": 0.007246376811594202
+        },
+        "strict": {
+          "samples": 48,
+          "changes": 3,
+          "mse": 0.032731662566283175,
+          "anchor_mse": 0.02951388888888889,
+          "mean_paired_net": -0.003472222222222222
+        }
+      }
+    },
+    "326": {
+      "compact": {
+        "ordinary": {
+          "samples": 32,
+          "changes": 4,
+          "mse": 0.06400736631178874,
+          "anchor_mse": 0.06597222222222221,
+          "mean_paired_net": 0.0
+        },
+        "strict": {
+          "samples": 30,
+          "changes": 1,
+          "mse": 0.04717117268789122,
+          "anchor_mse": 0.04722222222222221,
+          "mean_paired_net": -0.005555555555555555
+        }
+      },
+      "context": {
+        "ordinary": {
+          "samples": 32,
+          "changes": 4,
+          "mse": 0.064359703549127,
+          "anchor_mse": 0.06597222222222221,
+          "mean_paired_net": 0.005208333333333333
+        },
+        "strict": {
+          "samples": 30,
+          "changes": 7,
+          "mse": 0.04824464678239251,
+          "anchor_mse": 0.04722222222222221,
+          "mean_paired_net": -0.02222222222222222
+        }
+      }
+    }
+  },
+  "fresh_validation": false
+}
