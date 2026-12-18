@@ -1,0 +1,51 @@
+{
+  "seed": 39547000,
+  "boards": 144,
+  "model_sha256": "7286b363e4a8aa2a64e7b24da682d7201dba35d5a70edb475ee71d2bcb6ffc35",
+  "data_sha256": "9b0e1871ca18e07a4221b6d2b6c3590b042aa46fc221b634bae004c1e88ed258",
+  "summary": {
+    "incumbent": {
+      "targets": 406,
+      "losses": 94,
+      "brier": [
+        0.14392452555386534,
+        0.09465615939409856
+      ],
+      "shadow_brier_gain_ci95": [
+        0.03227675330263015,
+        0.08212958304632417
+      ]
+    },
+    "alternatives": {
+      "targets": 1338,
+      "losses": 143,
+      "brier": [
+        0.08383756194667201,
+        0.05081354316990772
+      ],
+      "shadow_brier_gain_ci95": [
+        0.021517878001351513,
+        0.04577844186148886
+      ]
+    },
+    "proximity": {
+      "picks": 3,
+      "boards": 3,
+      "losses": [
+        2,
+        1
+      ]
+    },
+    "shadow": {
+      "picks": 9,
+      "boards": 8,
+      "losses": [
+        7,
+        0
+      ]
+    },
+    "disagreements": 8,
+    "rollout_gate": false
+  },
+  "base": "2f69528f6ceed1ed8162418f4cba0307c8183cf8"
+}
