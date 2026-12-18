@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "seed": 37747000,
+    "boards": 72,
+    "champion_sha256": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator_sha256": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "source_sha256": "f21d6cb42a424fb05f119cfb2f2f0b66553e159b36d02d44f592bc736d17688b",
+    "joint_sha256": "29c52a16d6f3539f8effb5b037077b95dd5af76ce76028cd369c7fdb685e283f",
+    "pooled_sha256": "cc58cb4e8321dc8e268a1ad533dd82a3868c40bf279eca3aa927d71e21a1e2f9",
+    "tapes": {
+      "fit": 3,
+      "hold": 5
+    },
+    "base": "626411a11a08544ea7ac292a33f12dc3c48c0680"
+  },
+  "support": {
+    "fit": {
+      "settlement/road/buy/False": 61,
+      "settlement/road/buy/True": 61,
+      "city/bank/buy/False": 46,
+      "city/bank/buy/True": 33
+    },
+    "hold": {
+      "settlement/road/buy/False": 62,
+      "settlement/road/buy/True": 60,
+      "city/bank/buy/False": 49,
+      "city/bank/buy/True": 40
+    }
+  },
+  "probe_support": {
+    "fit": {
+      "False": 10,
+      "True": 7
+    },
+    "hold": {
+      "False": 4,
+      "True": 4
+    }
+  },
+  "census_sha256": "0015bcd96a343826884b9ba08ee2413b50aaab8ad36c1bd270e1cbd79bf4c511",
+  "plan_sha256": "357c485b585d8e4d232da30af7d5a7196513345620a809466eb972e2b6769238",
+  "opened_labels": false,
+  "diagnostic_pass": false
+}

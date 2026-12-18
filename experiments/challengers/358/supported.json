@@ -1,0 +1,80 @@
+{
+  "census_sha256": "0015bcd96a343826884b9ba08ee2413b50aaab8ad36c1bd270e1cbd79bf4c511",
+  "source_sha256": "f8ae80a29e7b38c57f0c5d3ecb8beaf39039b0441ca3c91a62cb7bba16cbddf7",
+  "probes_sha256": "7bd7699c7c173bfc6a4cf71213a34ebe25bb1c8e8dcea19d4615cf76039dc5ce",
+  "plan_sha256": "2014108e7e31f954c679af9ca09e565435c4f0702dadd1946b93804072e27c1b",
+  "diagnostic_pass": false,
+  "fit_sha256": "58473927a0f5e9d0e6d044eeaf393e4efbd77098d6c05425cf704efdae6fc9ef",
+  "model_sha256": "d62ad5fc522f468f2adccf1c6fc90a416a380379d6df6f8854f19e5164e5bf8a",
+  "hold_sha256": "029e3151f553cc6b08f675c24a4dee5324d843d9cc11520fed98407e58ed349c",
+  "hold": {
+    "ordinary": {
+      "wins": {
+        "anchor": 28,
+        "default": 26,
+        "response": 25,
+        "response_without_followthrough": 26,
+        "default_with_followthrough": 26
+      },
+      "edits": {
+        "default": 5,
+        "response": 6,
+        "first_disagree": 3,
+        "tapes": 60,
+        "any_second": 60,
+        "used_second": 15,
+        "saved_branches": 100
+      },
+      "halves": [
+        {
+          "anchor": 10,
+          "default": 9,
+          "response": 8,
+          "response_without_followthrough": 9,
+          "default_with_followthrough": 7
+        },
+        {
+          "anchor": 18,
+          "default": 17,
+          "response": 17,
+          "response_without_followthrough": 17,
+          "default_with_followthrough": 19
+        }
+      ]
+    },
+    "strict": {
+      "wins": {
+        "anchor": 33,
+        "default": 36,
+        "response": 30,
+        "response_without_followthrough": 31,
+        "default_with_followthrough": 36
+      },
+      "edits": {
+        "default": 8,
+        "response": 9,
+        "first_disagree": 3,
+        "tapes": 60,
+        "any_second": 60,
+        "used_second": 15,
+        "saved_branches": 115
+      },
+      "halves": [
+        {
+          "anchor": 11,
+          "default": 13,
+          "response": 11,
+          "response_without_followthrough": 11,
+          "default_with_followthrough": 13
+        },
+        {
+          "anchor": 22,
+          "default": 23,
+          "response": 19,
+          "response_without_followthrough": 20,
+          "default_with_followthrough": 23
+        }
+      ]
+    }
+  }
+}
