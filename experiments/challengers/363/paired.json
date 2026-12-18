@@ -1,0 +1,49 @@
+{
+  "meta": {
+    "seed": 38247000,
+    "boards": 120,
+    "tapes": {
+      "fit": 4,
+      "hold": 8
+    },
+    "champion_sha256": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator_sha256": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "source_sha256": "e6b03c864f31ae863f419fe3b97f3480fd6d3b522f55fa534443a2bed46a4929",
+    "learner_sha256": "88abdbbe2a90c853ea1b3f457e0fa3198622d3be8421b45b4155b4321894e614",
+    "base": "1c1399ad97b3a837277ac1f85dbe5585cecb0b98"
+  },
+  "coverage": {
+    "fit": {
+      "False": {
+        "boards": 7,
+        "menus": 8,
+        "exact_award": 3,
+        "anchor_cut": 3
+      },
+      "True": {
+        "boards": 8,
+        "menus": 10,
+        "exact_award": 6,
+        "anchor_cut": 8
+      }
+    },
+    "hold": {
+      "False": {
+        "boards": 11,
+        "menus": 11,
+        "exact_award": 5,
+        "anchor_cut": 9
+      },
+      "True": {
+        "boards": 9,
+        "menus": 9,
+        "exact_award": 2,
+        "anchor_cut": 8
+      }
+    }
+  },
+  "census_sha256": "b01a38de60f58acca1c07ddf0f055508514cac99061d3c11c841e35062181c37",
+  "plan_sha256": "c14bfcf1832a180081ce0abd2061eeb1dc780074f0c2cdfd923be805f2407368",
+  "diagnostic_pass": false
+}
