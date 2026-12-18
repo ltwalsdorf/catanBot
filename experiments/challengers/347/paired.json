@@ -1,0 +1,148 @@
+{
+  "meta": {
+    "seed": 36647000,
+    "base": "43a511c9d41b44b5aabd275e4469673b3a7ebffd",
+    "champion": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "source": "3d5360de8cd17ea654d5359e01d42d03ecf2bb55f2e1fbe7c47db1d7f493155c",
+    "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "schedule": "98d4b6269642be28b6dc6687dca542c332c3e28ae8f8e2b25d2e50aca391b041",
+    "features": [
+      "turn",
+      "own_score",
+      "rival_score",
+      "hand",
+      "direct_points",
+      "point_income",
+      "has_pair",
+      "pair_points",
+      "pair_income",
+      "pair_hand",
+      "pair_sites",
+      "prior"
+    ],
+    "tapes": 4
+  },
+  "counts": {
+    "fit": {
+      "false": 8,
+      "true": 12
+    },
+    "hold": {
+      "false": 12,
+      "true": 9
+    }
+  },
+  "hashes": {
+    "census": "4843a6cfdad84fbe6042d7999ed42570ee57aecc2271bc574b184b88c52fecba",
+    "plan": "a62c8daa8c085f22552b9949e22d1a9890756f77721617237a51a81ab39a6d3b",
+    "fit": "4656edff869038b9a9d5a6e8fd1ddb1ab4e548a9640f8fd08fab3c222f41ea61",
+    "model": "d24e500562855c584b341723e95ab46284f70c044df1e6bde5bf88ae31209e44",
+    "hold": "be60eb1c8d558b7c258e2eac530057920fdfea47ac947c0a75d375c1ac9cc79a"
+  },
+  "supported": true,
+  "held": {
+    "false": {
+      "incumbent": {
+        "menus": 12,
+        "edits": 0,
+        "mixed_votes": 0,
+        "tapes": 48,
+        "wins": 25,
+        "wins_1": 11,
+        "direct_points": 48,
+        "point_plan_executed": 44,
+        "pair_plan_executed": 4,
+        "wins_2": 14
+      },
+      "immediate": {
+        "menus": 12,
+        "edits": 6,
+        "mixed_votes": 0,
+        "tapes": 48,
+        "wins": 25,
+        "wins_1": 13,
+        "direct_points": 48,
+        "point_plan_executed": 44,
+        "pair_plan_executed": 0,
+        "wins_2": 12
+      },
+      "mixed": {
+        "menus": 12,
+        "edits": 10,
+        "mixed_votes": 12,
+        "tapes": 48,
+        "wins": 23,
+        "wins_1": 9,
+        "direct_points": 48,
+        "point_plan_executed": 40,
+        "pair_plan_executed": 20,
+        "wins_2": 14
+      },
+      "rank": {
+        "menus": 12,
+        "edits": 3,
+        "mixed_votes": 3,
+        "tapes": 48,
+        "wins": 21,
+        "wins_1": 9,
+        "direct_points": 48,
+        "point_plan_executed": 40,
+        "pair_plan_executed": 8,
+        "wins_2": 12
+      }
+    },
+    "true": {
+      "incumbent": {
+        "menus": 9,
+        "edits": 0,
+        "mixed_votes": 0,
+        "tapes": 36,
+        "wins": 19,
+        "wins_1": 8,
+        "direct_points": 40,
+        "point_plan_executed": 32,
+        "pair_plan_executed": 12,
+        "wins_2": 11
+      },
+      "immediate": {
+        "menus": 9,
+        "edits": 6,
+        "mixed_votes": 0,
+        "tapes": 36,
+        "wins": 19,
+        "wins_1": 10,
+        "direct_points": 40,
+        "point_plan_executed": 32,
+        "pair_plan_executed": 4,
+        "wins_2": 9
+      },
+      "mixed": {
+        "menus": 9,
+        "edits": 7,
+        "mixed_votes": 9,
+        "tapes": 36,
+        "wins": 15,
+        "wins_1": 5,
+        "direct_points": 40,
+        "point_plan_executed": 32,
+        "pair_plan_executed": 24,
+        "wins_2": 10
+      },
+      "rank": {
+        "menus": 9,
+        "edits": 1,
+        "mixed_votes": 1,
+        "tapes": 36,
+        "wins": 20,
+        "wins_1": 9,
+        "direct_points": 40,
+        "point_plan_executed": 32,
+        "pair_plan_executed": 16,
+        "wins_2": 11
+      }
+    }
+  },
+  "diagnostic_pass": false,
+  "branches": 384
+}
