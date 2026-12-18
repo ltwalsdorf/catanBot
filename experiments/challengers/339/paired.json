@@ -1,0 +1,160 @@
+{
+  "meta": {
+    "seed": 35847000,
+    "base": "25e1aa08d5b69f9a6e3afb81fc772ff687cf13a9",
+    "champion": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "source": "34683f8e5bda8daa4cc11f46a568d12028d1b633d4833104a3a523df46a11916",
+    "schedule": "294c8c0ad81d8baa0c45d143d2e39948d03bb508742fee90490143704834d065",
+    "features": [
+      "turn",
+      "score",
+      "leader",
+      "hand",
+      "road_length",
+      "road_rival",
+      "road_delta",
+      "road_target_gap",
+      "next_army_gap",
+      "knight_stock",
+      "score_gap",
+      "road_claims_now",
+      "opposing_junction",
+      "own_pips_recovered",
+      "max_leader_pips_blocked",
+      "best_joint_robber_gain",
+      "lead_gap"
+    ]
+  },
+  "hashes": {
+    "census": "41a680979ad5a925168d542bc3c76f8171684b24a0832542d2ca3f25ade0cd7c",
+    "plan": "ae7fc6d8a19ce317724bc134f853b2910649acf02752c2ac1862a8bd8ece4df6",
+    "fit": "5b8c3a3f2940d257f798b800641c4d8ab0ad54ef5993872d6539dd9a9f869300",
+    "model": "85b61494b7a3b3ffadafd72d1ce3652d12ab3a5478e06c5d8de3e59fd7f2cea2",
+    "hold": "15e949200029c0875a21f31712f1a5449aec3a6ea20c444ae502df1e178cb324"
+  },
+  "counts": {
+    "fit": {
+      "false:road-first": 36,
+      "true:road-first": 36
+    },
+    "hold": {
+      "false:road-first": 24,
+      "true:road-first": 24
+    }
+  },
+  "supported": true,
+  "held": {
+    "false": {
+      "incumbent": {
+        "menus": 24,
+        "near_menus": 1,
+        "edits": 0,
+        "tapes": 96,
+        "wins": 39,
+        "edge_same_turn": 96,
+        "rival_edge_next_lap": 0,
+        "knight_same_turn": 0,
+        "award_road_now_menus": 8,
+        "road_next_lap": 14,
+        "army_next_lap": 0
+      },
+      "alternate": {
+        "menus": 24,
+        "near_menus": 1,
+        "edits": 24,
+        "tapes": 96,
+        "wins": 46,
+        "edge_same_turn": 87,
+        "rival_edge_next_lap": 0,
+        "knight_same_turn": 96,
+        "award_road_now_menus": 8,
+        "road_next_lap": 15,
+        "army_next_lap": 2
+      },
+      "basic": {
+        "menus": 24,
+        "near_menus": 1,
+        "edits": 15,
+        "tapes": 96,
+        "wins": 44,
+        "edge_same_turn": 91,
+        "rival_edge_next_lap": 0,
+        "knight_same_turn": 60,
+        "award_road_now_menus": 8,
+        "road_next_lap": 15,
+        "army_next_lap": 0
+      },
+      "mechanism": {
+        "menus": 24,
+        "near_menus": 1,
+        "edits": 14,
+        "tapes": 96,
+        "wins": 46,
+        "edge_same_turn": 95,
+        "rival_edge_next_lap": 0,
+        "knight_same_turn": 56,
+        "award_road_now_menus": 8,
+        "road_next_lap": 15,
+        "army_next_lap": 2
+      }
+    },
+    "true": {
+      "incumbent": {
+        "menus": 24,
+        "near_menus": 0,
+        "edits": 0,
+        "tapes": 96,
+        "wins": 27,
+        "edge_same_turn": 96,
+        "rival_edge_next_lap": 0,
+        "knight_same_turn": 4,
+        "award_road_now_menus": 16,
+        "road_next_lap": 20,
+        "army_next_lap": 0
+      },
+      "alternate": {
+        "menus": 24,
+        "near_menus": 0,
+        "edits": 24,
+        "tapes": 96,
+        "wins": 27,
+        "edge_same_turn": 88,
+        "rival_edge_next_lap": 0,
+        "knight_same_turn": 96,
+        "award_road_now_menus": 16,
+        "road_next_lap": 24,
+        "army_next_lap": 0
+      },
+      "basic": {
+        "menus": 24,
+        "near_menus": 0,
+        "edits": 16,
+        "tapes": 96,
+        "wins": 26,
+        "edge_same_turn": 89,
+        "rival_edge_next_lap": 0,
+        "knight_same_turn": 64,
+        "award_road_now_menus": 16,
+        "road_next_lap": 23,
+        "army_next_lap": 0
+      },
+      "mechanism": {
+        "menus": 24,
+        "near_menus": 0,
+        "edits": 16,
+        "tapes": 96,
+        "wins": 25,
+        "edge_same_turn": 89,
+        "rival_edge_next_lap": 0,
+        "knight_same_turn": 64,
+        "award_road_now_menus": 16,
+        "road_next_lap": 23,
+        "army_next_lap": 0
+      }
+    }
+  },
+  "branches": 960,
+  "diagnostic_pass": false
+}
