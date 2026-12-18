@@ -1,0 +1,43 @@
+{
+  "model": "1ccd760786ffc42d215b1a5ef4963924aa7a67bca5e91eec3f7067533bcd9065",
+  "policy": "terminal only",
+  "champion": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+  "phases": {
+    "ordinary": [
+      34951000,
+      108,
+      false
+    ],
+    "conservative": [
+      34953000,
+      36,
+      true
+    ]
+  },
+  "groups": {
+    "ordinary": {
+      "comparison": {
+        "gain": 0.0023148148148148147,
+        "ci95": [
+          -0.030234209439546928,
+          0.03486383906917656
+        ]
+      },
+      "edits": 219,
+      "unfinished": 0
+    },
+    "conservative": {
+      "comparison": {
+        "gain": 0.034722222222222224,
+        "ci95": [
+          -0.024338977466253256,
+          0.0937834219106977
+        ]
+      },
+      "edits": 80,
+      "unfinished": 0
+    }
+  },
+  "raw_sha256": "d0a45f196d776e943e7b1e32364fa3baf6f05732760ac64ebf4a1ca0fe0e7607",
+  "advance_to_mirror": false
+}

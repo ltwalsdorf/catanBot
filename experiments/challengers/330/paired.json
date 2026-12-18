@@ -1,0 +1,113 @@
+{
+  "meta": {
+    "seed": 34947000,
+    "champion": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "base": "3e92153ca1584bdbd11705a9fe92d05b75fbe6fe",
+    "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "source": "264f77dc540c483acb4a5640486480d003383947f29386d3e3d4ff2dbc2de0ca",
+    "features": [
+      "incumbent_score",
+      "quality_port",
+      "near_port_count",
+      "two_road_port_count",
+      "near_frontier",
+      "best_near_pips",
+      "best_near_diversity",
+      "matched_port_supply",
+      "near_port_site_pips"
+    ],
+    "margin": 0.035,
+    "ridge": 0.4,
+    "early_game_turn_limit": 24,
+    "tapes": 3,
+    "plan_sha256": "6d3947edaa99b05d9882b9fe6780bd08f383c5a3f349a7403bd94d8273e90db7"
+  },
+  "hashes": {
+    "fit": "c38795019540bf94ed96c589ce4123598dd424299ee14ed3b6ade35ebb424d3c",
+    "model": "1ccd760786ffc42d215b1a5ef4963924aa7a67bca5e91eec3f7067533bcd9065",
+    "hold": "2cd6bf317e35cbafaeafb5064858af2a7ad0c2f581a80f381e57502fdb53fe56"
+  },
+  "held": {
+    "false": {
+      "n": 144,
+      "metrics": {
+        "incumbent": {
+          "terminal": 50,
+          "early_paid_port": 9,
+          "edits": 0,
+          "port_routes": 34
+        },
+        "terminal": {
+          "terminal": 53,
+          "early_paid_port": 13,
+          "edits": 21,
+          "port_routes": 44
+        },
+        "joint": {
+          "terminal": 49,
+          "early_paid_port": 18,
+          "edits": 26,
+          "port_routes": 43
+        }
+      },
+      "board_halves": {
+        "incumbent": [
+          28,
+          22
+        ],
+        "terminal": [
+          28,
+          25
+        ],
+        "joint": [
+          26,
+          23
+        ]
+      }
+    },
+    "true": {
+      "n": 144,
+      "metrics": {
+        "incumbent": {
+          "terminal": 52,
+          "early_paid_port": 6,
+          "edits": 0,
+          "port_routes": 34
+        },
+        "terminal": {
+          "terminal": 55,
+          "early_paid_port": 13,
+          "edits": 21,
+          "port_routes": 44
+        },
+        "joint": {
+          "terminal": 53,
+          "early_paid_port": 13,
+          "edits": 26,
+          "port_routes": 43
+        }
+      },
+      "board_halves": {
+        "incumbent": [
+          29,
+          23
+        ],
+        "terminal": [
+          26,
+          29
+        ],
+        "joint": [
+          26,
+          27
+        ]
+      }
+    }
+  },
+  "branches": 1764,
+  "source_games": {
+    "fit": 144,
+    "hold": 96
+  },
+  "diagnostic_pass": false
+}
