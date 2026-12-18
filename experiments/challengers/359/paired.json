@@ -1,0 +1,188 @@
+{
+  "meta": {
+    "seed": 37847000,
+    "boards": 84,
+    "champion_sha256": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator_sha256": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "source_sha256": "88abdbbe2a90c853ea1b3f457e0fa3198622d3be8421b45b4155b4321894e614",
+    "tapes": {
+      "fit": 4,
+      "hold": 8
+    },
+    "base": "df056ee31969357c0da3e17ed8bc9f6f4599c574"
+  },
+  "coverage": {
+    "fit": {
+      "play>funded/False": {
+        "monopoly": 48,
+        "plenty": 52,
+        "roads": 53,
+        "knight": 9
+      },
+      "play>funded/True": {
+        "plenty": 52,
+        "monopoly": 46,
+        "roads": 44,
+        "knight": 8
+      },
+      "funded>play/False": {
+        "plenty": 2,
+        "monopoly": 58,
+        "knight": 97
+      },
+      "funded>play/True": {
+        "knight": 91,
+        "monopoly": 51
+      }
+    },
+    "hold": {
+      "play>funded/False": {
+        "plenty": 55,
+        "knight": 11,
+        "roads": 50,
+        "monopoly": 51
+      },
+      "play>funded/True": {
+        "knight": 15,
+        "roads": 49,
+        "plenty": 53,
+        "monopoly": 59
+      },
+      "funded>play/False": {
+        "knight": 101,
+        "monopoly": 54,
+        "plenty": 1
+      },
+      "funded>play/True": {
+        "knight": 105,
+        "monopoly": 61,
+        "plenty": 4
+      }
+    }
+  },
+  "census_sha256": "6bc74e5e4bd8c5e01242a88f95b95fdf1650d7b7131d3d9df6389c076a0a38d2",
+  "plan_sha256": "9c1422f3a575adafb8e8a9a91510847aa75ad7739d76c8af9baac26a72788a61",
+  "diagnostic_pass": false,
+  "model_sha256": "90ff06de71013f6ef5115ae2f0610b5ee1b028982604657d93b14a5a9d8ab112",
+  "fit_sha256": "9333adeb83bc1cb1ac1787eab2364887d32931625c0a51531c43a28fbd6a189d",
+  "hold_sha256": "d4a4cc755795628111b92052f09ff39362150a3814a76cabafbd49c0224e8b67",
+  "hold": {
+    "ordinary": {
+      "n": 192,
+      "wins": {
+        "anchor": 84,
+        "always": 73,
+        "base": 84,
+        "rich": 82
+      },
+      "edits": {
+        "base": 1,
+        "rich": 3,
+        "disagree": 2
+      },
+      "halves": [
+        {
+          "anchor": 43,
+          "always": 38,
+          "base": 43,
+          "rich": 43
+        },
+        {
+          "anchor": 41,
+          "always": 35,
+          "base": 41,
+          "rich": 39
+        }
+      ],
+      "by_card": {
+        "plenty": {
+          "menus": 4,
+          "anchor": 14,
+          "always": 10,
+          "base": 14,
+          "rich": 13
+        },
+        "roads": {
+          "menus": 3,
+          "anchor": 10,
+          "always": 8,
+          "base": 10,
+          "rich": 9
+        },
+        "monopoly": {
+          "menus": 9,
+          "anchor": 32,
+          "always": 27,
+          "base": 32,
+          "rich": 32
+        },
+        "knight": {
+          "menus": 8,
+          "anchor": 28,
+          "always": 28,
+          "base": 28,
+          "rich": 28
+        }
+      }
+    },
+    "strict": {
+      "n": 192,
+      "wins": {
+        "anchor": 94,
+        "always": 90,
+        "base": 94,
+        "rich": 91
+      },
+      "edits": {
+        "base": 2,
+        "rich": 4,
+        "disagree": 2
+      },
+      "halves": [
+        {
+          "anchor": 44,
+          "always": 47,
+          "base": 44,
+          "rich": 44
+        },
+        {
+          "anchor": 50,
+          "always": 43,
+          "base": 50,
+          "rich": 47
+        }
+      ],
+      "by_card": {
+        "monopoly": {
+          "menus": 8,
+          "anchor": 28,
+          "always": 24,
+          "base": 28,
+          "rich": 27
+        },
+        "plenty": {
+          "menus": 6,
+          "anchor": 29,
+          "always": 25,
+          "base": 29,
+          "rich": 27
+        },
+        "roads": {
+          "menus": 3,
+          "anchor": 16,
+          "always": 16,
+          "base": 16,
+          "rich": 16
+        },
+        "knight": {
+          "menus": 7,
+          "anchor": 21,
+          "always": 25,
+          "base": 21,
+          "rich": 21
+        }
+      }
+    }
+  }
+}
