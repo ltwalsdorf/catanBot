@@ -1,0 +1,234 @@
+{
+  "meta": {
+    "aux_scale": 0.4,
+    "aux_rank": 2,
+    "recipes": [
+      "city",
+      "settlement",
+      "road",
+      "buy"
+    ],
+    "offsets": {
+      "fit": 0,
+      "hold": 2000
+    },
+    "seed": 38647000,
+    "boards": 84,
+    "tapes": {
+      "fit": 4,
+      "hold": 8
+    },
+    "champion_sha256": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator_sha256": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "source_sha256": "c2485020d1e4ba0d831374c1279f1227a0e6f99b21eca609da4424b0b2c0b3ac",
+    "learner_sha256": "88abdbbe2a90c853ea1b3f457e0fa3198622d3be8421b45b4155b4321894e614",
+    "base": "471940bc9718f0339d7c38b1c5840e3547ef1ae1"
+  },
+  "coverage": {
+    "fit": {
+      "False": {
+        "boards": 84,
+        "menus": 592,
+        "directions": {
+          "buy>bank": 184,
+          "road>bank": 167,
+          "road>buy": 32,
+          "buy>road": 73,
+          "bank>buy": 71,
+          "bank>road": 65
+        }
+      },
+      "True": {
+        "boards": 84,
+        "menus": 565,
+        "directions": {
+          "bank>buy": 62,
+          "buy>bank": 179,
+          "road>buy": 21,
+          "buy>road": 68,
+          "road>bank": 163,
+          "bank>road": 72
+        }
+      }
+    },
+    "hold": {
+      "False": {
+        "boards": 84,
+        "menus": 570,
+        "directions": {
+          "bank>buy": 69,
+          "buy>bank": 175,
+          "road>bank": 151,
+          "buy>road": 70,
+          "bank>road": 74,
+          "road>buy": 31
+        }
+      },
+      "True": {
+        "boards": 84,
+        "menus": 528,
+        "directions": {
+          "buy>bank": 152,
+          "road>bank": 145,
+          "bank>buy": 71,
+          "bank>road": 75,
+          "buy>road": 58,
+          "road>buy": 27
+        }
+      }
+    }
+  },
+  "census_sha256": "13cdc41a1341253772459d0f8aebdf40301d741a4d4ec9221debc13f4c32965e",
+  "plan_sha256": "fc45558f9054408ea053ee007fa204f523b82880241faa31598336d87946fd0e",
+  "diagnostic_pass": false,
+  "fit_sha256": "78c9a56afd15af0a1ffe3de6db98fcef3317ec94b876d465a4ac08f425613773",
+  "model_sha256": "5dbd9edbba4e9ff08b65a0fc6826f9430cede6236cf5d18859ecd3f6f6ddcf1e",
+  "hold_sha256": "7834ce8a33d5c958527884fdbf0b2ab176378a14fc2939f38a173bd7ad8dada5",
+  "hold": {
+    "ordinary": {
+      "n": 192,
+      "wins": {
+        "anchor": 82,
+        "always": 82,
+        "base": 80,
+        "rich": 82
+      },
+      "edits": {
+        "base": 6,
+        "rich": 7,
+        "disagree": 1
+      },
+      "halves": [
+        {
+          "anchor": 39,
+          "always": 43,
+          "base": 40,
+          "rich": 41
+        },
+        {
+          "anchor": 43,
+          "always": 39,
+          "base": 40,
+          "rich": 41
+        }
+      ],
+      "by_card": {
+        "road>bank": {
+          "menus": 4,
+          "anchor": 9,
+          "always": 11,
+          "base": 9,
+          "rich": 9
+        },
+        "buy>road": {
+          "menus": 4,
+          "anchor": 22,
+          "always": 21,
+          "base": 22,
+          "rich": 22
+        },
+        "buy>bank": {
+          "menus": 4,
+          "anchor": 13,
+          "always": 13,
+          "base": 11,
+          "rich": 13
+        },
+        "road>buy": {
+          "menus": 4,
+          "anchor": 15,
+          "always": 15,
+          "base": 15,
+          "rich": 15
+        },
+        "bank>buy": {
+          "menus": 4,
+          "anchor": 17,
+          "always": 16,
+          "base": 17,
+          "rich": 17
+        },
+        "bank>road": {
+          "menus": 4,
+          "anchor": 6,
+          "always": 6,
+          "base": 6,
+          "rich": 6
+        }
+      }
+    },
+    "strict": {
+      "n": 192,
+      "wins": {
+        "anchor": 92,
+        "always": 76,
+        "base": 91,
+        "rich": 91
+      },
+      "edits": {
+        "base": 4,
+        "rich": 4,
+        "disagree": 0
+      },
+      "halves": [
+        {
+          "anchor": 47,
+          "always": 33,
+          "base": 46,
+          "rich": 46
+        },
+        {
+          "anchor": 45,
+          "always": 43,
+          "base": 45,
+          "rich": 45
+        }
+      ],
+      "by_card": {
+        "road>bank": {
+          "menus": 4,
+          "anchor": 28,
+          "always": 26,
+          "base": 27,
+          "rich": 27
+        },
+        "buy>road": {
+          "menus": 4,
+          "anchor": 7,
+          "always": 5,
+          "base": 7,
+          "rich": 7
+        },
+        "bank>buy": {
+          "menus": 4,
+          "anchor": 13,
+          "always": 8,
+          "base": 13,
+          "rich": 13
+        },
+        "bank>road": {
+          "menus": 4,
+          "anchor": 16,
+          "always": 16,
+          "base": 16,
+          "rich": 16
+        },
+        "buy>bank": {
+          "menus": 4,
+          "anchor": 17,
+          "always": 8,
+          "base": 17,
+          "rich": 17
+        },
+        "road>buy": {
+          "menus": 4,
+          "anchor": 11,
+          "always": 13,
+          "base": 11,
+          "rich": 11
+        }
+      }
+    }
+  }
+}
