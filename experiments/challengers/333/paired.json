@@ -1,0 +1,141 @@
+{
+  "meta": {
+    "seed": 35247000,
+    "base": "31bcbba4b704e9102a6a4e3bfce29fc3fb4ee867",
+    "champion": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "source": "52efad126dd12ad5d15953a5afd7627aa560ba2853468337c314f3df1c8c91b0",
+    "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "plan_sha256": "da53151dd575b5c14ff9b654ccec381a1a330108b83f40b848ac9204c844d271",
+    "features": [
+      "prior",
+      "road_is_anchor",
+      "new_sites",
+      "best_pips",
+      "resource_diversity",
+      "port_sites",
+      "rival_direct_access",
+      "rival_near_access",
+      "cards_after_road",
+      "turn",
+      "own_points",
+      "rival_points",
+      "delta_score",
+      "delta_production",
+      "delta_settlement_sites",
+      "delta_road_sites",
+      "delta_cards",
+      "delta_discard_excess",
+      "delta_port_discount",
+      "delta_supply_0",
+      "delta_supply_1",
+      "delta_supply_2",
+      "delta_supply_3",
+      "delta_supply_4",
+      "delta_cards_0",
+      "delta_cards_1",
+      "delta_cards_2",
+      "delta_cards_3",
+      "delta_cards_4",
+      "delta_eligible_city",
+      "delta_eligible_settlement",
+      "delta_eligible_road",
+      "delta_eligible_buy",
+      "delta_gap_city",
+      "delta_gap_settlement",
+      "delta_gap_road",
+      "delta_gap_buy",
+      "delta_funded_city",
+      "delta_funded_settlement",
+      "delta_funded_road",
+      "delta_funded_buy"
+    ],
+    "tapes": 4,
+    "ridge": 0.3,
+    "margin": 0.035
+  },
+  "hashes": {
+    "census": "080430b1dc8e524757ce9170692966e6df072a613c3f53630ad3bbd207d5bbc6",
+    "plan": "84de49bbd42a6ab99016b5d8b75febe949f2cdcc767203faaae72d6720c2feca",
+    "fit": "087e516fc89370bedf7070db1c0b416e72a3336ce24e04ffd088b4a9eb55f933",
+    "model": "b5a2b6ac5ff5124332e1c6f780ae0f2acad857691831d0b7f5c4d40826d7f307",
+    "hold": "0abfb73aa1cf0b5cf202baae52392a4ee64be2bdaf413bd8861c5767dbed70e1"
+  },
+  "counts": {
+    "fit": {
+      "False:buy": 12,
+      "False:bank": 12,
+      "False:end": 12,
+      "True:buy": 9,
+      "True:bank": 12,
+      "True:end": 12
+    },
+    "hold": {
+      "False:bank": 8,
+      "False:buy": 8,
+      "False:end": 8,
+      "True:buy": 8,
+      "True:bank": 8,
+      "True:end": 8
+    }
+  },
+  "held": {
+    "false": {
+      "menus": 24,
+      "all_road_wins": 47,
+      "all_other_wins": 42,
+      "blocked_road": 0,
+      "blocked_other": 1,
+      "road_funded_or_built": 35,
+      "other_funded_or_built": 30,
+      "tapes": 96,
+      "observed_road_roll": 81,
+      "observed_other_roll": 81,
+      "incumbent": {
+        "wins": 45,
+        "funded_or_built": 34,
+        "edits": 0
+      },
+      "terminal": {
+        "wins": 45,
+        "funded_or_built": 34,
+        "edits": 4
+      },
+      "joint": {
+        "wins": 44,
+        "funded_or_built": 34,
+        "edits": 2
+      }
+    },
+    "true": {
+      "menus": 24,
+      "all_road_wins": 28,
+      "all_other_wins": 33,
+      "blocked_road": 3,
+      "blocked_other": 3,
+      "road_funded_or_built": 22,
+      "other_funded_or_built": 14,
+      "tapes": 96,
+      "observed_road_roll": 92,
+      "observed_other_roll": 92,
+      "incumbent": {
+        "wins": 30,
+        "funded_or_built": 15,
+        "edits": 0
+      },
+      "terminal": {
+        "wins": 29,
+        "funded_or_built": 14,
+        "edits": 5
+      },
+      "joint": {
+        "wins": 29,
+        "funded_or_built": 15,
+        "edits": 3
+      }
+    }
+  },
+  "branches": 936,
+  "supported": true,
+  "diagnostic_pass": false
+}

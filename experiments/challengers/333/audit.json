@@ -1,0 +1,91 @@
+{
+  "verified": true,
+  "branches": 936,
+  "distinct_futures": 468,
+  "held": {
+    "false": {
+      "menus": 24,
+      "all_road_wins": 47,
+      "all_other_wins": 42,
+      "blocked_road": 0,
+      "blocked_other": 1,
+      "road_funded_or_built": 35,
+      "other_funded_or_built": 30,
+      "tapes": 96,
+      "observed_road_roll": 81,
+      "observed_other_roll": 81,
+      "incumbent": {
+        "wins": 45,
+        "funded_or_built": 34,
+        "edits": 0
+      },
+      "terminal": {
+        "wins": 45,
+        "funded_or_built": 34,
+        "edits": 4
+      },
+      "joint": {
+        "wins": 44,
+        "funded_or_built": 34,
+        "edits": 2
+      }
+    },
+    "true": {
+      "menus": 24,
+      "all_road_wins": 28,
+      "all_other_wins": 33,
+      "blocked_road": 3,
+      "blocked_other": 3,
+      "road_funded_or_built": 22,
+      "other_funded_or_built": 14,
+      "tapes": 96,
+      "observed_road_roll": 92,
+      "observed_other_roll": 92,
+      "incumbent": {
+        "wins": 30,
+        "funded_or_built": 15,
+        "edits": 0
+      },
+      "terminal": {
+        "wins": 29,
+        "funded_or_built": 14,
+        "edits": 5
+      },
+      "joint": {
+        "wins": 29,
+        "funded_or_built": 15,
+        "edits": 3
+      }
+    }
+  },
+  "nearby_payoff_vs_terminal": {
+    "false": {
+      "-1": {
+        "pairs": 4,
+        "road_win_delta": 1
+      },
+      "0": {
+        "pairs": 83,
+        "road_win_delta": 4
+      },
+      "1": {
+        "pairs": 9,
+        "road_win_delta": 0
+      }
+    },
+    "true": {
+      "-1": {
+        "pairs": 2,
+        "road_win_delta": 0
+      },
+      "0": {
+        "pairs": 84,
+        "road_win_delta": -4
+      },
+      "1": {
+        "pairs": 10,
+        "road_win_delta": -1
+      }
+    }
+  }
+}
