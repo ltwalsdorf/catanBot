@@ -1,0 +1,27 @@
+{
+  "board_disjoint": true,
+  "historical_fit_menus": 192,
+  "fit_menus": 64,
+  "hold_menus": 48,
+  "terminal_branches": 1280,
+  "fit_coverage": {
+    "settlement>road": {
+      "ordinary": 16,
+      "strict": 16
+    },
+    "buy>bank": {
+      "ordinary": 16,
+      "strict": 16
+    }
+  },
+  "hold_coverage": {
+    "settlement>road": {
+      "ordinary": 12,
+      "strict": 12
+    },
+    "buy>bank": {
+      "ordinary": 12,
+      "strict": 12
+    }
+  }
+}
