@@ -1,0 +1,157 @@
+{
+  "verified": true,
+  "branches": 1152,
+  "paired_futures": 576,
+  "model_disagreements": 0,
+  "held": {
+    "regimes": {
+      "false": {
+        "incumbent": {
+          "edits": 0,
+          "n": 128,
+          "win": 46,
+          "next_focal_turn": 94,
+          "focal_finish": 15,
+          "rival_finish": 19
+        },
+        "terminal": {
+          "edits": 7,
+          "n": 128,
+          "win": 49,
+          "next_focal_turn": 94,
+          "focal_finish": 15,
+          "rival_finish": 19
+        },
+        "race": {
+          "edits": 7,
+          "n": 128,
+          "win": 49,
+          "next_focal_turn": 94,
+          "focal_finish": 15,
+          "rival_finish": 19
+        }
+      },
+      "true": {
+        "incumbent": {
+          "edits": 0,
+          "n": 128,
+          "win": 43,
+          "next_focal_turn": 110,
+          "rival_finish": 16,
+          "focal_finish": 2
+        },
+        "terminal": {
+          "edits": 5,
+          "n": 128,
+          "win": 39,
+          "next_focal_turn": 110,
+          "rival_finish": 16,
+          "focal_finish": 2
+        },
+        "race": {
+          "edits": 5,
+          "n": 128,
+          "win": 39,
+          "next_focal_turn": 110,
+          "rival_finish": 16,
+          "focal_finish": 2
+        }
+      }
+    },
+    "alternatives": {
+      "false:road": {
+        "positions": 8,
+        "buy_only_win": 1,
+        "other_only_win": 3,
+        "tapes": 32,
+        "other:next_focal_turn": 27,
+        "buy:next_focal_turn": 27,
+        "other:focal_finish": 3,
+        "buy:focal_finish": 3,
+        "other:rival_finish": 2,
+        "buy:rival_finish": 2,
+        "boards": 8
+      },
+      "false:point": {
+        "positions": 8,
+        "buy_only_win": 9,
+        "other_only_win": 3,
+        "tapes": 32,
+        "other:next_focal_turn": 26,
+        "buy:next_focal_turn": 23,
+        "other:rival_finish": 6,
+        "buy:rival_finish": 8,
+        "buy:focal_finish": 1,
+        "boards": 8
+      },
+      "false:bank": {
+        "positions": 8,
+        "buy_only_win": 2,
+        "other_only_win": 7,
+        "tapes": 32,
+        "other:next_focal_turn": 22,
+        "buy:next_focal_turn": 21,
+        "other:focal_finish": 7,
+        "buy:focal_finish": 8,
+        "other:rival_finish": 3,
+        "buy:rival_finish": 3,
+        "boards": 8
+      },
+      "false:end": {
+        "positions": 8,
+        "buy_only_win": 5,
+        "other_only_win": 1,
+        "tapes": 32,
+        "other:next_focal_turn": 19,
+        "buy:next_focal_turn": 19,
+        "buy:focal_finish": 4,
+        "other:rival_finish": 13,
+        "buy:rival_finish": 9,
+        "boards": 8
+      },
+      "true:road": {
+        "positions": 8,
+        "buy_only_win": 2,
+        "other_only_win": 0,
+        "tapes": 32,
+        "other:next_focal_turn": 32,
+        "buy:next_focal_turn": 32,
+        "boards": 7
+      },
+      "true:point": {
+        "positions": 8,
+        "buy_only_win": 1,
+        "other_only_win": 4,
+        "tapes": 32,
+        "other:next_focal_turn": 27,
+        "buy:next_focal_turn": 26,
+        "other:rival_finish": 5,
+        "buy:rival_finish": 6,
+        "boards": 8
+      },
+      "true:bank": {
+        "positions": 8,
+        "buy_only_win": 6,
+        "other_only_win": 4,
+        "tapes": 32,
+        "other:next_focal_turn": 25,
+        "buy:next_focal_turn": 26,
+        "other:rival_finish": 7,
+        "buy:rival_finish": 6,
+        "boards": 8
+      },
+      "true:end": {
+        "positions": 8,
+        "buy_only_win": 2,
+        "other_only_win": 4,
+        "tapes": 32,
+        "other:rival_finish": 6,
+        "buy:rival_finish": 5,
+        "other:next_focal_turn": 26,
+        "buy:next_focal_turn": 25,
+        "buy:focal_finish": 2,
+        "boards": 8
+      }
+    }
+  }
+}
