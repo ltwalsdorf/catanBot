@@ -1,0 +1,113 @@
+{
+  "meta": {
+    "seed": 37547000,
+    "boards": 72,
+    "champion_sha256": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator_sha256": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "source_sha256": "3f1c3c94e1870e04113613f219e6bd21e50864499b20f2675f17fb8c7767364a",
+    "tapes": {
+      "fit": 4,
+      "hold": 8
+    },
+    "base": "f46e860bd4afca5c9dce07d1b252d93bf284b2a9"
+  },
+  "support": {
+    "fit": {
+      "settlement/road/buy/False": 62,
+      "settlement/road/buy/True": 57,
+      "city/bank/buy/False": 43,
+      "city/bank/buy/True": 38
+    },
+    "hold": {
+      "settlement/road/buy/False": 60,
+      "settlement/road/buy/True": 55,
+      "city/bank/buy/False": 38,
+      "city/bank/buy/True": 36
+    }
+  },
+  "census_sha256": "df6fcd6e55648782a118f9712d7627247768763daefc1613adc2b6d3fcbb9669",
+  "plan_sha256": "24673a4dd249b8e97dcf3ec95973237baffc9fa5902b9ee87634e482d5cdf58c",
+  "diagnostic_pass": false,
+  "fit_sha256": "3155bb7d7b4e714189fae545d43ea46d049c5bd82baea8ed7609cd6ac41ddbd2",
+  "model_sha256": "29c52a16d6f3539f8effb5b037077b95dd5af76ce76028cd369c7fdb685e283f",
+  "hold_sha256": "c4c8d8c9ad88a816193d96c3a62ab1723b985a33f36a9c98f715caee4d096787",
+  "hold": {
+    "ordinary": {
+      "n": 192,
+      "wins": {
+        "anchor": 90,
+        "separate": 91,
+        "joint": 89
+      },
+      "edits": {
+        "separate": 11,
+        "joint": 8,
+        "disagree": 3
+      },
+      "halves": [
+        {
+          "anchor": 43,
+          "separate": 42,
+          "joint": 42
+        },
+        {
+          "anchor": 47,
+          "separate": 49,
+          "joint": 47
+        }
+      ],
+      "by_kind": {
+        "settlement/road/buy": {
+          "anchor": 35,
+          "separate": 35,
+          "joint": 35
+        },
+        "city/bank/buy": {
+          "anchor": 55,
+          "separate": 56,
+          "joint": 54
+        }
+      },
+      "per_tape_oracle": 124
+    },
+    "strict": {
+      "n": 192,
+      "wins": {
+        "anchor": 75,
+        "separate": 83,
+        "joint": 84
+      },
+      "edits": {
+        "separate": 7,
+        "joint": 7,
+        "disagree": 5
+      },
+      "halves": [
+        {
+          "anchor": 41,
+          "separate": 44,
+          "joint": 45
+        },
+        {
+          "anchor": 34,
+          "separate": 39,
+          "joint": 39
+        }
+      ],
+      "by_kind": {
+        "settlement/road/buy": {
+          "anchor": 35,
+          "separate": 41,
+          "joint": 43
+        },
+        "city/bank/buy": {
+          "anchor": 40,
+          "separate": 42,
+          "joint": 41
+        }
+      },
+      "per_tape_oracle": 122
+    }
+  }
+}
