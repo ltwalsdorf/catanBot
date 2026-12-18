@@ -1,0 +1,185 @@
+{
+  "meta": {
+    "seed": 35947000,
+    "base": "7ed2749b8e8f8a87617ceb702878bdcf1ab302e6",
+    "champion": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "source": "8c5d09fb71e262e929cdd52d98b9300aa96de7649fb6890886b792b011e03290",
+    "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "schedule": "90dac139beb37c22e250773516bacde467044c0a484539e950c74d94c48dab44",
+    "features": [
+      "turn",
+      "own_score",
+      "rival_score",
+      "production",
+      "hand",
+      "delta:point",
+      "delta:yield",
+      "delta:access",
+      "delta:hand",
+      "delta:port",
+      "delta:city_gap",
+      "delta:settlement_gap",
+      "delta:road_gap",
+      "delta:buy_gap",
+      "delta:discard_exposure",
+      "delta:development_purchase",
+      "choose:city",
+      "choose:settlement",
+      "choose:road",
+      "choose:bank",
+      "choose:buy",
+      "choose:end",
+      "score_delta"
+    ],
+    "tapes": 4
+  },
+  "hashes": {
+    "census": "6ab01f7f418a377851702a4045e9066bbf62ef211e71508d079fca2a75bf3714",
+    "plan": "6b90ecd181936d0aecdc354255d7fd9a07ada522d474419b65ffb4b0ef3b4d97",
+    "fit": "d48b39c6f2b74a63bb4c666720d97d9537fc97492715f8171a36b13fe8c8ecd3",
+    "model": "fbd1c28eaed580497548e66743e78cf0988670235b971f1446727374a05fd045",
+    "hold": "c803563b2e7542eb2446b0c3329af4c31fa366c6b46cdb8a58542bafc0a8a480"
+  },
+  "counts": {
+    "fit": 96,
+    "hold": 64
+  },
+  "supported": true,
+  "directions": [
+    "settlement>road",
+    "buy>bank"
+  ],
+  "held": {
+    "false:false": {
+      "incumbent": {
+        "menus": 16,
+        "edits": 0,
+        "tapes": 64,
+        "wins": 35
+      },
+      "always": {
+        "menus": 16,
+        "edits": 16,
+        "tapes": 64,
+        "wins": 29
+      },
+      "control": {
+        "menus": 16,
+        "edits": 7,
+        "tapes": 64,
+        "wins": 34
+      },
+      "pooled": {
+        "menus": 16,
+        "edits": 3,
+        "tapes": 64,
+        "wins": 33
+      },
+      "agreement": {
+        "menus": 16,
+        "edits": 1,
+        "tapes": 64,
+        "wins": 35
+      }
+    },
+    "false:true": {
+      "incumbent": {
+        "menus": 16,
+        "edits": 0,
+        "tapes": 64,
+        "wins": 27
+      },
+      "always": {
+        "menus": 16,
+        "edits": 16,
+        "tapes": 64,
+        "wins": 26
+      },
+      "control": {
+        "menus": 16,
+        "edits": 9,
+        "tapes": 64,
+        "wins": 24
+      },
+      "pooled": {
+        "menus": 16,
+        "edits": 3,
+        "tapes": 64,
+        "wins": 26
+      },
+      "agreement": {
+        "menus": 16,
+        "edits": 1,
+        "tapes": 64,
+        "wins": 27
+      }
+    },
+    "true:false": {
+      "incumbent": {
+        "menus": 16,
+        "edits": 0,
+        "tapes": 64,
+        "wins": 37
+      },
+      "always": {
+        "menus": 16,
+        "edits": 16,
+        "tapes": 64,
+        "wins": 29
+      },
+      "control": {
+        "menus": 16,
+        "edits": 6,
+        "tapes": 64,
+        "wins": 34
+      },
+      "pooled": {
+        "menus": 16,
+        "edits": 5,
+        "tapes": 64,
+        "wins": 37
+      },
+      "agreement": {
+        "menus": 16,
+        "edits": 3,
+        "tapes": 64,
+        "wins": 36
+      }
+    },
+    "true:true": {
+      "incumbent": {
+        "menus": 16,
+        "edits": 0,
+        "tapes": 64,
+        "wins": 38
+      },
+      "always": {
+        "menus": 16,
+        "edits": 16,
+        "tapes": 64,
+        "wins": 29
+      },
+      "control": {
+        "menus": 16,
+        "edits": 5,
+        "tapes": 64,
+        "wins": 34
+      },
+      "pooled": {
+        "menus": 16,
+        "edits": 3,
+        "tapes": 64,
+        "wins": 38
+      },
+      "agreement": {
+        "menus": 16,
+        "edits": 2,
+        "tapes": 64,
+        "wins": 38
+      }
+    }
+  },
+  "diagnostic_pass": false,
+  "branches": 1280
+}
