@@ -1,0 +1,367 @@
+{
+  "meta": {
+    "seed": 37347000,
+    "boards": 84,
+    "tapes": 8,
+    "fit_tapes": 4,
+    "champion_sha256": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator_sha256": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "source_sha256": "8b3b4db443b743a3416f31d56cb5e74d01e867123559e240e4d8d856b1da55a6",
+    "base": "d7dc6f98400c2967de4892c595d70d8a1759376a"
+  },
+  "model_sha256": "cc58cb4e8321dc8e268a1ad533dd82a3868c40bf279eca3aa927d71e21a1e2f9",
+  "corpus_sha256": "7d79db32b74c036e69308f436fa227508f611526a9bfa0ca7f0f101f2bb9a407",
+  "fit_archives": {
+    "349": 32,
+    "350": 64,
+    "351": 24,
+    "352": 24,
+    "353": 48
+  },
+  "diagnostic_pass": false,
+  "gate": {
+    "bank>buy": {
+      "ordinary": {
+        "positions": 66,
+        "boards": 46,
+        "varying_features": 6
+      },
+      "strict": {
+        "positions": 67,
+        "boards": 51,
+        "varying_features": 6
+      }
+    },
+    "bank>end": {
+      "ordinary": {
+        "positions": 304,
+        "boards": 84,
+        "varying_features": 6
+      },
+      "strict": {
+        "positions": 299,
+        "boards": 84,
+        "varying_features": 6
+      }
+    },
+    "bank>road": {
+      "ordinary": {
+        "positions": 75,
+        "boards": 53,
+        "varying_features": 7
+      },
+      "strict": {
+        "positions": 87,
+        "boards": 54,
+        "varying_features": 8
+      }
+    },
+    "buy>bank": {
+      "ordinary": {
+        "positions": 188,
+        "boards": 82,
+        "varying_features": 6
+      },
+      "strict": {
+        "positions": 172,
+        "boards": 79,
+        "varying_features": 6
+      }
+    },
+    "buy>end": {
+      "ordinary": {
+        "positions": 317,
+        "boards": 84,
+        "varying_features": 4
+      },
+      "strict": {
+        "positions": 313,
+        "boards": 84,
+        "varying_features": 4
+      }
+    },
+    "buy>road": {
+      "ordinary": {
+        "positions": 68,
+        "boards": 44,
+        "varying_features": 6
+      },
+      "strict": {
+        "positions": 68,
+        "boards": 50,
+        "varying_features": 6
+      }
+    },
+    "city>bank": {
+      "ordinary": {
+        "positions": 152,
+        "boards": 77,
+        "varying_features": 8
+      },
+      "strict": {
+        "positions": 155,
+        "boards": 77,
+        "varying_features": 8
+      }
+    },
+    "city>buy": {
+      "ordinary": {
+        "positions": 114,
+        "boards": 70,
+        "varying_features": 6
+      },
+      "strict": {
+        "positions": 103,
+        "boards": 65,
+        "varying_features": 6
+      }
+    },
+    "city>end": {
+      "ordinary": {
+        "positions": 212,
+        "boards": 83,
+        "varying_features": 6
+      },
+      "strict": {
+        "positions": 207,
+        "boards": 82,
+        "varying_features": 6
+      }
+    },
+    "city>road": {
+      "ordinary": {
+        "positions": 55,
+        "boards": 40,
+        "varying_features": 8
+      },
+      "strict": {
+        "positions": 41,
+        "boards": 34,
+        "varying_features": 8
+      }
+    },
+    "city>settlement": {
+      "ordinary": {
+        "positions": 14,
+        "boards": 13,
+        "varying_features": 8
+      },
+      "strict": {
+        "positions": 10,
+        "boards": 9,
+        "varying_features": 8
+      }
+    },
+    "end>bank": {
+      "ordinary": {
+        "positions": 177,
+        "boards": 79,
+        "varying_features": 6
+      },
+      "strict": {
+        "positions": 191,
+        "boards": 80,
+        "varying_features": 6
+      }
+    },
+    "end>road": {
+      "ordinary": {
+        "positions": 74,
+        "boards": 48,
+        "varying_features": 4
+      },
+      "strict": {
+        "positions": 80,
+        "boards": 50,
+        "varying_features": 4
+      }
+    },
+    "road>bank": {
+      "ordinary": {
+        "positions": 188,
+        "boards": 81,
+        "varying_features": 8
+      },
+      "strict": {
+        "positions": 160,
+        "boards": 76,
+        "varying_features": 8
+      }
+    },
+    "road>buy": {
+      "ordinary": {
+        "positions": 26,
+        "boards": 24,
+        "varying_features": 6
+      },
+      "strict": {
+        "positions": 27,
+        "boards": 26,
+        "varying_features": 7
+      }
+    },
+    "road>end": {
+      "ordinary": {
+        "positions": 315,
+        "boards": 84,
+        "varying_features": 5
+      },
+      "strict": {
+        "positions": 308,
+        "boards": 84,
+        "varying_features": 5
+      }
+    },
+    "settlement>bank": {
+      "ordinary": {
+        "positions": 145,
+        "boards": 76,
+        "varying_features": 9
+      },
+      "strict": {
+        "positions": 115,
+        "boards": 67,
+        "varying_features": 9
+      }
+    },
+    "settlement>buy": {
+      "ordinary": {
+        "positions": 161,
+        "boards": 76,
+        "varying_features": 8
+      },
+      "strict": {
+        "positions": 141,
+        "boards": 71,
+        "varying_features": 8
+      }
+    },
+    "settlement>end": {
+      "ordinary": {
+        "positions": 284,
+        "boards": 84,
+        "varying_features": 8
+      },
+      "strict": {
+        "positions": 271,
+        "boards": 83,
+        "varying_features": 8
+      }
+    },
+    "settlement>road": {
+      "ordinary": {
+        "positions": 284,
+        "boards": 84,
+        "varying_features": 8
+      },
+      "strict": {
+        "positions": 270,
+        "boards": 83,
+        "varying_features": 8
+      }
+    }
+  },
+  "census_sha256": "5330ef277d8d6c1d636ee5234df6da90f33671cf9d8086497f646996226bd45a",
+  "plan_sha256": "294afdfe59fe4128f26f87c6c644026d1b192539f3be09e597522abf7bc21ac0",
+  "labelled": true,
+  "hold": {
+    "false": {
+      "n": 288,
+      "edits": {
+        "single": 11,
+        "pooled": 5,
+        "balanced": 6,
+        "disagree": 6
+      },
+      "wins": {
+        "anchor": 115,
+        "always": 107,
+        "single": 115,
+        "pooled": 114,
+        "balanced": 115
+      },
+      "halves": [
+        {
+          "anchor": 59,
+          "always": 59,
+          "single": 58,
+          "pooled": 58,
+          "balanced": 58
+        },
+        {
+          "anchor": 56,
+          "always": 48,
+          "single": 57,
+          "pooled": 56,
+          "balanced": 57
+        }
+      ],
+      "by_direction": {
+        "bank>end": {
+          "anchor": 57,
+          "always": 51,
+          "single": 56,
+          "pooled": 56,
+          "balanced": 56
+        },
+        "buy>end": {
+          "anchor": 58,
+          "always": 56,
+          "single": 59,
+          "pooled": 58,
+          "balanced": 59
+        }
+      }
+    },
+    "true": {
+      "n": 288,
+      "edits": {
+        "single": 14,
+        "pooled": 10,
+        "balanced": 10,
+        "disagree": 4
+      },
+      "wins": {
+        "anchor": 79,
+        "always": 78,
+        "single": 77,
+        "pooled": 76,
+        "balanced": 76
+      },
+      "halves": [
+        {
+          "anchor": 38,
+          "always": 35,
+          "single": 36,
+          "pooled": 35,
+          "balanced": 35
+        },
+        {
+          "anchor": 41,
+          "always": 43,
+          "single": 41,
+          "pooled": 41,
+          "balanced": 41
+        }
+      ],
+      "by_direction": {
+        "bank>end": {
+          "anchor": 48,
+          "always": 46,
+          "single": 45,
+          "pooled": 46,
+          "balanced": 46
+        },
+        "buy>end": {
+          "anchor": 31,
+          "always": 32,
+          "single": 32,
+          "pooled": 30,
+          "balanced": 30
+        }
+      }
+    }
+  },
+  "rollouts_sha256": "535f8119bffc0ee689b962b3c66d40a4d0f5e7e56ef31c68dd1b550682baf97f"
+}

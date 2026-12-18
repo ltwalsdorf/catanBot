@@ -1,0 +1,28 @@
+{
+  "board_disjoint": true,
+  "fit_menus": 192,
+  "held_menus": 72,
+  "terminal_branches": 1152,
+  "held_effect_mse": {
+    "false": {
+      "single": 0.04037816011995681,
+      "pooled": 0.0343775584303433,
+      "balanced": 0.03438154136285821
+    },
+    "true": {
+      "single": 0.040568836509505844,
+      "pooled": 0.03171249690443545,
+      "balanced": 0.031446319364186966
+    }
+  },
+  "held_menu_coverage": {
+    "false": {
+      "bank>end": 18,
+      "buy>end": 18
+    },
+    "true": {
+      "bank>end": 18,
+      "buy>end": 18
+    }
+  }
+}
