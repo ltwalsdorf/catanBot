@@ -1,0 +1,126 @@
+{
+  "meta": {
+    "seed": 38147000,
+    "boards": 84,
+    "tapes": {
+      "fit": 4,
+      "hold": 8
+    },
+    "champion_sha256": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator_sha256": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "source_sha256": "83c033b83403cbec1b3b046c6156878176aff81bd6d0e24ebc673a6b8d054314",
+    "learner_sha256": "88abdbbe2a90c853ea1b3f457e0fa3198622d3be8421b45b4155b4321894e614",
+    "base": "aa5859dfca4fc5a4585f0a6fcf9b82d54c7bcff7"
+  },
+  "coverage": {
+    "fit": {
+      "rival9/False": 30,
+      "rival9/True": 27,
+      "rival7-8/False": 79,
+      "rival7-8/True": 81
+    },
+    "hold": {
+      "rival9/False": 27,
+      "rival9/True": 31,
+      "rival7-8/False": 79,
+      "rival7-8/True": 81
+    }
+  },
+  "census_sha256": "11ad15469bbcc70050927dee5d78808e110b77070cb698babeca6315af07b59d",
+  "plan_sha256": "bb133e3cbc25eb4e21535016496610bf11d8f6cb7c90ce543c4ba77da915d656",
+  "diagnostic_pass": false,
+  "fit_sha256": "6098715206e3416cb276b65bb6cf998cba2734723ab3d965b1a4018effe41264",
+  "model_sha256": "95c198c531bb64da2da3884174c8fa7a62959ea777e4c290f9eeb9e5494f4d73",
+  "hold_sha256": "128093c979a4596101aca294aaaac56e34ec6f9c3b70faf8d61f0e6e339ff5d6",
+  "hold": {
+    "ordinary": {
+      "n": 192,
+      "wins": {
+        "anchor": 60,
+        "always": 59,
+        "base": 59,
+        "rich": 59
+      },
+      "edits": {
+        "base": 13,
+        "rich": 10,
+        "disagree": 5
+      },
+      "halves": [
+        {
+          "anchor": 30,
+          "always": 28,
+          "base": 28,
+          "rich": 27
+        },
+        {
+          "anchor": 30,
+          "always": 31,
+          "base": 31,
+          "rich": 32
+        }
+      ],
+      "by_threat": {
+        "rival9": {
+          "menus": 12,
+          "anchor": 22,
+          "always": 21,
+          "base": 25,
+          "rich": 24
+        },
+        "rival7-8": {
+          "menus": 12,
+          "anchor": 38,
+          "always": 38,
+          "base": 34,
+          "rich": 35
+        }
+      }
+    },
+    "strict": {
+      "n": 192,
+      "wins": {
+        "anchor": 48,
+        "always": 44,
+        "base": 41,
+        "rich": 42
+      },
+      "edits": {
+        "base": 13,
+        "rich": 15,
+        "disagree": 6
+      },
+      "halves": [
+        {
+          "anchor": 28,
+          "always": 25,
+          "base": 24,
+          "rich": 25
+        },
+        {
+          "anchor": 20,
+          "always": 19,
+          "base": 17,
+          "rich": 17
+        }
+      ],
+      "by_threat": {
+        "rival9": {
+          "menus": 12,
+          "anchor": 19,
+          "always": 22,
+          "base": 17,
+          "rich": 19
+        },
+        "rival7-8": {
+          "menus": 12,
+          "anchor": 29,
+          "always": 22,
+          "base": 24,
+          "rich": 23
+        }
+      }
+    }
+  }
+}
