@@ -1,0 +1,34 @@
+{
+  "board_disjoint": true,
+  "cross_family": true,
+  "terminal_branches": {
+    "fit": 1920,
+    "hold": 512
+  },
+  "legacy_held_effect_mse": {
+    "false": {
+      "legacy": 0.0579943951145661,
+      "event": 0.059120531398566205
+    },
+    "true": {
+      "legacy": 0.06809907582915575,
+      "event": 0.0568763122902393
+    }
+  },
+  "fit_pairing": {
+    "legacy": {
+      "all_events": 14808,
+      "matched_events": 4930,
+      "matched_at_different_cursor": 2118
+    },
+    "event": {
+      "all_events": 14780,
+      "matched_events": 4960,
+      "matched_at_different_cursor": 2075
+    }
+  },
+  "fit_mean_effect_variance": {
+    "legacy": 0.23458333333333334,
+    "event": 0.24749999999999997
+  }
+}
