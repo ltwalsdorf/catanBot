@@ -1,0 +1,54 @@
+{
+  "verified": true,
+  "branches": 0,
+  "tapes": 224,
+  "realized": {
+    "fit": {
+      "False:dual": 5,
+      "False:bridge": 14,
+      "True:dual": 5,
+      "True:bridge": 14
+    },
+    "hold": {
+      "False:dual": 3,
+      "False:bridge": 14,
+      "True:dual": 4,
+      "True:bridge": 14
+    }
+  },
+  "bridge_only": {
+    "branches": 368,
+    "coverage": {
+      "fit": {
+        "settlement>bank": 9,
+        "city>bank": 11,
+        "city>road": 3,
+        "settlement>road": 5
+      },
+      "hold": {
+        "city>road": 5,
+        "settlement>road": 6,
+        "city>bank": 11,
+        "settlement>bank": 6
+      }
+    },
+    "held": {
+      "ordinary:bridge": {
+        "n": 56,
+        "incumbent": 28,
+        "compact": 28,
+        "context": 25,
+        "compact_edits": 0,
+        "context_edits": 5
+      },
+      "strict:bridge": {
+        "n": 56,
+        "incumbent": 21,
+        "compact": 21,
+        "context": 21,
+        "compact_edits": 0,
+        "context_edits": 3
+      }
+    }
+  }
+}

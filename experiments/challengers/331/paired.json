@@ -1,0 +1,107 @@
+{
+  "meta": {
+    "seed": 35047000,
+    "champion": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "source": "6aacaa910ff39b075275894a54c792621ab8acc285c6a4fe9f421063e3978bd3",
+    "base": "3c987ba64758f021301ba2e483cc5779fbdb9346",
+    "features": [
+      "score_gap",
+      "city",
+      "settlement",
+      "road",
+      "bank",
+      "contested",
+      "new_production_types",
+      "future_points",
+      "best_follow_pips",
+      "delta_score",
+      "delta_production",
+      "delta_settlement_sites",
+      "delta_road_sites",
+      "delta_cards",
+      "delta_discard_excess",
+      "delta_port_discount",
+      "delta_supply_0",
+      "delta_supply_1",
+      "delta_supply_2",
+      "delta_supply_3",
+      "delta_supply_4",
+      "delta_cards_0",
+      "delta_cards_1",
+      "delta_cards_2",
+      "delta_cards_3",
+      "delta_cards_4",
+      "delta_eligible_city",
+      "delta_eligible_settlement",
+      "delta_eligible_road",
+      "delta_eligible_buy",
+      "delta_gap_city",
+      "delta_gap_settlement",
+      "delta_gap_road",
+      "delta_gap_buy",
+      "delta_funded_city",
+      "delta_funded_settlement",
+      "delta_funded_road",
+      "delta_funded_buy",
+      "turn_city",
+      "turn_settlement",
+      "turn_road",
+      "turn_bank",
+      "own_points_city",
+      "own_points_settlement",
+      "own_points_road",
+      "own_points_bank",
+      "rival_points_city",
+      "rival_points_settlement",
+      "rival_points_road",
+      "rival_points_bank",
+      "settlement_risk_city",
+      "settlement_risk_settlement",
+      "settlement_risk_road",
+      "settlement_risk_bank"
+    ],
+    "tapes": 4,
+    "cap": 14,
+    "margin": 0.035,
+    "ridge": 0.35,
+    "census_plan": "e9945b0b2d0154095d5dbb63abe4407c8a194c097fc7e1dc9aac61f0816b551e"
+  },
+  "hashes": {
+    "census": "1e7d0b8c269cc9bae84569904c632c06cba957cf59da04b38758d849afe5d5ac",
+    "plan": "5f6f57e64ccdfa63c924373985bbca330ff0d065aa8be707ba4a048e0d2d3e29"
+  },
+  "counts": {
+    "fit": {
+      "False:dual": 5,
+      "False:bridge": 75,
+      "True:dual": 5,
+      "True:bridge": 59
+    },
+    "hold": {
+      "False:dual": 3,
+      "False:bridge": 71,
+      "True:dual": 4,
+      "True:bridge": 61
+    }
+  },
+  "realized": {
+    "fit": {
+      "False:dual": 5,
+      "False:bridge": 14,
+      "True:dual": 5,
+      "True:bridge": 14
+    },
+    "hold": {
+      "False:dual": 3,
+      "False:bridge": 14,
+      "True:dual": 4,
+      "True:bridge": 14
+    }
+  },
+  "support": false,
+  "branches": 0,
+  "held": {},
+  "diagnostic_pass": false
+}

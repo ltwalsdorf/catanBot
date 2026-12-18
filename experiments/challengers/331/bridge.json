@@ -1,0 +1,36 @@
+{
+  "meta": {
+    "plan": "5f6f57e64ccdfa63c924373985bbca330ff0d065aa8be707ba4a048e0d2d3e29",
+    "tapes": 4,
+    "ridge": 0.35,
+    "margin": 0.035,
+    "stratum": "bridge-only",
+    "branches_min_edit_gate": 4,
+    "decision": "require positive win deltas vs incumbent and no regression vs compact in both regimes"
+  },
+  "hashes": {
+    "fit": "499cd156cdca86f5a3738f649934debca1906eb25ff51673653c5339d0f1812e",
+    "model": "122860c8f15886301d3132b684d5c9fc7bf40c73b8c1790286af6c9c9c240bb8",
+    "hold": "8767d3f5aa6cf6928e234506ab76672507e0e3ca3851221b06eaf8c723790180"
+  },
+  "held": {
+    "ordinary:bridge": {
+      "n": 56,
+      "incumbent": 28,
+      "compact": 28,
+      "context": 25,
+      "compact_edits": 0,
+      "context_edits": 5
+    },
+    "strict:bridge": {
+      "n": 56,
+      "incumbent": 21,
+      "compact": 21,
+      "context": 21,
+      "compact_edits": 0,
+      "context_edits": 3
+    }
+  },
+  "branches": 368,
+  "diagnostic_pass": false
+}
