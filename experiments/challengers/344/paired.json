@@ -1,0 +1,169 @@
+{
+  "meta": {
+    "seed": 36347000,
+    "base": "4af4d35d1b2a8e5333a981610d90318c33473000",
+    "champion": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "source": "d84653f936a40af2d37a31612d2b33a6ce1720e389e4c4bae4b2711f24a26b2e",
+    "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "schedule": "2498807cb953b7ea4add64ebea21a1aca32f58b0fe8bd5c9c672bb25a5efc326",
+    "features": [
+      "turn",
+      "own_score",
+      "rival_score",
+      "hand",
+      "site_value",
+      "depth",
+      "contested",
+      "longest",
+      "prior"
+    ],
+    "tapes": 4
+  },
+  "counts": {
+    "fit": {
+      "false": 32,
+      "true": 32
+    },
+    "hold": {
+      "false": 24,
+      "true": 24
+    }
+  },
+  "hashes": {
+    "census": "6ff0ec79c770e9c02dd551a64d027a45147b3a5f0ca6c24c9c6053c690dcd8a3",
+    "plan": "cf1d9edb9a62018dfd62164a8590228a57ec82641226ef06bb958741b9ea68a3",
+    "fit": "496d8438afeb278068cfbe169ff03762c2c33a91b010920a70bd789fb7342aef",
+    "model": "642763cb05b5b1a6130f057cb8b26fba3f168b4048820c8349ea92416c4c3492",
+    "hold": "422564a0ac324e9a8726343a2f022335c8c981d85ca33ffb96b38df0400dc47c"
+  },
+  "supported": true,
+  "held": {
+    "false": {
+      "incumbent": {
+        "menus": 24,
+        "edits": 0,
+        "tapes": 96,
+        "wins": 44,
+        "forced": 0,
+        "executed": 0,
+        "funded_at_first_main": 0,
+        "target_by_next_turn": 9
+      },
+      "alternate": {
+        "menus": 24,
+        "edits": 24,
+        "tapes": 96,
+        "wins": 47,
+        "forced": 0,
+        "executed": 0,
+        "funded_at_first_main": 1,
+        "target_by_next_turn": 11
+      },
+      "incumbent_commit": {
+        "menus": 24,
+        "edits": 0,
+        "tapes": 96,
+        "wins": 44,
+        "forced": 0,
+        "executed": 0,
+        "funded_at_first_main": 0,
+        "target_by_next_turn": 9
+      },
+      "alternate_commit": {
+        "menus": 24,
+        "edits": 24,
+        "tapes": 96,
+        "wins": 47,
+        "forced": 0,
+        "executed": 1,
+        "funded_at_first_main": 1,
+        "target_by_next_turn": 11
+      },
+      "rank_normal": {
+        "menus": 24,
+        "edits": 0,
+        "tapes": 96,
+        "wins": 44,
+        "forced": 0,
+        "executed": 0,
+        "funded_at_first_main": 0,
+        "target_by_next_turn": 9
+      },
+      "rank_commit": {
+        "menus": 24,
+        "edits": 0,
+        "tapes": 96,
+        "wins": 44,
+        "forced": 0,
+        "executed": 0,
+        "funded_at_first_main": 0,
+        "target_by_next_turn": 9
+      }
+    },
+    "true": {
+      "incumbent": {
+        "menus": 24,
+        "edits": 0,
+        "tapes": 96,
+        "wins": 40,
+        "forced": 0,
+        "executed": 0,
+        "funded_at_first_main": 5,
+        "target_by_next_turn": 3
+      },
+      "alternate": {
+        "menus": 24,
+        "edits": 24,
+        "tapes": 96,
+        "wins": 37,
+        "forced": 0,
+        "executed": 0,
+        "funded_at_first_main": 3,
+        "target_by_next_turn": 3
+      },
+      "incumbent_commit": {
+        "menus": 24,
+        "edits": 0,
+        "tapes": 96,
+        "wins": 40,
+        "forced": 5,
+        "executed": 5,
+        "funded_at_first_main": 5,
+        "target_by_next_turn": 8
+      },
+      "alternate_commit": {
+        "menus": 24,
+        "edits": 24,
+        "tapes": 96,
+        "wins": 36,
+        "forced": 3,
+        "executed": 3,
+        "funded_at_first_main": 3,
+        "target_by_next_turn": 6
+      },
+      "rank_normal": {
+        "menus": 24,
+        "edits": 0,
+        "tapes": 96,
+        "wins": 40,
+        "forced": 0,
+        "executed": 0,
+        "funded_at_first_main": 5,
+        "target_by_next_turn": 3
+      },
+      "rank_commit": {
+        "menus": 24,
+        "edits": 0,
+        "tapes": 96,
+        "wins": 40,
+        "forced": 5,
+        "executed": 5,
+        "funded_at_first_main": 5,
+        "target_by_next_turn": 8
+      }
+    }
+  },
+  "diagnostic_pass": false,
+  "branches": 1792
+}
