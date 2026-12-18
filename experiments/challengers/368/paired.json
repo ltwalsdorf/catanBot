@@ -1,0 +1,67 @@
+{
+  "meta": {
+    "price": [
+      2,
+      2,
+      1,
+      1,
+      0
+    ],
+    "offsets": {
+      "fit": 0,
+      "hold": 2000
+    },
+    "seed": 38747000,
+    "boards": 114,
+    "tapes": {
+      "fit": 4,
+      "hold": 8
+    },
+    "champion_sha256": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator_sha256": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "source_sha256": "697a284f5f666723a33a3ac67bb9997192bc07081defed3f96d2bf29d6b8fa93",
+    "learner_sha256": "88abdbbe2a90c853ea1b3f457e0fa3198622d3be8421b45b4155b4321894e614",
+    "base": "cf654fdd3cade81d0a6b1c689f03e2db0d53234e"
+  },
+  "coverage": {
+    "fit": {
+      "False": {
+        "boards": 8,
+        "menus": 8,
+        "directions": {
+          "equal-yield": 2,
+          "anchor-yield": 6
+        }
+      },
+      "True": {
+        "boards": 2,
+        "menus": 3,
+        "directions": {
+          "anchor-yield": 2,
+          "equal-yield": 1
+        }
+      }
+    },
+    "hold": {
+      "False": {
+        "boards": 9,
+        "menus": 9,
+        "directions": {
+          "anchor-yield": 9
+        }
+      },
+      "True": {
+        "boards": 12,
+        "menus": 12,
+        "directions": {
+          "anchor-yield": 11,
+          "equal-yield": 1
+        }
+      }
+    }
+  },
+  "census_sha256": "79692955f21b9137348902954540b631643d9687d883d55ac48d880bf68d6bf2",
+  "plan_sha256": "c14bfcf1832a180081ce0abd2061eeb1dc780074f0c2cdfd923be805f2407368",
+  "diagnostic_pass": false
+}
