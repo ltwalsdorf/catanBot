@@ -1,0 +1,109 @@
+{
+  "meta": {
+    "seed": 38047000,
+    "boards": 84,
+    "champion_sha256": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator_sha256": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "source_sha256": "404a77d2d654efc13e5441e940cd71662f77d32430458d4ed9b5c0ce97cd8c2b",
+    "design_source_sha256": "04c39d19b3380ed99a89c196123474e6a907e5fa1bbc197041feb76e836fedf2",
+    "mature_source_sha256": "88abdbbe2a90c853ea1b3f457e0fa3198622d3be8421b45b4155b4321894e614",
+    "base": "fee0b311bb5bff955923ac2bb7ceeef465be062d",
+    "tapes": {
+      "fit": 6,
+      "hold": 8
+    }
+  },
+  "census_sha256": "e860719f0679d98894a2d5750de79de3a5941e3e78ed12890daad22a8616f498",
+  "plan_sha256": "137ee408c5a19f755e4239dcd80bbe6d824d9716a766caf5a01d1d57935b3fc1",
+  "diagnostic_pass": false,
+  "fit_sha256": "929c93a601c4433ab338906b414f1e82794a3551c5b1ec47a75737a6f7ba0cc8",
+  "fit_sign_support": {
+    "False": {
+      "-1": 26,
+      "0": 169,
+      "1": 21
+    },
+    "True": {
+      "-1": 25,
+      "0": 163,
+      "1": 28
+    }
+  },
+  "model_sha256": "2ab6f958297516042f01a9a4b25f1a7bccafc11b902db804556df1d08967edf9",
+  "hold_sha256": "50c8446c6b7ed11e2fa5f2e3531e55c48a0d4d0037c3bc9a67eee1a60f69662d",
+  "hold": {
+    "ordinary": {
+      "n": 160,
+      "menus": 20,
+      "wins": {
+        "anchor": 67,
+        "always": 68,
+        "ridge": 67,
+        "hurdle": 67
+      },
+      "edits": {
+        "ridge": 1,
+        "hurdle": 0,
+        "disagree": 1
+      },
+      "halves": [
+        {
+          "anchor": 36,
+          "always": 35,
+          "ridge": 36,
+          "hurdle": 36
+        },
+        {
+          "anchor": 31,
+          "always": 33,
+          "ridge": 31,
+          "hurdle": 31
+        }
+      ],
+      "errors": {
+        "ridge": 0.01951776385117768,
+        "hurdle": 0.01829872993374215,
+        "change_brier": 0.157835506825111,
+        "base_change_brier": 0.1509216392318242,
+        "class_log_loss": 0.6243431273615156
+      }
+    },
+    "strict": {
+      "n": 160,
+      "menus": 20,
+      "wins": {
+        "anchor": 57,
+        "always": 44,
+        "ridge": 56,
+        "hurdle": 57
+      },
+      "edits": {
+        "ridge": 1,
+        "hurdle": 0,
+        "disagree": 1
+      },
+      "halves": [
+        {
+          "anchor": 31,
+          "always": 23,
+          "ridge": 31,
+          "hurdle": 31
+        },
+        {
+          "anchor": 26,
+          "always": 21,
+          "ridge": 25,
+          "hurdle": 26
+        }
+      ],
+      "errors": {
+        "ridge": 0.04085493939996491,
+        "hurdle": 0.040423692315797566,
+        "change_brier": 0.15528598023967902,
+        "base_change_brier": 0.14420867626886122,
+        "class_log_loss": 0.6093450600009025
+      }
+    }
+  }
+}

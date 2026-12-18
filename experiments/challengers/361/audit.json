@@ -1,0 +1,101 @@
+{
+  "board_disjoint": true,
+  "terminal_branches": 1504,
+  "held_labelled": true,
+  "fit_menus": 72,
+  "fit_sign_support": {
+    "False": {
+      "-1": 26,
+      "0": 169,
+      "1": 21
+    },
+    "True": {
+      "-1": 25,
+      "0": 163,
+      "1": 28
+    }
+  },
+  "held_menus": 40,
+  "held_sign_support": {
+    "False": {
+      "-1": 14,
+      "0": 131,
+      "1": 15
+    },
+    "True": {
+      "-1": 20,
+      "0": 133,
+      "1": 7
+    }
+  },
+  "opposite_half_diagnostic": {
+    "fit": {
+      "play>funded/False": {
+        "menus": 18,
+        "boards": 18,
+        "both_positive": 0,
+        "opposite_signs": 0,
+        "same_half_gain": 4,
+        "opposite_half_gain": 0
+      },
+      "funded>play/False": {
+        "menus": 18,
+        "boards": 18,
+        "both_positive": 3,
+        "opposite_signs": 1,
+        "same_half_gain": 10,
+        "opposite_half_gain": 6
+      },
+      "play>funded/True": {
+        "menus": 18,
+        "boards": 18,
+        "both_positive": 0,
+        "opposite_signs": 4,
+        "same_half_gain": 10,
+        "opposite_half_gain": -5
+      },
+      "funded>play/True": {
+        "menus": 18,
+        "boards": 18,
+        "both_positive": 3,
+        "opposite_signs": 1,
+        "same_half_gain": 12,
+        "opposite_half_gain": 5
+      }
+    },
+    "hold": {
+      "play>funded/False": {
+        "menus": 10,
+        "boards": 10,
+        "both_positive": 0,
+        "opposite_signs": 2,
+        "same_half_gain": 5,
+        "opposite_half_gain": -2
+      },
+      "funded>play/False": {
+        "menus": 10,
+        "boards": 10,
+        "both_positive": 1,
+        "opposite_signs": 1,
+        "same_half_gain": 5,
+        "opposite_half_gain": 2
+      },
+      "play>funded/True": {
+        "menus": 10,
+        "boards": 10,
+        "both_positive": 0,
+        "opposite_signs": 1,
+        "same_half_gain": 2,
+        "opposite_half_gain": -1
+      },
+      "funded>play/True": {
+        "menus": 10,
+        "boards": 10,
+        "both_positive": 0,
+        "opposite_signs": 1,
+        "same_half_gain": 2,
+        "opposite_half_gain": -1
+      }
+    }
+  }
+}
