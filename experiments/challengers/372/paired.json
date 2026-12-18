@@ -1,0 +1,180 @@
+{
+  "seed": 39147000,
+  "source_census_sha256": "85893d66804d4201648b95cf19aaacd2db1082976a527f77266bf3757fdb37c2",
+  "base": "5dd77aa9470228ca4bb20581437519b8755c02d4",
+  "tapes": {
+    "fit": 4,
+    "hold": 6
+  },
+  "caps": {
+    "fit": 24,
+    "hold": 18
+  },
+  "data_sha256": {
+    "fit": "281d4d7379fd7109732b428eafe76c7e45bf52568a902ead972f433f6bf4df32",
+    "hold": "2883797e81fff41c697f95d23be1e23a97ad82115a1bf25303eb335f794c0919"
+  },
+  "results": {
+    "fit": {
+      "ordinary": {
+        "n": 192,
+        "anchor": 72,
+        "always": 69,
+        "base": 72,
+        "ranker": 72,
+        "exact_closures": [
+          12,
+          4
+        ],
+        "point_builds": [
+          48,
+          36
+        ],
+        "edits": [
+          0,
+          7
+        ],
+        "ranker_board_ci95": [
+          -0.014589537687297633,
+          0.014589537687297633
+        ],
+        "by_direction": {
+          "lower": {
+            "n": 96,
+            "anchor": 27,
+            "alternate": 27,
+            "base": 27,
+            "ranker": 27
+          },
+          "higher": {
+            "n": 96,
+            "anchor": 45,
+            "alternate": 42,
+            "base": 45,
+            "ranker": 45
+          }
+        }
+      },
+      "strict": {
+        "n": 192,
+        "anchor": 61,
+        "always": 51,
+        "base": 61,
+        "ranker": 61,
+        "exact_closures": [
+          40,
+          8
+        ],
+        "point_builds": [
+          48,
+          24
+        ],
+        "edits": [
+          0,
+          0
+        ],
+        "ranker_board_ci95": [
+          0.0,
+          0.0
+        ],
+        "by_direction": {
+          "lower": {
+            "n": 96,
+            "anchor": 33,
+            "alternate": 27,
+            "base": 33,
+            "ranker": 33
+          },
+          "higher": {
+            "n": 96,
+            "anchor": 28,
+            "alternate": 24,
+            "base": 28,
+            "ranker": 28
+          }
+        }
+      }
+    },
+    "hold": {
+      "ordinary": {
+        "n": 216,
+        "anchor": 62,
+        "always": 69,
+        "base": 62,
+        "ranker": 65,
+        "exact_closures": [
+          48,
+          6
+        ],
+        "point_builds": [
+          66,
+          24
+        ],
+        "edits": [
+          0,
+          9
+        ],
+        "ranker_board_ci95": [
+          -0.010020662898350168,
+          0.03779844067612795
+        ],
+        "by_direction": {
+          "lower": {
+            "n": 108,
+            "anchor": 28,
+            "alternate": 30,
+            "base": 28,
+            "ranker": 28
+          },
+          "higher": {
+            "n": 108,
+            "anchor": 34,
+            "alternate": 39,
+            "base": 34,
+            "ranker": 37
+          }
+        }
+      },
+      "strict": {
+        "n": 216,
+        "anchor": 82,
+        "always": 81,
+        "base": 82,
+        "ranker": 83,
+        "exact_closures": [
+          12,
+          6
+        ],
+        "point_builds": [
+          48,
+          42
+        ],
+        "edits": [
+          0,
+          5
+        ],
+        "ranker_board_ci95": [
+          -0.011236105031934767,
+          0.020495364291194026
+        ],
+        "by_direction": {
+          "lower": {
+            "n": 108,
+            "anchor": 39,
+            "alternate": 38,
+            "base": 39,
+            "ranker": 39
+          },
+          "higher": {
+            "n": 108,
+            "anchor": 43,
+            "alternate": 43,
+            "base": 43,
+            "ranker": 44
+          }
+        }
+      }
+    }
+  },
+  "diagnostic_pass": false
+}
