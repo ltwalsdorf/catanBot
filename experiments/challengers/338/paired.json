@@ -1,0 +1,179 @@
+{
+  "meta": {
+    "seed": 35747000,
+    "base": "636f549cb48e61037bc88897d372ce0672e4b5b1",
+    "champion": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "source": "2ab415962fb9212ea3bb6c6f93dd8e390d56d96936b0cbb8f9a65f95b5ef393c",
+    "schedule": "7ae41ff7f69a2d9271769f3a7e3dd8c01868012fdb6662203c64456c79cd89ca",
+    "features": [
+      "turn",
+      "score",
+      "leader",
+      "hand",
+      "anchor_knight",
+      "road",
+      "city",
+      "settlement",
+      "road_length",
+      "road_rival",
+      "road_delta",
+      "road_target_gap",
+      "next_army_gap",
+      "knight_stock",
+      "joint_near_awards",
+      "score_gap"
+    ]
+  },
+  "hashes": {
+    "census": "5be366305f5119b67070615b90afbc193ee58cc07a202b8d1dc38047a14bc0a3",
+    "plan": "fd703a74efb17bfd572fec25291b720260807d33fb50a739c6071baf7546b361",
+    "fit": "6834d239aa65891ed158b36ff3706aa364bd129c4f1ab43f1f2894e7bdf07f30",
+    "model": "781e761b02332b3593281339c5457f28a14e785eefca330f0506616f512f2767",
+    "hold": "31e21da04204215490da33673d35444e6ea8b208c55762269bb0b384cbba8c8e"
+  },
+  "counts": {
+    "fit": {
+      "false:knight-first": 6,
+      "false:build-first": 24,
+      "true:knight-first": 2,
+      "true:build-first": 24
+    },
+    "hold": {
+      "false:knight-first": 7,
+      "false:build-first": 16,
+      "true:knight-first": 2,
+      "true:build-first": 16
+    }
+  },
+  "supported": true,
+  "held": {
+    "false": {
+      "incumbent": {
+        "menus": 23,
+        "near_menus": 0,
+        "edits": 0,
+        "plans": 0,
+        "tapes": 92,
+        "wins": 49,
+        "executed": 0,
+        "forced": 0,
+        "road_next_lap": 11,
+        "army_next_lap": 4
+      },
+      "alternate": {
+        "menus": 23,
+        "near_menus": 0,
+        "edits": 23,
+        "plans": 0,
+        "tapes": 92,
+        "wins": 47,
+        "executed": 0,
+        "forced": 0,
+        "road_next_lap": 16,
+        "army_next_lap": 4
+      },
+      "paired_plan": {
+        "menus": 23,
+        "near_menus": 0,
+        "edits": 23,
+        "plans": 23,
+        "tapes": 92,
+        "wins": 46,
+        "executed": 92,
+        "forced": 6,
+        "road_next_lap": 16,
+        "army_next_lap": 5
+      },
+      "terminal": {
+        "menus": 23,
+        "near_menus": 0,
+        "edits": 5,
+        "plans": 2,
+        "tapes": 92,
+        "wins": 49,
+        "executed": 8,
+        "forced": 0,
+        "road_next_lap": 14,
+        "army_next_lap": 4
+      },
+      "award": {
+        "menus": 23,
+        "near_menus": 0,
+        "edits": 6,
+        "plans": 2,
+        "tapes": 92,
+        "wins": 48,
+        "executed": 8,
+        "forced": 0,
+        "road_next_lap": 14,
+        "army_next_lap": 4
+      }
+    },
+    "true": {
+      "incumbent": {
+        "menus": 18,
+        "near_menus": 1,
+        "edits": 0,
+        "plans": 0,
+        "tapes": 72,
+        "wins": 25,
+        "executed": 0,
+        "forced": 0,
+        "road_next_lap": 10,
+        "army_next_lap": 4
+      },
+      "alternate": {
+        "menus": 18,
+        "near_menus": 1,
+        "edits": 18,
+        "plans": 0,
+        "tapes": 72,
+        "wins": 36,
+        "executed": 0,
+        "forced": 0,
+        "road_next_lap": 13,
+        "army_next_lap": 4
+      },
+      "paired_plan": {
+        "menus": 18,
+        "near_menus": 1,
+        "edits": 18,
+        "plans": 18,
+        "tapes": 72,
+        "wins": 36,
+        "executed": 72,
+        "forced": 2,
+        "road_next_lap": 13,
+        "army_next_lap": 4
+      },
+      "terminal": {
+        "menus": 18,
+        "near_menus": 1,
+        "edits": 2,
+        "plans": 0,
+        "tapes": 72,
+        "wins": 24,
+        "executed": 0,
+        "forced": 0,
+        "road_next_lap": 10,
+        "army_next_lap": 4
+      },
+      "award": {
+        "menus": 18,
+        "near_menus": 1,
+        "edits": 2,
+        "plans": 0,
+        "tapes": 72,
+        "wins": 24,
+        "executed": 0,
+        "forced": 0,
+        "road_next_lap": 10,
+        "army_next_lap": 4
+      }
+    }
+  },
+  "branches": 1164,
+  "diagnostic_pass": false
+}
