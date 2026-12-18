@@ -1,0 +1,221 @@
+{
+  "meta": {
+    "seed": 36247000,
+    "base": "57d81f16dae7c2216505f71054e982a806c4e21e",
+    "champion": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "source": "791aa1174043c6c41009ec024a1ad07aa72b8d8f30520a37aa48d2e60ec8e554",
+    "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "schedule": "a01bb33506f1b01fc833a58490b01974f3d296622df9b0d0efdc15af2ec9d20a",
+    "tapes": 8,
+    "cap": {
+      "fit": 5,
+      "hold": 4
+    },
+    "ridge": 0.35,
+    "margin": 0.035
+  },
+  "hashes": {
+    "census": "c1ff25c80c0b28e09d9a8dafebda6268e4c9d634b6412d1ed1b3b4063a48eb8d",
+    "plan": "fa17b60de2dae8106f04761f8299c6eb8ae26874a29411e082f2de2e8aa258af",
+    "fit": "d305cc8f5c53022595c07c28986d4f1319f5556b811a2425b18d2891e7c52b98",
+    "model": "1f4fcdb24058ff19bdd6840fc3d5502e154086d51bbc2209c03fb7d66c130f26",
+    "hold": "cf040673d2ceaefc687ac69ea6162beddf6c1dd69e4f15cf95f70ca729f8908d"
+  },
+  "counts": {
+    "fit": {
+      "false": {
+        "3-4:point": 0,
+        "3-4:road": 86,
+        "3-4:buy": 71,
+        "3-4:bank": 104,
+        "3-4:end": 144,
+        "5-7:point": 0,
+        "5-7:road": 96,
+        "5-7:buy": 72,
+        "5-7:bank": 125,
+        "5-7:end": 136
+      },
+      "true": {
+        "3-4:point": 0,
+        "3-4:road": 71,
+        "3-4:buy": 67,
+        "3-4:bank": 96,
+        "3-4:end": 144,
+        "5-7:point": 0,
+        "5-7:road": 84,
+        "5-7:buy": 58,
+        "5-7:bank": 113,
+        "5-7:end": 128
+      }
+    },
+    "hold": {
+      "false": {
+        "3-4:point": 0,
+        "3-4:road": 94,
+        "3-4:buy": 63,
+        "3-4:bank": 109,
+        "3-4:end": 144,
+        "5-7:point": 0,
+        "5-7:road": 99,
+        "5-7:buy": 65,
+        "5-7:bank": 112,
+        "5-7:end": 130
+      },
+      "true": {
+        "3-4:point": 0,
+        "3-4:road": 83,
+        "3-4:buy": 56,
+        "3-4:bank": 104,
+        "3-4:end": 144,
+        "5-7:point": 0,
+        "5-7:road": 95,
+        "5-7:buy": 67,
+        "5-7:bank": 105,
+        "5-7:end": 126
+      }
+    }
+  },
+  "positions": {
+    "fit": 80,
+    "hold": 64
+  },
+  "branches": 3832,
+  "fit": {
+    "false": {
+      "pairs": 93,
+      "positive_agreement": 6,
+      "negative_agreement": 9,
+      "opposed": 5,
+      "weak_or_tied": 73,
+      "arms": {
+        "incumbent": {
+          "menus": 40,
+          "edits": 0,
+          "wins_1": 62,
+          "wins": 136,
+          "tapes": 320,
+          "wins_2": 74
+        },
+        "mean": {
+          "menus": 40,
+          "edits": 0,
+          "wins_1": 62,
+          "wins": 136,
+          "tapes": 320,
+          "wins_2": 74
+        },
+        "consistent": {
+          "menus": 40,
+          "edits": 0,
+          "wins_1": 62,
+          "wins": 136,
+          "tapes": 320,
+          "wins_2": 74
+        }
+      }
+    },
+    "true": {
+      "pairs": 90,
+      "positive_agreement": 2,
+      "negative_agreement": 5,
+      "opposed": 12,
+      "weak_or_tied": 71,
+      "arms": {
+        "incumbent": {
+          "menus": 40,
+          "edits": 0,
+          "wins_1": 63,
+          "wins": 122,
+          "tapes": 320,
+          "wins_2": 59
+        },
+        "mean": {
+          "menus": 40,
+          "edits": 0,
+          "wins_1": 63,
+          "wins": 122,
+          "tapes": 320,
+          "wins_2": 59
+        },
+        "consistent": {
+          "menus": 40,
+          "edits": 0,
+          "wins_1": 63,
+          "wins": 122,
+          "tapes": 320,
+          "wins_2": 59
+        }
+      }
+    }
+  },
+  "held": {
+    "false": {
+      "pairs": 77,
+      "positive_agreement": 6,
+      "negative_agreement": 12,
+      "opposed": 10,
+      "weak_or_tied": 49,
+      "arms": {
+        "incumbent": {
+          "menus": 32,
+          "edits": 0,
+          "wins_1": 47,
+          "wins": 112,
+          "tapes": 256,
+          "wins_2": 65
+        },
+        "mean": {
+          "menus": 32,
+          "edits": 0,
+          "wins_1": 47,
+          "wins": 112,
+          "tapes": 256,
+          "wins_2": 65
+        },
+        "consistent": {
+          "menus": 32,
+          "edits": 0,
+          "wins_1": 47,
+          "wins": 112,
+          "tapes": 256,
+          "wins_2": 65
+        }
+      }
+    },
+    "true": {
+      "pairs": 75,
+      "positive_agreement": 1,
+      "negative_agreement": 17,
+      "opposed": 6,
+      "weak_or_tied": 51,
+      "arms": {
+        "incumbent": {
+          "menus": 32,
+          "edits": 0,
+          "wins_1": 71,
+          "wins": 141,
+          "tapes": 256,
+          "wins_2": 70
+        },
+        "mean": {
+          "menus": 32,
+          "edits": 0,
+          "wins_1": 71,
+          "wins": 141,
+          "tapes": 256,
+          "wins_2": 70
+        },
+        "consistent": {
+          "menus": 32,
+          "edits": 0,
+          "wins_1": 71,
+          "wins": 141,
+          "tapes": 256,
+          "wins_2": 70
+        }
+      }
+    }
+  },
+  "diagnostic_pass": false
+}
