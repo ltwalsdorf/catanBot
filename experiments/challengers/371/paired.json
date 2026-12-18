@@ -1,0 +1,80 @@
+{
+  "seed": 39047000,
+  "boards": 96,
+  "floors": {
+    "fit": 16,
+    "hold": 12
+  },
+  "summary": {
+    "fit": {
+      "ordinary": {
+        "games": 384,
+        "counts": {
+          "offers": 4549,
+          "equal_directed": 2670,
+          "equal_directed_funds_point": 509,
+          "eligible_higher": 148,
+          "eligible_lower": 130
+        },
+        "boards": {
+          "lower": 72,
+          "higher": 74
+        }
+      },
+      "strict": {
+        "games": 384,
+        "counts": {
+          "offers": 5045,
+          "equal_directed": 2674,
+          "equal_directed_funds_point": 578,
+          "eligible_higher": 158,
+          "eligible_lower": 140
+        },
+        "boards": {
+          "lower": 73,
+          "higher": 78
+        }
+      }
+    },
+    "hold": {
+      "ordinary": {
+        "games": 384,
+        "counts": {
+          "offers": 4492,
+          "equal_directed": 2845,
+          "equal_directed_funds_point": 498,
+          "eligible_higher": 152,
+          "eligible_lower": 119
+        },
+        "boards": {
+          "lower": 66,
+          "higher": 68
+        }
+      },
+      "strict": {
+        "games": 384,
+        "counts": {
+          "offers": 5053,
+          "equal_directed": 2792,
+          "equal_directed_funds_point": 560,
+          "eligible_lower": 165,
+          "eligible_higher": 162
+        },
+        "boards": {
+          "lower": 69,
+          "higher": 76
+        }
+      }
+    }
+  },
+  "supported": [
+    "lower",
+    "higher"
+  ],
+  "outcome_labels": 0,
+  "census_sha256": "85893d66804d4201648b95cf19aaacd2db1082976a527f77266bf3757fdb37c2",
+  "champ_sha256": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+  "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+  "simulator_sha256": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+  "base": "77b852334422696e6e0e8d49f1e8c7da61073365"
+}
