@@ -1,0 +1,209 @@
+{
+  "meta": {
+    "aux_scale": 0.4,
+    "aux_rank": 1,
+    "horizon": 8,
+    "min_separated": 6,
+    "min_fraction": 0.2,
+    "offsets": {
+      "fit": 0,
+      "hold": 2000
+    },
+    "seed": 38847000,
+    "boards": 84,
+    "tapes": {
+      "fit": 4,
+      "hold": 8
+    },
+    "champion_sha256": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator_sha256": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "source_sha256": "d5806952ee0b9e98865d5267a7ad8f47e3b4a446663a24ddf91a95587d57be93",
+    "learner_sha256": "88abdbbe2a90c853ea1b3f457e0fa3198622d3be8421b45b4155b4321894e614",
+    "base": "01a466440f3bc2551e34e936582e39a6a92ddacb"
+  },
+  "coverage": {
+    "fit": {
+      "False": {
+        "boards": 84,
+        "menus": 519,
+        "directions": {
+          "bank>road": 73,
+          "buy>bank": 206,
+          "road>bank": 160,
+          "bank>buy": 80
+        }
+      },
+      "True": {
+        "boards": 84,
+        "menus": 484,
+        "directions": {
+          "road>bank": 170,
+          "bank>buy": 68,
+          "bank>road": 75,
+          "buy>bank": 171
+        }
+      }
+    },
+    "hold": {
+      "False": {
+        "boards": 84,
+        "menus": 493,
+        "directions": {
+          "buy>bank": 194,
+          "road>bank": 167,
+          "bank>road": 60,
+          "bank>buy": 72
+        }
+      },
+      "True": {
+        "boards": 84,
+        "menus": 493,
+        "directions": {
+          "buy>bank": 172,
+          "road>bank": 165,
+          "bank>road": 77,
+          "bank>buy": 79
+        }
+      }
+    }
+  },
+  "census_sha256": "8df337b54c7627d335415503febb0cab67b437b21e19f8e59e7fffd0d915e752",
+  "plan_sha256": "ac95b57bf49242be29a9ebb268dbfa4bf3e02f19974b00c16d6b8b201eb0f1ac",
+  "diagnostic_pass": false,
+  "fit_sha256": "6f735ba441985970af8fff522c2f61063bbe035d32d18a88bbad550cac2501f1",
+  "fit_signal": {
+    "False": {
+      "win_discordant": 31,
+      "distinguished": 11,
+      "same_sign": 6,
+      "opposite_sign": 5
+    },
+    "True": {
+      "win_discordant": 36,
+      "distinguished": 10,
+      "same_sign": 5,
+      "opposite_sign": 5
+    }
+  },
+  "model_sha256": "a9fc0bc62e88914014a398f4709dd22cb63fbe42163b11ccab57631615692b20",
+  "hold_sha256": "895aebd0ee7779a381226e64e0adbc729e32e9c8d83147a2076ab9b889ab08a4",
+  "hold": {
+    "ordinary": {
+      "n": 192,
+      "wins": {
+        "anchor": 98,
+        "always": 102,
+        "base": 100,
+        "rich": 99
+      },
+      "edits": {
+        "base": 4,
+        "rich": 3,
+        "disagree": 3
+      },
+      "halves": [
+        {
+          "anchor": 42,
+          "always": 50,
+          "base": 43,
+          "rich": 43
+        },
+        {
+          "anchor": 56,
+          "always": 52,
+          "base": 57,
+          "rich": 56
+        }
+      ],
+      "by_card": {
+        "bank>buy": {
+          "menus": 6,
+          "anchor": 23,
+          "always": 29,
+          "base": 24,
+          "rich": 23
+        },
+        "road>bank": {
+          "menus": 6,
+          "anchor": 28,
+          "always": 28,
+          "base": 29,
+          "rich": 29
+        },
+        "buy>bank": {
+          "menus": 6,
+          "anchor": 24,
+          "always": 22,
+          "base": 24,
+          "rich": 24
+        },
+        "bank>road": {
+          "menus": 6,
+          "anchor": 23,
+          "always": 23,
+          "base": 23,
+          "rich": 23
+        }
+      }
+    },
+    "strict": {
+      "n": 192,
+      "wins": {
+        "anchor": 65,
+        "always": 69,
+        "base": 64,
+        "rich": 65
+      },
+      "edits": {
+        "base": 5,
+        "rich": 4,
+        "disagree": 1
+      },
+      "halves": [
+        {
+          "anchor": 35,
+          "always": 36,
+          "base": 33,
+          "rich": 34
+        },
+        {
+          "anchor": 30,
+          "always": 33,
+          "base": 31,
+          "rich": 31
+        }
+      ],
+      "by_card": {
+        "buy>bank": {
+          "menus": 6,
+          "anchor": 7,
+          "always": 9,
+          "base": 7,
+          "rich": 7
+        },
+        "road>bank": {
+          "menus": 6,
+          "anchor": 30,
+          "always": 34,
+          "base": 29,
+          "rich": 29
+        },
+        "bank>buy": {
+          "menus": 6,
+          "anchor": 19,
+          "always": 18,
+          "base": 20,
+          "rich": 20
+        },
+        "bank>road": {
+          "menus": 6,
+          "anchor": 9,
+          "always": 8,
+          "base": 8,
+          "rich": 9
+        }
+      }
+    }
+  }
+}
