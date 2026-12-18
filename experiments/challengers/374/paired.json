@@ -1,0 +1,106 @@
+{
+  "seed": 39347000,
+  "boards": {
+    "fit": 18,
+    "hold": 12
+  },
+  "tapes": 3,
+  "hashes": {
+    "fit": "e4429bf3ceef9a5490bd963276010ec09164ed70a5579b565b0107623ab95cac",
+    "hold": "e846b603b3f36c30f5caee980df3ce15bcd09d2ad1fe4619b95ff60cfe837405"
+  },
+  "held": {
+    "false": {
+      "n": 144,
+      "metrics": {
+        "incumbent": {
+          "terminal": 62,
+          "early_paid_port": 6,
+          "edits": 0,
+          "port_routes": 30
+        },
+        "geometry": {
+          "terminal": 60,
+          "early_paid_port": 1,
+          "edits": 8,
+          "port_routes": 23
+        },
+        "pressure": {
+          "terminal": 61,
+          "early_paid_port": 3,
+          "edits": 7,
+          "port_routes": 23
+        }
+      },
+      "board_halves": {
+        "incumbent": [
+          27,
+          35
+        ],
+        "geometry": [
+          25,
+          35
+        ],
+        "pressure": [
+          26,
+          35
+        ]
+      }
+    },
+    "true": {
+      "n": 144,
+      "metrics": {
+        "incumbent": {
+          "terminal": 57,
+          "early_paid_port": 7,
+          "edits": 0,
+          "port_routes": 30
+        },
+        "geometry": {
+          "terminal": 51,
+          "early_paid_port": 1,
+          "edits": 8,
+          "port_routes": 23
+        },
+        "pressure": {
+          "terminal": 53,
+          "early_paid_port": 3,
+          "edits": 7,
+          "port_routes": 23
+        }
+      },
+      "board_halves": {
+        "incumbent": [
+          26,
+          31
+        ],
+        "geometry": [
+          21,
+          30
+        ],
+        "pressure": [
+          23,
+          30
+        ]
+      }
+    }
+  },
+  "branches": 1632,
+  "diagnostic_pass": false,
+  "features": [
+    "incumbent_score",
+    "quality_port",
+    "near_port_count",
+    "two_road_port_count",
+    "near_frontier",
+    "best_near_pips",
+    "best_near_diversity",
+    "matched_port_supply",
+    "near_port_site_pips",
+    "mean_short_port_loss",
+    "worst_short_port_loss",
+    "mean_short_site_loss",
+    "mean_best_pips_loss"
+  ],
+  "base": "b0ee2159827692d9bc7d69c7ad194fbd14b3318a"
+}
