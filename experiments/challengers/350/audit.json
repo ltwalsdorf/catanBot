@@ -1,0 +1,30 @@
+{
+  "board_disjoint": true,
+  "cross_family": true,
+  "terminal_branches": {
+    "fit": 1024,
+    "hold": 768
+  },
+  "transfer": {
+    "ordinary": {
+      "positions": 24,
+      "paired_tapes": 96,
+      "tapes_any_veto": 92,
+      "tapes_effect_changed": 26,
+      "both_positive": 2,
+      "both_negative": 3,
+      "opposite_sign": 1,
+      "tie_in_either": 18
+    },
+    "strict": {
+      "positions": 24,
+      "paired_tapes": 96,
+      "tapes_any_veto": 94,
+      "tapes_effect_changed": 22,
+      "both_positive": 2,
+      "both_negative": 1,
+      "opposite_sign": 3,
+      "tie_in_either": 18
+    }
+  }
+}
