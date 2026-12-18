@@ -1,0 +1,29 @@
+{
+  "board_disjoint": true,
+  "cross_family": true,
+  "terminal_branches": {
+    "pilot": 384,
+    "fit": 852,
+    "hold": 512
+  },
+  "iid_held_effect_mse": {
+    "false": {
+      "flat": 0.03724939152619977,
+      "adaptive": 0.03445153294563776
+    },
+    "true": {
+      "flat": 0.03110649089761123,
+      "adaptive": 0.03163912426062696
+    }
+  },
+  "fit_budget_per_arm": 384,
+  "allocation": {
+    "10": 3,
+    "9": 13,
+    "12": 5,
+    "6": 15,
+    "8": 7,
+    "5": 4,
+    "11": 1
+  }
+}
