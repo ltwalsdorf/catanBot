@@ -1,0 +1,125 @@
+{
+  "meta": {
+    "seed": 37647000,
+    "boards": 72,
+    "champion_sha256": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator_sha256": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "source_sha256": "8ddc1064e6a6c0b42b8ece82d3e9e9b851bd9d42085f3b016494ef579373e873",
+    "cross_source_sha256": "36e54c5ea59fd3237326ed634b6d66ad14cf1abadc9e5a3f6f54c7b00b6bb9ac",
+    "joint_source_sha256": "3f1c3c94e1870e04113613f219e6bd21e50864499b20f2675f17fb8c7767364a",
+    "base": "b0b2152351405f01343a1553421daeaa93ff52a0"
+  },
+  "support": {
+    "fit": {
+      "settlement/road/buy/False": 62,
+      "settlement/road/buy/True": 61,
+      "city/bank/buy/False": 41,
+      "city/bank/buy/True": 38
+    },
+    "hold": {
+      "settlement/road/buy/False": 61,
+      "settlement/road/buy/True": 58,
+      "city/bank/buy/False": 39,
+      "city/bank/buy/True": 39
+    }
+  },
+  "census_sha256": "065e9f8be56663f6ad0ffbe223c6948a6a9f8bd5aaf8df88ca83f61c189e70a1",
+  "plan_sha256": "7420ac219971c799ae1c696a62291457dfd157b9cc391d37d281231980687586",
+  "diagnostic_pass": false,
+  "fit_sha256": "d7b3418bdc6513a637cd66f1f0aef49a988fa62afc01f1ce02f6810a8e4c563f",
+  "model_sha256": "60daf92b4ecc406926de1d96318f050e0ad6568c07b6728bae112c8a472a28ac",
+  "hold_sha256": "b2ce5cb74b01dfaf3efce2c7eb2d57a10ebea7b9a266ab885eb4557061ac5bf4",
+  "hold": {
+    "ordinary": {
+      "edits": {
+        "mean": 3,
+        "robust": 0,
+        "disagree": 3
+      },
+      "crossing": {
+        "tapes": 96,
+        "strict_veto_tapes": 84,
+        "different_win_vector": 33,
+        "changed_best_action": 12,
+        "changed_empirical_menu_preference": 5,
+        "menus": 16
+      },
+      "halves": {
+        "ordinary": [
+          {
+            "n": 48,
+            "anchor": 25,
+            "mean": 25,
+            "robust": 25
+          },
+          {
+            "n": 48,
+            "anchor": 20,
+            "mean": 19,
+            "robust": 20
+          }
+        ],
+        "strict": [
+          {
+            "n": 48,
+            "anchor": 20,
+            "mean": 19,
+            "robust": 20
+          },
+          {
+            "n": 48,
+            "anchor": 19,
+            "mean": 19,
+            "robust": 19
+          }
+        ]
+      }
+    },
+    "strict": {
+      "edits": {
+        "mean": 5,
+        "robust": 5,
+        "disagree": 0
+      },
+      "crossing": {
+        "tapes": 96,
+        "strict_veto_tapes": 91,
+        "different_win_vector": 44,
+        "changed_best_action": 15,
+        "changed_empirical_menu_preference": 8,
+        "menus": 16
+      },
+      "halves": {
+        "ordinary": [
+          {
+            "n": 48,
+            "anchor": 19,
+            "mean": 20,
+            "robust": 20
+          },
+          {
+            "n": 48,
+            "anchor": 22,
+            "mean": 21,
+            "robust": 21
+          }
+        ],
+        "strict": [
+          {
+            "n": 48,
+            "anchor": 19,
+            "mean": 21,
+            "robust": 21
+          },
+          {
+            "n": 48,
+            "anchor": 20,
+            "mean": 20,
+            "robust": 20
+          }
+        ]
+      }
+    }
+  }
+}
