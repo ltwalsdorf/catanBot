@@ -1,0 +1,144 @@
+{
+  "meta": {
+    "seed": 38347000,
+    "boards": 84,
+    "tapes": {
+      "fit": 4,
+      "hold": 8
+    },
+    "champion_sha256": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator_sha256": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "source_sha256": "8c3b28313d1ca0d742db7f27070aa9c4bf40389f659d500b76900b8386c6463f",
+    "learner_sha256": "88abdbbe2a90c853ea1b3f457e0fa3198622d3be8421b45b4155b4321894e614",
+    "base": "cfd3029f43ad7a712b45006bd975e80ff91473c9"
+  },
+  "coverage": {
+    "fit": {
+      "False": {
+        "boards": 35,
+        "menus": 47,
+        "rival9": 13,
+        "alternate_leader": 0
+      },
+      "True": {
+        "boards": 42,
+        "menus": 64,
+        "rival9": 18,
+        "alternate_leader": 0
+      }
+    },
+    "hold": {
+      "False": {
+        "boards": 39,
+        "menus": 49,
+        "rival9": 14,
+        "alternate_leader": 0
+      },
+      "True": {
+        "boards": 41,
+        "menus": 54,
+        "rival9": 12,
+        "alternate_leader": 2
+      }
+    }
+  },
+  "census_sha256": "126fb9b0fb8d0f485dec92de596b1ebbccf6587e3298d3fbfc766d48d5ed4a78",
+  "plan_sha256": "cccb4c1fa357fa47765836dc684b3d9e0ae030fc5949ce3378833e7ddc5c7ae4",
+  "diagnostic_pass": false,
+  "fit_sha256": "58f5f0b88353e619b62014eacd902473205436921470b24f91d43c7f69662052",
+  "model_sha256": "f871e8da5756a525487c1e13e22cba2f0b49f682a0289f4c34935c8886dfd346",
+  "hold_sha256": "3094eff0d0958483edfb05cd5d20d3bd3dafd142595e08abbb58c43b83a108e1",
+  "hold": {
+    "ordinary": {
+      "n": 192,
+      "wins": {
+        "anchor": 40,
+        "always": 37,
+        "base": 40,
+        "rich": 40,
+        "highest_score": 40
+      },
+      "edits": {
+        "base": 1,
+        "rich": 0,
+        "disagree": 1
+      },
+      "halves": [
+        {
+          "anchor": 21,
+          "always": 20,
+          "base": 21,
+          "rich": 21
+        },
+        {
+          "anchor": 19,
+          "always": 17,
+          "base": 19,
+          "rich": 19
+        }
+      ],
+      "by_threat": {
+        "rival9": {
+          "menus": 12,
+          "anchor": 15,
+          "always": 15,
+          "base": 15,
+          "rich": 15
+        },
+        "rival8": {
+          "menus": 12,
+          "anchor": 25,
+          "always": 22,
+          "base": 25,
+          "rich": 25
+        }
+      }
+    },
+    "strict": {
+      "n": 192,
+      "wins": {
+        "anchor": 18,
+        "always": 13,
+        "base": 18,
+        "rich": 18,
+        "highest_score": 18
+      },
+      "edits": {
+        "base": 3,
+        "rich": 5,
+        "disagree": 2
+      },
+      "halves": [
+        {
+          "anchor": 9,
+          "always": 6,
+          "base": 9,
+          "rich": 9
+        },
+        {
+          "anchor": 9,
+          "always": 7,
+          "base": 9,
+          "rich": 9
+        }
+      ],
+      "by_threat": {
+        "rival9": {
+          "menus": 10,
+          "anchor": 7,
+          "always": 5,
+          "base": 7,
+          "rich": 7
+        },
+        "rival8": {
+          "menus": 14,
+          "anchor": 11,
+          "always": 8,
+          "base": 11,
+          "rich": 11
+        }
+      }
+    }
+  }
+}
