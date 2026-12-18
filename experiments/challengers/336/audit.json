@@ -1,0 +1,196 @@
+{
+  "verified": true,
+  "branches": 2016,
+  "paired_futures": 672,
+  "model_disagreements": 11,
+  "volumes": {
+    "fit": {
+      "false": {
+        "incoming": 2144,
+        "one_for_one": 1528,
+        "accept": 80,
+        "reject": 93,
+        "counter": 149
+      },
+      "true": {
+        "incoming": 2552,
+        "one_for_one": 1816,
+        "accept": 128,
+        "reject": 109,
+        "counter": 194
+      }
+    },
+    "hold": {
+      "false": {
+        "incoming": 2238,
+        "one_for_one": 1518,
+        "accept": 89,
+        "reject": 80,
+        "counter": 134
+      },
+      "true": {
+        "incoming": 2701,
+        "one_for_one": 1898,
+        "accept": 137,
+        "reject": 115,
+        "counter": 211
+      }
+    }
+  },
+  "held": {
+    "false": {
+      "incumbent": {
+        "menus": 36,
+        "edits": 0,
+        "menus_exact_closed": 17,
+        "tapes": 144,
+        "wins": 61,
+        "net": 36,
+        "maker_points": 24,
+        "focal_points": 46,
+        "quoted": 48,
+        "any_trade": 68,
+        "exact_trade": 68,
+        "reply:reject": 76,
+        "reply:accept": 68
+      },
+      "neutral": {
+        "menus": 36,
+        "edits": 36,
+        "menus_exact_closed": 19,
+        "tapes": 144,
+        "wins": 54,
+        "net": 0,
+        "maker_points": 16,
+        "focal_points": 58,
+        "quoted": 144,
+        "any_trade": 76,
+        "exact_trade": 76,
+        "reply:accept": 76,
+        "reply:reject": 68
+      },
+      "balanced": {
+        "menus": 36,
+        "edits": 36,
+        "menus_exact_closed": 20,
+        "tapes": 144,
+        "wins": 54,
+        "net": 0,
+        "maker_points": 16,
+        "focal_points": 50,
+        "quoted": 144,
+        "any_trade": 80,
+        "exact_trade": 80,
+        "reply:accept": 80,
+        "reply:reject": 64
+      },
+      "terminal": {
+        "menus": 36,
+        "edits": 17,
+        "menus_exact_closed": 15,
+        "tapes": 144,
+        "wins": 57,
+        "net": 36,
+        "maker_points": 12,
+        "focal_points": 53,
+        "quoted": 112,
+        "any_trade": 60,
+        "exact_trade": 60,
+        "reply:reject": 84,
+        "reply:accept": 60
+      },
+      "tempo": {
+        "menus": 36,
+        "edits": 22,
+        "menus_exact_closed": 14,
+        "tapes": 144,
+        "wins": 58,
+        "net": 36,
+        "maker_points": 12,
+        "focal_points": 52,
+        "quoted": 132,
+        "any_trade": 56,
+        "exact_trade": 56,
+        "reply:reject": 88,
+        "reply:accept": 56
+      }
+    },
+    "true": {
+      "incumbent": {
+        "menus": 36,
+        "edits": 0,
+        "menus_exact_closed": 12,
+        "tapes": 144,
+        "wins": 39,
+        "net": 0,
+        "maker_points": 16,
+        "focal_points": 37,
+        "quoted": 48,
+        "any_trade": 48,
+        "exact_trade": 48,
+        "reply:reject": 96,
+        "reply:accept": 48
+      },
+      "neutral": {
+        "menus": 36,
+        "edits": 36,
+        "menus_exact_closed": 15,
+        "tapes": 144,
+        "wins": 35,
+        "net": 0,
+        "maker_points": 12,
+        "focal_points": 30,
+        "quoted": 144,
+        "any_trade": 60,
+        "exact_trade": 60,
+        "reply:accept": 60,
+        "reply:reject": 84
+      },
+      "balanced": {
+        "menus": 36,
+        "edits": 36,
+        "menus_exact_closed": 20,
+        "tapes": 144,
+        "wins": 43,
+        "net": 0,
+        "maker_points": 8,
+        "focal_points": 33,
+        "quoted": 144,
+        "any_trade": 80,
+        "exact_trade": 80,
+        "reply:accept": 80,
+        "reply:reject": 64
+      },
+      "terminal": {
+        "menus": 36,
+        "edits": 14,
+        "menus_exact_closed": 12,
+        "tapes": 144,
+        "wins": 40,
+        "net": 0,
+        "maker_points": 8,
+        "focal_points": 33,
+        "quoted": 104,
+        "any_trade": 48,
+        "exact_trade": 48,
+        "reply:reject": 96,
+        "reply:accept": 48
+      },
+      "tempo": {
+        "menus": 36,
+        "edits": 18,
+        "menus_exact_closed": 11,
+        "tapes": 144,
+        "wins": 39,
+        "net": 0,
+        "maker_points": 8,
+        "focal_points": 34,
+        "quoted": 120,
+        "any_trade": 44,
+        "exact_trade": 44,
+        "reply:reject": 100,
+        "reply:accept": 44
+      }
+    }
+  }
+}
