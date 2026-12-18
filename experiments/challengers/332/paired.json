@@ -1,0 +1,108 @@
+{
+  "meta": {
+    "seed": 35147000,
+    "base": "73b6784a7bd1c1f67b48e97ae3982efc65b4a608",
+    "champion": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "previous": "1e0844bfed5568fd444b9f3dbd3ab07636f748bf4e95538d2d86e722f8e03a6d",
+    "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "source": "bcc952be0c6b2aa3b588eadbc7af8ab6f49e0b109eba3d6e2ff219f851284305",
+    "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "tapes": 4,
+    "min_turn": 12,
+    "max_turn": 48,
+    "schedule_sha256": "473ab2ba83f4c1c2b9b781ea10a46fe6e63fb03ec23c206427303b39f34e43f2"
+  },
+  "hashes": {
+    "census": "b282e5c407202c51455fe8935dccf049e6d26eb59b5f1f98265394ef5c3d9b8d",
+    "plan": "36d71ff23757e0f9614a2c46eba7e0a56b1e532ff908943d7a904d7a5aa9efff",
+    "fit": "7f4bfe8989b2593dfb2721a0ff85d79dab5df9ac6175d526500a0478cbc9f596",
+    "model": "e9d267da7334cd32944f21d4768f1943e38751cda35376276a7892d8b8c67aa0",
+    "hold": "f9d4af00a6b1c844c4c69714d305e2272c894a8b5d4f2d45206d4a2702bb85ea"
+  },
+  "counts": {
+    "fit": {
+      "incumbent:False:5-7": 65,
+      "previous:False:5-7": 23,
+      "incumbent:True:5-7": 60,
+      "previous:True:5-7": 17,
+      "incumbent:False:3-4": 93,
+      "previous:False:3-4": 29,
+      "incumbent:True:3-4": 90,
+      "previous:True:3-4": 27
+    },
+    "hold": {
+      "incumbent:False:5-7": 67,
+      "outward:False:5-7": 49,
+      "incumbent:True:5-7": 54,
+      "outward:True:5-7": 39,
+      "incumbent:False:3-4": 92,
+      "outward:False:3-4": 69,
+      "incumbent:True:3-4": 91,
+      "outward:True:3-4": 66
+    }
+  },
+  "planned": {
+    "fit": {
+      "incumbent:False:5-7": 12,
+      "previous:False:5-7": 12,
+      "incumbent:True:5-7": 12,
+      "previous:True:5-7": 12,
+      "incumbent:False:3-4": 12,
+      "previous:False:3-4": 12,
+      "incumbent:True:3-4": 12,
+      "previous:True:3-4": 12
+    },
+    "hold": {
+      "incumbent:False:5-7": 8,
+      "outward:False:5-7": 8,
+      "incumbent:True:5-7": 8,
+      "outward:True:5-7": 8,
+      "incumbent:False:3-4": 8,
+      "outward:False:3-4": 8,
+      "incumbent:True:3-4": 8,
+      "outward:True:3-4": 8
+    }
+  },
+  "held": {
+    "incumbent:False": {
+      "n": 64,
+      "incumbent": 34,
+      "control": 35,
+      "mixed": 36,
+      "control_edits": 7,
+      "mixed_edits": 6
+    },
+    "outward:False": {
+      "n": 64,
+      "incumbent": 36,
+      "control": 33,
+      "mixed": 33,
+      "control_edits": 12,
+      "mixed_edits": 9
+    },
+    "incumbent:True": {
+      "n": 64,
+      "incumbent": 24,
+      "control": 26,
+      "mixed": 26,
+      "control_edits": 12,
+      "mixed_edits": 7
+    },
+    "outward:True": {
+      "n": 64,
+      "incumbent": 24,
+      "control": 26,
+      "mixed": 27,
+      "control_edits": 8,
+      "mixed_edits": 9
+    }
+  },
+  "branches": 1352,
+  "supported": true,
+  "outward_changes": 146,
+  "duplicate_incumbent_states": {
+    "fit": 1021,
+    "hold": 0
+  },
+  "diagnostic_pass": false
+}
