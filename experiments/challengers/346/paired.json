@@ -1,0 +1,200 @@
+{
+  "meta": {
+    "seed": 36547000,
+    "base": "bb337e682538ac3c490eb066223ce45e856a6d63",
+    "champion": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "source": "c8082d1e5fd104416c9b71556f7c0a6ddbd678da7d060eaff67ba19aeb20372b",
+    "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "schedule": "782633b3f2eaefb7e948c833575d1c42d920a619b829590b274604d032c316eb",
+    "features": [
+      "turn",
+      "own_score",
+      "leader_score",
+      "victim_score",
+      "leader_hand",
+      "leader_turn",
+      "self_block",
+      "leader_block",
+      "victim_block",
+      "field_block",
+      "nonleader_block",
+      "resource_stock",
+      "leader_city",
+      "leader_settlement",
+      "prior",
+      "fund_city",
+      "fund_settlement",
+      "fund_buy",
+      "fund_road",
+      "posterior_covered"
+    ],
+    "tapes": 4
+  },
+  "counts": {
+    "fit": {
+      "false": 36,
+      "true": 36
+    },
+    "hold": {
+      "false": 24,
+      "true": 24
+    }
+  },
+  "hashes": {
+    "census": "1c31d95c28354fd3d6c0c58ac45ffdf5cdacbcc7c793c9261b2d1b0c165c199a",
+    "plan": "72905a3a2a141accf46b2d957b6e3b915df9b59a9913c053a18bc3c4fcb831a4",
+    "fit": "270b2acc623ac056e8cc03543c4977ae8e55b07bdd340106dd75a605ac75e9b6",
+    "model": "535d0f612772374ce234f94622752decfa30b81ed2391cb93b668c4c9dc82b2b",
+    "hold": "3427aef95d41cf30367ad0c4a02983cb2d6da656bc514343b4fc4170633444c6"
+  },
+  "supported": true,
+  "held": {
+    "false": {
+      "incumbent": {
+        "menus": 24,
+        "edits": 0,
+        "recipe_votes": 0,
+        "tapes": 96,
+        "wins": 48,
+        "wins_1": 24,
+        "leader_finish": 7,
+        "focal_builds": 51,
+        "leader_builds": 24,
+        "focal_gain": 378,
+        "leader_gain": 356,
+        "wins_2": 24
+      },
+      "leader": {
+        "menus": 24,
+        "edits": 19,
+        "recipe_votes": 0,
+        "tapes": 96,
+        "wins": 43,
+        "wins_1": 25,
+        "leader_finish": 7,
+        "focal_builds": 51,
+        "leader_builds": 23,
+        "focal_gain": 377,
+        "leader_gain": 329,
+        "wins_2": 18
+      },
+      "recipe": {
+        "menus": 24,
+        "edits": 13,
+        "recipe_votes": 24,
+        "tapes": 96,
+        "wins": 45,
+        "wins_1": 22,
+        "leader_finish": 6,
+        "focal_builds": 50,
+        "leader_builds": 21,
+        "focal_gain": 382,
+        "leader_gain": 360,
+        "wins_2": 23
+      },
+      "terminal": {
+        "menus": 24,
+        "edits": 1,
+        "recipe_votes": 1,
+        "tapes": 96,
+        "wins": 48,
+        "wins_1": 24,
+        "leader_finish": 7,
+        "focal_builds": 50,
+        "leader_builds": 24,
+        "focal_gain": 378,
+        "leader_gain": 356,
+        "wins_2": 24
+      },
+      "deny_build": {
+        "menus": 24,
+        "edits": 1,
+        "recipe_votes": 1,
+        "tapes": 96,
+        "wins": 48,
+        "wins_1": 24,
+        "leader_finish": 7,
+        "focal_builds": 50,
+        "leader_builds": 24,
+        "focal_gain": 378,
+        "leader_gain": 356,
+        "wins_2": 24
+      }
+    },
+    "true": {
+      "incumbent": {
+        "menus": 24,
+        "edits": 0,
+        "recipe_votes": 0,
+        "tapes": 96,
+        "wins": 34,
+        "wins_1": 16,
+        "leader_finish": 0,
+        "focal_builds": 50,
+        "leader_builds": 11,
+        "focal_gain": 463,
+        "leader_gain": 386,
+        "wins_2": 18
+      },
+      "leader": {
+        "menus": 24,
+        "edits": 16,
+        "recipe_votes": 0,
+        "tapes": 96,
+        "wins": 34,
+        "wins_1": 15,
+        "leader_finish": 1,
+        "focal_builds": 49,
+        "leader_builds": 9,
+        "focal_gain": 458,
+        "leader_gain": 387,
+        "wins_2": 19
+      },
+      "recipe": {
+        "menus": 24,
+        "edits": 14,
+        "recipe_votes": 24,
+        "tapes": 96,
+        "wins": 35,
+        "wins_1": 15,
+        "leader_finish": 1,
+        "focal_builds": 51,
+        "leader_builds": 10,
+        "focal_gain": 454,
+        "leader_gain": 408,
+        "wins_2": 20
+      },
+      "terminal": {
+        "menus": 24,
+        "edits": 1,
+        "recipe_votes": 1,
+        "tapes": 96,
+        "wins": 34,
+        "wins_1": 16,
+        "leader_finish": 0,
+        "focal_builds": 50,
+        "leader_builds": 11,
+        "focal_gain": 463,
+        "leader_gain": 388,
+        "wins_2": 18
+      },
+      "deny_build": {
+        "menus": 24,
+        "edits": 0,
+        "recipe_votes": 0,
+        "tapes": 96,
+        "wins": 34,
+        "wins_1": 16,
+        "leader_finish": 0,
+        "focal_builds": 50,
+        "leader_builds": 11,
+        "focal_gain": 463,
+        "leader_gain": 386,
+        "wins_2": 18
+      }
+    }
+  },
+  "diagnostic_pass": false,
+  "branches": 1072
+}
