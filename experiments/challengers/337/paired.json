@@ -1,0 +1,210 @@
+{
+  "meta": {
+    "seed": 35647000,
+    "base": "0b2f2085160970a4f861c4920d46c9f8757baaa0",
+    "champion": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "core": "f2286afc10636ca9e455e81603ed238f57062315dc923e4c73fdbacf271018d6",
+    "source": "fe88aa0bb7adf38997141abfede600d615b0164a5a63132c829ba55271ba17b3",
+    "schedule": "4d01a4cc7d792303efe67eff60cfcb3886ea448ba03fdd148d4be2846dac3c56",
+    "tapes": 4,
+    "features": [
+      "turn",
+      "own_score",
+      "maker_score",
+      "maker_hand",
+      "substitute_supply",
+      "original_supply",
+      "maker_substitute_production",
+      "maker_original_production",
+      "own_neutral_value",
+      "own_premium_value",
+      "neutral_afford",
+      "premium_afford",
+      "neutral_risk",
+      "premium_risk",
+      "accept_anchor",
+      "reject_anchor",
+      "counter_anchor"
+    ]
+  },
+  "hashes": {
+    "census": "687a3f2ed3b42a5c44a7591bd6a4a698d15712c9bbfe9b283584cb0659c60294",
+    "plan": "93682e622fc9ae84f762d29636054b5f7fed7e5c55fff5df766f1d7b2c12252a",
+    "fit": "63ae0f1c43f908a39ff8d23e081e0edb96d07f1777f655c3659e64ff253b56b4",
+    "model": "74dc39a4d5b63ec02fa6a9da69a4ee9971737ff6aa525bdf631df6be62be8ca4",
+    "hold": "6fc21d622feffad0fa674f6ce7992de0de2d2ca795087c151640b330ed7e1cb3"
+  },
+  "supported": true,
+  "counts": {
+    "fit": {
+      "false": 64,
+      "true": 64
+    },
+    "hold": {
+      "false": 48,
+      "true": 48
+    }
+  },
+  "held": {
+    "false": {
+      "reject": {
+        "menus": 48,
+        "premium_quotes": 0,
+        "neutral_quotes": 0,
+        "menus_exact_closed": 0,
+        "wins": 80,
+        "net": 0,
+        "tapes": 192,
+        "exact_trades": 0
+      },
+      "neutral": {
+        "menus": 48,
+        "premium_quotes": 0,
+        "neutral_quotes": 48,
+        "menus_exact_closed": 16,
+        "wins": 75,
+        "net": 0,
+        "tapes": 192,
+        "exact_trades": 64
+      },
+      "premium": {
+        "menus": 48,
+        "premium_quotes": 48,
+        "neutral_quotes": 0,
+        "menus_exact_closed": 7,
+        "wins": 74,
+        "net": 28,
+        "tapes": 192,
+        "exact_trades": 28
+      },
+      "neutral_rank": {
+        "menus": 48,
+        "premium_quotes": 0,
+        "neutral_quotes": 1,
+        "menus_exact_closed": 0,
+        "wins": 80,
+        "net": 0,
+        "tapes": 192,
+        "exact_trades": 0
+      },
+      "terminal": {
+        "menus": 48,
+        "premium_quotes": 0,
+        "neutral_quotes": 1,
+        "menus_exact_closed": 0,
+        "wins": 80,
+        "net": 0,
+        "tapes": 192,
+        "exact_trades": 0
+      },
+      "card_value": {
+        "menus": 48,
+        "premium_quotes": 0,
+        "neutral_quotes": 1,
+        "menus_exact_closed": 0,
+        "wins": 80,
+        "net": 0,
+        "tapes": 192,
+        "exact_trades": 0
+      }
+    },
+    "true": {
+      "reject": {
+        "menus": 48,
+        "premium_quotes": 0,
+        "neutral_quotes": 0,
+        "menus_exact_closed": 0,
+        "wins": 77,
+        "net": 0,
+        "tapes": 192,
+        "exact_trades": 0
+      },
+      "neutral": {
+        "menus": 48,
+        "premium_quotes": 0,
+        "neutral_quotes": 48,
+        "menus_exact_closed": 16,
+        "wins": 70,
+        "net": 0,
+        "tapes": 192,
+        "exact_trades": 64
+      },
+      "premium": {
+        "menus": 48,
+        "premium_quotes": 48,
+        "neutral_quotes": 0,
+        "menus_exact_closed": 0,
+        "wins": 75,
+        "net": 0,
+        "tapes": 192,
+        "exact_trades": 0
+      },
+      "neutral_rank": {
+        "menus": 48,
+        "premium_quotes": 0,
+        "neutral_quotes": 3,
+        "menus_exact_closed": 0,
+        "wins": 77,
+        "net": 0,
+        "tapes": 192,
+        "exact_trades": 0
+      },
+      "terminal": {
+        "menus": 48,
+        "premium_quotes": 0,
+        "neutral_quotes": 3,
+        "menus_exact_closed": 0,
+        "wins": 77,
+        "net": 0,
+        "tapes": 192,
+        "exact_trades": 0
+      },
+      "card_value": {
+        "menus": 48,
+        "premium_quotes": 0,
+        "neutral_quotes": 3,
+        "menus_exact_closed": 0,
+        "wins": 77,
+        "net": 0,
+        "tapes": 192,
+        "exact_trades": 0
+      }
+    }
+  },
+  "paired_ci": {
+    "false": {
+      "boards": 48,
+      "pp_bounds": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "true": {
+      "boards": 48,
+      "pp_bounds": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    }
+  },
+  "branches": 2688,
+  "diagnostic_pass": false
+}
