@@ -1,0 +1,99 @@
+{
+  "meta": {
+    "seed": 37947000,
+    "boards": 84,
+    "champion_sha256": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator_sha256": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "source_sha256": "04c39d19b3380ed99a89c196123474e6a907e5fa1bbc197041feb76e836fedf2",
+    "mature_source_sha256": "88abdbbe2a90c853ea1b3f457e0fa3198622d3be8421b45b4155b4321894e614",
+    "base": "3dc2182721fdb225314a1bff5659bc84d8fb2d7c"
+  },
+  "census_sha256": "b81dbf2127e003d2aaac6f1d9ac51395ae598b773557180064ce9ce8a305a341",
+  "plan_sha256": "f64054658166f5542f1ff3e7f6cb2982278aa9bd97bfa19d8ab9cee21b9650e8",
+  "diagnostic_pass": [],
+  "fit_sha256": "64b99f64004d73c6e757add00154ec5fce801faa2035ba4e52a4b6495774c7bb",
+  "model_sha256": "fc0f30878f2cda895d2af7431b8c96276e97b9278ed57583e5d3115ae6020556",
+  "fit_tapes": {
+    "breadth": 288,
+    "depth": 288,
+    "prefix": 96
+  },
+  "hold_sha256": "abc37631a9dc5d19e8edb5c01e1eadc16319505f00746b9e56cb1481783d2010",
+  "hold": {
+    "ordinary": {
+      "n": 160,
+      "wins": {
+        "anchor": 80,
+        "always": 81,
+        "breadth": 80,
+        "depth": 81,
+        "prefix": 76
+      },
+      "edits": {
+        "breadth": 3,
+        "depth": 2,
+        "prefix": 1,
+        "disagree": 3
+      },
+      "halves": [
+        {
+          "anchor": 38,
+          "always": 41,
+          "breadth": 38,
+          "depth": 38,
+          "prefix": 37
+        },
+        {
+          "anchor": 42,
+          "always": 40,
+          "breadth": 42,
+          "depth": 43,
+          "prefix": 39
+        }
+      ],
+      "mse": {
+        "breadth": 0.036079110059844544,
+        "depth": 0.03995752356694753,
+        "prefix": 0.05971901196172822
+      }
+    },
+    "strict": {
+      "n": 160,
+      "wins": {
+        "anchor": 104,
+        "always": 104,
+        "breadth": 101,
+        "depth": 104,
+        "prefix": 104
+      },
+      "edits": {
+        "breadth": 4,
+        "depth": 3,
+        "prefix": 2,
+        "disagree": 3
+      },
+      "halves": [
+        {
+          "anchor": 52,
+          "always": 53,
+          "breadth": 49,
+          "depth": 51,
+          "prefix": 51
+        },
+        {
+          "anchor": 52,
+          "always": 51,
+          "breadth": 52,
+          "depth": 53,
+          "prefix": 53
+        }
+      ],
+      "mse": {
+        "breadth": 0.0375409110427445,
+        "depth": 0.039641691750159136,
+        "prefix": 0.05315513783658873
+      }
+    }
+  }
+}

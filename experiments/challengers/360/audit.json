@@ -1,0 +1,152 @@
+{
+  "board_disjoint": true,
+  "terminal_branches": 1600,
+  "budgets": {
+    "breadth": 288,
+    "depth": 288,
+    "prefix": 96
+  },
+  "board_counts": {
+    "breadth": 52,
+    "depth": 24,
+    "prefix": 24
+  },
+  "opposite_half_diagnostic": {
+    "breadth": {
+      "play>funded/False": {
+        "menus": 18,
+        "boards": 18,
+        "both_positive": 0,
+        "opposite_signs": 1,
+        "same_half_gain": 4,
+        "opposite_half_gain": -1
+      },
+      "funded>play/False": {
+        "menus": 18,
+        "boards": 18,
+        "both_positive": 0,
+        "opposite_signs": 0,
+        "same_half_gain": 5,
+        "opposite_half_gain": 0
+      },
+      "play>funded/True": {
+        "menus": 18,
+        "boards": 18,
+        "both_positive": 0,
+        "opposite_signs": 1,
+        "same_half_gain": 5,
+        "opposite_half_gain": -1
+      },
+      "funded>play/True": {
+        "menus": 18,
+        "boards": 18,
+        "both_positive": 1,
+        "opposite_signs": 4,
+        "same_half_gain": 9,
+        "opposite_half_gain": -2
+      }
+    },
+    "depth": {
+      "play>funded/False": {
+        "menus": 6,
+        "boards": 6,
+        "both_positive": 1,
+        "opposite_signs": 1,
+        "same_half_gain": 6,
+        "opposite_half_gain": 2
+      },
+      "funded>play/False": {
+        "menus": 6,
+        "boards": 6,
+        "both_positive": 1,
+        "opposite_signs": 1,
+        "same_half_gain": 5,
+        "opposite_half_gain": 0
+      },
+      "play>funded/True": {
+        "menus": 6,
+        "boards": 6,
+        "both_positive": 0,
+        "opposite_signs": 1,
+        "same_half_gain": 1,
+        "opposite_half_gain": -1
+      },
+      "funded>play/True": {
+        "menus": 6,
+        "boards": 6,
+        "both_positive": 0,
+        "opposite_signs": 0,
+        "same_half_gain": 2,
+        "opposite_half_gain": 0
+      }
+    },
+    "prefix": {
+      "play>funded/False": {
+        "menus": 6,
+        "boards": 6,
+        "both_positive": 0,
+        "opposite_signs": 0,
+        "same_half_gain": 2,
+        "opposite_half_gain": 0
+      },
+      "funded>play/False": {
+        "menus": 6,
+        "boards": 6,
+        "both_positive": 0,
+        "opposite_signs": 0,
+        "same_half_gain": 2,
+        "opposite_half_gain": 0
+      },
+      "play>funded/True": {
+        "menus": 6,
+        "boards": 6,
+        "both_positive": 0,
+        "opposite_signs": 0,
+        "same_half_gain": 0,
+        "opposite_half_gain": 0
+      },
+      "funded>play/True": {
+        "menus": 6,
+        "boards": 6,
+        "both_positive": 0,
+        "opposite_signs": 0,
+        "same_half_gain": 0,
+        "opposite_half_gain": 0
+      }
+    },
+    "held": {
+      "play>funded/False": {
+        "menus": 10,
+        "boards": 10,
+        "both_positive": 2,
+        "opposite_signs": 2,
+        "same_half_gain": 7,
+        "opposite_half_gain": 2
+      },
+      "funded>play/False": {
+        "menus": 10,
+        "boards": 10,
+        "both_positive": 1,
+        "opposite_signs": 0,
+        "same_half_gain": 5,
+        "opposite_half_gain": 3
+      },
+      "play>funded/True": {
+        "menus": 10,
+        "boards": 10,
+        "both_positive": 2,
+        "opposite_signs": 0,
+        "same_half_gain": 8,
+        "opposite_half_gain": 6
+      },
+      "funded>play/True": {
+        "menus": 10,
+        "boards": 10,
+        "both_positive": 0,
+        "opposite_signs": 1,
+        "same_half_gain": 3,
+        "opposite_half_gain": -1
+      }
+    }
+  }
+}
