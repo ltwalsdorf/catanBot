@@ -1,0 +1,257 @@
+{
+  "meta": {
+    "prior_sha256": "1e0844bfed5568fd444b9f3dbd3ab07636f748bf4e95538d2d86e722f8e03a6d",
+    "prior_id": "planning-winning-offer-55",
+    "offsets": {
+      "fit": 0,
+      "diverse": 1000,
+      "hold": 2000
+    },
+    "seed": 38547000,
+    "boards": 60,
+    "tapes": {
+      "fit": 4,
+      "diverse": 4,
+      "hold": 8
+    },
+    "champion_sha256": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator_sha256": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "source_sha256": "5a069d56d2b438fc21644c59ecf53f44e5e752afb6bfacf692cee5ccec13a760",
+    "learner_sha256": "88abdbbe2a90c853ea1b3f457e0fa3198622d3be8421b45b4155b4321894e614",
+    "base": "e29fbfff7b6a3fb08b0c39fb5635a2dc47ad5190"
+  },
+  "coverage": {
+    "fit": {
+      "False": {
+        "boards": 60,
+        "menus": 405,
+        "directions": {
+          "road>bank": 112,
+          "buy>bank": 118,
+          "buy>road": 53,
+          "bank>road": 49,
+          "bank>buy": 50,
+          "road>buy": 23
+        }
+      },
+      "True": {
+        "boards": 60,
+        "menus": 367,
+        "directions": {
+          "road>bank": 102,
+          "bank>road": 54,
+          "buy>bank": 110,
+          "buy>road": 40,
+          "bank>buy": 43,
+          "road>buy": 18
+        }
+      }
+    },
+    "diverse": {
+      "False": {
+        "boards": 60,
+        "menus": 415,
+        "directions": {
+          "road>bank": 107,
+          "buy>bank": 132,
+          "bank>buy": 57,
+          "road>buy": 20,
+          "buy>road": 48,
+          "bank>road": 51
+        }
+      },
+      "True": {
+        "boards": 59,
+        "menus": 378,
+        "directions": {
+          "bank>road": 48,
+          "road>bank": 108,
+          "buy>bank": 113,
+          "bank>buy": 44,
+          "road>buy": 20,
+          "buy>road": 45
+        }
+      }
+    },
+    "hold": {
+      "False": {
+        "boards": 60,
+        "menus": 416,
+        "directions": {
+          "buy>bank": 130,
+          "road>bank": 119,
+          "bank>road": 50,
+          "bank>buy": 31,
+          "buy>road": 58,
+          "road>buy": 28
+        }
+      },
+      "True": {
+        "boards": 60,
+        "menus": 406,
+        "directions": {
+          "bank>buy": 42,
+          "buy>bank": 113,
+          "road>bank": 108,
+          "bank>road": 66,
+          "buy>road": 53,
+          "road>buy": 24
+        }
+      }
+    }
+  },
+  "census_sha256": "2b16f9012c3ddb956ae03690f0b160a4923f2742fd084c0071b2c016287a3fb6",
+  "plan_sha256": "61286f228d5e469ed14f69089e44c6d48dfd64b97e1518fc078ce397e764e2e4",
+  "diagnostic_pass": false,
+  "fit_sha256": "d10cf57b1f1e8289d0f028bd88ec44848ee6e832650e1d60493ad87c9e2b0905",
+  "diverse_sha256": "788b3c86e003b6b974868ba3640297f5154a283b73d3cb8b80649390fc808e13",
+  "model_sha256": "7d988f35a18a912558eb31e4602b66254406182544bf6a619d3b85efb25e2450",
+  "hold_sha256": "7bd608ec225444e071bf5e5f0395f9fd350ee3c4e5f3c49fa2eabd885a1b264d",
+  "hold": {
+    "ordinary": {
+      "n": 160,
+      "wins": {
+        "anchor": 69,
+        "always": 67,
+        "base": 68,
+        "rich": 68
+      },
+      "edits": {
+        "base": 4,
+        "rich": 5,
+        "disagree": 5
+      },
+      "halves": [
+        {
+          "anchor": 33,
+          "always": 31,
+          "base": 33,
+          "rich": 32
+        },
+        {
+          "anchor": 36,
+          "always": 36,
+          "base": 35,
+          "rich": 36
+        }
+      ],
+      "by_card": {
+        "bank>buy": {
+          "menus": 3,
+          "anchor": 13,
+          "always": 13,
+          "base": 13,
+          "rich": 13
+        },
+        "buy>road": {
+          "menus": 3,
+          "anchor": 8,
+          "always": 8,
+          "base": 8,
+          "rich": 8
+        },
+        "bank>road": {
+          "menus": 4,
+          "anchor": 15,
+          "always": 14,
+          "base": 15,
+          "rich": 15
+        },
+        "road>bank": {
+          "menus": 4,
+          "anchor": 14,
+          "always": 15,
+          "base": 14,
+          "rich": 14
+        },
+        "buy>bank": {
+          "menus": 3,
+          "anchor": 8,
+          "always": 7,
+          "base": 7,
+          "rich": 8
+        },
+        "road>buy": {
+          "menus": 3,
+          "anchor": 11,
+          "always": 10,
+          "base": 11,
+          "rich": 10
+        }
+      }
+    },
+    "strict": {
+      "n": 160,
+      "wins": {
+        "anchor": 55,
+        "always": 57,
+        "base": 58,
+        "rich": 58
+      },
+      "edits": {
+        "base": 4,
+        "rich": 7,
+        "disagree": 5
+      },
+      "halves": [
+        {
+          "anchor": 28,
+          "always": 28,
+          "base": 28,
+          "rich": 28
+        },
+        {
+          "anchor": 27,
+          "always": 29,
+          "base": 30,
+          "rich": 30
+        }
+      ],
+      "by_card": {
+        "buy>bank": {
+          "menus": 4,
+          "anchor": 13,
+          "always": 12,
+          "base": 13,
+          "rich": 13
+        },
+        "bank>buy": {
+          "menus": 3,
+          "anchor": 18,
+          "always": 19,
+          "base": 20,
+          "rich": 20
+        },
+        "road>bank": {
+          "menus": 4,
+          "anchor": 10,
+          "always": 10,
+          "base": 10,
+          "rich": 10
+        },
+        "buy>road": {
+          "menus": 3,
+          "anchor": 8,
+          "always": 9,
+          "base": 8,
+          "rich": 8
+        },
+        "bank>road": {
+          "menus": 3,
+          "anchor": 1,
+          "always": 2,
+          "base": 2,
+          "rich": 2
+        },
+        "road>buy": {
+          "menus": 3,
+          "anchor": 5,
+          "always": 5,
+          "base": 5,
+          "rich": 5
+        }
+      }
+    }
+  }
+}
