@@ -1,0 +1,103 @@
+{
+  "verified": true,
+  "branches": 2390,
+  "unique_tapes": 1040,
+  "boards": {
+    "fit": 24,
+    "hold": 24
+  },
+  "forecast_only": true,
+  "held": {
+    "false": {
+      "n": 200,
+      "incumbent": 83,
+      "compact": 83,
+      "context": 80,
+      "compact_edits": 0,
+      "context_edits": 9
+    },
+    "true": {
+      "n": 200,
+      "incumbent": 67,
+      "compact": 67,
+      "context": 64,
+      "compact_edits": 0,
+      "context_edits": 7
+    }
+  },
+  "teacher_replication": {
+    "false": {
+      "boards": 22,
+      "moves": {
+        "settlement>end": 8,
+        "city>bank": 1,
+        "road>bank": 2,
+        "bank>end": 4,
+        "buy>end": 3,
+        "road>end": 3,
+        "settlement>buy": 4,
+        "end>bank": 3,
+        "road>buy": 1,
+        "settlement>road": 6,
+        "settlement>bank": 3,
+        "city>end": 1,
+        "end>road": 1
+      },
+      "comparison": {
+        "incumbent": {
+          "delta": -15,
+          "tapes": 200,
+          "interval": [
+            -0.1342391304347826,
+            -0.009472490073737946
+          ]
+        },
+        "hash_control": {
+          "delta": 3,
+          "tapes": 145,
+          "interval": [
+            -0.06666666666666667,
+            0.12258064516129032
+          ]
+        }
+      }
+    },
+    "true": {
+      "boards": 21,
+      "moves": {
+        "city>buy": 3,
+        "city>end": 2,
+        "settlement>road": 7,
+        "settlement>bank": 1,
+        "bank>end": 4,
+        "road>end": 2,
+        "city>bank": 4,
+        "bank>buy": 2,
+        "settlement>end": 3,
+        "end>bank": 2,
+        "buy>bank": 1,
+        "buy>end": 3,
+        "settlement>buy": 5,
+        "road>bank": 1
+      },
+      "comparison": {
+        "incumbent": {
+          "delta": -3,
+          "tapes": 200,
+          "interval": [
+            -0.07428571428571429,
+            0.04
+          ]
+        },
+        "hash_control": {
+          "delta": -4,
+          "tapes": 170,
+          "interval": [
+            -0.08292682926829269,
+            0.03529411764705882
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "meta": {
+    "seed": 34847000,
+    "boards": 24,
+    "base": "359ca96ec9710fdb81199cf72cdf15bd9000d12c",
+    "champion": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "source": "4b519c0264ea8cf1d350e226fb12db6e50edddd3fdd367a1764482feed4a97d4",
+    "cap": 5,
+    "tapes": [
+      3,
+      5,
+      5
+    ],
+    "ridge": 0.35,
+    "margin": 0.035
+  },
+  "hashes": {
+    "census": "2e913afb80224b52a79bf7567bd8ab1fdd57f978ab89b8d4557da706e5cf9ab5",
+    "plan": "91de2ee31383f9624eba096ce76c9baeec3b34b914d9157030d7bd1d4cddad12",
+    "fit": "32b1aba4b19faf8904fcf05451eb5d59e2771fd06e12cba2f4c4904dcef735cd",
+    "model": "f73ce7899297e72232b51cd587b49244cd2eb8b948be8599c30c9f39c0366e6f",
+    "hold": "fd18a8aace23262aad1f118c13f6fa18bd47389a78786663191fcccc6a18fc00"
+  },
+  "counts": {
+    "fit": {
+      "false": {
+        "3-4:point": 0,
+        "3-4:road": 54,
+        "3-4:buy": 45,
+        "3-4:bank": 58,
+        "3-4:end": 96,
+        "5-7:point": 0,
+        "5-7:road": 65,
+        "5-7:buy": 52,
+        "5-7:bank": 68,
+        "5-7:end": 88
+      },
+      "true": {
+        "3-4:point": 0,
+        "3-4:road": 54,
+        "3-4:buy": 42,
+        "3-4:bank": 57,
+        "3-4:end": 93,
+        "5-7:point": 0,
+        "5-7:road": 57,
+        "5-7:buy": 39,
+        "5-7:bank": 72,
+        "5-7:end": 83
+      }
+    },
+    "hold": {
+      "false": {
+        "3-4:point": 0,
+        "3-4:road": 67,
+        "3-4:buy": 43,
+        "3-4:bank": 61,
+        "3-4:end": 96,
+        "5-7:point": 0,
+        "5-7:road": 77,
+        "5-7:buy": 52,
+        "5-7:bank": 80,
+        "5-7:end": 93
+      },
+      "true": {
+        "3-4:point": 0,
+        "3-4:road": 59,
+        "3-4:buy": 38,
+        "3-4:bank": 63,
+        "3-4:end": 95,
+        "5-7:point": 0,
+        "5-7:road": 62,
+        "5-7:buy": 30,
+        "5-7:bank": 65,
+        "5-7:end": 83
+      }
+    }
+  },
+  "positions": {
+    "fit": 80,
+    "hold": 80
+  },
+  "branches": 2390,
+  "fit": {
+    "false": {
+      "menus": 40,
+      "winner_discovery_delta": 2,
+      "winner_replication_delta": -15,
+      "discovery_positive": 8,
+      "replicated_positive": 2,
+      "replicated_negative": 14,
+      "placebo_matched_menus": 29,
+      "winner_minus_placebo_replication": 3
+    },
+    "true": {
+      "menus": 40,
+      "winner_discovery_delta": 7,
+      "winner_replication_delta": -3,
+      "discovery_positive": 9,
+      "replicated_positive": 6,
+      "replicated_negative": 13,
+      "placebo_matched_menus": 34,
+      "winner_minus_placebo_replication": -4
+    }
+  },
+  "held": {
+    "false": {
+      "n": 200,
+      "incumbent": 83,
+      "compact": 83,
+      "context": 80,
+      "compact_edits": 0,
+      "context_edits": 9
+    },
+    "true": {
+      "n": 200,
+      "incumbent": 67,
+      "compact": 67,
+      "context": 64,
+      "compact_edits": 0,
+      "context_edits": 7
+    }
+  },
+  "prospective_full_game_wins": null,
+  "diagnostic_pass": false
+}
