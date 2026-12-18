@@ -1,0 +1,176 @@
+{
+  "seed": 39448000,
+  "boards": 96,
+  "hashes": {
+    "fit": "77187130c8500e287409388544d36c9fbcd9db36f8459c8a0d1185b84ea2a5fc",
+    "hold": "bdbdeab7701d0d09dc7ebf29a3de56704c1c7bf74897dd86e955098fb9fbb8cb"
+  },
+  "results": {
+    "fit": {
+      "all": {
+        "n": 1541,
+        "boards": 96,
+        "rival_losses": 837,
+        "own_only": 95,
+        "roads_only": 0,
+        "brier": {
+          "geometry": 0.17288346794027523,
+          "proximity": 0.1725667807495194,
+          "shadow": 0.08907401482447777
+        },
+        "shadow_brier_gain_ci95": [
+          0.06887638483106939,
+          0.09795889157521265
+        ]
+      },
+      "ports": {
+        "n": 266,
+        "boards": 85,
+        "rival_losses": 72,
+        "own_only": 7,
+        "roads_only": 0,
+        "brier": {
+          "geometry": 0.15872592442108419,
+          "proximity": 0.1587212889801771,
+          "shadow": 0.09388151872491807
+        },
+        "shadow_brier_gain_ci95": [
+          0.03507838000475454,
+          0.10546591434624239
+        ]
+      },
+      "seat0": {
+        "n": 576,
+        "boards": 96,
+        "rival_losses": 390,
+        "own_only": 31,
+        "roads_only": 0,
+        "brier": {
+          "geometry": 0.15105966107178853,
+          "proximity": 0.15105342586091453,
+          "shadow": 0.07850943930538214
+        },
+        "shadow_brier_gain_ci95": [
+          0.054288441625533354,
+          0.09079953148553142
+        ]
+      },
+      "seat1": {
+        "n": 507,
+        "boards": 96,
+        "rival_losses": 282,
+        "own_only": 28,
+        "roads_only": 0,
+        "brier": {
+          "geometry": 0.18731121116994442,
+          "proximity": 0.18737538506609064,
+          "shadow": 0.09564482256888553
+        },
+        "shadow_brier_gain_ci95": [
+          0.0686815025756248,
+          0.11068848199988476
+        ]
+      },
+      "seat2": {
+        "n": 458,
+        "boards": 96,
+        "rival_losses": 165,
+        "own_only": 36,
+        "roads_only": 0,
+        "brier": {
+          "geometry": 0.184358679597057,
+          "proximity": 0.18322994674806697,
+          "shadow": 0.09508666978645235
+        },
+        "shadow_brier_gain_ci95": [
+          0.06438941031585295,
+          0.11791991417159499
+        ]
+      }
+    },
+    "hold": {
+      "all": {
+        "n": 1542,
+        "boards": 96,
+        "rival_losses": 855,
+        "own_only": 101,
+        "roads_only": 0,
+        "brier": {
+          "geometry": 0.15606742677301627,
+          "proximity": 0.1564849473195924,
+          "shadow": 0.09170329573272526
+        },
+        "shadow_brier_gain_ci95": [
+          0.0492648869560576,
+          0.082740909465357
+        ]
+      },
+      "ports": {
+        "n": 243,
+        "boards": 84,
+        "rival_losses": 58,
+        "own_only": 6,
+        "roads_only": 0,
+        "brier": {
+          "geometry": 0.12196587386216429,
+          "proximity": 0.12252370201843121,
+          "shadow": 0.060538962497859616
+        },
+        "shadow_brier_gain_ci95": [
+          0.027389440024258617,
+          0.09228762323579467
+        ]
+      },
+      "seat0": {
+        "n": 576,
+        "boards": 96,
+        "rival_losses": 431,
+        "own_only": 14,
+        "roads_only": 0,
+        "brier": {
+          "geometry": 0.12766617885189102,
+          "proximity": 0.12703553279680638,
+          "shadow": 0.07614017586651296
+        },
+        "shadow_brier_gain_ci95": [
+          0.03347831120830963,
+          0.06831240265227717
+        ]
+      },
+      "seat1": {
+        "n": 504,
+        "boards": 96,
+        "rival_losses": 279,
+        "own_only": 46,
+        "roads_only": 0,
+        "brier": {
+          "geometry": 0.17625334029417866,
+          "proximity": 0.17833561662361236,
+          "shadow": 0.10163809913957465
+        },
+        "shadow_brier_gain_ci95": [
+          0.0515714141047712,
+          0.10423419043499932
+        ]
+      },
+      "seat2": {
+        "n": 462,
+        "boards": 96,
+        "rival_losses": 145,
+        "own_only": 41,
+        "roads_only": 0,
+        "brier": {
+          "geometry": 0.16945577826198224,
+          "proximity": 0.1693640067046545,
+          "shadow": 0.10026869860260879
+        },
+        "shadow_brier_gain_ci95": [
+          0.046924369349846895,
+          0.09915456349202303
+        ]
+      }
+    }
+  },
+  "port_prediction_gate": true,
+  "base": "602d92b4af13346b9c20ac2e2415b173a986f905"
+}
