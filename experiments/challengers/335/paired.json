@@ -1,0 +1,205 @@
+{
+  "meta": {
+    "seed": 35447000,
+    "base": "a0c3ae484e53c84a7a105deaf3cd756d0a0f9e09",
+    "champion": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "source": "f2286afc10636ca9e455e81603ed238f57062315dc923e4c73fdbacf271018d6",
+    "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "features": [
+      "turn",
+      "own_score",
+      "maker_score",
+      "maker_hand",
+      "substitute_supply",
+      "original_supply",
+      "maker_substitute_production",
+      "maker_original_production",
+      "own_neutral_value",
+      "own_premium_value",
+      "neutral_afford",
+      "premium_afford",
+      "neutral_risk",
+      "premium_risk",
+      "accept_anchor",
+      "reject_anchor",
+      "counter_anchor"
+    ],
+    "plan": "6088494f1fe4915083c5422aa29ffc2dc0b08c1a42a7d6c61b944d2c6c6bcf4f",
+    "tapes": 4,
+    "ridge": 0.35,
+    "margin": 0.035
+  },
+  "hashes": {
+    "census": "66baf1821f9a09b62206da4f190edd81b4703420842f8427e2e92ed47372f8d1",
+    "plan": "ae5144eff267d9b5c2ffe3bda08a49b3878b23f8c150fcfe3f9fab0bdb7ffd9c",
+    "fit": "c17b62a6b1ba8208eb7c35112182079bd9f3e64cbed58ce4e6a6c4d304a726da",
+    "model": "e32d27f6a22b6190f69aabd70f74cc22d7f12c464b90e894a26e7442a0f690f5",
+    "hold": "081f46cc5adf20faa8c642ec43091615757df44b33d46529e0c17d3151c690b4"
+  },
+  "counts": {
+    "fit": {
+      "False:counter": 16,
+      "False:reject": 16,
+      "False:accept": 16,
+      "True:counter": 16,
+      "True:reject": 16,
+      "True:accept": 16
+    },
+    "hold": {
+      "False:counter": 12,
+      "False:reject": 12,
+      "False:accept": 12,
+      "True:counter": 12,
+      "True:reject": 12,
+      "True:accept": 12
+    }
+  },
+  "supported": true,
+  "held": {
+    "false": {
+      "incumbent": {
+        "menus": 36,
+        "edits": 0,
+        "menus_exact_closed": 19,
+        "tapes": 144,
+        "wins": 64,
+        "net": 52,
+        "maker_builds": 80,
+        "quoted": 48,
+        "any_trade": 76,
+        "exact_trade": 76,
+        "reply:reject": 68,
+        "reply:accept": 76
+      },
+      "neutral": {
+        "menus": 36,
+        "edits": 36,
+        "menus_exact_closed": 21,
+        "tapes": 144,
+        "wins": 49,
+        "net": 0,
+        "maker_builds": 84,
+        "quoted": 144,
+        "any_trade": 84,
+        "exact_trade": 84,
+        "reply:accept": 84,
+        "reply:reject": 60
+      },
+      "premium": {
+        "menus": 36,
+        "edits": 36,
+        "menus_exact_closed": 17,
+        "tapes": 144,
+        "wins": 55,
+        "net": 68,
+        "maker_builds": 72,
+        "quoted": 144,
+        "any_trade": 68,
+        "exact_trade": 68,
+        "reply:accept": 68,
+        "reply:reject": 76
+      },
+      "terminal": {
+        "menus": 36,
+        "edits": 11,
+        "menus_exact_closed": 14,
+        "tapes": 144,
+        "wins": 56,
+        "net": 68,
+        "maker_builds": 68,
+        "quoted": 92,
+        "any_trade": 56,
+        "exact_trade": 56,
+        "reply:reject": 88,
+        "reply:accept": 56
+      },
+      "trade": {
+        "menus": 36,
+        "edits": 12,
+        "menus_exact_closed": 13,
+        "tapes": 144,
+        "wins": 57,
+        "net": 76,
+        "maker_builds": 64,
+        "quoted": 96,
+        "any_trade": 52,
+        "exact_trade": 52,
+        "reply:reject": 92,
+        "reply:accept": 52
+      }
+    },
+    "true": {
+      "incumbent": {
+        "menus": 36,
+        "edits": 0,
+        "menus_exact_closed": 12,
+        "tapes": 144,
+        "wins": 47,
+        "net": 0,
+        "maker_builds": 64,
+        "quoted": 48,
+        "any_trade": 48,
+        "exact_trade": 48,
+        "reply:reject": 96,
+        "reply:accept": 48
+      },
+      "neutral": {
+        "menus": 36,
+        "edits": 36,
+        "menus_exact_closed": 17,
+        "tapes": 144,
+        "wins": 52,
+        "net": 0,
+        "maker_builds": 56,
+        "quoted": 144,
+        "any_trade": 68,
+        "exact_trade": 68,
+        "reply:reject": 76,
+        "reply:accept": 68
+      },
+      "premium": {
+        "menus": 36,
+        "edits": 36,
+        "menus_exact_closed": 0,
+        "tapes": 144,
+        "wins": 45,
+        "net": 0,
+        "maker_builds": 32,
+        "quoted": 144,
+        "any_trade": 0,
+        "exact_trade": 0,
+        "reply:reject": 144
+      },
+      "terminal": {
+        "menus": 36,
+        "edits": 12,
+        "menus_exact_closed": 3,
+        "tapes": 144,
+        "wins": 47,
+        "net": 0,
+        "maker_builds": 32,
+        "quoted": 96,
+        "any_trade": 12,
+        "exact_trade": 12,
+        "reply:reject": 132,
+        "reply:accept": 12
+      },
+      "trade": {
+        "menus": 36,
+        "edits": 12,
+        "menus_exact_closed": 0,
+        "tapes": 144,
+        "wins": 45,
+        "net": 0,
+        "maker_builds": 32,
+        "quoted": 96,
+        "any_trade": 0,
+        "exact_trade": 0,
+        "reply:reject": 144
+      }
+    }
+  },
+  "branches": 2016,
+  "diagnostic_pass": false
+}

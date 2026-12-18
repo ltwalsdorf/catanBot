@@ -1,0 +1,184 @@
+{
+  "verified": true,
+  "branches": 2016,
+  "paired_futures": 672,
+  "model_disagreements": 10,
+  "volumes": {
+    "fit": {
+      "false": {
+        "incoming": 2221,
+        "one_for_one": 1530,
+        "accept": 202,
+        "reject": 241,
+        "counter": 316
+      },
+      "true": {
+        "incoming": 2552,
+        "one_for_one": 1795,
+        "accept": 281,
+        "reject": 294,
+        "counter": 394
+      }
+    },
+    "hold": {
+      "false": {
+        "incoming": 2192,
+        "one_for_one": 1564,
+        "accept": 200,
+        "reject": 293,
+        "counter": 305
+      },
+      "true": {
+        "incoming": 2578,
+        "one_for_one": 1831,
+        "accept": 293,
+        "reject": 288,
+        "counter": 399
+      }
+    }
+  },
+  "held": {
+    "false": {
+      "incumbent": {
+        "menus": 36,
+        "edits": 0,
+        "menus_exact_closed": 19,
+        "tapes": 144,
+        "wins": 64,
+        "net": 52,
+        "maker_builds": 80,
+        "quoted": 48,
+        "any_trade": 76,
+        "exact_trade": 76,
+        "reply:reject": 68,
+        "reply:accept": 76
+      },
+      "neutral": {
+        "menus": 36,
+        "edits": 36,
+        "menus_exact_closed": 21,
+        "tapes": 144,
+        "wins": 49,
+        "net": 0,
+        "maker_builds": 84,
+        "quoted": 144,
+        "any_trade": 84,
+        "exact_trade": 84,
+        "reply:accept": 84,
+        "reply:reject": 60
+      },
+      "premium": {
+        "menus": 36,
+        "edits": 36,
+        "menus_exact_closed": 17,
+        "tapes": 144,
+        "wins": 55,
+        "net": 68,
+        "maker_builds": 72,
+        "quoted": 144,
+        "any_trade": 68,
+        "exact_trade": 68,
+        "reply:accept": 68,
+        "reply:reject": 76
+      },
+      "terminal": {
+        "menus": 36,
+        "edits": 11,
+        "menus_exact_closed": 14,
+        "tapes": 144,
+        "wins": 56,
+        "net": 68,
+        "maker_builds": 68,
+        "quoted": 92,
+        "any_trade": 56,
+        "exact_trade": 56,
+        "reply:reject": 88,
+        "reply:accept": 56
+      },
+      "trade": {
+        "menus": 36,
+        "edits": 12,
+        "menus_exact_closed": 13,
+        "tapes": 144,
+        "wins": 57,
+        "net": 76,
+        "maker_builds": 64,
+        "quoted": 96,
+        "any_trade": 52,
+        "exact_trade": 52,
+        "reply:reject": 92,
+        "reply:accept": 52
+      }
+    },
+    "true": {
+      "incumbent": {
+        "menus": 36,
+        "edits": 0,
+        "menus_exact_closed": 12,
+        "tapes": 144,
+        "wins": 47,
+        "net": 0,
+        "maker_builds": 64,
+        "quoted": 48,
+        "any_trade": 48,
+        "exact_trade": 48,
+        "reply:reject": 96,
+        "reply:accept": 48
+      },
+      "neutral": {
+        "menus": 36,
+        "edits": 36,
+        "menus_exact_closed": 17,
+        "tapes": 144,
+        "wins": 52,
+        "net": 0,
+        "maker_builds": 56,
+        "quoted": 144,
+        "any_trade": 68,
+        "exact_trade": 68,
+        "reply:reject": 76,
+        "reply:accept": 68
+      },
+      "premium": {
+        "menus": 36,
+        "edits": 36,
+        "menus_exact_closed": 0,
+        "tapes": 144,
+        "wins": 45,
+        "net": 0,
+        "maker_builds": 32,
+        "quoted": 144,
+        "any_trade": 0,
+        "exact_trade": 0,
+        "reply:reject": 144
+      },
+      "terminal": {
+        "menus": 36,
+        "edits": 12,
+        "menus_exact_closed": 3,
+        "tapes": 144,
+        "wins": 47,
+        "net": 0,
+        "maker_builds": 32,
+        "quoted": 96,
+        "any_trade": 12,
+        "exact_trade": 12,
+        "reply:reject": 132,
+        "reply:accept": 12
+      },
+      "trade": {
+        "menus": 36,
+        "edits": 12,
+        "menus_exact_closed": 0,
+        "tapes": 144,
+        "wins": 45,
+        "net": 0,
+        "maker_builds": 32,
+        "quoted": 96,
+        "any_trade": 0,
+        "exact_trade": 0,
+        "reply:reject": 144
+      }
+    }
+  }
+}
