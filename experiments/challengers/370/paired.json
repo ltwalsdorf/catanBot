@@ -1,0 +1,99 @@
+{
+  "meta": {
+    "seed": 38947000,
+    "boards": 108,
+    "minimum_gain": 0.015,
+    "source_sha256": "11d6e6801b3639956b189c8f67e7bb64fae53b4c5cef3cd6d094c66475f1137a",
+    "rule_sha256": "d5806952ee0b9e98865d5267a7ad8f47e3b4a446663a24ddf91a95587d57be93",
+    "simulator_sha256": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "champion_sha256": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "base": "dfb94b2886088c167c25a58c84d66ea3afd8c714"
+  },
+  "games_sha256": "3f82d4cf34b0ddcbd0db51ffb3db8a1988e0438ec5731f808e23adbeed2d54fd",
+  "results": {
+    "ordinary": {
+      "n": 432,
+      "incumbent": 182,
+      "alternate": 159,
+      "gain": -0.05324074074074074,
+      "lo_hi": [
+        -0.09698554672192435,
+        -0.009495934759557137
+      ],
+      "balanced_halves": [
+        -21,
+        -2
+      ],
+      "directions": {
+        "buy>bank": {
+          "games": 154,
+          "incumbent": 73,
+          "alternate": 64
+        },
+        "road>bank": {
+          "games": 123,
+          "incumbent": 54,
+          "alternate": 44
+        },
+        "no override": {
+          "games": 81,
+          "incumbent": 21,
+          "alternate": 21
+        },
+        "bank>road": {
+          "games": 35,
+          "incumbent": 16,
+          "alternate": 10
+        },
+        "bank>buy": {
+          "games": 39,
+          "incumbent": 18,
+          "alternate": 20
+        }
+      }
+    },
+    "strict": {
+      "n": 432,
+      "incumbent": 143,
+      "alternate": 134,
+      "gain": -0.020833333333333332,
+      "lo_hi": [
+        -0.06011053534838069,
+        0.01844386868171403
+      ],
+      "balanced_halves": [
+        2,
+        -11
+      ],
+      "directions": {
+        "buy>bank": {
+          "games": 152,
+          "incumbent": 65,
+          "alternate": 62
+        },
+        "road>bank": {
+          "games": 109,
+          "incumbent": 32,
+          "alternate": 33
+        },
+        "bank>buy": {
+          "games": 42,
+          "incumbent": 14,
+          "alternate": 9
+        },
+        "no override": {
+          "games": 91,
+          "incumbent": 21,
+          "alternate": 21
+        },
+        "bank>road": {
+          "games": 38,
+          "incumbent": 11,
+          "alternate": 9
+        }
+      }
+    }
+  },
+  "diagnostic_pass": false
+}
