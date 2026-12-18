@@ -1,0 +1,92 @@
+{
+  "board_disjoint": true,
+  "fit_menus": 64,
+  "held_menus": 48,
+  "terminal_branches": 1280,
+  "signed_diagnostics": {
+    "fit": {
+      "draft-complete/False": {
+        "menus": 8,
+        "better_funded_alternate": 2,
+        "0": 24,
+        "both_positive": 0,
+        "same_half_gain": 2,
+        "opposite_half_gain": 0,
+        "-1": 4,
+        "1": 4
+      },
+      "draft-open/False": {
+        "menus": 24,
+        "better_funded_alternate": 9,
+        "0": 74,
+        "-1": 11,
+        "both_positive": 2,
+        "same_half_gain": 9,
+        "opposite_half_gain": 4,
+        "1": 11
+      },
+      "draft-complete/True": {
+        "menus": 8,
+        "better_funded_alternate": 4,
+        "1": 8,
+        "0": 22,
+        "both_positive": 1,
+        "same_half_gain": 8,
+        "opposite_half_gain": 1,
+        "-1": 2
+      },
+      "draft-open/True": {
+        "menus": 24,
+        "better_funded_alternate": 7,
+        "-1": 10,
+        "0": 74,
+        "both_positive": 0,
+        "same_half_gain": 9,
+        "opposite_half_gain": -3,
+        "1": 12
+      }
+    },
+    "hold": {
+      "draft-complete/False": {
+        "menus": 6,
+        "better_funded_alternate": 3,
+        "0": 37,
+        "1": 4,
+        "both_positive": 0,
+        "same_half_gain": 3,
+        "opposite_half_gain": 0,
+        "-1": 7
+      },
+      "draft-open/False": {
+        "menus": 18,
+        "better_funded_alternate": 5,
+        "1": 19,
+        "0": 99,
+        "both_positive": 2,
+        "same_half_gain": 15,
+        "opposite_half_gain": 3,
+        "-1": 26
+      },
+      "draft-complete/True": {
+        "menus": 6,
+        "better_funded_alternate": 4,
+        "0": 39,
+        "-1": 5,
+        "1": 4,
+        "both_positive": 0,
+        "same_half_gain": 3,
+        "opposite_half_gain": -1
+      },
+      "draft-open/True": {
+        "menus": 18,
+        "better_funded_alternate": 4,
+        "-1": 17,
+        "0": 113,
+        "1": 14,
+        "both_positive": 3,
+        "same_half_gain": 13,
+        "opposite_half_gain": -1
+      }
+    }
+  }
+}

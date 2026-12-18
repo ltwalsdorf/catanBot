@@ -1,0 +1,144 @@
+{
+  "meta": {
+    "seed": 38447000,
+    "boards": 72,
+    "tapes": {
+      "fit": 4,
+      "hold": 8
+    },
+    "champion_sha256": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator_sha256": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "source_sha256": "ec495a31fd72db0fd66c8cf6adbb6a1148348da60cd585625aa049d89654ac7f",
+    "learner_sha256": "88abdbbe2a90c853ea1b3f457e0fa3198622d3be8421b45b4155b4321894e614",
+    "base": "4304f1a66962055b765c9706a414a673513b38c4"
+  },
+  "coverage": {
+    "fit": {
+      "False": {
+        "boards": 72,
+        "menus": 288,
+        "full_draft": 72,
+        "better_funded_alternate": 40
+      },
+      "True": {
+        "boards": 72,
+        "menus": 288,
+        "full_draft": 72,
+        "better_funded_alternate": 40
+      }
+    },
+    "hold": {
+      "False": {
+        "boards": 72,
+        "menus": 288,
+        "full_draft": 72,
+        "better_funded_alternate": 32
+      },
+      "True": {
+        "boards": 72,
+        "menus": 288,
+        "full_draft": 72,
+        "better_funded_alternate": 32
+      }
+    }
+  },
+  "census_sha256": "f7102622d6c623890de7c194697e125d5b7d24502199d972e54ba36b86cb781c",
+  "plan_sha256": "25974142507a60c64c85197d7a1f49a79047341d1dbd6e7d49adb15dfe9136c1",
+  "diagnostic_pass": false,
+  "fit_sha256": "1a8d1d70b1520bc2d4acbcdecb6f934cac2d1c333d8edef3330a64c14fc19300",
+  "model_sha256": "dc6542eefe5a6d5ce92f22a4ab92b274b1acd790a0d0386c19a047d6d12f0262",
+  "hold_sha256": "5564a6b7e00d450c6f3df7d2a87accb3b24a3eaadcc4d288c4911103f1a2e235",
+  "hold": {
+    "ordinary": {
+      "n": 192,
+      "wins": {
+        "anchor": 85,
+        "always": 75,
+        "base": 80,
+        "rich": 82,
+        "funding_only": 84
+      },
+      "edits": {
+        "base": 11,
+        "rich": 9,
+        "disagree": 2
+      },
+      "halves": [
+        {
+          "anchor": 39,
+          "always": 40,
+          "base": 39,
+          "rich": 38
+        },
+        {
+          "anchor": 46,
+          "always": 35,
+          "base": 41,
+          "rich": 44
+        }
+      ],
+      "by_draft": {
+        "draft-complete": {
+          "menus": 6,
+          "anchor": 21,
+          "always": 18,
+          "base": 18,
+          "rich": 20
+        },
+        "draft-open": {
+          "menus": 18,
+          "anchor": 64,
+          "always": 57,
+          "base": 62,
+          "rich": 62
+        }
+      }
+    },
+    "strict": {
+      "n": 192,
+      "wins": {
+        "anchor": 60,
+        "always": 56,
+        "base": 59,
+        "rich": 60,
+        "funding_only": 58
+      },
+      "edits": {
+        "base": 10,
+        "rich": 9,
+        "disagree": 5
+      },
+      "halves": [
+        {
+          "anchor": 27,
+          "always": 24,
+          "base": 26,
+          "rich": 28
+        },
+        {
+          "anchor": 33,
+          "always": 32,
+          "base": 33,
+          "rich": 32
+        }
+      ],
+      "by_draft": {
+        "draft-complete": {
+          "menus": 6,
+          "anchor": 17,
+          "always": 16,
+          "base": 17,
+          "rich": 17
+        },
+        "draft-open": {
+          "menus": 18,
+          "anchor": 43,
+          "always": 40,
+          "base": 42,
+          "rich": 43
+        }
+      }
+    }
+  }
+}
