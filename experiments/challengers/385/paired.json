@@ -1,0 +1,134 @@
+{
+  "seed": 40447000,
+  "boards": 72,
+  "tapes": {
+    "fit": 4,
+    "hold": 6
+  },
+  "gate": {
+    "fit": {
+      "0": {
+        "positions": 251,
+        "selected": 22,
+        "boards": 22
+      },
+      "1": {
+        "positions": 240,
+        "selected": 22,
+        "boards": 22
+      }
+    },
+    "hold": {
+      "0": {
+        "positions": 259,
+        "selected": 18,
+        "boards": 18
+      },
+      "1": {
+        "positions": 244,
+        "selected": 18,
+        "boards": 18
+      }
+    }
+  },
+  "hashes": {
+    "fit.census": "a96e09f1a8c4ac77a7bd325667929b01fc492e10919bbf350c7161dd7888637e",
+    "fit": "9bf8aa3055496a0d04c81451821e459a94f44ab4e8202487fe26bf6706cf5022",
+    "hold.census": "3596f48da9e6c88ec86b2c37d52c7b7542dd5e88e50a154b319736b7436c5e77",
+    "hold": "33f0ce023196932aa07c4930434ed02daaf82dfdec3a6aeb0b1b1ed7a409d2ee"
+  },
+  "passed": false,
+  "base": "4e9cd0c8a86c374f9ea8830405401340cfbb9d44",
+  "pins": {
+    "champion": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "job": "69539b0cb1bf4270d34b5fede5283b2c0a867134fe4bf6403ae6cc2decfe4424",
+    "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54"
+  },
+  "model_sha256": "cdc8e1d707c77d688aa70ac7e1d136042aa7702e228b8bd17add9f44a96b5d41",
+  "hold": {
+    "0": {
+      "wins": {
+        "n": 108,
+        "anchor": 51,
+        "runner_up": 49,
+        "single": 40,
+        "multi": 49
+      },
+      "edits": {
+        "anchor": 0,
+        "runner_up": 18,
+        "single": 8,
+        "multi": 1,
+        "different": 7
+      },
+      "splits": [
+        {
+          "n": 54,
+          "anchor": 28,
+          "runner_up": 23,
+          "single": 24,
+          "multi": 27
+        },
+        {
+          "n": 54,
+          "anchor": 23,
+          "runner_up": 26,
+          "single": 16,
+          "multi": 22
+        }
+      ],
+      "picked": {
+        "buy": 9,
+        "road": 4,
+        "bank": 5
+      },
+      "menu_mse": {
+        "single": 0.04885853846933302,
+        "multi": 0.041446027628864485
+      }
+    },
+    "1": {
+      "wins": {
+        "n": 108,
+        "anchor": 57,
+        "runner_up": 49,
+        "single": 46,
+        "multi": 54
+      },
+      "edits": {
+        "anchor": 0,
+        "runner_up": 18,
+        "single": 11,
+        "multi": 7,
+        "different": 11
+      },
+      "splits": [
+        {
+          "n": 54,
+          "anchor": 29,
+          "runner_up": 23,
+          "single": 19,
+          "multi": 29
+        },
+        {
+          "n": 54,
+          "anchor": 28,
+          "runner_up": 26,
+          "single": 27,
+          "multi": 25
+        }
+      ],
+      "picked": {
+        "road": 3,
+        "bank": 6,
+        "end": 2,
+        "buy": 7
+      },
+      "menu_mse": {
+        "single": 0.07720084357638626,
+        "multi": 0.05903284988927991
+      }
+    }
+  }
+}
