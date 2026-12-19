@@ -1,0 +1,253 @@
+{
+  "seed": 41447000,
+  "boards": 168,
+  "coverage": {
+    "fit": {
+      "0:0": 70,
+      "0:1": 24,
+      "1:0": 48,
+      "1:1": 24
+    },
+    "hold": {
+      "0:0": 76,
+      "0:1": 17,
+      "1:0": 57,
+      "1:1": 12
+    }
+  },
+  "hashes": {
+    "fit.census": "05a86b28b4da66e55375013333f07191b5b782db0633e54ec46b9369c681acbe",
+    "fit": "d9a602c246d4458c733dbda5d560b959bd5e5ffb42b619ca5d1d6f16b68ae5a5",
+    "hold.census": "ee7bdc283fcc11da10a1da39efb27388333416456f1f9d14489b7c85fd404533",
+    "hold": "703ac38c83b5cd07e022275ff7679128bccdbb8a67b48b0c5e318af5f1358473"
+  },
+  "passed": false,
+  "base": "bacdd43a7e3b2445b9ad660aef7cad00de15e2da",
+  "pins": {
+    "champion": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "job": "9e2681d210bb32b032129a0900ab5b28ae56cf1456f32ebe43a7a73b263756be"
+  },
+  "model_sha256": "0c36f82a009d66ab6c3cdf4ccfd47151a802b806671cb4643245a9a3ea519c72",
+  "fit": {
+    "cells": {
+      "0:0": {
+        "menus": 12,
+        "games": 60,
+        "anchor": 34,
+        "anchor_built": 15,
+        "anchor_rival_claim": 0,
+        "city": 29,
+        "city_built": 10,
+        "city_rival_claim": 0,
+        "settlement": 34,
+        "settlement_built": 60,
+        "settlement_rival_claim": 0,
+        "contest_only": 34,
+        "contest_only_built": 15,
+        "contest_only_rival_claim": 0,
+        "pooled": 34,
+        "pooled_built": 15,
+        "pooled_rival_claim": 0,
+        "stratified": 34,
+        "stratified_built": 15,
+        "stratified_rival_claim": 0
+      },
+      "0:1": {
+        "menus": 12,
+        "games": 60,
+        "anchor": 31,
+        "anchor_built": 20,
+        "anchor_rival_claim": 3,
+        "city": 30,
+        "city_built": 5,
+        "city_rival_claim": 5,
+        "settlement": 32,
+        "settlement_built": 60,
+        "settlement_rival_claim": 0,
+        "contest_only": 32,
+        "contest_only_built": 60,
+        "contest_only_rival_claim": 0,
+        "pooled": 31,
+        "pooled_built": 20,
+        "pooled_rival_claim": 3,
+        "stratified": 31,
+        "stratified_built": 20,
+        "stratified_rival_claim": 3
+      },
+      "1:0": {
+        "menus": 12,
+        "games": 60,
+        "anchor": 38,
+        "anchor_built": 20,
+        "anchor_rival_claim": 0,
+        "city": 36,
+        "city_built": 0,
+        "city_rival_claim": 0,
+        "settlement": 35,
+        "settlement_built": 60,
+        "settlement_rival_claim": 0,
+        "contest_only": 38,
+        "contest_only_built": 20,
+        "contest_only_rival_claim": 0,
+        "pooled": 38,
+        "pooled_built": 20,
+        "pooled_rival_claim": 0,
+        "stratified": 38,
+        "stratified_built": 20,
+        "stratified_rival_claim": 0
+      },
+      "1:1": {
+        "menus": 12,
+        "games": 60,
+        "anchor": 25,
+        "anchor_built": 10,
+        "anchor_rival_claim": 5,
+        "city": 24,
+        "city_built": 10,
+        "city_rival_claim": 5,
+        "settlement": 27,
+        "settlement_built": 60,
+        "settlement_rival_claim": 0,
+        "contest_only": 27,
+        "contest_only_built": 60,
+        "contest_only_rival_claim": 0,
+        "pooled": 25,
+        "pooled_built": 10,
+        "pooled_rival_claim": 5,
+        "stratified": 25,
+        "stratified_built": 10,
+        "stratified_rival_claim": 5
+      }
+    },
+    "prevalence_weighted": {
+      "0": {
+        "anchor": 0.5539007092198581,
+        "city": 0.4875886524822695,
+        "settlement": 0.5581560283687943,
+        "contest_only": 0.5581560283687943,
+        "pooled": 0.5539007092198581,
+        "stratified": 0.5539007092198581
+      },
+      "1": {
+        "anchor": 0.5611111111111111,
+        "city": 0.5333333333333333,
+        "settlement": 0.5388888888888889,
+        "contest_only": 0.5722222222222223,
+        "pooled": 0.5611111111111111,
+        "stratified": 0.5611111111111111
+      }
+    }
+  },
+  "hold": {
+    "cells": {
+      "0:0": {
+        "menus": 12,
+        "games": 96,
+        "anchor": 71,
+        "anchor_built": 16,
+        "anchor_rival_claim": 0,
+        "city": 71,
+        "city_built": 16,
+        "city_rival_claim": 0,
+        "settlement": 67,
+        "settlement_built": 96,
+        "settlement_rival_claim": 0,
+        "contest_only": 71,
+        "contest_only_built": 16,
+        "contest_only_rival_claim": 0,
+        "pooled": 71,
+        "pooled_built": 16,
+        "pooled_rival_claim": 0,
+        "stratified": 71,
+        "stratified_built": 16,
+        "stratified_rival_claim": 0
+      },
+      "0:1": {
+        "menus": 12,
+        "games": 96,
+        "anchor": 42,
+        "anchor_built": 16,
+        "anchor_rival_claim": 13,
+        "city": 42,
+        "city_built": 8,
+        "city_rival_claim": 14,
+        "settlement": 43,
+        "settlement_built": 96,
+        "settlement_rival_claim": 0,
+        "contest_only": 43,
+        "contest_only_built": 96,
+        "contest_only_rival_claim": 0,
+        "pooled": 42,
+        "pooled_built": 16,
+        "pooled_rival_claim": 13,
+        "stratified": 42,
+        "stratified_built": 16,
+        "stratified_rival_claim": 13
+      },
+      "1:0": {
+        "menus": 12,
+        "games": 96,
+        "anchor": 50,
+        "anchor_built": 16,
+        "anchor_rival_claim": 2,
+        "city": 48,
+        "city_built": 16,
+        "city_rival_claim": 2,
+        "settlement": 40,
+        "settlement_built": 96,
+        "settlement_rival_claim": 0,
+        "contest_only": 50,
+        "contest_only_built": 16,
+        "contest_only_rival_claim": 2,
+        "pooled": 50,
+        "pooled_built": 16,
+        "pooled_rival_claim": 2,
+        "stratified": 50,
+        "stratified_built": 16,
+        "stratified_rival_claim": 2
+      },
+      "1:1": {
+        "menus": 12,
+        "games": 96,
+        "anchor": 58,
+        "anchor_built": 24,
+        "anchor_rival_claim": 5,
+        "city": 57,
+        "city_built": 16,
+        "city_rival_claim": 6,
+        "settlement": 57,
+        "settlement_built": 96,
+        "settlement_rival_claim": 0,
+        "contest_only": 57,
+        "contest_only_built": 96,
+        "contest_only_rival_claim": 0,
+        "pooled": 58,
+        "pooled_built": 24,
+        "pooled_rival_claim": 5,
+        "stratified": 58,
+        "stratified_built": 24,
+        "stratified_rival_claim": 5
+      }
+    },
+    "prevalence_weighted": {
+      "0": {
+        "anchor": 0.6843637992831542,
+        "city": 0.6843637992831542,
+        "settlement": 0.6522177419354839,
+        "contest_only": 0.6862679211469535,
+        "pooled": 0.6843637992831542,
+        "stratified": 0.6843637992831542
+      },
+      "1": {
+        "anchor": 0.5353260869565217,
+        "city": 0.5163043478260869,
+        "settlement": 0.447463768115942,
+        "contest_only": 0.5335144927536232,
+        "pooled": 0.5353260869565217,
+        "stratified": 0.5353260869565217
+      }
+    }
+  }
+}
