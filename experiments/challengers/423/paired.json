@@ -1,0 +1,234 @@
+{
+  "seed": 44247000,
+  "boards": 84,
+  "quotas": {
+    "fit": 8,
+    "hold": 6
+  },
+  "tapes": {
+    "fit": 4,
+    "hold": 6
+  },
+  "files": {
+    "fit_census": "654fec9b242381840cd289720dbfe0528589688bd06b57c8cdba75c1fc566c56",
+    "fit_labels": "8853606d0b770f04e4cb5df0530f2d475c6b44f17334c799e1e6d9ad6e79dbdb",
+    "model": "5619b932bfcbe5ac21f8b8ed3beb7046235a51195ce9d613f1460334756caccb",
+    "hold_census": "20493f98649af97f755def63b05d214b121a6cef4fb461ff1fd253f574255a15",
+    "hold_labels": "9aabfb9f9397af055bf75034136b339327712f3f01030597567966b3dabf9f9c"
+  },
+  "coverage": {
+    "fit": {
+      "0": {
+        "early:paid": {
+          "games": 187,
+          "boards": 81
+        },
+        "early:wait": {
+          "games": 336,
+          "boards": 84
+        },
+        "middle:paid": {
+          "games": 197,
+          "boards": 79
+        },
+        "middle:wait": {
+          "games": 316,
+          "boards": 84
+        },
+        "late:paid": {
+          "games": 228,
+          "boards": 84
+        },
+        "late:wait": {
+          "games": 297,
+          "boards": 84
+        }
+      },
+      "1": {
+        "early:paid": {
+          "games": 172,
+          "boards": 78
+        },
+        "early:wait": {
+          "games": 335,
+          "boards": 84
+        },
+        "middle:paid": {
+          "games": 194,
+          "boards": 82
+        },
+        "middle:wait": {
+          "games": 308,
+          "boards": 84
+        },
+        "late:paid": {
+          "games": 234,
+          "boards": 82
+        },
+        "late:wait": {
+          "games": 307,
+          "boards": 84
+        }
+      }
+    },
+    "hold": {
+      "0": {
+        "early:paid": {
+          "games": 178,
+          "boards": 80
+        },
+        "early:wait": {
+          "games": 334,
+          "boards": 84
+        },
+        "middle:paid": {
+          "games": 204,
+          "boards": 81
+        },
+        "middle:wait": {
+          "games": 315,
+          "boards": 84
+        },
+        "late:paid": {
+          "games": 194,
+          "boards": 80
+        },
+        "late:wait": {
+          "games": 289,
+          "boards": 83
+        }
+      },
+      "1": {
+        "early:paid": {
+          "games": 170,
+          "boards": 77
+        },
+        "early:wait": {
+          "games": 334,
+          "boards": 84
+        },
+        "middle:paid": {
+          "games": 207,
+          "boards": 82
+        },
+        "middle:wait": {
+          "games": 314,
+          "boards": 84
+        },
+        "late:paid": {
+          "games": 210,
+          "boards": 83
+        },
+        "late:wait": {
+          "games": 293,
+          "boards": 84
+        }
+      }
+    }
+  },
+  "gate": false,
+  "base": "ea9609ddd367ce8888432ee654319836ea59682c",
+  "pins": {
+    "champion": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "job": "6171e54bcd9308f3060fc8be84405562295468f923b97622b60d971abd1fee25"
+  },
+  "fit": {
+    "0": {
+      "positions": 48,
+      "vs_ridge": 18,
+      "vs_rotated": 11,
+      "ridge_edits": 7,
+      "ridge_squared_error": 1.817929505970684,
+      "neighbors_edits": 23,
+      "neighbors_squared_error": 1.8714239909611456,
+      "rotated_edits": 16,
+      "rotated_squared_error": 1.7658226087658797,
+      "pairs": 192,
+      "anchor": 68,
+      "always": 75,
+      "ridge": 70,
+      "ridge_first": 2,
+      "neighbors": 77,
+      "neighbors_first": 7,
+      "rotated": 76,
+      "rotated_first": 6,
+      "ridge_second": 0,
+      "neighbors_second": 2,
+      "rotated_second": 2
+    },
+    "1": {
+      "positions": 48,
+      "vs_ridge": 1,
+      "vs_rotated": 4,
+      "ridge_edits": 9,
+      "ridge_squared_error": 2.895103258568089,
+      "neighbors_edits": 8,
+      "neighbors_squared_error": 3.1428510056994696,
+      "rotated_edits": 8,
+      "rotated_squared_error": 2.9976982604331472,
+      "pairs": 192,
+      "anchor": 69,
+      "always": 62,
+      "ridge": 72,
+      "ridge_first": -1,
+      "neighbors": 72,
+      "neighbors_first": -1,
+      "rotated": 70,
+      "rotated_first": -1,
+      "ridge_second": 4,
+      "neighbors_second": 4,
+      "rotated_second": 2
+    }
+  },
+  "hold": {
+    "0": {
+      "positions": 36,
+      "vs_ridge": 8,
+      "vs_rotated": 1,
+      "ridge_edits": 8,
+      "ridge_squared_error": 1.6297533944155824,
+      "neighbors_edits": 14,
+      "neighbors_squared_error": 1.7454353346218823,
+      "rotated_edits": 15,
+      "rotated_squared_error": 1.710436104863528,
+      "pairs": 216,
+      "anchor": 105,
+      "always": 96,
+      "ridge": 99,
+      "ridge_first": -2,
+      "neighbors": 95,
+      "neighbors_first": -6,
+      "rotated": 95,
+      "rotated_first": -6,
+      "ridge_second": -4,
+      "neighbors_second": -4,
+      "rotated_second": -4
+    },
+    "1": {
+      "positions": 36,
+      "vs_ridge": 4,
+      "vs_rotated": 3,
+      "ridge_edits": 5,
+      "ridge_squared_error": 1.3929759288238337,
+      "neighbors_edits": 5,
+      "neighbors_squared_error": 1.597731074684622,
+      "rotated_edits": 4,
+      "rotated_squared_error": 1.468959927140165,
+      "pairs": 216,
+      "anchor": 85,
+      "always": 89,
+      "ridge": 85,
+      "ridge_first": 0,
+      "neighbors": 83,
+      "neighbors_first": -2,
+      "rotated": 84,
+      "rotated_first": -1,
+      "ridge_second": 0,
+      "neighbors_second": 0,
+      "rotated_second": 0
+    }
+  },
+  "decision": "Neighbors did not clear paired gate"
+}
