@@ -1,0 +1,111 @@
+{
+  "seed": 41047000,
+  "boards": 108,
+  "coverage": {
+    "fit": [
+      27,
+      25
+    ],
+    "hold": [
+      29,
+      21
+    ]
+  },
+  "loss_games": {
+    "fit": [
+      102,
+      84
+    ],
+    "hold": [
+      99,
+      88
+    ]
+  },
+  "hashes": {
+    "fit.census": "6d45712bca7c004a0b05193a826d0094d8e8a986112307cdc9e75eb27777f2a6",
+    "fit": "fde6b6db1f7a4de94a2324915d4c725c8c49d27cbe79ea85ed2b910d974a77ab",
+    "hold.census": "3d1de4bde7075d6b0e6faf816e1c60bb68b7dc0cfead7a8561ab0be1126c639d",
+    "hold": "0ca98f24ec0f26a86c31efb97311d5703fa77babbbed9057377b3bda001b3043"
+  },
+  "passed": false,
+  "base": "c57af243ccad0828979508d56da884695fe1772b",
+  "pins": {
+    "champion": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "job": "3ea1154581dece84a2aa05e015fe8072747e34024576ec9572d1b12ae68207e4"
+  },
+  "model_sha256": "e07d9f620619447af41cc6b9e80468e2e6e06044cc3790e160947baefed4a580",
+  "fit": {
+    "0": {
+      "menus": 27,
+      "rank_edits": 2,
+      "games": 135,
+      "anchor": 51,
+      "anchor_regained": 46,
+      "anchor_held_final": 66,
+      "reclaim": 55,
+      "reclaim_regained": 54,
+      "reclaim_held_final": 70,
+      "pivot": 55,
+      "pivot_regained": 35,
+      "pivot_held_final": 61,
+      "rank": 52,
+      "rank_regained": 49,
+      "rank_held_final": 66
+    },
+    "1": {
+      "menus": 25,
+      "rank_edits": 1,
+      "games": 125,
+      "anchor": 49,
+      "anchor_regained": 44,
+      "anchor_held_final": 63,
+      "reclaim": 44,
+      "reclaim_regained": 51,
+      "reclaim_held_final": 65,
+      "pivot": 47,
+      "pivot_regained": 35,
+      "pivot_held_final": 54,
+      "rank": 49,
+      "rank_regained": 43,
+      "rank_held_final": 63
+    }
+  },
+  "hold": {
+    "0": {
+      "menus": 24,
+      "rank_edits": 2,
+      "games": 192,
+      "anchor": 76,
+      "anchor_regained": 90,
+      "anchor_held_final": 111,
+      "reclaim": 75,
+      "reclaim_regained": 96,
+      "reclaim_held_final": 110,
+      "pivot": 75,
+      "pivot_regained": 60,
+      "pivot_held_final": 104,
+      "rank": 77,
+      "rank_regained": 90,
+      "rank_held_final": 111
+    },
+    "1": {
+      "menus": 21,
+      "rank_edits": 2,
+      "games": 168,
+      "anchor": 68,
+      "anchor_regained": 75,
+      "anchor_held_final": 94,
+      "reclaim": 64,
+      "reclaim_regained": 85,
+      "reclaim_held_final": 99,
+      "pivot": 72,
+      "pivot_regained": 44,
+      "pivot_held_final": 83,
+      "rank": 69,
+      "rank_regained": 75,
+      "rank_held_final": 94
+    }
+  }
+}
