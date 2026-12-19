@@ -1,0 +1,542 @@
+{
+  "seed": 43347000,
+  "boards": 84,
+  "quotas": {
+    "fit": 8,
+    "hold": 6
+  },
+  "tapes": {
+    "fit": 4,
+    "hold": 6
+  },
+  "files": {
+    "fit_census": "7b4e7181b3f5688f010ee6f91198140d5923781296cd0df6185824d6ad4b2922",
+    "fit_labels": "2eaaf115802fe319a9a7a210b6bd510828e7461a994db266423c88a2f4c70f3e",
+    "model": "e26ffb782a81024db88a189fdd80a96dc25ad0f67a715aa6d5df72984870ce10",
+    "hold_census": "e29d97d1de5ad7c1ef65d42b928a6761a9e06285c007690abd9665b7f44af985",
+    "hold_labels": "35c38de85f729a474c77a36006d860b8383dbfb29ba399a070772571ca5ea986"
+  },
+  "coverage": {
+    "fit": {
+      "0": {
+        "early:paid": {
+          "games": 182,
+          "boards": 81
+        },
+        "early:wait": {
+          "games": 334,
+          "boards": 84
+        },
+        "middle:paid": {
+          "games": 218,
+          "boards": 83
+        },
+        "middle:wait": {
+          "games": 317,
+          "boards": 84
+        },
+        "late:paid": {
+          "games": 216,
+          "boards": 78
+        },
+        "late:wait": {
+          "games": 295,
+          "boards": 84
+        }
+      },
+      "1": {
+        "early:paid": {
+          "games": 180,
+          "boards": 82
+        },
+        "early:wait": {
+          "games": 335,
+          "boards": 84
+        },
+        "middle:paid": {
+          "games": 206,
+          "boards": 83
+        },
+        "middle:wait": {
+          "games": 309,
+          "boards": 84
+        },
+        "late:paid": {
+          "games": 217,
+          "boards": 81
+        },
+        "late:wait": {
+          "games": 304,
+          "boards": 84
+        }
+      }
+    },
+    "hold": {
+      "0": {
+        "early:paid": {
+          "games": 191,
+          "boards": 81
+        },
+        "early:wait": {
+          "games": 336,
+          "boards": 84
+        },
+        "middle:paid": {
+          "games": 217,
+          "boards": 83
+        },
+        "middle:wait": {
+          "games": 310,
+          "boards": 84
+        },
+        "late:paid": {
+          "games": 202,
+          "boards": 81
+        },
+        "late:wait": {
+          "games": 313,
+          "boards": 84
+        }
+      },
+      "1": {
+        "early:paid": {
+          "games": 195,
+          "boards": 83
+        },
+        "early:wait": {
+          "games": 334,
+          "boards": 84
+        },
+        "middle:paid": {
+          "games": 185,
+          "boards": 80
+        },
+        "middle:wait": {
+          "games": 303,
+          "boards": 84
+        },
+        "late:paid": {
+          "games": 207,
+          "boards": 82
+        },
+        "late:wait": {
+          "games": 307,
+          "boards": 84
+        }
+      }
+    }
+  },
+  "gate": false,
+  "base": "ae4bd0ea8d0845b7ef2e1c73fc6158dc22216f81",
+  "pins": {
+    "champion": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "job": "f8d2c948bf91eb49ef5f1446652bfb5f56158dba72f412bd2593c819c969546b"
+  },
+  "fit": {
+    "0": {
+      "total": {
+        "positions": 48,
+        "adapter_vs_shared": 4,
+        "adapter_vs_offset": 4,
+        "anchor": 87,
+        "always": 81,
+        "pairs": 192,
+        "shared_edits": 8,
+        "shared": 87,
+        "shared_first": -1,
+        "shared_second": 1,
+        "offset_edits": 8,
+        "offset": 87,
+        "offset_first": -1,
+        "offset_second": 1,
+        "adapter_edits": 10,
+        "adapter": 92,
+        "adapter_first": 3,
+        "adapter_second": 2,
+        "local_edits": 10,
+        "local": 93,
+        "local_first": 3,
+        "local_second": 3
+      },
+      "by_stage": {
+        "early": {
+          "positions": 16,
+          "adapter_vs_shared": 2,
+          "adapter_vs_offset": 2,
+          "anchor": 24,
+          "always": 24,
+          "pairs": 64,
+          "shared_edits": 2,
+          "shared": 23,
+          "shared_first": -1,
+          "shared_second": 0,
+          "offset_edits": 2,
+          "offset": 23,
+          "offset_first": -1,
+          "offset_second": 0,
+          "adapter_edits": 2,
+          "adapter": 26,
+          "adapter_first": 1,
+          "adapter_second": 1,
+          "local_edits": 2,
+          "local": 27,
+          "local_first": 1,
+          "local_second": 2
+        },
+        "middle": {
+          "positions": 16,
+          "adapter_vs_shared": 1,
+          "adapter_vs_offset": 1,
+          "anchor": 37,
+          "always": 34,
+          "pairs": 64,
+          "shared_edits": 4,
+          "shared": 38,
+          "shared_first": 0,
+          "shared_second": 1,
+          "offset_edits": 4,
+          "offset": 38,
+          "offset_first": 0,
+          "offset_second": 1,
+          "adapter_edits": 5,
+          "adapter": 38,
+          "adapter_first": 0,
+          "adapter_second": 1,
+          "local_edits": 5,
+          "local": 38,
+          "local_first": 0,
+          "local_second": 1
+        },
+        "late": {
+          "positions": 16,
+          "adapter_vs_shared": 1,
+          "adapter_vs_offset": 1,
+          "anchor": 26,
+          "always": 23,
+          "pairs": 64,
+          "shared_edits": 2,
+          "shared": 26,
+          "shared_first": 0,
+          "shared_second": 0,
+          "offset_edits": 2,
+          "offset": 26,
+          "offset_first": 0,
+          "offset_second": 0,
+          "adapter_edits": 3,
+          "adapter": 28,
+          "adapter_first": 2,
+          "adapter_second": 0,
+          "local_edits": 3,
+          "local": 28,
+          "local_first": 2,
+          "local_second": 0
+        }
+      }
+    },
+    "1": {
+      "total": {
+        "positions": 48,
+        "adapter_vs_shared": 1,
+        "adapter_vs_offset": 1,
+        "anchor": 72,
+        "always": 64,
+        "pairs": 192,
+        "shared_edits": 9,
+        "shared": 76,
+        "shared_first": 2,
+        "shared_second": 2,
+        "offset_edits": 9,
+        "offset": 76,
+        "offset_first": 2,
+        "offset_second": 2,
+        "adapter_edits": 8,
+        "adapter": 77,
+        "adapter_first": 2,
+        "adapter_second": 3,
+        "local_edits": 8,
+        "local": 77,
+        "local_first": 2,
+        "local_second": 3
+      },
+      "by_stage": {
+        "early": {
+          "positions": 16,
+          "adapter_vs_shared": 0,
+          "adapter_vs_offset": 0,
+          "anchor": 15,
+          "always": 13,
+          "pairs": 64,
+          "shared_edits": 3,
+          "shared": 18,
+          "shared_first": 1,
+          "shared_second": 2,
+          "offset_edits": 3,
+          "offset": 18,
+          "offset_first": 1,
+          "offset_second": 2,
+          "adapter_edits": 3,
+          "adapter": 18,
+          "adapter_first": 1,
+          "adapter_second": 2,
+          "local_edits": 4,
+          "local": 18,
+          "local_first": 1,
+          "local_second": 2
+        },
+        "middle": {
+          "positions": 16,
+          "adapter_vs_shared": 1,
+          "adapter_vs_offset": 1,
+          "anchor": 32,
+          "always": 29,
+          "pairs": 64,
+          "shared_edits": 3,
+          "shared": 32,
+          "shared_first": 0,
+          "shared_second": 0,
+          "offset_edits": 3,
+          "offset": 32,
+          "offset_first": 0,
+          "offset_second": 0,
+          "adapter_edits": 2,
+          "adapter": 33,
+          "adapter_first": 0,
+          "adapter_second": 1,
+          "local_edits": 1,
+          "local": 33,
+          "local_first": 0,
+          "local_second": 1
+        },
+        "late": {
+          "positions": 16,
+          "adapter_vs_shared": 0,
+          "adapter_vs_offset": 0,
+          "anchor": 25,
+          "always": 22,
+          "pairs": 64,
+          "shared_edits": 3,
+          "shared": 26,
+          "shared_first": 1,
+          "shared_second": 0,
+          "offset_edits": 3,
+          "offset": 26,
+          "offset_first": 1,
+          "offset_second": 0,
+          "adapter_edits": 3,
+          "adapter": 26,
+          "adapter_first": 1,
+          "adapter_second": 0,
+          "local_edits": 3,
+          "local": 26,
+          "local_first": 1,
+          "local_second": 0
+        }
+      }
+    }
+  },
+  "hold": {
+    "0": {
+      "total": {
+        "positions": 36,
+        "adapter_vs_shared": 4,
+        "adapter_vs_offset": 4,
+        "anchor": 91,
+        "always": 81,
+        "pairs": 216,
+        "shared_edits": 7,
+        "shared": 87,
+        "shared_first": -2,
+        "shared_second": -2,
+        "offset_edits": 7,
+        "offset": 87,
+        "offset_first": -2,
+        "offset_second": -2,
+        "adapter_edits": 5,
+        "adapter": 88,
+        "adapter_first": -3,
+        "adapter_second": 0,
+        "local_edits": 4,
+        "local": 88,
+        "local_first": -2,
+        "local_second": -1
+      },
+      "by_stage": {
+        "early": {
+          "positions": 12,
+          "adapter_vs_shared": 0,
+          "adapter_vs_offset": 0,
+          "anchor": 34,
+          "always": 28,
+          "pairs": 72,
+          "shared_edits": 1,
+          "shared": 33,
+          "shared_first": -1,
+          "shared_second": 0,
+          "offset_edits": 1,
+          "offset": 33,
+          "offset_first": -1,
+          "offset_second": 0,
+          "adapter_edits": 1,
+          "adapter": 33,
+          "adapter_first": -1,
+          "adapter_second": 0,
+          "local_edits": 1,
+          "local": 33,
+          "local_first": -1,
+          "local_second": 0
+        },
+        "middle": {
+          "positions": 12,
+          "adapter_vs_shared": 3,
+          "adapter_vs_offset": 3,
+          "anchor": 33,
+          "always": 34,
+          "pairs": 72,
+          "shared_edits": 5,
+          "shared": 31,
+          "shared_first": -1,
+          "shared_second": -1,
+          "offset_edits": 5,
+          "offset": 31,
+          "offset_first": -1,
+          "offset_second": -1,
+          "adapter_edits": 2,
+          "adapter": 32,
+          "adapter_first": -2,
+          "adapter_second": 1,
+          "local_edits": 1,
+          "local": 32,
+          "local_first": -1,
+          "local_second": 0
+        },
+        "late": {
+          "positions": 12,
+          "adapter_vs_shared": 1,
+          "adapter_vs_offset": 1,
+          "anchor": 24,
+          "always": 19,
+          "pairs": 72,
+          "shared_edits": 1,
+          "shared": 23,
+          "shared_first": 0,
+          "shared_second": -1,
+          "offset_edits": 1,
+          "offset": 23,
+          "offset_first": 0,
+          "offset_second": -1,
+          "adapter_edits": 2,
+          "adapter": 23,
+          "adapter_first": 0,
+          "adapter_second": -1,
+          "local_edits": 2,
+          "local": 23,
+          "local_first": 0,
+          "local_second": -1
+        }
+      }
+    },
+    "1": {
+      "total": {
+        "positions": 36,
+        "adapter_vs_shared": 3,
+        "adapter_vs_offset": 3,
+        "anchor": 73,
+        "always": 68,
+        "pairs": 216,
+        "shared_edits": 5,
+        "shared": 74,
+        "shared_first": 0,
+        "shared_second": 1,
+        "offset_edits": 5,
+        "offset": 74,
+        "offset_first": 0,
+        "offset_second": 1,
+        "adapter_edits": 4,
+        "adapter": 72,
+        "adapter_first": 0,
+        "adapter_second": -1,
+        "local_edits": 6,
+        "local": 71,
+        "local_first": 1,
+        "local_second": -3
+      },
+      "by_stage": {
+        "early": {
+          "positions": 12,
+          "adapter_vs_shared": 1,
+          "adapter_vs_offset": 1,
+          "anchor": 25,
+          "always": 29,
+          "pairs": 72,
+          "shared_edits": 2,
+          "shared": 26,
+          "shared_first": 0,
+          "shared_second": 1,
+          "offset_edits": 2,
+          "offset": 26,
+          "offset_first": 0,
+          "offset_second": 1,
+          "adapter_edits": 1,
+          "adapter": 25,
+          "adapter_first": 0,
+          "adapter_second": 0,
+          "local_edits": 2,
+          "local": 25,
+          "local_first": 0,
+          "local_second": 0
+        },
+        "middle": {
+          "positions": 12,
+          "adapter_vs_shared": 1,
+          "adapter_vs_offset": 1,
+          "anchor": 32,
+          "always": 22,
+          "pairs": 72,
+          "shared_edits": 2,
+          "shared": 32,
+          "shared_first": 0,
+          "shared_second": 0,
+          "offset_edits": 2,
+          "offset": 32,
+          "offset_first": 0,
+          "offset_second": 0,
+          "adapter_edits": 1,
+          "adapter": 31,
+          "adapter_first": 0,
+          "adapter_second": -1,
+          "local_edits": 4,
+          "local": 30,
+          "local_first": 1,
+          "local_second": -3
+        },
+        "late": {
+          "positions": 12,
+          "adapter_vs_shared": 1,
+          "adapter_vs_offset": 1,
+          "anchor": 16,
+          "always": 17,
+          "pairs": 72,
+          "shared_edits": 1,
+          "shared": 16,
+          "shared_first": 0,
+          "shared_second": 0,
+          "offset_edits": 1,
+          "offset": 16,
+          "offset_first": 0,
+          "offset_second": 0,
+          "adapter_edits": 2,
+          "adapter": 16,
+          "adapter_first": 0,
+          "adapter_second": 0,
+          "local_edits": 0,
+          "local": 16,
+          "local_first": 0,
+          "local_second": 0
+        }
+      }
+    }
+  },
+  "decision": "Phase adapters did not reliably improve wins"
+}
