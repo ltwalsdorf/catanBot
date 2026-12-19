@@ -1,0 +1,356 @@
+{
+  "board_disjoint": true,
+  "fit_menus": 48,
+  "diverse_menus": 24,
+  "held_menus": 40,
+  "terminal_branches": 1216,
+  "exact_replays": 12,
+  "signed_diagnostics": {
+    "fit": {
+      "road>bank/False": {
+        "menus": 4,
+        "diverse_source": 0,
+        "0": 9,
+        "1": 5,
+        "both_positive": 2,
+        "same_half_gain": 5,
+        "opposite_half_gain": 4,
+        "-1": 2
+      },
+      "bank>road/False": {
+        "menus": 4,
+        "diverse_source": 0,
+        "1": 1,
+        "0": 12,
+        "-1": 3,
+        "both_positive": 0,
+        "same_half_gain": 1,
+        "opposite_half_gain": -1
+      },
+      "buy>bank/False": {
+        "menus": 4,
+        "diverse_source": 0,
+        "1": 3,
+        "-1": 6,
+        "0": 7,
+        "both_positive": 0,
+        "same_half_gain": 1,
+        "opposite_half_gain": 0
+      },
+      "buy>road/False": {
+        "menus": 4,
+        "diverse_source": 0,
+        "0": 15,
+        "both_positive": 0,
+        "same_half_gain": 1,
+        "opposite_half_gain": 0,
+        "1": 1
+      },
+      "bank>buy/False": {
+        "menus": 4,
+        "diverse_source": 0,
+        "0": 8,
+        "-1": 2,
+        "both_positive": 2,
+        "same_half_gain": 6,
+        "opposite_half_gain": 3,
+        "1": 6
+      },
+      "road>buy/False": {
+        "menus": 4,
+        "diverse_source": 0,
+        "0": 14,
+        "1": 2,
+        "both_positive": 0,
+        "same_half_gain": 2,
+        "opposite_half_gain": 0
+      },
+      "bank>road/True": {
+        "menus": 4,
+        "diverse_source": 0,
+        "0": 13,
+        "both_positive": 0,
+        "same_half_gain": 1,
+        "opposite_half_gain": 0,
+        "-1": 2,
+        "1": 1
+      },
+      "road>bank/True": {
+        "menus": 4,
+        "diverse_source": 0,
+        "0": 12,
+        "-1": 3,
+        "1": 1,
+        "both_positive": 0,
+        "same_half_gain": 1,
+        "opposite_half_gain": -1
+      },
+      "buy>bank/True": {
+        "menus": 4,
+        "diverse_source": 0,
+        "0": 13,
+        "-1": 3,
+        "both_positive": 0,
+        "same_half_gain": 0,
+        "opposite_half_gain": 0
+      },
+      "bank>buy/True": {
+        "menus": 4,
+        "diverse_source": 0,
+        "1": 3,
+        "0": 9,
+        "-1": 4,
+        "both_positive": 1,
+        "same_half_gain": 3,
+        "opposite_half_gain": 1
+      },
+      "buy>road/True": {
+        "menus": 4,
+        "diverse_source": 0,
+        "0": 12,
+        "both_positive": 1,
+        "same_half_gain": 4,
+        "opposite_half_gain": 2,
+        "1": 4
+      },
+      "road>buy/True": {
+        "menus": 4,
+        "diverse_source": 0,
+        "0": 13,
+        "both_positive": 0,
+        "same_half_gain": 0,
+        "opposite_half_gain": 0,
+        "-1": 2,
+        "1": 1
+      }
+    },
+    "diverse": {
+      "road>bank/False": {
+        "menus": 2,
+        "diverse_source": 2,
+        "0": 7,
+        "both_positive": 0,
+        "same_half_gain": 0,
+        "opposite_half_gain": 0,
+        "-1": 1
+      },
+      "buy>bank/False": {
+        "menus": 2,
+        "diverse_source": 2,
+        "0": 4,
+        "-1": 3,
+        "both_positive": 0,
+        "same_half_gain": 1,
+        "opposite_half_gain": -1,
+        "1": 1
+      },
+      "road>buy/False": {
+        "menus": 2,
+        "diverse_source": 2,
+        "0": 8,
+        "both_positive": 0,
+        "same_half_gain": 0,
+        "opposite_half_gain": 0
+      },
+      "bank>buy/False": {
+        "menus": 2,
+        "diverse_source": 2,
+        "0": 7,
+        "1": 1,
+        "both_positive": 0,
+        "same_half_gain": 1,
+        "opposite_half_gain": 0
+      },
+      "buy>road/False": {
+        "menus": 2,
+        "diverse_source": 2,
+        "0": 8,
+        "both_positive": 0,
+        "same_half_gain": 0,
+        "opposite_half_gain": 0
+      },
+      "bank>road/False": {
+        "menus": 2,
+        "diverse_source": 2,
+        "0": 7,
+        "1": 1,
+        "both_positive": 0,
+        "same_half_gain": 1,
+        "opposite_half_gain": 0
+      },
+      "buy>bank/True": {
+        "menus": 2,
+        "diverse_source": 2,
+        "0": 7,
+        "-1": 1,
+        "both_positive": 0,
+        "same_half_gain": 0,
+        "opposite_half_gain": 0
+      },
+      "bank>buy/True": {
+        "menus": 2,
+        "diverse_source": 2,
+        "0": 8,
+        "both_positive": 0,
+        "same_half_gain": 0,
+        "opposite_half_gain": 0
+      },
+      "road>bank/True": {
+        "menus": 2,
+        "diverse_source": 2,
+        "0": 7,
+        "both_positive": 0,
+        "same_half_gain": 1,
+        "opposite_half_gain": 0,
+        "1": 1
+      },
+      "buy>road/True": {
+        "menus": 2,
+        "diverse_source": 2,
+        "1": 1,
+        "0": 7,
+        "both_positive": 0,
+        "same_half_gain": 1,
+        "opposite_half_gain": 0
+      },
+      "bank>road/True": {
+        "menus": 2,
+        "diverse_source": 2,
+        "0": 5,
+        "both_positive": 0,
+        "same_half_gain": 1,
+        "opposite_half_gain": 0,
+        "1": 2,
+        "-1": 1
+      },
+      "road>buy/True": {
+        "menus": 2,
+        "diverse_source": 2,
+        "0": 8,
+        "both_positive": 0,
+        "same_half_gain": 0,
+        "opposite_half_gain": 0
+      }
+    },
+    "hold": {
+      "road>bank/False": {
+        "menus": 3,
+        "diverse_source": 0,
+        "0": 15,
+        "1": 6,
+        "-1": 3,
+        "both_positive": 0,
+        "same_half_gain": 4,
+        "opposite_half_gain": 0
+      },
+      "bank>road/False": {
+        "menus": 3,
+        "diverse_source": 0,
+        "1": 4,
+        "0": 15,
+        "-1": 5,
+        "both_positive": 0,
+        "same_half_gain": 1,
+        "opposite_half_gain": 0
+      },
+      "bank>buy/False": {
+        "menus": 3,
+        "diverse_source": 0,
+        "0": 18,
+        "both_positive": 1,
+        "same_half_gain": 4,
+        "opposite_half_gain": 2,
+        "1": 5,
+        "-1": 1
+      },
+      "buy>road/False": {
+        "menus": 4,
+        "diverse_source": 0,
+        "0": 29,
+        "both_positive": 0,
+        "same_half_gain": 2,
+        "opposite_half_gain": -1,
+        "-1": 1,
+        "1": 2
+      },
+      "buy>bank/False": {
+        "menus": 4,
+        "diverse_source": 0,
+        "0": 18,
+        "1": 9,
+        "-1": 5,
+        "both_positive": 0,
+        "same_half_gain": 5,
+        "opposite_half_gain": -1
+      },
+      "road>buy/False": {
+        "menus": 3,
+        "diverse_source": 0,
+        "0": 18,
+        "1": 4,
+        "both_positive": 0,
+        "same_half_gain": 4,
+        "opposite_half_gain": -2,
+        "-1": 2
+      },
+      "buy>road/True": {
+        "menus": 3,
+        "diverse_source": 0,
+        "0": 23,
+        "both_positive": 0,
+        "same_half_gain": 0,
+        "opposite_half_gain": 0,
+        "-1": 1
+      },
+      "road>bank/True": {
+        "menus": 4,
+        "diverse_source": 0,
+        "0": 19,
+        "1": 5,
+        "-1": 8,
+        "both_positive": 0,
+        "same_half_gain": 3,
+        "opposite_half_gain": -1
+      },
+      "bank>buy/True": {
+        "menus": 3,
+        "diverse_source": 0,
+        "0": 13,
+        "1": 4,
+        "-1": 7,
+        "both_positive": 0,
+        "same_half_gain": 2,
+        "opposite_half_gain": -1
+      },
+      "road>buy/True": {
+        "menus": 3,
+        "diverse_source": 0,
+        "0": 23,
+        "both_positive": 0,
+        "same_half_gain": 1,
+        "opposite_half_gain": 0,
+        "1": 1
+      },
+      "buy>bank/True": {
+        "menus": 4,
+        "diverse_source": 0,
+        "-1": 7,
+        "0": 21,
+        "1": 4,
+        "both_positive": 0,
+        "same_half_gain": 0,
+        "opposite_half_gain": 0
+      },
+      "bank>road/True": {
+        "menus": 3,
+        "diverse_source": 0,
+        "0": 20,
+        "both_positive": 0,
+        "same_half_gain": 1,
+        "opposite_half_gain": 0,
+        "-1": 3,
+        "1": 1
+      }
+    }
+  }
+}
