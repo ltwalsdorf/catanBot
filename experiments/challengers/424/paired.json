@@ -1,0 +1,195 @@
+{
+  "seed": 44347000,
+  "boards": {
+    "fit": 108,
+    "hold": 84
+  },
+  "quotas": {
+    "fit": 16,
+    "hold": 12
+  },
+  "tapes": {
+    "fit": 6,
+    "hold": 8
+  },
+  "files": {
+    "fit_census": "35bafd05c55a51cf2fa78d1f6978b6b502e7b675d710d13ebe22224cd55bc369"
+  },
+  "coverage": {
+    "fit": {
+      "0": {
+        "end:near": {
+          "games": 298,
+          "boards": 106,
+          "three_or_more": 106
+        },
+        "end:wide": {
+          "games": 0,
+          "boards": 0,
+          "three_or_more": 0
+        },
+        "paid:near": {
+          "games": 432,
+          "boards": 108,
+          "three_or_more": 0
+        },
+        "paid:wide": {
+          "games": 421,
+          "boards": 108,
+          "three_or_more": 0
+        },
+        "early/end:near": {
+          "games": 112,
+          "boards": 78,
+          "three_or_more": 78
+        },
+        "early/end:wide": {
+          "games": 0,
+          "boards": 0,
+          "three_or_more": 0
+        },
+        "early/paid:near": {
+          "games": 428,
+          "boards": 108,
+          "three_or_more": 0
+        },
+        "early/paid:wide": {
+          "games": 325,
+          "boards": 108,
+          "three_or_more": 0
+        },
+        "middle/end:near": {
+          "games": 153,
+          "boards": 82,
+          "three_or_more": 82
+        },
+        "middle/end:wide": {
+          "games": 0,
+          "boards": 0,
+          "three_or_more": 0
+        },
+        "middle/paid:near": {
+          "games": 401,
+          "boards": 108,
+          "three_or_more": 0
+        },
+        "middle/paid:wide": {
+          "games": 309,
+          "boards": 107,
+          "three_or_more": 0
+        },
+        "late/end:near": {
+          "games": 204,
+          "boards": 98,
+          "three_or_more": 98
+        },
+        "late/end:wide": {
+          "games": 0,
+          "boards": 0,
+          "three_or_more": 0
+        },
+        "late/paid:near": {
+          "games": 380,
+          "boards": 108,
+          "three_or_more": 0
+        },
+        "late/paid:wide": {
+          "games": 276,
+          "boards": 106,
+          "three_or_more": 0
+        }
+      },
+      "1": {
+        "end:near": {
+          "games": 342,
+          "boards": 108,
+          "three_or_more": 108
+        },
+        "end:wide": {
+          "games": 0,
+          "boards": 0,
+          "three_or_more": 0
+        },
+        "paid:near": {
+          "games": 432,
+          "boards": 108,
+          "three_or_more": 0
+        },
+        "paid:wide": {
+          "games": 419,
+          "boards": 108,
+          "three_or_more": 0
+        },
+        "early/end:near": {
+          "games": 118,
+          "boards": 76,
+          "three_or_more": 76
+        },
+        "early/end:wide": {
+          "games": 0,
+          "boards": 0,
+          "three_or_more": 0
+        },
+        "early/paid:near": {
+          "games": 429,
+          "boards": 108,
+          "three_or_more": 0
+        },
+        "early/paid:wide": {
+          "games": 313,
+          "boards": 108,
+          "three_or_more": 0
+        },
+        "middle/end:near": {
+          "games": 164,
+          "boards": 93,
+          "three_or_more": 93
+        },
+        "middle/end:wide": {
+          "games": 0,
+          "boards": 0,
+          "three_or_more": 0
+        },
+        "middle/paid:near": {
+          "games": 396,
+          "boards": 108,
+          "three_or_more": 0
+        },
+        "middle/paid:wide": {
+          "games": 284,
+          "boards": 106,
+          "three_or_more": 0
+        },
+        "late/end:near": {
+          "games": 220,
+          "boards": 100,
+          "three_or_more": 100
+        },
+        "late/end:wide": {
+          "games": 0,
+          "boards": 0,
+          "three_or_more": 0
+        },
+        "late/paid:near": {
+          "games": 373,
+          "boards": 107,
+          "three_or_more": 0
+        },
+        "late/paid:wide": {
+          "games": 307,
+          "boards": 106,
+          "three_or_more": 0
+        }
+      }
+    }
+  },
+  "gate": false,
+  "base": "77bdcff7aec15c71caed585c414b11dd96f8df56",
+  "pins": {
+    "champion": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "job": "19d2e114562852044d6f08fe743f8af0e7e409b4d336addc05c8886665dc2c47"
+  },
+  "decision": "fit: too few independent End-to-wide-spend boards"
+}
