@@ -1,0 +1,91 @@
+{
+  "seed": 43147000,
+  "boards": 144,
+  "arms": [
+    "anchor",
+    "calendar"
+  ],
+  "games": 2304,
+  "pins": {
+    "champion": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "predecessor": "1e0844bfed5568fd444b9f3dbd3ab07636f748bf4e95538d2d86e722f8e03a6d",
+    "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "job": "8d64e9235b4086d7b5552955fe66f39aad3d822942ceeb62b25fa1a629159af5"
+  },
+  "source_report": "f03d8c2ad239d0a42f16c0d5518b4dc6d317b50f42eb33c656f263d79deabc20",
+  "raw_sha256": "118a4bba8a1505a391c6ee321f5a5e21a0e31f8b7426775521bbb9d3b817ed3a",
+  "base": "3a95ee3bc7ae1101debecb5bc4b05a5c7e5e706a",
+  "min_gain": 0.015,
+  "metrics": {
+    "ordinary": {
+      "games": 576,
+      "anchor": 233,
+      "calendar": 226,
+      "calendar_only": 21,
+      "anchor_only": 28,
+      "changed_games": 219,
+      "triggered": 576,
+      "interval": {
+        "gain": -0.012152777777777778,
+        "lower": -0.034722222222222224,
+        "upper": 0.010416666666666666
+      },
+      "balanced_block_net_wins": [
+        -9,
+        2
+      ],
+      "borrowed_turns": {
+        "4": 574,
+        "3": 2
+      }
+    },
+    "conservative": {
+      "games": 576,
+      "anchor": 204,
+      "calendar": 205,
+      "calendar_only": 16,
+      "anchor_only": 15,
+      "changed_games": 196,
+      "triggered": 576,
+      "interval": {
+        "gain": 0.001736111111111111,
+        "lower": -0.019097222222222224,
+        "upper": 0.022569444444444444
+      },
+      "balanced_block_net_wins": [
+        5,
+        -4
+      ],
+      "borrowed_turns": {
+        "4": 574,
+        "2": 2
+      }
+    },
+    "pooled": {
+      "games": 1152,
+      "anchor": 437,
+      "calendar": 431,
+      "calendar_only": 37,
+      "anchor_only": 43,
+      "changed_games": 415,
+      "triggered": 1152,
+      "interval": {
+        "gain": -0.005208333333333333,
+        "lower": -0.021701388888888888,
+        "upper": 0.011284722222222222
+      },
+      "balanced_block_net_wins": [
+        -4,
+        -2
+      ],
+      "borrowed_turns": {
+        "4": 1148,
+        "2": 2,
+        "3": 2
+      }
+    }
+  },
+  "replicated": false,
+  "published": false
+}
