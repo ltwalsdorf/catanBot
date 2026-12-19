@@ -1,0 +1,120 @@
+{
+  "seed": 42547000,
+  "boards": 144,
+  "games": 3456,
+  "pins": {
+    "champion": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "job": "4cf607dfa6771306dd50bbdb4ab40322c9fdd352d8c3f22226bfbb850d206156",
+    "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54"
+  },
+  "raw_sha256": "1197b1adb14be576312430cd0a57dcc7cdb6cbfa3f1d256f289aa56fff98b12e",
+  "rules": {
+    "min_win_gain": 0.015,
+    "must_beat_first_only": true,
+    "pooled_lower_gt": 0.0
+  },
+  "results": {
+    "ordinary": {
+      "games": 576,
+      "triggered": 272,
+      "triggers": {
+        "bank>settlement": 180,
+        "bank>city": 73,
+        "road>settlement": 19
+      },
+      "anchor": {
+        "wins": 236,
+        "edited_games": 0,
+        "edits": 0,
+        "packages": 0,
+        "committed_builds": 0
+      },
+      "first_only": {
+        "wins": 240,
+        "edited_games": 43,
+        "edits": 48,
+        "packages": 316,
+        "committed_builds": 0
+      },
+      "commit": {
+        "wins": 239,
+        "edited_games": 70,
+        "edits": 83,
+        "packages": 318,
+        "committed_builds": 318
+      }
+    },
+    "strict": {
+      "games": 576,
+      "triggered": 224,
+      "triggers": {
+        "bank>city": 62,
+        "bank>settlement": 147,
+        "road>settlement": 15
+      },
+      "anchor": {
+        "wins": 177,
+        "edited_games": 0,
+        "edits": 0,
+        "packages": 0,
+        "committed_builds": 0
+      },
+      "first_only": {
+        "wins": 175,
+        "edited_games": 24,
+        "edits": 25,
+        "packages": 260,
+        "committed_builds": 0
+      },
+      "commit": {
+        "wins": 177,
+        "edited_games": 47,
+        "edits": 50,
+        "packages": 261,
+        "committed_builds": 261
+      }
+    }
+  },
+  "intervals": {
+    "ordinary_anchor": {
+      "delta": 3,
+      "gain": 0.005208333333333333,
+      "lower": -0.006944444444444444,
+      "upper": 0.017361111111111112
+    },
+    "strict_anchor": {
+      "delta": 0,
+      "gain": 0.0,
+      "lower": -0.012152777777777778,
+      "upper": 0.012152777777777778
+    },
+    "pooled_anchor": {
+      "delta": 3,
+      "gain": 0.0026041666666666665,
+      "lower": -0.006076388888888889,
+      "upper": 0.011284722222222222
+    },
+    "ordinary_first_only": {
+      "delta": -1,
+      "gain": -0.001736111111111111,
+      "lower": -0.008680555555555556,
+      "upper": 0.003472222222222222
+    },
+    "strict_first_only": {
+      "delta": 2,
+      "gain": 0.003472222222222222,
+      "lower": -0.003472222222222222,
+      "upper": 0.010416666666666666
+    },
+    "pooled_first_only": {
+      "delta": 1,
+      "gain": 0.0008680555555555555,
+      "lower": -0.003472222222222222,
+      "upper": 0.005208333333333333
+    }
+  },
+  "replicated": false,
+  "published": false,
+  "base": "c32f46c78a5f693ad3f200bba0a580a939700d98"
+}
