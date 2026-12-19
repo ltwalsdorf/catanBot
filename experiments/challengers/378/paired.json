@@ -1,0 +1,116 @@
+{
+  "seed": 39747000,
+  "boards": 72,
+  "hashes": {
+    "fit_census": "2f90297ef818d31e1521c984f48aad671aa03e2ace452456ac9cd2370989d0ee",
+    "hold_census": "dfd9b2fa39ffc30766ea3163082c9ee5314b28a2b9186cc6d7800e5ebb7d41c2",
+    "fit": "07e8f52068c9f59d2ac8a2f058a86ddb7a4e9f85d244c8c9302ba2ce6e9a46fe",
+    "hold": "e5d216bb51b4b4b017351c81601c8c9ced6634eed11e782a862f7b7670f4be13"
+  },
+  "support": {
+    "fit": {
+      "false": {
+        "menus": 25,
+        "boards": 20,
+        "directions": {
+          "toward-port": 15,
+          "away-port": 10
+        }
+      },
+      "true": {
+        "menus": 25,
+        "boards": 19,
+        "directions": {
+          "toward-port": 16,
+          "away-port": 9
+        }
+      }
+    },
+    "hold": {
+      "false": {
+        "menus": 24,
+        "boards": 18,
+        "directions": {
+          "toward-port": 13,
+          "away-port": 11
+        }
+      },
+      "true": {
+        "menus": 26,
+        "boards": 18,
+        "directions": {
+          "away-port": 14,
+          "toward-port": 12
+        }
+      }
+    }
+  },
+  "floor": 12,
+  "results": {
+    "fit": {
+      "false": {
+        "incumbent_edits": 0,
+        "incumbent_wins": 34,
+        "alternate_edits": 20,
+        "alternate_wins": 32,
+        "geometry_edits": 0,
+        "geometry_wins": 34,
+        "maritime_edits": 0,
+        "maritime_wins": 34,
+        "anchor_target": 27,
+        "anchor_saved": 20,
+        "alternate_target": 26,
+        "alternate_saved": 27,
+        "n": 60
+      },
+      "true": {
+        "incumbent_edits": 0,
+        "incumbent_wins": 17,
+        "alternate_edits": 19,
+        "alternate_wins": 19,
+        "geometry_edits": 0,
+        "geometry_wins": 17,
+        "maritime_edits": 0,
+        "maritime_wins": 17,
+        "anchor_target": 25,
+        "anchor_saved": 7,
+        "alternate_target": 25,
+        "alternate_saved": 17,
+        "n": 57
+      }
+    },
+    "hold": {
+      "false": {
+        "incumbent_edits": 0,
+        "incumbent_wins": 51,
+        "alternate_edits": 18,
+        "alternate_wins": 45,
+        "geometry_edits": 0,
+        "geometry_wins": 51,
+        "maritime_edits": 0,
+        "maritime_wins": 51,
+        "anchor_target": 44,
+        "anchor_saved": 76,
+        "alternate_target": 42,
+        "alternate_saved": 36,
+        "n": 90
+      },
+      "true": {
+        "incumbent_edits": 0,
+        "incumbent_wins": 33,
+        "alternate_edits": 18,
+        "alternate_wins": 43,
+        "geometry_edits": 0,
+        "geometry_wins": 33,
+        "maritime_edits": 0,
+        "maritime_wins": 33,
+        "anchor_target": 41,
+        "anchor_saved": 107,
+        "alternate_target": 41,
+        "alternate_saved": 45,
+        "n": 90
+      }
+    }
+  },
+  "base": "1c1407769b74fc9aa054f3db92c9da099af77d17"
+}
