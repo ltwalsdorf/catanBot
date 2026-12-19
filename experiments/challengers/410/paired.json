@@ -1,0 +1,145 @@
+{
+  "seed": 42947000,
+  "boards": 72,
+  "tapes": {
+    "fit": 4,
+    "hold": 6
+  },
+  "cap": {
+    "fit": 16,
+    "hold": 12
+  },
+  "floor": 8,
+  "files": {
+    "fit_census": "bc15d261352894ed3899959e04cc16705c02a5754360e13ccc5f52539edf8c62",
+    "fit_labels": "41dcf66a228eee5edae292cbab6489b8af8fe882c7171afa0ba94d911c5e71bc",
+    "model": "761d256925ef9a7979b624ffc6df88a4b21e4e4ed7bd225469ae4a56777a363e",
+    "hold_census": "c586e68f9f49501c5c0df1ab54f36edf9af5d18c46cdc00ed0089de37963b30f",
+    "hold_labels": "55fff30050177dae7f7f4cd413b6fa45fdb0b1080d220e82f38c8fce04b665f7"
+  },
+  "counts": {
+    "fit": {
+      "0": {
+        "games": 43,
+        "boards": 33
+      },
+      "1": {
+        "games": 46,
+        "boards": 34
+      }
+    },
+    "hold": {
+      "0": {
+        "games": 43,
+        "boards": 36
+      },
+      "1": {
+        "games": 48,
+        "boards": 34
+      }
+    }
+  },
+  "gate": false,
+  "base": "a5221f768b2c54d462202bd04fa90b17067df9dc",
+  "arms": [
+    "anchor",
+    "first",
+    "two_swaps",
+    "build"
+  ],
+  "pins": {
+    "champion": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "job": "024b6e8d33cc5290e767a3c5568e25970e8e15e4877ba2e6743d33716084bd97"
+  },
+  "fit": {
+    "0": {
+      "positions": 16,
+      "same_first": 1,
+      "edits": 1,
+      "pairs": 64,
+      "learned": 28,
+      "learned_first": 15,
+      "anchor": 27,
+      "anchor_first": 15,
+      "first": 27,
+      "first_first": 17,
+      "two_swaps": 27,
+      "two_swaps_first": 17,
+      "build": 27,
+      "build_first": 17,
+      "learned_second": 13,
+      "anchor_second": 12,
+      "first_second": 10,
+      "two_swaps_second": 10,
+      "build_second": 10
+    },
+    "1": {
+      "positions": 16,
+      "same_first": 0,
+      "edits": 0,
+      "pairs": 64,
+      "learned": 29,
+      "learned_first": 16,
+      "anchor": 29,
+      "anchor_first": 16,
+      "first": 31,
+      "first_first": 15,
+      "two_swaps": 30,
+      "two_swaps_first": 14,
+      "build": 28,
+      "build_first": 14,
+      "learned_second": 13,
+      "anchor_second": 13,
+      "first_second": 16,
+      "two_swaps_second": 16,
+      "build_second": 14
+    }
+  },
+  "hold": {
+    "0": {
+      "positions": 12,
+      "same_first": 0,
+      "edits": 1,
+      "pairs": 72,
+      "learned": 35,
+      "learned_first": 18,
+      "anchor": 36,
+      "anchor_first": 18,
+      "first": 36,
+      "first_first": 20,
+      "two_swaps": 36,
+      "two_swaps_first": 22,
+      "build": 38,
+      "build_first": 23,
+      "learned_second": 17,
+      "anchor_second": 18,
+      "first_second": 16,
+      "two_swaps_second": 14,
+      "build_second": 15
+    },
+    "1": {
+      "positions": 12,
+      "same_first": 0,
+      "edits": 0,
+      "pairs": 72,
+      "learned": 36,
+      "learned_first": 17,
+      "anchor": 36,
+      "anchor_first": 17,
+      "first": 37,
+      "first_first": 19,
+      "two_swaps": 37,
+      "two_swaps_first": 19,
+      "build": 39,
+      "build_first": 17,
+      "learned_second": 19,
+      "anchor_second": 19,
+      "first_second": 18,
+      "two_swaps_second": 18,
+      "build_second": 22
+    }
+  },
+  "decision": "No repeatable learned package advantage"
+}
