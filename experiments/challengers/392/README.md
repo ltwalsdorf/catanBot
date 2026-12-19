@@ -1,0 +1,8 @@
+# Challenger 392: persistence after a real discard
+
+After an actual focal seven-discard, pick the nearest board-legal city or settlement and detect a legal spending/wait fork on the next focal turn (or the current one if rolling seven). The alternate reduces the remaining project deficit, never replaces a funded point build, and leaves winning sequences intact. Compare the incumbent, a single override, and a second override on the following focal turn if the same site is still legal and unbuilt. Opponents and future chance are matched. A fitted selector learns terminal win differences for the two override options.
+
+72 fitting and 72 disjoint held boards (1,152 prefixes/completed source games), all seats and orders, both negotiation regimes. Coverage was 89/86 fit and 91/62 held. Labeling 56 fit and 48 held menus used 1,992 completed terminal branches. Held anchor / single / persistent / selector wins: 92 / 86 / 89 / 95 of 192 ordinary and 85 / 87 / 73 / 87 of 192 conservative. The persistent arm applied a next-turn edit on 85/94 tapes and completed the exact original project in 64/78 tapes versus the anchor's 28/47, but the extra commitment did not help wins consistently. The selector changed just three ordinary and two conservative decisions, below the gate of four each, and only tied the single override in conservative games. No broader screen or release.
+
+`OPENBLAS_NUM_THREADS=1 python -m training train_discard_project_recovery --output experiments/challengers/392/paired.json`
+`OPENBLAS_NUM_THREADS=1 python -m training audit_discard_project_recovery experiments/challengers/392/paired.json`
