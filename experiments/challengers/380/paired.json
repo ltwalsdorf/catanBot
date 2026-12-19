@@ -1,0 +1,47 @@
+{
+  "seed": 39947000,
+  "boards": 72,
+  "tapes": {
+    "fit": 4,
+    "hold": 6
+  },
+  "hashes": {
+    "fit.census": "53735e3ef663531a020953e41c4913998824bf5ead8fd097c4ae00a04653a52b",
+    "hold.census": "480f43c1f0f3f84854c30505caf813820101132ae0d7aa38c502cb7e5d8d3338"
+  },
+  "gate": {
+    "fit": {
+      "0": {
+        "positions": 10,
+        "selected": 10,
+        "boards": 10
+      },
+      "1": {
+        "positions": 4,
+        "selected": 4,
+        "boards": 4
+      }
+    },
+    "hold": {
+      "0": {
+        "positions": 6,
+        "selected": 6,
+        "boards": 6
+      },
+      "1": {
+        "positions": 6,
+        "selected": 6,
+        "boards": 6
+      }
+    }
+  },
+  "passed": false,
+  "base": "d0720d44198ff58e1a8761cacb871f0267525de2",
+  "sources": {
+    "champion": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "teacher": "1e0844bfed5568fd444b9f3dbd3ab07636f748bf4e95538d2d86e722f8e03a6d",
+    "job": "604faa2add3e35add92c4f7dac141d2e95f50414558664928833d63c7daa9250",
+    "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54"
+  }
+}
