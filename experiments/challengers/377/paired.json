@@ -1,0 +1,87 @@
+{
+  "seed": 39647000,
+  "boards": 216,
+  "support": {
+    "joint": 188,
+    "geometry": 168,
+    "disagreements": 46,
+    "with_original_port": 41,
+    "consensus": 23
+  },
+  "census_sha256": "624e77e1fa0d271a77d3c8baf23734f0794ab100602c2e6476296bf2ec61ff53",
+  "sample": 46,
+  "base": "53fee35c137f18de3cefe18ee15d666a2177e2a1",
+  "terminal_sha256": "85245875b72bb77f4a938da7ee669c3ffc1e866bf645ee4043938458c4b047c7",
+  "results": {
+    "ordinary": {
+      "arms": {
+        "incumbent": {
+          "menus": 46,
+          "reachable": 23,
+          "n": 138,
+          "wins": 56,
+          "paid_port": 7
+        },
+        "geometry": {
+          "menus": 46,
+          "reachable": 19,
+          "n": 138,
+          "wins": 59,
+          "paid_port": 8
+        },
+        "joint": {
+          "menus": 46,
+          "reachable": 38,
+          "n": 138,
+          "wins": 63,
+          "paid_port": 4
+        }
+      },
+      "ci": [
+        [
+          -0.039024608551369695,
+          0.1365855841611258
+        ],
+        [
+          -0.07143505514261742,
+          0.12021554294749545
+        ]
+      ]
+    },
+    "strict": {
+      "arms": {
+        "incumbent": {
+          "menus": 46,
+          "reachable": 23,
+          "n": 138,
+          "wins": 53,
+          "paid_port": 4
+        },
+        "geometry": {
+          "menus": 46,
+          "reachable": 19,
+          "n": 138,
+          "wins": 56,
+          "paid_port": 4
+        },
+        "joint": {
+          "menus": 46,
+          "reachable": 38,
+          "n": 138,
+          "wins": 51,
+          "paid_port": 2
+        }
+      },
+      "ci": [
+        [
+          -0.050386188672109464,
+          0.04225610737129645
+        ],
+        [
+          -0.07736050320592769,
+          0.02858001540104965
+        ]
+      ]
+    }
+  }
+}
