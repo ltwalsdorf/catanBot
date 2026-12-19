@@ -1,0 +1,10 @@
+# Challenger 389: opponent-conditioned contested settlements
+
+Test whether the identity of the rival that can build at or adjacent to a contested site helps Robust Evolution 70 pick between two already funded settlements. The incumbent must select an uncontested site. The alternative must not block the original site, must have a single currently connected rival with at least three public cards, and must be at most seven incumbent score units worse. Immediate wins and locked sequences are excluded. Two regularized heads use the same matched terminal branches: one sees public score, card count, turn distance and score gap, and the other additionally sees the rival identity. Controls use the unchanged anchor or always choose the contested alternative. A secondary endpoint records the threatened rival claiming an affected site before the focal turn comes back around.
+
+Seed 40847000, 120 fitting and 120 untouched boards, four seats, six opponent orders, and both ordinary and conservative games (1,920 source trajectories). The 33 fitting menus supported 330 completed terminal continuations. In fitting, choosing the contested alternative prevented the rival's immediate-site claim in 31 of 75 ordinary and 13 of 90 conservative paired tapes. Focal wins (anchor / always / pooled / conditioned) were 38 / 38 / 42 / 39 in ordinary and 31 / 37 / 39 / 38 in conservative. These are in-sample only; the identity model trailed its pooled control.
+
+The untouched panel found 29 eligible menus, including just two for conservative Frozen Planning, below the predefined four-menu per-cell minimum. No held-out branches or full-game promotion tests ran. The finding confirms a real tactical opportunity in fitting, not a bot-level win-rate gain or causal advantage from identity. No release.
+
+`OPENBLAS_NUM_THREADS=1 python -m training train_rival_site_claim --output experiments/challengers/389/paired.json`  
+`OPENBLAS_NUM_THREADS=1 python -m training audit_rival_site_claim experiments/challengers/389/paired.json`
