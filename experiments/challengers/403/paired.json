@@ -1,0 +1,89 @@
+{
+  "seed": 42247000,
+  "fit_boards": 48,
+  "held_boards": 48,
+  "tapes": 2,
+  "base": "55e38d5072931af7f909a47ce1334e031715b6ec",
+  "pins": {
+    "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "champ": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "job": "6a1623bf3412205c667bf67edc1637b07d922dcdc827dd016668975788299118"
+  },
+  "models_sha256": "57ebba1eb0aafe2aa79614237c1382ced30af535c01258c98be008dc4430071c",
+  "fit_rows": 238,
+  "explore_rows": 122,
+  "raw_sha256": "2be9af6d87685efbe71e882c025721d3736c05c98bee1984fc6ab8114416cb36",
+  "rollouts": 3948,
+  "held": {
+    "0": {
+      "cases": 186,
+      "directions": {
+        "city>end": 9,
+        "road>end": 32,
+        "settlement>buy": 11,
+        "bank>end": 52,
+        "settlement>road": 6,
+        "buy>end": 36,
+        "settlement>end": 5,
+        "buy>bank": 4,
+        "road>bank": 6,
+        "city>buy": 5,
+        "city>bank": 4,
+        "end>road": 3,
+        "end>bank": 7,
+        "bank>buy": 2,
+        "bank>road": 2,
+        "road>buy": 1,
+        "buy>road": 1
+      },
+      "neutral": 0.10618279569892473,
+      "anchor": 151,
+      "anchor_only": {
+        "mse": 0.10534625102133802,
+        "selected": 29,
+        "win_delta": 2
+      },
+      "mixed": {
+        "mse": 0.10906585467709051,
+        "selected": 15,
+        "win_delta": -4
+      }
+    },
+    "1": {
+      "cases": 184,
+      "directions": {
+        "road>end": 33,
+        "settlement>road": 5,
+        "bank>end": 55,
+        "buy>end": 40,
+        "bank>road": 3,
+        "road>buy": 2,
+        "buy>bank": 8,
+        "end>road": 1,
+        "city>end": 6,
+        "city>buy": 3,
+        "road>bank": 3,
+        "city>bank": 4,
+        "end>bank": 12,
+        "buy>road": 1,
+        "settlement>buy": 3,
+        "settlement>end": 3,
+        "settlement>bank": 2
+      },
+      "neutral": 0.13858695652173914,
+      "anchor": 137,
+      "anchor_only": {
+        "mse": 0.14148457318668503,
+        "selected": 38,
+        "win_delta": 2
+      },
+      "mixed": {
+        "mse": 0.14275787958895703,
+        "selected": 19,
+        "win_delta": -1
+      }
+    }
+  },
+  "qualified": false
+}
