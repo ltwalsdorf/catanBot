@@ -1,0 +1,366 @@
+{
+  "seed": 40647000,
+  "params": {
+    "early": [
+      3,
+      5,
+      0.005
+    ],
+    "late": [
+      6,
+      7,
+      0.005
+    ],
+    "all": [
+      3,
+      7,
+      0.005
+    ],
+    "confident": [
+      3,
+      7,
+      0.02
+    ]
+  },
+  "pins": {
+    "champion": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "model": "f78193a47258d538f6ad690a39298783bef7e107f346c8e48245f505e8633144",
+    "job": "28942979e8ac0cdefc317a75835c6b70a526a985a6c63877d53ba476a663e0a6",
+    "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54"
+  },
+  "fit_boards": 24,
+  "hold_boards": [
+    36,
+    24
+  ],
+  "hold_offset": 2000,
+  "base": "44130bba61d50a29046fe6c31baa5299a49f8503",
+  "passed": false,
+  "hashes": {
+    "fit": "93d55d64f5c776d47d3814c1abdf334d274d46106680149f1ca41f388deeb90c",
+    "hold": "ff5bc1eaf2c18144b607f1e69741119145d1770821fbc03195f897da9b4c7cbe"
+  },
+  "fit": {
+    "early": {
+      "0": {
+        "stats": {
+          "anchor": {
+            "n": 96,
+            "wins": 39,
+            "activations": 0,
+            "edited_games": 0
+          },
+          "ranker": {
+            "n": 96,
+            "wins": 39,
+            "activations": 45,
+            "edited_games": 29
+          }
+        },
+        "pairs": {
+          "ranker": {
+            "gain": 0.0,
+            "ci95": [
+              -0.051086031443983326,
+              0.051086031443983326
+            ]
+          }
+        }
+      },
+      "1": {
+        "stats": {
+          "anchor": {
+            "n": 96,
+            "wins": 34,
+            "activations": 0,
+            "edited_games": 0
+          },
+          "ranker": {
+            "n": 96,
+            "wins": 32,
+            "activations": 56,
+            "edited_games": 34
+          }
+        },
+        "pairs": {
+          "ranker": {
+            "gain": -0.020833333333333332,
+            "ci95": [
+              -0.07920469774752945,
+              0.03753803108086279
+            ]
+          }
+        }
+      }
+    },
+    "late": {
+      "0": {
+        "stats": {
+          "anchor": {
+            "n": 96,
+            "wins": 39,
+            "activations": 0,
+            "edited_games": 0
+          },
+          "ranker": {
+            "n": 96,
+            "wins": 39,
+            "activations": 23,
+            "edited_games": 17
+          }
+        },
+        "pairs": {
+          "ranker": {
+            "gain": 0.0,
+            "ci95": [
+              -0.029494534006013453,
+              0.029494534006013453
+            ]
+          }
+        }
+      },
+      "1": {
+        "stats": {
+          "anchor": {
+            "n": 96,
+            "wins": 34,
+            "activations": 0,
+            "edited_games": 0
+          },
+          "ranker": {
+            "n": 96,
+            "wins": 32,
+            "activations": 39,
+            "edited_games": 24
+          }
+        },
+        "pairs": {
+          "ranker": {
+            "gain": -0.020833333333333332,
+            "ci95": [
+              -0.07920469774752945,
+              0.03753803108086279
+            ]
+          }
+        }
+      }
+    },
+    "all": {
+      "0": {
+        "stats": {
+          "anchor": {
+            "n": 96,
+            "wins": 39,
+            "activations": 0,
+            "edited_games": 0
+          },
+          "ranker": {
+            "n": 96,
+            "wins": 39,
+            "activations": 69,
+            "edited_games": 39
+          }
+        },
+        "pairs": {
+          "ranker": {
+            "gain": 0.0,
+            "ci95": [
+              -0.051086031443983326,
+              0.051086031443983326
+            ]
+          }
+        }
+      },
+      "1": {
+        "stats": {
+          "anchor": {
+            "n": 96,
+            "wins": 34,
+            "activations": 0,
+            "edited_games": 0
+          },
+          "ranker": {
+            "n": 96,
+            "wins": 30,
+            "activations": 97,
+            "edited_games": 49
+          }
+        },
+        "pairs": {
+          "ranker": {
+            "gain": -0.041666666666666664,
+            "ci95": [
+              -0.11187770121238944,
+              0.028544367879056114
+            ]
+          }
+        }
+      }
+    },
+    "confident": {
+      "0": {
+        "stats": {
+          "anchor": {
+            "n": 96,
+            "wins": 39,
+            "activations": 0,
+            "edited_games": 0
+          },
+          "ranker": {
+            "n": 96,
+            "wins": 39,
+            "activations": 24,
+            "edited_games": 20
+          }
+        },
+        "pairs": {
+          "ranker": {
+            "gain": 0.0,
+            "ci95": [
+              -0.041711570007178685,
+              0.041711570007178685
+            ]
+          }
+        }
+      },
+      "1": {
+        "stats": {
+          "anchor": {
+            "n": 96,
+            "wins": 34,
+            "activations": 0,
+            "edited_games": 0
+          },
+          "ranker": {
+            "n": 96,
+            "wins": 30,
+            "activations": 34,
+            "edited_games": 24
+          }
+        },
+        "pairs": {
+          "ranker": {
+            "gain": -0.041666666666666664,
+            "ci95": [
+              -0.09814439944266351,
+              0.014811066109330188
+            ]
+          }
+        }
+      }
+    }
+  },
+  "selected": "late",
+  "objective": {
+    "early": {
+      "value": -0.026041666666666664,
+      "eligible": true
+    },
+    "late": {
+      "value": -0.026041666666666664,
+      "eligible": true
+    },
+    "all": {
+      "value": -0.05208333333333333,
+      "eligible": false
+    },
+    "confident": {
+      "value": -0.05208333333333333,
+      "eligible": false
+    }
+  },
+  "selection_sha256": "14c69e0a69f14499e72bec4c46c9857a809b7b850651761be396f501cb12baab",
+  "hold": {
+    "0": {
+      "stats": {
+        "anchor": {
+          "n": 144,
+          "wins": 57,
+          "activations": 0,
+          "edited_games": 0
+        },
+        "ranker": {
+          "n": 144,
+          "wins": 56,
+          "activations": 46,
+          "edited_games": 32
+        },
+        "control": {
+          "n": 144,
+          "wins": 57,
+          "activations": 51,
+          "edited_games": 32
+        }
+      },
+      "pairs": {
+        "ranker": {
+          "gain": -0.006944444444444444,
+          "ci95": [
+            -0.03772568171491872,
+            0.02383679282602983
+          ]
+        },
+        "control": {
+          "gain": 0.0,
+          "ci95": [
+            -0.03381321240777536,
+            0.03381321240777536
+          ]
+        }
+      },
+      "ranker_vs_control": {
+        "gain": -0.006944444444444444,
+        "ci95": [
+          -0.03074304643679104,
+          0.016854157547902152
+        ]
+      }
+    },
+    "1": {
+      "stats": {
+        "anchor": {
+          "n": 96,
+          "wins": 34,
+          "activations": 0,
+          "edited_games": 0
+        },
+        "ranker": {
+          "n": 96,
+          "wins": 32,
+          "activations": 24,
+          "edited_games": 17
+        },
+        "control": {
+          "n": 96,
+          "wins": 33,
+          "activations": 22,
+          "edited_games": 17
+        }
+      },
+      "pairs": {
+        "ranker": {
+          "gain": -0.020833333333333332,
+          "ci95": [
+            -0.049072199721331755,
+            0.007405533054665094
+          ]
+        },
+        "control": {
+          "gain": -0.010416666666666666,
+          "ci95": [
+            -0.03083333333333333,
+            0.01
+          ]
+        }
+      },
+      "ranker_vs_control": {
+        "gain": -0.010416666666666666,
+        "ci95": [
+          -0.03083333333333333,
+          0.01
+        ]
+      }
+    }
+  }
+}
