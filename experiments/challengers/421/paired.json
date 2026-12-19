@@ -1,0 +1,143 @@
+{
+  "meta": {
+    "seed": 44047000,
+    "base": "cee69fe51cbfdd887e57d687cf5b1bb2a5cf8eb4",
+    "champion": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "source": "c79f598a76fe0a0991f773bbe42b25f5dfd1ca40fa637b9e29a7d90a79789e6c",
+    "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "schedule": "5456801a844385fa9b716df153592b979ea95eb941d2c8606468a7ebc0c0bba7",
+    "features": [
+      "turn",
+      "own_score",
+      "rival_score",
+      "hand",
+      "best",
+      "second",
+      "spread",
+      "count",
+      "direct",
+      "max_contested",
+      "longest",
+      "prior",
+      "worst",
+      "mean",
+      "vulnerable"
+    ],
+    "tapes": 4
+  },
+  "counts": {
+    "fit": {
+      "false": 36,
+      "true": 36
+    },
+    "hold": {
+      "false": 24,
+      "true": 24
+    }
+  },
+  "hashes": {
+    "census": "96c88905dd11c4ac46c6e1df0358f43366f29fbc3afa588c881a53e3f761e850",
+    "plan": "35c87c33ffe8558567ebc19f135395128c075b55748cbd9f263393c077703bae",
+    "fit": "2a05dda0020f8df856d26073830f296a4236d603fa7c828167d124419e2239d0",
+    "model": "0001457212c2d12ca7b29d56358f29c7b199092f009d113f2050aa3434331c2e",
+    "hold": "e7d2f4c36b72d488c5a37529820db44261370c944d0e62b87db401db09940933"
+  },
+  "supported": true,
+  "held": {
+    "false": {
+      "incumbent": {
+        "menus": 24,
+        "edits": 0,
+        "survival_votes": 0,
+        "tapes": 96,
+        "wins": 53,
+        "wins_1": 27,
+        "settlements": 11,
+        "listed_site_builds": 6,
+        "wins_2": 26
+      },
+      "portfolio": {
+        "menus": 24,
+        "edits": 24,
+        "survival_votes": 0,
+        "tapes": 96,
+        "wins": 49,
+        "wins_1": 29,
+        "settlements": 9,
+        "listed_site_builds": 3,
+        "wins_2": 20
+      },
+      "survival": {
+        "menus": 24,
+        "edits": 24,
+        "survival_votes": 24,
+        "tapes": 96,
+        "wins": 50,
+        "wins_1": 27,
+        "settlements": 9,
+        "listed_site_builds": 4,
+        "wins_2": 23
+      },
+      "rank": {
+        "menus": 24,
+        "edits": 8,
+        "survival_votes": 5,
+        "tapes": 96,
+        "wins": 51,
+        "wins_1": 24,
+        "settlements": 10,
+        "listed_site_builds": 5,
+        "wins_2": 27
+      }
+    },
+    "true": {
+      "incumbent": {
+        "menus": 24,
+        "edits": 0,
+        "survival_votes": 0,
+        "tapes": 96,
+        "wins": 39,
+        "wins_1": 17,
+        "settlements": 11,
+        "listed_site_builds": 5,
+        "wins_2": 22
+      },
+      "portfolio": {
+        "menus": 24,
+        "edits": 24,
+        "survival_votes": 0,
+        "tapes": 96,
+        "wins": 33,
+        "wins_1": 19,
+        "settlements": 10,
+        "listed_site_builds": 5,
+        "wins_2": 14
+      },
+      "survival": {
+        "menus": 24,
+        "edits": 24,
+        "survival_votes": 24,
+        "tapes": 96,
+        "wins": 34,
+        "wins_1": 19,
+        "settlements": 11,
+        "listed_site_builds": 7,
+        "wins_2": 15
+      },
+      "rank": {
+        "menus": 24,
+        "edits": 7,
+        "survival_votes": 4,
+        "tapes": 96,
+        "wins": 39,
+        "wins_1": 16,
+        "settlements": 9,
+        "listed_site_builds": 5,
+        "wins_2": 23
+      }
+    }
+  },
+  "diagnostic_pass": false,
+  "branches": 1440
+}
