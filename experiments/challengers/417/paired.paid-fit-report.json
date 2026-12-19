@@ -1,0 +1,48 @@
+{
+  "scope": "paid fit only; no held outcomes, no release",
+  "source": "e92133bec20fc0cfabe545070460e1f08c519ab3f50f1204faaed0d677b8dfe7",
+  "labels": "a40f71341cbdb90241ef94e3afc62cb30eab108d4a7ccd8207e9e5bcae610b5d",
+  "model": "72ce8a1d3b110d52c51008e26f716f06c4e87aa014179902b883f0df1e3e691d",
+  "fit": {
+    "0": {
+      "positions": 24,
+      "pairs": 144,
+      "different": 2,
+      "uses_hedge_slot": 1,
+      "anchor": 73,
+      "mean": 56,
+      "runner": 60,
+      "hedge": 59,
+      "score_edits": 0,
+      "score": 73,
+      "score_first": 0,
+      "score_second": 0,
+      "downside_edits": 2,
+      "downside": 74,
+      "downside_first": 1,
+      "downside_second": 0
+    },
+    "1": {
+      "positions": 24,
+      "pairs": 144,
+      "different": 4,
+      "uses_hedge_slot": 2,
+      "anchor": 59,
+      "mean": 56,
+      "runner": 55,
+      "hedge": 52,
+      "score_edits": 4,
+      "score": 59,
+      "score_first": 1,
+      "score_second": -1,
+      "downside_edits": 4,
+      "downside": 58,
+      "downside_first": 0,
+      "downside_second": -1
+    }
+  },
+  "positions": 48,
+  "tapes": 6,
+  "unused_hold_base": 43649000,
+  "fit_job": "6c1a5832956c4d8848c2ce2f2e9a4615491b19aec85bf5058f2c5a1a67f03e2a"
+}
