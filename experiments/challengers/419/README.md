@@ -1,0 +1,14 @@
+# Challenger 419: the bank externality of seven discards
+
+Study whether returning a different bundle on a seven avoids restoring rival production from an almost-empty bank. The proposed bundle must retain exactly the same raw city, settlement, road and development purchase deficits as the incumbent discard. Calculate finite-bank production for all seats using only the public board and bank after the acting player's legal discard, evaluating both the existing robber location and an unblocked board as separate sensitivity scenarios. This is a one-roll proxy, not a forecast: later discards, new robber placement, trades and builds are not assumed. For each scenario count weighted rival payouts (the leading visible rival or ties are weighted twice), with the simulator's multiple-claimant shortage rule. Require no worsening of rival payout in either scenario, no reduction in self payout in either scenario, and at least four weighted dice-mass units of rivalry relief in one scenario. Order qualifying alternatives by robust rival relief, overall relief, then retained own inventory features.
+
+This differs from discard horizon or project insurance: it holds the focal project-card deficits fixed and explicitly measures other players' finite-supply externality. Compare actual incumbent discard and the alternative on identical terminal futures. Count distinct games and boards, not alternate bundles per hand. Use first qualifying fork per game and at most one per board per trading style. Both lineups include exact Robust Evolution 70, Graph Imitation and Frozen Planning, with a separate conservative variant. The fit coverage floor is 12 boards per trading style; the untouched hold floor is eight. A fit-only ridge predicts paired terminal differences; promotion to prospective testing requires at least five overrides and three wins over the better simple reference per style, with neither tape half losing ground. No forced synthetic states.
+
+```sh
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -m training train_discard_bank_externality --output experiments/challengers/419/paired.json
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -m training audit_discard_bank_externality --input experiments/challengers/419/paired.json --output experiments/challengers/419/audit.json
+```
+
+## Result
+
+The 108-board fit census followed 432 ordinary and 432 conservative trajectories. It observed 410 and 453 focal discard windows, respectively, but a bank stock below four cards in only two and five windows. Zero windows in either style offered a qualifying change. The fit gate stopped the experiment before labels; no model was fitted and the holdout boards were not run. This rules out pursuing this narrowly scoped trigger on the current evidence; it does not estimate an effect on win rate or rule out bank constraints in other choices. No release or Pages change. The repository suite ran 1,410 tests with one skip.

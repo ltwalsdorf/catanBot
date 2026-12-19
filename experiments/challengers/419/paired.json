@@ -1,0 +1,40 @@
+{
+  "seed": 43847000,
+  "boards": 108,
+  "tapes": {
+    "fit": 6,
+    "hold": 8
+  },
+  "files": {
+    "fit_census": "6c96f5b2d8a11c99bb2189df562037987f4eeae9cd189f76c8fed26298685346"
+  },
+  "coverage": {
+    "fit": {
+      "0": {
+        "games": 432,
+        "windows": 410,
+        "low_bank_windows": 2,
+        "edit_games": 0,
+        "edit_boards": 0,
+        "directions": {}
+      },
+      "1": {
+        "games": 432,
+        "windows": 453,
+        "low_bank_windows": 5,
+        "edit_games": 0,
+        "edit_boards": 0,
+        "directions": {}
+      }
+    }
+  },
+  "gate": false,
+  "base": "6781d823dda8e084447769376b8afdbc03c976df",
+  "pins": {
+    "champion": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "job": "86bc1121e9061ecd713d026d2b2d798afacb958f962ee3d5ed10f77afcede6ae"
+  },
+  "decision": "fit: insufficient distinct boards with an actual eligible change"
+}
