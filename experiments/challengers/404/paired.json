@@ -1,0 +1,90 @@
+{
+  "seed": 42347000,
+  "fit_boards": 42,
+  "held_boards": 48,
+  "tapes": 3,
+  "base": "d5944602dd300c3698d36bee1cabfe6a9f763cdb",
+  "pins": {
+    "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "champ": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "job": "063ba7ca3370c96f3faeae72a2e2d5d660e506d232ece66eece73cc82fa64052"
+  },
+  "model_sha256": "5addcb1bb69ec05fee038bfb91dc791eddd23496be1b7499753f6c93fe82a003",
+  "raw_sha256": "09be9dc1e249ced92a1ebaa01e1a5b9ae19767504e6ef2668faaea0badef9589",
+  "rollouts": 4278,
+  "fit_cases": 329,
+  "held": {
+    "0": {
+      "cases": 192,
+      "directions": {
+        "buy>end": 57,
+        "end>bank": 12,
+        "bank>end": 33,
+        "city>road": 1,
+        "settlement>bank": 2,
+        "road>bank": 4,
+        "settlement>end": 13,
+        "settlement>road": 8,
+        "road>end": 30,
+        "buy>bank": 10,
+        "city>end": 8,
+        "bank>buy": 4,
+        "city>bank": 2,
+        "road>buy": 2,
+        "buy>road": 2,
+        "settlement>buy": 1,
+        "bank>road": 2,
+        "city>buy": 1
+      },
+      "neutral": 0.09664351851851853,
+      "changed_options": 87,
+      "immediate": {
+        "mse": 0.1003529006469075,
+        "selected": 15,
+        "win_delta": -3
+      },
+      "exact": {
+        "mse": 0.09950749035800517,
+        "selected": 18,
+        "win_delta": -1
+      }
+    },
+    "1": {
+      "cases": 192,
+      "directions": {
+        "bank>end": 37,
+        "end>bank": 15,
+        "buy>end": 39,
+        "city>road": 2,
+        "settlement>bank": 3,
+        "road>end": 45,
+        "settlement>end": 10,
+        "buy>bank": 7,
+        "city>bank": 3,
+        "settlement>road": 6,
+        "road>bank": 3,
+        "city>end": 10,
+        "city>buy": 4,
+        "buy>road": 2,
+        "bank>buy": 1,
+        "end>road": 2,
+        "settlement>buy": 2,
+        "bank>road": 1
+      },
+      "neutral": 0.08333333333333333,
+      "changed_options": 79,
+      "immediate": {
+        "mse": 0.08715534673409098,
+        "selected": 15,
+        "win_delta": -3
+      },
+      "exact": {
+        "mse": 0.08774956904086391,
+        "selected": 19,
+        "win_delta": -1
+      }
+    }
+  },
+  "passed": false
+}
