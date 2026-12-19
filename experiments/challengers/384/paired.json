@@ -1,0 +1,231 @@
+{
+  "seed": 40347000,
+  "boards": 72,
+  "tapes": {
+    "fit": 4,
+    "hold": 6
+  },
+  "gate": {
+    "fit": {
+      "0:0:0": {
+        "positions": 182,
+        "boards": 12
+      },
+      "0:0:1": {
+        "positions": 88,
+        "boards": 12
+      },
+      "0:1:0": {
+        "positions": 210,
+        "boards": 12
+      },
+      "0:1:1": {
+        "positions": 101,
+        "boards": 12
+      },
+      "1:0:0": {
+        "positions": 199,
+        "boards": 12
+      },
+      "1:0:1": {
+        "positions": 90,
+        "boards": 12
+      },
+      "1:1:0": {
+        "positions": 200,
+        "boards": 12
+      },
+      "1:1:1": {
+        "positions": 100,
+        "boards": 12
+      }
+    },
+    "hold": {
+      "0:0:0": {
+        "positions": 184,
+        "boards": 10
+      },
+      "0:0:1": {
+        "positions": 80,
+        "boards": 10
+      },
+      "0:1:0": {
+        "positions": 210,
+        "boards": 10
+      },
+      "0:1:1": {
+        "positions": 120,
+        "boards": 10
+      },
+      "1:0:0": {
+        "positions": 196,
+        "boards": 10
+      },
+      "1:0:1": {
+        "positions": 93,
+        "boards": 10
+      },
+      "1:1:0": {
+        "positions": 236,
+        "boards": 10
+      },
+      "1:1:1": {
+        "positions": 127,
+        "boards": 10
+      }
+    }
+  },
+  "quotas": {
+    "fit": 12,
+    "hold": 10
+  },
+  "floors": {
+    "fit": 8,
+    "hold": 6
+  },
+  "hashes": {
+    "fit.census": "4e5d23a38dfa5dc475dda0883083c7c4cea3836105a5e19f1de08e5e4a3b0653",
+    "fit": "13e4e3561d200e290c3cf5603cd914a78d93535f82713ee893966504785b62c3",
+    "hold.census": "078fdc3e406a3c787489fc839331ec2a42e9b8dafa28396c8d93e1c619d26815",
+    "hold": "bc0dcf18b6bbcd05d7af54dcdf82ae2035290463225bbb7c1e76f160635c0eb5"
+  },
+  "passed": false,
+  "base": "619cefba8a9ea415f906c7a5196b6a5c0e900ca0",
+  "pins": {
+    "champion": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "job": "6cce6e679943f029c669e5b41f45651844555453ca66d24c7d201e72fd2a241f",
+    "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54"
+  },
+  "model_sha256": "090f74ce891178ebd14367d21fe8a0712d7bd7f9596e11d691ed23b06fda2679",
+  "hold": {
+    "0:0": {
+      "wins": {
+        "n": 120,
+        "anchor": 58,
+        "alternate": 52,
+        "common": 59,
+        "direction": 59
+      },
+      "edits": {
+        "anchor": 0,
+        "alternate": 20,
+        "common": 1,
+        "direction": 1,
+        "different": 0
+      },
+      "splits": [
+        {
+          "n": 60,
+          "anchor": 29,
+          "alternate": 30,
+          "common": 30,
+          "direction": 30
+        },
+        {
+          "n": 60,
+          "anchor": 29,
+          "alternate": 22,
+          "common": 29,
+          "direction": 29
+        }
+      ]
+    },
+    "0:1": {
+      "wins": {
+        "n": 120,
+        "anchor": 49,
+        "alternate": 52,
+        "common": 50,
+        "direction": 50
+      },
+      "edits": {
+        "anchor": 0,
+        "alternate": 20,
+        "common": 8,
+        "direction": 8,
+        "different": 0
+      },
+      "splits": [
+        {
+          "n": 60,
+          "anchor": 22,
+          "alternate": 27,
+          "common": 25,
+          "direction": 25
+        },
+        {
+          "n": 60,
+          "anchor": 27,
+          "alternate": 25,
+          "common": 25,
+          "direction": 25
+        }
+      ]
+    },
+    "1:0": {
+      "wins": {
+        "n": 120,
+        "anchor": 46,
+        "alternate": 47,
+        "common": 46,
+        "direction": 46
+      },
+      "edits": {
+        "anchor": 0,
+        "alternate": 20,
+        "common": 1,
+        "direction": 2,
+        "different": 1
+      },
+      "splits": [
+        {
+          "n": 60,
+          "anchor": 24,
+          "alternate": 24,
+          "common": 24,
+          "direction": 24
+        },
+        {
+          "n": 60,
+          "anchor": 22,
+          "alternate": 23,
+          "common": 22,
+          "direction": 22
+        }
+      ]
+    },
+    "1:1": {
+      "wins": {
+        "n": 120,
+        "anchor": 35,
+        "alternate": 29,
+        "common": 33,
+        "direction": 33
+      },
+      "edits": {
+        "anchor": 0,
+        "alternate": 20,
+        "common": 4,
+        "direction": 4,
+        "different": 0
+      },
+      "splits": [
+        {
+          "n": 60,
+          "anchor": 17,
+          "alternate": 19,
+          "common": 17,
+          "direction": 17
+        },
+        {
+          "n": 60,
+          "anchor": 18,
+          "alternate": 10,
+          "common": 16,
+          "direction": 16
+        }
+      ]
+    }
+  }
+}
