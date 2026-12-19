@@ -1,0 +1,525 @@
+{
+  "seed": 42847000,
+  "boards": {
+    "fit": 48,
+    "hold": 48
+  },
+  "quotas": {
+    "fit": 14,
+    "hold": 12
+  },
+  "tapes": {
+    "fit": 4,
+    "hold": 6
+  },
+  "files": {
+    "fit_census": "11f97d895c52d537ce690f0518e37968e69634b34bf77172b463454d1d243894",
+    "fit_labels": "efc5776956ae37b7f3cd36589763e546a631b460c156debc43fe5a4e9ff20abc",
+    "model": "01619e939e547f55f932b600ad0ad9ee71bbbb777cc3d43ca1125af784aba38c",
+    "hold_census": "be14b0dfb962e500b69e818c31f1261f71cbcbf36df4a8f459a28417e4709fa2",
+    "hold_labels": "81bf1472c5f7cbc7bfbb6b50cdd2017b10c68e24f29c9c4c5a674e2ea9328e55"
+  },
+  "coverage": {
+    "fit": {
+      "bank>buy": [
+        30,
+        30,
+        30,
+        30
+      ],
+      "bank>end": [
+        48,
+        48,
+        48,
+        48
+      ],
+      "bank>road": [
+        30,
+        35,
+        29,
+        29
+      ],
+      "buy>bank": [
+        47,
+        46,
+        43,
+        44
+      ],
+      "buy>end": [
+        48,
+        48,
+        48,
+        48
+      ],
+      "buy>road": [
+        32,
+        27,
+        22,
+        22
+      ],
+      "city>bank": [
+        43,
+        43,
+        42,
+        42
+      ],
+      "city>buy": [
+        41,
+        39,
+        32,
+        32
+      ],
+      "city>end": [
+        47,
+        48,
+        46,
+        46
+      ],
+      "city>road": [
+        23,
+        26,
+        17,
+        17
+      ],
+      "city>settlement": [
+        4,
+        5,
+        3,
+        3
+      ],
+      "end>bank": [
+        47,
+        46,
+        46,
+        46
+      ],
+      "end>road": [
+        26,
+        24,
+        24,
+        24
+      ],
+      "road>bank": [
+        45,
+        45,
+        46,
+        47
+      ],
+      "road>buy": [
+        15,
+        11,
+        12,
+        12
+      ],
+      "road>end": [
+        48,
+        48,
+        48,
+        48
+      ],
+      "settlement>bank": [
+        44,
+        40,
+        43,
+        43
+      ],
+      "settlement>buy": [
+        43,
+        42,
+        41,
+        41
+      ],
+      "settlement>end": [
+        48,
+        48,
+        48,
+        48
+      ],
+      "settlement>road": [
+        48,
+        48,
+        48,
+        48
+      ]
+    },
+    "hold": {
+      "bank>buy": [
+        31,
+        28,
+        28,
+        28
+      ],
+      "bank>end": [
+        48,
+        48,
+        48,
+        48
+      ],
+      "bank>road": [
+        32,
+        32,
+        27,
+        29
+      ],
+      "buy>bank": [
+        47,
+        45,
+        44,
+        44
+      ],
+      "buy>end": [
+        48,
+        48,
+        48,
+        48
+      ],
+      "buy>road": [
+        28,
+        24,
+        17,
+        18
+      ],
+      "city>bank": [
+        46,
+        43,
+        43,
+        43
+      ],
+      "city>buy": [
+        43,
+        35,
+        32,
+        32
+      ],
+      "city>end": [
+        48,
+        45,
+        44,
+        44
+      ],
+      "city>road": [
+        30,
+        21,
+        19,
+        19
+      ],
+      "city>settlement": [
+        11,
+        4,
+        5,
+        5
+      ],
+      "end>bank": [
+        45,
+        46,
+        46,
+        46
+      ],
+      "end>road": [
+        30,
+        31,
+        26,
+        26
+      ],
+      "road>bank": [
+        46,
+        43,
+        42,
+        42
+      ],
+      "road>buy": [
+        18,
+        9,
+        6,
+        6
+      ],
+      "road>end": [
+        48,
+        48,
+        48,
+        48
+      ],
+      "settlement>bank": [
+        39,
+        44,
+        39,
+        39
+      ],
+      "settlement>buy": [
+        46,
+        43,
+        44,
+        44
+      ],
+      "settlement>end": [
+        48,
+        48,
+        48,
+        48
+      ],
+      "settlement>road": [
+        48,
+        48,
+        48,
+        48
+      ]
+    }
+  },
+  "gate": false,
+  "base": "eaffd8cad4d9e0a24c7d63d6b617b6b9b2a5a895",
+  "pins": {
+    "champion": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "job": "3d253499f3910ec0d384e4473aa341d65fdb4a897f134e5f7f02c1e435f1082b"
+  },
+  "directions": [
+    "bank>end",
+    "buy>end"
+  ],
+  "fit": {
+    "0:0": {
+      "mixed_vs_mirror": 8,
+      "balanced_vs_direction": 14,
+      "positions": 28,
+      "pairs": 112,
+      "anchor": 46,
+      "always": 47,
+      "direction": 53,
+      "mixed": 52,
+      "mirror": 46,
+      "balanced": 47,
+      "anchor_edits": 0,
+      "anchor_first": 23,
+      "anchor_second": 23,
+      "always_edits": 28,
+      "always_first": 24,
+      "always_second": 23,
+      "direction_edits": 14,
+      "direction_first": 27,
+      "direction_second": 26,
+      "mixed_edits": 8,
+      "mixed_first": 28,
+      "mixed_second": 24,
+      "mirror_edits": 0,
+      "mirror_first": 23,
+      "mirror_second": 23,
+      "balanced_edits": 4,
+      "balanced_first": 23,
+      "balanced_second": 24
+    },
+    "0:1": {
+      "mixed_vs_mirror": 4,
+      "balanced_vs_direction": 2,
+      "positions": 28,
+      "pairs": 112,
+      "anchor": 52,
+      "always": 42,
+      "direction": 52,
+      "mixed": 52,
+      "mirror": 52,
+      "balanced": 55,
+      "anchor_edits": 0,
+      "anchor_first": 26,
+      "anchor_second": 26,
+      "always_edits": 28,
+      "always_first": 22,
+      "always_second": 20,
+      "direction_edits": 0,
+      "direction_first": 26,
+      "direction_second": 26,
+      "mixed_edits": 4,
+      "mixed_first": 27,
+      "mixed_second": 25,
+      "mirror_edits": 2,
+      "mirror_first": 26,
+      "mirror_second": 26,
+      "balanced_edits": 2,
+      "balanced_first": 27,
+      "balanced_second": 28
+    },
+    "1:0": {
+      "mixed_vs_mirror": 13,
+      "balanced_vs_direction": 13,
+      "positions": 28,
+      "pairs": 112,
+      "anchor": 23,
+      "always": 24,
+      "direction": 24,
+      "mixed": 24,
+      "mirror": 23,
+      "balanced": 23,
+      "anchor_edits": 0,
+      "anchor_first": 12,
+      "anchor_second": 11,
+      "always_edits": 28,
+      "always_first": 13,
+      "always_second": 11,
+      "direction_edits": 14,
+      "direction_first": 13,
+      "direction_second": 11,
+      "mixed_edits": 12,
+      "mixed_first": 10,
+      "mixed_second": 14,
+      "mirror_edits": 1,
+      "mirror_first": 12,
+      "mirror_second": 11,
+      "balanced_edits": 7,
+      "balanced_first": 11,
+      "balanced_second": 12
+    },
+    "1:1": {
+      "mixed_vs_mirror": 13,
+      "balanced_vs_direction": 7,
+      "positions": 28,
+      "pairs": 112,
+      "anchor": 29,
+      "always": 16,
+      "direction": 29,
+      "mixed": 22,
+      "mirror": 29,
+      "balanced": 29,
+      "anchor_edits": 0,
+      "anchor_first": 13,
+      "anchor_second": 16,
+      "always_edits": 28,
+      "always_first": 6,
+      "always_second": 10,
+      "direction_edits": 0,
+      "direction_first": 13,
+      "direction_second": 16,
+      "mixed_edits": 12,
+      "mixed_first": 8,
+      "mixed_second": 14,
+      "mirror_edits": 1,
+      "mirror_first": 13,
+      "mirror_second": 16,
+      "balanced_edits": 7,
+      "balanced_first": 12,
+      "balanced_second": 17
+    }
+  },
+  "hold": {
+    "0:0": {
+      "mixed_vs_mirror": 8,
+      "balanced_vs_direction": 10,
+      "positions": 24,
+      "pairs": 144,
+      "anchor": 55,
+      "always": 57,
+      "direction": 55,
+      "mixed": 55,
+      "mirror": 55,
+      "balanced": 60,
+      "anchor_edits": 0,
+      "anchor_first": 28,
+      "anchor_second": 27,
+      "always_edits": 24,
+      "always_first": 26,
+      "always_second": 31,
+      "direction_edits": 12,
+      "direction_first": 28,
+      "direction_second": 27,
+      "mixed_edits": 9,
+      "mixed_first": 26,
+      "mixed_second": 29,
+      "mirror_edits": 1,
+      "mirror_first": 28,
+      "mirror_second": 27,
+      "balanced_edits": 4,
+      "balanced_first": 28,
+      "balanced_second": 32
+    },
+    "0:1": {
+      "mixed_vs_mirror": 12,
+      "balanced_vs_direction": 4,
+      "positions": 24,
+      "pairs": 144,
+      "anchor": 42,
+      "always": 42,
+      "direction": 42,
+      "mixed": 41,
+      "mirror": 42,
+      "balanced": 43,
+      "anchor_edits": 0,
+      "anchor_first": 19,
+      "anchor_second": 23,
+      "always_edits": 24,
+      "always_first": 18,
+      "always_second": 24,
+      "direction_edits": 0,
+      "direction_first": 19,
+      "direction_second": 23,
+      "mixed_edits": 9,
+      "mixed_first": 16,
+      "mixed_second": 25,
+      "mirror_edits": 3,
+      "mirror_first": 18,
+      "mirror_second": 24,
+      "balanced_edits": 4,
+      "balanced_first": 18,
+      "balanced_second": 25
+    },
+    "1:0": {
+      "mixed_vs_mirror": 12,
+      "balanced_vs_direction": 8,
+      "positions": 24,
+      "pairs": 144,
+      "anchor": 31,
+      "always": 39,
+      "direction": 38,
+      "mixed": 38,
+      "mirror": 31,
+      "balanced": 32,
+      "anchor_edits": 0,
+      "anchor_first": 17,
+      "anchor_second": 14,
+      "always_edits": 24,
+      "always_first": 16,
+      "always_second": 23,
+      "direction_edits": 12,
+      "direction_first": 21,
+      "direction_second": 17,
+      "mixed_edits": 13,
+      "mixed_first": 19,
+      "mixed_second": 19,
+      "mirror_edits": 1,
+      "mirror_first": 17,
+      "mirror_second": 14,
+      "balanced_edits": 6,
+      "balanced_first": 18,
+      "balanced_second": 14
+    },
+    "1:1": {
+      "mixed_vs_mirror": 12,
+      "balanced_vs_direction": 6,
+      "positions": 24,
+      "pairs": 144,
+      "anchor": 27,
+      "always": 31,
+      "direction": 27,
+      "mixed": 23,
+      "mirror": 27,
+      "balanced": 26,
+      "anchor_edits": 0,
+      "anchor_first": 12,
+      "anchor_second": 15,
+      "always_edits": 24,
+      "always_first": 14,
+      "always_second": 17,
+      "direction_edits": 0,
+      "direction_first": 12,
+      "direction_second": 15,
+      "mixed_edits": 13,
+      "mixed_first": 10,
+      "mixed_second": 13,
+      "mirror_edits": 1,
+      "mirror_first": 12,
+      "mirror_second": 15,
+      "balanced_edits": 6,
+      "balanced_first": 13,
+      "balanced_second": 13
+    }
+  },
+  "decision": "No transferable gain across all four panels"
+}
