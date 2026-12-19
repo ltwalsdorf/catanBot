@@ -1,0 +1,366 @@
+{
+  "seed": 43947000,
+  "boards": 90,
+  "quotas": {
+    "fit": 8,
+    "hold": 6
+  },
+  "tapes": {
+    "fit": 6,
+    "hold": 8
+  },
+  "files": {
+    "fit_census": "9957e2de3e23fd554d878e5d6daab464e4bb400fd52e57ed6713a92fd1234223",
+    "fit_labels": "25cd3989206a18f95684966c91e736f6d1f100af98cf3b84d4767f29a992f2bf",
+    "model": "b2ea467223df0285054dd5021dc5be24bbe67c4d52deab10f1f5c94cebf9881c",
+    "hold_census": "8a70a4e42e34a37fa40df3812a19f2a58149f64a38e74b9b6dfb1157f46475ac",
+    "hold_labels": "cb8adecee31bdccd6ea5c72f3c6432bbc889490b01b2710717815dc1d7cbc80c"
+  },
+  "coverage": {
+    "fit": {
+      "0": {
+        "receipt:paid": {
+          "games": 292,
+          "boards": 90
+        },
+        "receipt:wait": {
+          "games": 360,
+          "boards": 90
+        },
+        "quiet:paid": {
+          "games": 236,
+          "boards": 88
+        },
+        "quiet:wait": {
+          "games": 354,
+          "boards": 90
+        }
+      },
+      "1": {
+        "receipt:paid": {
+          "games": 299,
+          "boards": 89
+        },
+        "receipt:wait": {
+          "games": 357,
+          "boards": 90
+        },
+        "quiet:paid": {
+          "games": 229,
+          "boards": 88
+        },
+        "quiet:wait": {
+          "games": 358,
+          "boards": 90
+        }
+      }
+    },
+    "hold": {
+      "0": {
+        "receipt:paid": {
+          "games": 301,
+          "boards": 90
+        },
+        "receipt:wait": {
+          "games": 357,
+          "boards": 90
+        },
+        "quiet:paid": {
+          "games": 241,
+          "boards": 89
+        },
+        "quiet:wait": {
+          "games": 355,
+          "boards": 90
+        }
+      },
+      "1": {
+        "receipt:paid": {
+          "games": 298,
+          "boards": 90
+        },
+        "receipt:wait": {
+          "games": 360,
+          "boards": 90
+        },
+        "quiet:paid": {
+          "games": 225,
+          "boards": 88
+        },
+        "quiet:wait": {
+          "games": 359,
+          "boards": 90
+        }
+      }
+    }
+  },
+  "gate": false,
+  "base": "8564860f881e3a37c0fb118e2fde9e83d2642ebc",
+  "pins": {
+    "champion": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "job": "7f42b9ff767356da15a420270436c7e6f4755664a10c80aed422a9a28aca219f"
+  },
+  "fit": {
+    "0": {
+      "total": {
+        "positions": 32,
+        "receipt_vs_plain": 7,
+        "receipt_vs_permuted": 7,
+        "anchor": 76,
+        "always": 77,
+        "pairs": 192,
+        "plain_edits": 14,
+        "plain": 83,
+        "plain_first": 2,
+        "plain_second": 5,
+        "receipts_edits": 9,
+        "receipts": 84,
+        "receipts_first": 4,
+        "receipts_second": 4,
+        "permuted_edits": 12,
+        "permuted": 79,
+        "permuted_first": 2,
+        "permuted_second": 1
+      },
+      "by_stage": {
+        "receipt": {
+          "positions": 16,
+          "receipt_vs_plain": 4,
+          "receipt_vs_permuted": 6,
+          "anchor": 37,
+          "always": 37,
+          "pairs": 96,
+          "plain_edits": 8,
+          "plain": 37,
+          "plain_first": -1,
+          "plain_second": 1,
+          "receipts_edits": 6,
+          "receipts": 39,
+          "receipts_first": 2,
+          "receipts_second": 0,
+          "permuted_edits": 8,
+          "permuted": 34,
+          "permuted_first": -1,
+          "permuted_second": -2
+        },
+        "quiet": {
+          "positions": 16,
+          "receipt_vs_plain": 3,
+          "receipt_vs_permuted": 1,
+          "anchor": 39,
+          "always": 40,
+          "pairs": 96,
+          "plain_edits": 6,
+          "plain": 46,
+          "plain_first": 3,
+          "plain_second": 4,
+          "receipts_edits": 3,
+          "receipts": 45,
+          "receipts_first": 2,
+          "receipts_second": 4,
+          "permuted_edits": 4,
+          "permuted": 45,
+          "permuted_first": 3,
+          "permuted_second": 3
+        }
+      }
+    },
+    "1": {
+      "total": {
+        "positions": 32,
+        "receipt_vs_plain": 4,
+        "receipt_vs_permuted": 5,
+        "anchor": 59,
+        "always": 66,
+        "pairs": 192,
+        "plain_edits": 12,
+        "plain": 66,
+        "plain_first": 5,
+        "plain_second": 2,
+        "receipts_edits": 10,
+        "receipts": 68,
+        "receipts_first": 5,
+        "receipts_second": 4,
+        "permuted_edits": 9,
+        "permuted": 67,
+        "permuted_first": 5,
+        "permuted_second": 3
+      },
+      "by_stage": {
+        "receipt": {
+          "positions": 16,
+          "receipt_vs_plain": 2,
+          "receipt_vs_permuted": 5,
+          "anchor": 29,
+          "always": 35,
+          "pairs": 96,
+          "plain_edits": 6,
+          "plain": 33,
+          "plain_first": 3,
+          "plain_second": 1,
+          "receipts_edits": 6,
+          "receipts": 34,
+          "receipts_first": 3,
+          "receipts_second": 2,
+          "permuted_edits": 5,
+          "permuted": 33,
+          "permuted_first": 3,
+          "permuted_second": 1
+        },
+        "quiet": {
+          "positions": 16,
+          "receipt_vs_plain": 2,
+          "receipt_vs_permuted": 0,
+          "anchor": 30,
+          "always": 31,
+          "pairs": 96,
+          "plain_edits": 6,
+          "plain": 33,
+          "plain_first": 2,
+          "plain_second": 1,
+          "receipts_edits": 4,
+          "receipts": 34,
+          "receipts_first": 2,
+          "receipts_second": 2,
+          "permuted_edits": 4,
+          "permuted": 34,
+          "permuted_first": 2,
+          "permuted_second": 2
+        }
+      }
+    }
+  },
+  "hold": {
+    "0": {
+      "total": {
+        "positions": 24,
+        "receipt_vs_plain": 6,
+        "receipt_vs_permuted": 10,
+        "anchor": 87,
+        "always": 69,
+        "pairs": 192,
+        "plain_edits": 6,
+        "plain": 82,
+        "plain_first": -2,
+        "plain_second": -3,
+        "receipts_edits": 8,
+        "receipts": 81,
+        "receipts_first": -5,
+        "receipts_second": -1,
+        "permuted_edits": 8,
+        "permuted": 79,
+        "permuted_first": -3,
+        "permuted_second": -5
+      },
+      "by_stage": {
+        "receipt": {
+          "positions": 12,
+          "receipt_vs_plain": 5,
+          "receipt_vs_permuted": 8,
+          "anchor": 52,
+          "always": 44,
+          "pairs": 96,
+          "plain_edits": 4,
+          "plain": 47,
+          "plain_first": -2,
+          "plain_second": -3,
+          "receipts_edits": 5,
+          "receipts": 47,
+          "receipts_first": -5,
+          "receipts_second": 0,
+          "permuted_edits": 3,
+          "permuted": 48,
+          "permuted_first": -1,
+          "permuted_second": -3
+        },
+        "quiet": {
+          "positions": 12,
+          "receipt_vs_plain": 1,
+          "receipt_vs_permuted": 2,
+          "anchor": 35,
+          "always": 25,
+          "pairs": 96,
+          "plain_edits": 2,
+          "plain": 35,
+          "plain_first": 0,
+          "plain_second": 0,
+          "receipts_edits": 3,
+          "receipts": 34,
+          "receipts_first": 0,
+          "receipts_second": -1,
+          "permuted_edits": 5,
+          "permuted": 31,
+          "permuted_first": -2,
+          "permuted_second": -2
+        }
+      }
+    },
+    "1": {
+      "total": {
+        "positions": 24,
+        "receipt_vs_plain": 7,
+        "receipt_vs_permuted": 6,
+        "anchor": 73,
+        "always": 68,
+        "pairs": 192,
+        "plain_edits": 8,
+        "plain": 71,
+        "plain_first": -3,
+        "plain_second": 1,
+        "receipts_edits": 13,
+        "receipts": 70,
+        "receipts_first": -3,
+        "receipts_second": 0,
+        "permuted_edits": 11,
+        "permuted": 69,
+        "permuted_first": -3,
+        "permuted_second": -1
+      },
+      "by_stage": {
+        "receipt": {
+          "positions": 12,
+          "receipt_vs_plain": 5,
+          "receipt_vs_permuted": 6,
+          "anchor": 31,
+          "always": 35,
+          "pairs": 96,
+          "plain_edits": 5,
+          "plain": 32,
+          "plain_first": -1,
+          "plain_second": 2,
+          "receipts_edits": 8,
+          "receipts": 34,
+          "receipts_first": 0,
+          "receipts_second": 3,
+          "permuted_edits": 6,
+          "permuted": 33,
+          "permuted_first": 0,
+          "permuted_second": 2
+        },
+        "quiet": {
+          "positions": 12,
+          "receipt_vs_plain": 2,
+          "receipt_vs_permuted": 0,
+          "anchor": 42,
+          "always": 33,
+          "pairs": 96,
+          "plain_edits": 3,
+          "plain": 39,
+          "plain_first": -2,
+          "plain_second": -1,
+          "receipts_edits": 5,
+          "receipts": 36,
+          "receipts_first": -3,
+          "receipts_second": -3,
+          "permuted_edits": 5,
+          "permuted": 36,
+          "permuted_first": -3,
+          "permuted_second": -3
+        }
+      }
+    }
+  },
+  "decision": "Completed exchange features did not clear paired gate"
+}
