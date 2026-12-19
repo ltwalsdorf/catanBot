@@ -1,0 +1,160 @@
+{
+  "seed": 40747000,
+  "boards": 72,
+  "tapes": {
+    "fit": 4,
+    "hold": 6
+  },
+  "gate": {
+    "fit": {
+      "0": {
+        "positions": 164,
+        "selected": 22,
+        "boards": 22
+      },
+      "1": {
+        "positions": 163,
+        "selected": 22,
+        "boards": 22
+      }
+    },
+    "hold": {
+      "0": {
+        "positions": 166,
+        "selected": 18,
+        "boards": 18
+      },
+      "1": {
+        "positions": 174,
+        "selected": 18,
+        "boards": 18
+      }
+    }
+  },
+  "hashes": {
+    "fit.census": "a40d040c7f6d8fcb0551c68592808797b41a94c8c6fb163fa4102f457ae97f6f",
+    "fit": "cf6a5f9a0c2f11566bd91a224f541960e49c6a5699928a8e5377184cecbddaad",
+    "hold.census": "dd855633ebf6439c36f39fed3c4596af8d841f6c92e21a55cdbf0706c274e6c0",
+    "hold": "225fdcbe6ce63d25cf785673c99d74f04dadf387ef5de6ec284dd73f9d6fe826"
+  },
+  "passed": false,
+  "base": "61630e47caf3159a49d7bcfc86c7a74d9fb2e02b",
+  "pins": {
+    "champion": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "job": "67e2e0b68862daaf58f6c49f5a23f2def10e72cc8c94f7ccd68ecbdf5503972e",
+    "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54"
+  },
+  "model_sha256": "a798237ad25170a9a8197ec0413bceb4e5c051d37da835f83c7ede65b15acb45",
+  "hold": {
+    "0": {
+      "wins": {
+        "n": 108,
+        "anchor": 58,
+        "runner_up": 47,
+        "terminal": 55,
+        "project": 55
+      },
+      "edits": {
+        "anchor": 0,
+        "runner_up": 18,
+        "terminal": 8,
+        "project": 5,
+        "different": 5
+      },
+      "splits": [
+        {
+          "n": 54,
+          "anchor": 27,
+          "runner_up": 27,
+          "terminal": 27,
+          "project": 26
+        },
+        {
+          "n": 54,
+          "anchor": 31,
+          "runner_up": 20,
+          "terminal": 28,
+          "project": 29
+        }
+      ],
+      "picked": {
+        "bank": 14,
+        "buy": 4
+      },
+      "menu_mse": {
+        "terminal": 0.03875174367702919,
+        "project": 0.037635108891735686
+      },
+      "realized": {
+        "anchor:0": 35,
+        "runner_up:0": 42,
+        "terminal:0": 50,
+        "project:0": 46,
+        "anchor:2": 61,
+        "runner_up:2": 45,
+        "terminal:2": 44,
+        "project:2": 53,
+        "anchor:1": 12,
+        "runner_up:1": 21,
+        "terminal:1": 14,
+        "project:1": 9
+      }
+    },
+    "1": {
+      "wins": {
+        "n": 108,
+        "anchor": 49,
+        "runner_up": 48,
+        "terminal": 47,
+        "project": 48
+      },
+      "edits": {
+        "anchor": 0,
+        "runner_up": 18,
+        "terminal": 10,
+        "project": 9,
+        "different": 1
+      },
+      "splits": [
+        {
+          "n": 54,
+          "anchor": 26,
+          "runner_up": 28,
+          "terminal": 27,
+          "project": 26
+        },
+        {
+          "n": 54,
+          "anchor": 23,
+          "runner_up": 20,
+          "terminal": 20,
+          "project": 22
+        }
+      ],
+      "picked": {
+        "bank": 15,
+        "buy": 1,
+        "end": 2
+      },
+      "menu_mse": {
+        "terminal": 0.04065861064734719,
+        "project": 0.03969992653630368
+      },
+      "realized": {
+        "anchor:1": 30,
+        "runner_up:2": 37,
+        "terminal:2": 47,
+        "project:2": 47,
+        "runner_up:0": 46,
+        "terminal:0": 47,
+        "project:0": 47,
+        "anchor:0": 37,
+        "runner_up:1": 25,
+        "terminal:1": 14,
+        "project:1": 14,
+        "anchor:2": 41
+      }
+    }
+  }
+}
