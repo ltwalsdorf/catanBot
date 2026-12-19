@@ -1,0 +1,156 @@
+{
+  "seed": 43247000,
+  "boards": 96,
+  "tapes": {
+    "fit": 4,
+    "hold": 6
+  },
+  "cap": {
+    "fit": 24,
+    "hold": 20
+  },
+  "files": {
+    "fit_census": "09cc0a96908a06f3b8ef309e4332c717df799b5ac85ecfa974d1c351561ff5af",
+    "fit_labels": "b872a19ca42cd7a3e4f2504604ac5a67c33d16634b5f9fdfdd695cfe4f73bc7b",
+    "model": "6a6e3fb819a8232d80f760c808aa1fc4854ad4ef8f9cecc36dc6eec83378bd55",
+    "hold_census": "83eb421f4ce8c7d951a04465258f786ed662f38c05b3d204fd624521cae34d2b",
+    "hold_labels": "24b700af202dc6af99dd2884ac8912fd175f72d7401a9218b9418b882a1cdbf3"
+  },
+  "counts": {
+    "fit": {
+      "0": {
+        "exchange": {
+          "games": 275,
+          "boards": 96
+        },
+        "build": {
+          "games": 83,
+          "boards": 59
+        }
+      },
+      "1": {
+        "exchange": {
+          "games": 274,
+          "boards": 95
+        },
+        "build": {
+          "games": 87,
+          "boards": 61
+        }
+      }
+    },
+    "hold": {
+      "0": {
+        "exchange": {
+          "games": 267,
+          "boards": 95
+        },
+        "build": {
+          "games": 73,
+          "boards": 52
+        }
+      },
+      "1": {
+        "exchange": {
+          "games": 269,
+          "boards": 96
+        },
+        "build": {
+          "games": 72,
+          "boards": 49
+        }
+      }
+    }
+  },
+  "gate": false,
+  "arms": [
+    "anchor",
+    "top",
+    "runner",
+    "diverse"
+  ],
+  "base": "9cf3d8fa374303d8a9dcb25e5e5c06e9f4a38daa",
+  "pins": {
+    "champion": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "job": "dc1628bbe902d2d14e20f1f378d15eab62a64246af0bab7cbb74086c7cb769e1"
+  },
+  "fit": {
+    "0": {
+      "positions": 24,
+      "pairs": 96,
+      "different": 9,
+      "uses_diverse_slot": 5,
+      "anchor": 41,
+      "top": 37,
+      "runner": 38,
+      "diverse": 43,
+      "score_edits": 3,
+      "score": 42,
+      "score_first": 0,
+      "score_second": 1,
+      "diversity_edits": 8,
+      "diversity": 46,
+      "diversity_first": 4,
+      "diversity_second": 1
+    },
+    "1": {
+      "positions": 24,
+      "pairs": 96,
+      "different": 4,
+      "uses_diverse_slot": 2,
+      "anchor": 39,
+      "top": 40,
+      "runner": 32,
+      "diverse": 27,
+      "score_edits": 4,
+      "score": 40,
+      "score_first": 2,
+      "score_second": -1,
+      "diversity_edits": 4,
+      "diversity": 40,
+      "diversity_first": 0,
+      "diversity_second": 1
+    }
+  },
+  "hold": {
+    "0": {
+      "positions": 20,
+      "pairs": 120,
+      "different": 3,
+      "uses_diverse_slot": 1,
+      "anchor": 47,
+      "top": 48,
+      "runner": 43,
+      "diverse": 44,
+      "score_edits": 3,
+      "score": 44,
+      "score_first": -1,
+      "score_second": -2,
+      "diversity_edits": 3,
+      "diversity": 45,
+      "diversity_first": -1,
+      "diversity_second": -1
+    },
+    "1": {
+      "positions": 20,
+      "pairs": 120,
+      "different": 2,
+      "uses_diverse_slot": 0,
+      "anchor": 42,
+      "top": 42,
+      "runner": 33,
+      "diverse": 36,
+      "score_edits": 4,
+      "score": 44,
+      "score_first": 1,
+      "score_second": 1,
+      "diversity_edits": 4,
+      "diversity": 45,
+      "diversity_first": 1,
+      "diversity_second": 2
+    }
+  },
+  "decision": "No robust learned shortlist gain"
+}
