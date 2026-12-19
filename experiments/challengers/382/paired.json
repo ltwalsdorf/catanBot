@@ -1,0 +1,137 @@
+{
+  "seed": 40147000,
+  "boards": 72,
+  "tapes": {
+    "fit": 4,
+    "hold": 6
+  },
+  "gate": {
+    "fit": {
+      "0": {
+        "positions": 65,
+        "selected": 22,
+        "boards": 22
+      },
+      "1": {
+        "positions": 68,
+        "selected": 22,
+        "boards": 22
+      }
+    },
+    "hold": {
+      "0": {
+        "positions": 57,
+        "selected": 18,
+        "boards": 18
+      },
+      "1": {
+        "positions": 80,
+        "selected": 18,
+        "boards": 18
+      }
+    }
+  },
+  "hashes": {
+    "fit.census": "bda97a613bd98cee89c8da6a7c0b0f76ba92ac4a661ceae70c2c3ed8e7cbfc32",
+    "fit": "6e0a9cf3f41759c15eeeca3ba25560e0c5550a55152f7a0da1a6eb00d35a50be",
+    "hold.census": "80b4bcc02b8615b506768d958b04f86f691ca75aa15f88c8143479b918463d6f",
+    "hold": "4e17211bcc846a85ccd2c18385cc71fb5dd47ecefa0dcedcc1763f4bba3f2518"
+  },
+  "passed": false,
+  "base": "89aa678f682ac7f6856dc398c0edbed69334393c",
+  "pins": {
+    "champion": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "job": "8269c067fa810b3464b483c18704e8c4f411f82ca7c624be6be3f41e1149c2c0",
+    "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54"
+  },
+  "model_sha256": "472967450211f2945667cef861c7f85382aa35a3ae27fc3cc78259f295ac291b",
+  "hold": {
+    "0": {
+      "wins": {
+        "n": 108,
+        "anchor": 36,
+        "alternate": 37,
+        "direct": 36,
+        "forecast": 36
+      },
+      "edits": {
+        "anchor": 0,
+        "alternate": 18,
+        "direct": 0,
+        "forecast": 0,
+        "different": 0
+      },
+      "splits": [
+        {
+          "n": 54,
+          "anchor": 17,
+          "alternate": 17,
+          "direct": 17,
+          "forecast": 17
+        },
+        {
+          "n": 54,
+          "anchor": 19,
+          "alternate": 20,
+          "direct": 19,
+          "forecast": 19
+        }
+      ],
+      "next_main": {
+        "n": 96,
+        "anchor_goal_count": 57,
+        "anchor_point_count": 4,
+        "alternate_goal_count": 54,
+        "alternate_point_count": 4,
+        "direct_goal_count": 57,
+        "direct_point_count": 4,
+        "forecast_goal_count": 57,
+        "forecast_point_count": 4
+      }
+    },
+    "1": {
+      "wins": {
+        "n": 108,
+        "anchor": 38,
+        "alternate": 36,
+        "direct": 37,
+        "forecast": 37
+      },
+      "edits": {
+        "anchor": 0,
+        "alternate": 18,
+        "direct": 5,
+        "forecast": 3,
+        "different": 2
+      },
+      "splits": [
+        {
+          "n": 54,
+          "anchor": 18,
+          "alternate": 17,
+          "direct": 18,
+          "forecast": 18
+        },
+        {
+          "n": 54,
+          "anchor": 20,
+          "alternate": 19,
+          "direct": 19,
+          "forecast": 19
+        }
+      ],
+      "next_main": {
+        "n": 103,
+        "anchor_goal_count": 52,
+        "anchor_point_count": 13,
+        "alternate_goal_count": 36,
+        "alternate_point_count": 5,
+        "direct_goal_count": 53,
+        "direct_point_count": 12,
+        "forecast_goal_count": 53,
+        "forecast_point_count": 12
+      }
+    }
+  }
+}
