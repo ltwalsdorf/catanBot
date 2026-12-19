@@ -1,0 +1,89 @@
+{
+  "meta": {
+    "seed": 39847000,
+    "boards": 72,
+    "shift": 2000,
+    "tapes": {
+      "fit": 4,
+      "hold": 6
+    },
+    "margin": 0.035,
+    "champion_sha256": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph_sha256": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "teacher_sha256": "1e0844bfed5568fd444b9f3dbd3ab07636f748bf4e95538d2d86e722f8e03a6d",
+    "source_sha256": "94664018a92d1cc2da9adb7f70f0b275e747a32a4465e03be0cd11b54908f689",
+    "simulator_sha256": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "revision": "6a2ad84622c9baa42d3b38a77b8f944c35bcd4b6"
+  },
+  "gate": {
+    "fit": {
+      "0:both": {
+        "positions": 9,
+        "selected": 9,
+        "boards": 8
+      },
+      "0:predecessor": {
+        "positions": 38,
+        "selected": 14,
+        "boards": 14
+      },
+      "0:frozen": {
+        "positions": 55,
+        "selected": 14,
+        "boards": 14
+      },
+      "1:both": {
+        "positions": 6,
+        "selected": 6,
+        "boards": 6
+      },
+      "1:predecessor": {
+        "positions": 29,
+        "selected": 14,
+        "boards": 14
+      },
+      "1:frozen": {
+        "positions": 43,
+        "selected": 14,
+        "boards": 14
+      }
+    },
+    "hold": {
+      "0:both": {
+        "positions": 6,
+        "selected": 6,
+        "boards": 6
+      },
+      "0:predecessor": {
+        "positions": 40,
+        "selected": 12,
+        "boards": 12
+      },
+      "0:frozen": {
+        "positions": 46,
+        "selected": 12,
+        "boards": 12
+      },
+      "1:both": {
+        "positions": 6,
+        "selected": 6,
+        "boards": 6
+      },
+      "1:predecessor": {
+        "positions": 37,
+        "selected": 12,
+        "boards": 12
+      },
+      "1:frozen": {
+        "positions": 40,
+        "selected": 12,
+        "boards": 12
+      }
+    }
+  },
+  "hashes": {
+    "fit.census": "f8462cb4fc4090cb3557ce7bd1988bd65f5a6278f81f26044c5e3dd7b749e345",
+    "hold.census": "34cf88f755950d21288af8296b4acf64c2546d29c30eb412a5f49013d39faf76"
+  },
+  "diagnostic_pass": false
+}
