@@ -1,0 +1,167 @@
+{
+  "seed": 40247000,
+  "boards": 72,
+  "tapes": {
+    "fit": 4,
+    "hold": 6
+  },
+  "gate": {
+    "fit": {
+      "0": {
+        "positions": 287,
+        "selected": 22,
+        "boards": 22
+      },
+      "1": {
+        "positions": 285,
+        "selected": 22,
+        "boards": 22
+      }
+    },
+    "hold": {
+      "0": {
+        "positions": 286,
+        "selected": 18,
+        "boards": 18
+      },
+      "1": {
+        "positions": 286,
+        "selected": 18,
+        "boards": 18
+      }
+    }
+  },
+  "hashes": {
+    "fit.census": "ec0136b9e16f0201cc437807b0f990c37947fa19b2c353e10822fcb0c27f82ea",
+    "fit": "08e5813b941aa380162017d68b8177844387640d9489830a41fde90e6609f2eb",
+    "hold.census": "f034fa098064fdab580e0c6c1484db3c96a625edb6a497e62146612339c834ef",
+    "hold": "1a0f213b62f2038f5f01021b365fa97c3f3048b703e5818cdcdf5b57cb11764b"
+  },
+  "passed": false,
+  "base": "02fdceb6c91bd696e015fc17238e549fcdd415ee",
+  "pins": {
+    "champion": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "job": "95a24d75af7fd5076044768f6c9e35a4cc34ce49dbecbdf2adb61609460577ff",
+    "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54"
+  },
+  "model_sha256": "c7fe8fd8a0ae9e12654a82f572e62363800a1c51662d306d624b98f1e09ca0b0",
+  "hold": {
+    "0": {
+      "wins": {
+        "n": 108,
+        "anchor": 38,
+        "alternate": 47,
+        "sorted": 42,
+        "order": 40
+      },
+      "edits": {
+        "anchor": 0,
+        "alternate": 18,
+        "sorted": 6,
+        "order": 2,
+        "different": 6
+      },
+      "splits": [
+        {
+          "n": 54,
+          "anchor": 16,
+          "alternate": 21,
+          "sorted": 20,
+          "order": 17
+        },
+        {
+          "n": 54,
+          "anchor": 22,
+          "alternate": 26,
+          "sorted": 22,
+          "order": 23
+        }
+      ],
+      "first_lap": {
+        "anchor_points_1": 31,
+        "anchor_finishes_1": 0,
+        "anchor_points_2": 30,
+        "anchor_finishes_2": 0,
+        "anchor_points_3": 43,
+        "anchor_finishes_3": 0,
+        "alternate_points_1": 28,
+        "alternate_finishes_1": 0,
+        "alternate_points_2": 36,
+        "alternate_finishes_2": 0,
+        "alternate_points_3": 42,
+        "alternate_finishes_3": 0,
+        "sorted_points_1": 30,
+        "sorted_finishes_1": 0,
+        "sorted_points_2": 34,
+        "sorted_finishes_2": 0,
+        "sorted_points_3": 42,
+        "sorted_finishes_3": 0,
+        "order_points_1": 31,
+        "order_finishes_1": 0,
+        "order_points_2": 32,
+        "order_finishes_2": 0,
+        "order_points_3": 43,
+        "order_finishes_3": 0
+      }
+    },
+    "1": {
+      "wins": {
+        "n": 108,
+        "anchor": 38,
+        "alternate": 33,
+        "sorted": 36,
+        "order": 40
+      },
+      "edits": {
+        "anchor": 0,
+        "alternate": 18,
+        "sorted": 10,
+        "order": 7,
+        "different": 5
+      },
+      "splits": [
+        {
+          "n": 54,
+          "anchor": 19,
+          "alternate": 17,
+          "sorted": 17,
+          "order": 19
+        },
+        {
+          "n": 54,
+          "anchor": 19,
+          "alternate": 16,
+          "sorted": 19,
+          "order": 21
+        }
+      ],
+      "first_lap": {
+        "anchor_points_1": 21,
+        "anchor_finishes_1": 0,
+        "anchor_points_2": 17,
+        "anchor_finishes_2": 0,
+        "anchor_points_3": 44,
+        "anchor_finishes_3": 0,
+        "alternate_points_1": 20,
+        "alternate_finishes_1": 0,
+        "alternate_points_2": 15,
+        "alternate_finishes_2": 0,
+        "alternate_points_3": 28,
+        "alternate_finishes_3": 0,
+        "sorted_points_1": 20,
+        "sorted_finishes_1": 0,
+        "sorted_points_2": 15,
+        "sorted_finishes_2": 0,
+        "sorted_points_3": 37,
+        "sorted_finishes_3": 0,
+        "order_points_1": 21,
+        "order_finishes_1": 0,
+        "order_points_2": 14,
+        "order_finishes_2": 0,
+        "order_points_3": 38,
+        "order_finishes_3": 0
+      }
+    }
+  }
+}
