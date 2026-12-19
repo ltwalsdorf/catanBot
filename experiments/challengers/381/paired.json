@@ -1,0 +1,115 @@
+{
+  "seed": 40047000,
+  "boards": 72,
+  "tapes": {
+    "fit": 4,
+    "hold": 6
+  },
+  "gate": {
+    "fit": {
+      "0": {
+        "positions": 236,
+        "selected": 22,
+        "boards": 22
+      },
+      "1": {
+        "positions": 229,
+        "selected": 22,
+        "boards": 22
+      }
+    },
+    "hold": {
+      "0": {
+        "positions": 232,
+        "selected": 18,
+        "boards": 18
+      },
+      "1": {
+        "positions": 236,
+        "selected": 18,
+        "boards": 18
+      }
+    }
+  },
+  "hashes": {
+    "fit.census": "5a196d83d69dcf33c31e051b14f954939215ce24c8bd2241ae6eb77a40e999f2",
+    "fit": "42aa8e72fa86590cfc34353a8c0d5ad58c2c7df63d1925179e1104162fbac163",
+    "hold.census": "610ed8350bd4278d79eac3f8ea3ae8621143d15ac14229022be0fad4d45e16fa",
+    "hold": "78eabeddda8dfb0a0691abd5b3d6af850f13eeadc10a5f2ae5bafa79f058d8c6"
+  },
+  "passed": false,
+  "base": "10b4c007d5d9899c2d8085091dad7d15cecf6231",
+  "pins": {
+    "champion": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "job": "30985f4bd6dc643191679ef3498476d1e58ca26858b1394f536b86c8a39b65d0",
+    "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54"
+  },
+  "model_sha256": "11603a62d71300c47cdb644caa5a202501e255a3ab42559a8453db14c86f0ad5",
+  "hold": {
+    "0": {
+      "wins": {
+        "n": 108,
+        "anchor": 50,
+        "alternate": 51,
+        "direct": 53,
+        "catchment": 54
+      },
+      "edits": {
+        "anchor": 0,
+        "alternate": 18,
+        "direct": 4,
+        "catchment": 4,
+        "different": 2
+      },
+      "splits": [
+        {
+          "n": 54,
+          "anchor": 26,
+          "alternate": 25,
+          "direct": 28,
+          "catchment": 28
+        },
+        {
+          "n": 54,
+          "anchor": 24,
+          "alternate": 26,
+          "direct": 25,
+          "catchment": 26
+        }
+      ]
+    },
+    "1": {
+      "wins": {
+        "n": 108,
+        "anchor": 31,
+        "alternate": 33,
+        "direct": 32,
+        "catchment": 33
+      },
+      "edits": {
+        "anchor": 0,
+        "alternate": 18,
+        "direct": 4,
+        "catchment": 4,
+        "different": 2
+      },
+      "splits": [
+        {
+          "n": 54,
+          "anchor": 14,
+          "alternate": 16,
+          "direct": 14,
+          "catchment": 13
+        },
+        {
+          "n": 54,
+          "anchor": 17,
+          "alternate": 17,
+          "direct": 18,
+          "catchment": 20
+        }
+      ]
+    }
+  }
+}
