@@ -1,0 +1,50 @@
+{
+  "base": "1021052abb66e94a72709ae1d4abe8e2a966609e",
+  "boards": 60,
+  "seed": 45647000,
+  "quota": {
+    "fit": 8,
+    "hold": 6
+  },
+  "tapes": {
+    "fit": 8,
+    "hold": 12
+  },
+  "files": {
+    "fit_census": "49bff22b43155b03fdf331e8dfd0bf72da03e1024c10410ed80ca27e99127668"
+  },
+  "coverage": {
+    "fit": {
+      "0": {
+        "investment": {
+          "games": 6,
+          "boards": 4
+        },
+        "liquidity": {
+          "games": 126,
+          "boards": 57
+        }
+      },
+      "1": {
+        "investment": {
+          "games": 2,
+          "boards": 2
+        },
+        "liquidity": {
+          "games": 135,
+          "boards": 57
+        }
+      }
+    }
+  },
+  "pins": {
+    "champion": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "proposal": "4a9043d7df77da3bdcde16c07a76059334a86bc54c4bca7540437722d5eb8f0f",
+    "framework": "2f769b98c1dac1facade2b6566922bef8d9fc7281583613365499560a278585e",
+    "job": "875a406358be43780160f1541c50268848d115ac61e6b536e8550b79e0dc21b8"
+  },
+  "gate": false,
+  "decision": "fit: insufficient independent opportunities"
+}
