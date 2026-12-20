@@ -1,0 +1,273 @@
+{
+  "base": "3582584ef622a486b2ef0d0fc9673a4d256a6d77",
+  "boards": 72,
+  "seed": 45747000,
+  "quota": {
+    "fit": 24,
+    "hold": 18
+  },
+  "tapes": {
+    "fit": 8,
+    "hold": 12
+  },
+  "files": {
+    "fit_census": "da73b11056b69bb84e3e6c029009d69a0d8cb1d9dc705afc83caa682e6ccdffe",
+    "fit_labels": "72910a62cb64e8acd2ee25395ec9eebc7664c6451afc92e76be096b3e8b85e9e",
+    "model": "ba466a776d628e6d4038a04848c8315d2d6960bce58c2a5e8690b5d1d6d7b193",
+    "hold_census": "daf0a18866dc1e1773c4775ae52f85185ac12eecd8e4745965395a1e5093ebe2",
+    "hold_labels": "801b2e764302c113dd264c8fce864bdcd74227fc2701bcb0f320b0d7d90b4bcd"
+  },
+  "coverage": {
+    "fit": {
+      "0": {
+        "liquidity": {
+          "games": 145,
+          "boards": 66
+        }
+      },
+      "1": {
+        "liquidity": {
+          "games": 147,
+          "boards": 65
+        }
+      }
+    },
+    "hold": {
+      "0": {
+        "liquidity": {
+          "games": 154,
+          "boards": 68
+        }
+      },
+      "1": {
+        "liquidity": {
+          "games": 166,
+          "boards": 69
+        }
+      }
+    }
+  },
+  "pins": {
+    "champion": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "proposal": "4a9043d7df77da3bdcde16c07a76059334a86bc54c4bca7540437722d5eb8f0f",
+    "framework": "2f769b98c1dac1facade2b6566922bef8d9fc7281583613365499560a278585e",
+    "receipt": "875a406358be43780160f1541c50268848d115ac61e6b536e8550b79e0dc21b8",
+    "job": "53df93798be8809ed8c619f816683f10eb53f073b1cf4820c296637905fcc697"
+  },
+  "gate": false,
+  "fit": {
+    "0": {
+      "total": {
+        "different_budget_matched": 3,
+        "positions": 24,
+        "pairs": 192,
+        "score_edits": 4,
+        "funding_edits": 6,
+        "matched_edits": 6,
+        "anchor": 78,
+        "fixed_score": 83,
+        "fixed_funding": 80,
+        "score": 83,
+        "score_first": 3,
+        "funding": 86,
+        "funding_first": 3,
+        "matched": 83,
+        "matched_first": 2,
+        "score_second": 2,
+        "funding_second": 5,
+        "matched_second": 3,
+        "no_odds_edits": 3,
+        "no_odds_matched_edits": 6,
+        "no_odds": 83,
+        "no_odds_matched": 85
+      },
+      "cells": {
+        "liquidity": {
+          "different_budget_matched": 3,
+          "positions": 24,
+          "pairs": 192,
+          "score_edits": 4,
+          "funding_edits": 6,
+          "matched_edits": 6,
+          "anchor": 78,
+          "fixed_score": 83,
+          "fixed_funding": 80,
+          "score": 83,
+          "score_first": 3,
+          "funding": 86,
+          "funding_first": 3,
+          "matched": 83,
+          "matched_first": 2,
+          "score_second": 2,
+          "funding_second": 5,
+          "matched_second": 3,
+          "no_odds_edits": 3,
+          "no_odds_matched_edits": 6,
+          "no_odds": 83,
+          "no_odds_matched": 85
+        }
+      }
+    },
+    "1": {
+      "total": {
+        "different_budget_matched": 4,
+        "positions": 24,
+        "pairs": 192,
+        "score_edits": 0,
+        "funding_edits": 5,
+        "matched_edits": 5,
+        "anchor": 75,
+        "fixed_score": 65,
+        "fixed_funding": 68,
+        "score": 75,
+        "score_first": 0,
+        "funding": 80,
+        "funding_first": 2,
+        "matched": 76,
+        "matched_first": -1,
+        "score_second": 0,
+        "funding_second": 3,
+        "matched_second": 2,
+        "no_odds_edits": 3,
+        "no_odds_matched_edits": 5,
+        "no_odds": 78,
+        "no_odds_matched": 80
+      },
+      "cells": {
+        "liquidity": {
+          "different_budget_matched": 4,
+          "positions": 24,
+          "pairs": 192,
+          "score_edits": 0,
+          "funding_edits": 5,
+          "matched_edits": 5,
+          "anchor": 75,
+          "fixed_score": 65,
+          "fixed_funding": 68,
+          "score": 75,
+          "score_first": 0,
+          "funding": 80,
+          "funding_first": 2,
+          "matched": 76,
+          "matched_first": -1,
+          "score_second": 0,
+          "funding_second": 3,
+          "matched_second": 2,
+          "no_odds_edits": 3,
+          "no_odds_matched_edits": 5,
+          "no_odds": 78,
+          "no_odds_matched": 80
+        }
+      }
+    }
+  },
+  "hold": {
+    "0": {
+      "total": {
+        "different_budget_matched": 2,
+        "positions": 18,
+        "pairs": 216,
+        "score_edits": 4,
+        "funding_edits": 6,
+        "matched_edits": 6,
+        "anchor": 121,
+        "fixed_score": 112,
+        "fixed_funding": 105,
+        "score": 118,
+        "score_first": -4,
+        "funding": 114,
+        "funding_first": -4,
+        "matched": 119,
+        "matched_first": -3,
+        "score_second": 1,
+        "funding_second": -3,
+        "matched_second": 1,
+        "no_odds_edits": 4,
+        "no_odds_matched_edits": 6,
+        "no_odds": 116,
+        "no_odds_matched": 116
+      },
+      "cells": {
+        "liquidity": {
+          "different_budget_matched": 2,
+          "positions": 18,
+          "pairs": 216,
+          "score_edits": 4,
+          "funding_edits": 6,
+          "matched_edits": 6,
+          "anchor": 121,
+          "fixed_score": 112,
+          "fixed_funding": 105,
+          "score": 118,
+          "score_first": -4,
+          "funding": 114,
+          "funding_first": -4,
+          "matched": 119,
+          "matched_first": -3,
+          "score_second": 1,
+          "funding_second": -3,
+          "matched_second": 1,
+          "no_odds_edits": 4,
+          "no_odds_matched_edits": 6,
+          "no_odds": 116,
+          "no_odds_matched": 116
+        }
+      }
+    },
+    "1": {
+      "total": {
+        "different_budget_matched": 2,
+        "positions": 18,
+        "pairs": 216,
+        "score_edits": 3,
+        "funding_edits": 5,
+        "matched_edits": 5,
+        "anchor": 82,
+        "fixed_score": 88,
+        "fixed_funding": 89,
+        "score": 82,
+        "score_first": -2,
+        "funding": 89,
+        "funding_first": 3,
+        "matched": 81,
+        "matched_first": -2,
+        "score_second": 2,
+        "funding_second": 4,
+        "matched_second": 1,
+        "no_odds_edits": 4,
+        "no_odds_matched_edits": 5,
+        "no_odds": 86,
+        "no_odds_matched": 86
+      },
+      "cells": {
+        "liquidity": {
+          "different_budget_matched": 2,
+          "positions": 18,
+          "pairs": 216,
+          "score_edits": 3,
+          "funding_edits": 5,
+          "matched_edits": 5,
+          "anchor": 82,
+          "fixed_score": 88,
+          "fixed_funding": 89,
+          "score": 82,
+          "score_first": -2,
+          "funding": 89,
+          "funding_first": 3,
+          "matched": 81,
+          "matched_first": -2,
+          "score_second": 2,
+          "funding_second": 4,
+          "matched_second": 1,
+          "no_odds_edits": 4,
+          "no_odds_matched_edits": 5,
+          "no_odds": 86,
+          "no_odds_matched": 86
+        }
+      }
+    }
+  },
+  "decision": "No advancement from paired diagnostic"
+}
