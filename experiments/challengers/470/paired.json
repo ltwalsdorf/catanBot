@@ -1,0 +1,109 @@
+{
+  "seed": 48947000,
+  "pins": {
+    "champion": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "job": "2f769b98c1dac1facade2b6566922bef8d9fc7281583613365499560a278585e",
+    "proposal": "4a9043d7df77da3bdcde16c07a76059334a86bc54c4bca7540437722d5eb8f0f"
+  },
+  "base": "67554ba3b4ba863a1b86df4fc0dcc2fe5c30f2eb",
+  "job": "e5b913385cfd65310d47d845f3f993916be88ea304801ce3d305b0690e5d50c7",
+  "files": {
+    "fit_census": "44dc377eba7951e7cb337f6369ae2a96f4b35ae9062622e7be460d18711c4164",
+    "fit_labels": "b4047cc42f11443cc249b23b07913acd3beb842c405db78cc158be866d1ca2d6",
+    "model": "2865d0bc2bfea06815d6b6fc5d8c80b93248a2fd6adcfe81ecbad0f876b7e8fa",
+    "hold_census": "db004d977668cd8d06423d5684a312b86b0f513025018e631f4f081ad3c282c1",
+    "hold_labels": "a309f2530100fbc424967603f77ca871f54e8df41d561f8c588f597e27bbe555"
+  },
+  "coverage": {
+    "fit": {
+      "0": 60,
+      "1": 60
+    },
+    "hold": {
+      "0": 60,
+      "1": 60
+    }
+  },
+  "fit": {
+    "0": {
+      "menus": 12,
+      "tapes": 55,
+      "wins": {
+        "iid": 24,
+        "strata": 23,
+        "iid_matched": 23,
+        "natural": 18,
+        "alternate": 23
+      },
+      "edits": {
+        "iid": 9,
+        "strata": 8,
+        "iid_matched": 8,
+        "natural": 0,
+        "alternate": 12
+      },
+      "disagrees": 4
+    },
+    "1": {
+      "menus": 12,
+      "tapes": 53,
+      "wins": {
+        "iid": 11,
+        "strata": 8,
+        "iid_matched": 11,
+        "natural": 8,
+        "alternate": 10
+      },
+      "edits": {
+        "iid": 8,
+        "strata": 9,
+        "iid_matched": 9,
+        "natural": 0,
+        "alternate": 12
+      },
+      "disagrees": 6
+    }
+  },
+  "hold": {
+    "0": {
+      "menus": 12,
+      "tapes": 120,
+      "wins": {
+        "iid": 56,
+        "strata": 52,
+        "iid_matched": 55,
+        "natural": 53,
+        "alternate": 55
+      },
+      "edits": {
+        "iid": 9,
+        "strata": 6,
+        "iid_matched": 6,
+        "natural": 0,
+        "alternate": 12
+      },
+      "disagrees": 10
+    },
+    "1": {
+      "menus": 12,
+      "tapes": 120,
+      "wins": {
+        "iid": 49,
+        "strata": 51,
+        "iid_matched": 54,
+        "natural": 52,
+        "alternate": 48
+      },
+      "edits": {
+        "iid": 8,
+        "strata": 6,
+        "iid_matched": 6,
+        "natural": 0,
+        "alternate": 12
+      },
+      "disagrees": 8
+    }
+  }
+}
