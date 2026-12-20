@@ -1,0 +1,200 @@
+{
+  "seed": 47447000,
+  "boards": 60,
+  "quota": {
+    "fit": 8,
+    "hold": 6
+  },
+  "tapes": {
+    "fit": 6,
+    "hold": 8
+  },
+  "files": {
+    "fit_census": "b672cae504c3bab6693dac76e4efdc10a001ad67408254e92d7936913db4eb6d",
+    "fit_labels": "e2986c3b90cd1780d058be3c6958576d9cc3cb01b6d4016bc365393807ff9a4c",
+    "model": "a81b3bf75d59757e48b1549bd684d6b65d8d0b0aa4308be3c2c10f865a257654",
+    "hold_census": "05cc669a325fc6bc5bacf464849dcc953def32fea8355ca2e814dc776fdce23e",
+    "hold_labels": "81e4ad70b9a47ffc4ecb92b841e28a99cf85cb2b36d7071fdf178db7d78d3221"
+  },
+  "coverage": {
+    "fit": {
+      "0": {
+        "four-five": {
+          "menus": 234,
+          "boards": 56
+        },
+        "six-seven": {
+          "menus": 248,
+          "boards": 56
+        }
+      },
+      "1": {
+        "four-five": {
+          "menus": 220,
+          "boards": 59
+        },
+        "six-seven": {
+          "menus": 223,
+          "boards": 58
+        }
+      }
+    },
+    "hold": {
+      "0": {
+        "four-five": {
+          "menus": 194,
+          "boards": 58
+        },
+        "six-seven": {
+          "menus": 211,
+          "boards": 56
+        }
+      },
+      "1": {
+        "four-five": {
+          "menus": 205,
+          "boards": 58
+        },
+        "six-seven": {
+          "menus": 216,
+          "boards": 54
+        }
+      }
+    }
+  },
+  "gate": false,
+  "base": "fdf80c234b4dc355570d0d31a74b3f2d846b5a08",
+  "pins": {
+    "champion": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "proposal": "4a9043d7df77da3bdcde16c07a76059334a86bc54c4bca7540437722d5eb8f0f",
+    "framework": "2f769b98c1dac1facade2b6566922bef8d9fc7281583613365499560a278585e",
+    "job": "1fb94d86548fb28d18637d6261f856a78c265a0fe776953086a142f283b2bddd"
+  },
+  "fit": {
+    "0": {
+      "menus": 16,
+      "tapes": 96,
+      "different_from_matched": 2,
+      "different_alternative": 0,
+      "anchor_edits": 0,
+      "anchor": 36,
+      "anchor_first": 0,
+      "anchor_second": 0,
+      "top_edits": 16,
+      "top": 33,
+      "top_first": -2,
+      "top_second": -1,
+      "runner_edits": 16,
+      "runner": 35,
+      "runner_first": -3,
+      "runner_second": 2,
+      "anchored_edits": 7,
+      "anchored": 45,
+      "anchored_first": 4,
+      "anchored_second": 5,
+      "matched_edits": 6,
+      "matched": 45,
+      "matched_first": 4,
+      "matched_second": 5,
+      "pairwise_edits": 6,
+      "pairwise": 45,
+      "pairwise_first": 4,
+      "pairwise_second": 5
+    },
+    "1": {
+      "menus": 16,
+      "tapes": 96,
+      "different_from_matched": 3,
+      "different_alternative": 1,
+      "anchor_edits": 0,
+      "anchor": 51,
+      "anchor_first": 0,
+      "anchor_second": 0,
+      "top_edits": 16,
+      "top": 50,
+      "top_first": -2,
+      "top_second": 1,
+      "runner_edits": 16,
+      "runner": 47,
+      "runner_first": -4,
+      "runner_second": 0,
+      "anchored_edits": 4,
+      "anchored": 52,
+      "anchored_first": 1,
+      "anchored_second": 0,
+      "matched_edits": 4,
+      "matched": 52,
+      "matched_first": 1,
+      "matched_second": 0,
+      "pairwise_edits": 4,
+      "pairwise": 52,
+      "pairwise_first": 1,
+      "pairwise_second": 0
+    }
+  },
+  "hold": {
+    "0": {
+      "menus": 12,
+      "tapes": 96,
+      "different_from_matched": 2,
+      "different_alternative": 0,
+      "anchor_edits": 0,
+      "anchor": 54,
+      "anchor_first": 0,
+      "anchor_second": 0,
+      "top_edits": 12,
+      "top": 53,
+      "top_first": 3,
+      "top_second": -4,
+      "runner_edits": 12,
+      "runner": 49,
+      "runner_first": 2,
+      "runner_second": -7,
+      "anchored_edits": 8,
+      "anchored": 48,
+      "anchored_first": 0,
+      "anchored_second": -6,
+      "matched_edits": 5,
+      "matched": 51,
+      "matched_first": -1,
+      "matched_second": -2,
+      "pairwise_edits": 5,
+      "pairwise": 53,
+      "pairwise_first": 0,
+      "pairwise_second": -1
+    },
+    "1": {
+      "menus": 12,
+      "tapes": 96,
+      "different_from_matched": 2,
+      "different_alternative": 0,
+      "anchor_edits": 0,
+      "anchor": 40,
+      "anchor_first": 0,
+      "anchor_second": 0,
+      "top_edits": 12,
+      "top": 40,
+      "top_first": 0,
+      "top_second": 0,
+      "runner_edits": 12,
+      "runner": 36,
+      "runner_first": -1,
+      "runner_second": -3,
+      "anchored_edits": 4,
+      "anchored": 41,
+      "anchored_first": 1,
+      "anchored_second": 0,
+      "matched_edits": 3,
+      "matched": 40,
+      "matched_first": 0,
+      "matched_second": 0,
+      "pairwise_edits": 3,
+      "pairwise": 44,
+      "pairwise_first": 2,
+      "pairwise_second": 2
+    }
+  },
+  "decision": "No advancement"
+}
