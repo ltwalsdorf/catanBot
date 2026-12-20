@@ -1,0 +1,53 @@
+{
+  "seed": 45447000,
+  "boards": 72,
+  "tapes": {
+    "fit": 4,
+    "hold": 6
+  },
+  "cap": {
+    "fit": 24,
+    "hold": 18
+  },
+  "files": {
+    "fit_census": "cbac3dcc4438adf8c277632e8d107d22f240ea02ddb42b067f27250b85a67555"
+  },
+  "counts": {
+    "fit": {
+      "0": {
+        "graph": {
+          "games": 46,
+          "boards": 35
+        },
+        "frozen": {
+          "games": 8,
+          "boards": 8
+        }
+      },
+      "1": {
+        "graph": {
+          "games": 41,
+          "boards": 31
+        },
+        "frozen": {
+          "games": 9,
+          "boards": 9
+        }
+      }
+    }
+  },
+  "gate": false,
+  "arms": [
+    "anchor",
+    "score",
+    "donor"
+  ],
+  "base": "79a9da1ea474b2a4f31e27b1bb4f2be55100ff2e",
+  "pins": {
+    "champion": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "job": "4a9043d7df77da3bdcde16c07a76059334a86bc54c4bca7540437722d5eb8f0f"
+  },
+  "decision": "fit: insufficient independent boards for equal quotas"
+}
