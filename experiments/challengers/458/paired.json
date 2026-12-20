@@ -1,0 +1,188 @@
+{
+  "seed": 47747000,
+  "boards": 84,
+  "quota": {
+    "fit": 8,
+    "hold": 6
+  },
+  "tapes": {
+    "fit": 6,
+    "hold": 8
+  },
+  "files": {
+    "fit_census": "9cc61953c306e6bb45457e88a2180ddb242d1eb9bcd2135993c63519e9dc41bd",
+    "fit_labels": "61bf2f6b3ab3699bb16e8f4e2a930b5902e3998c8c3dd7ebfcf8f147b54919f3",
+    "model": "e973f8ddbcf5104710699bed0aa10b22c0f1ed8f52ffd5f40984ef515135547e",
+    "hold_census": "91d6fcc00d15b8a2c8579d1b75337056f98a103e9eda92a9ad060bc131e77c3d",
+    "hold_labels": "0f6f00d10e3d21df303663fcad76f0022a7420c27d5017a5e95fe79ebe7c2715"
+  },
+  "coverage": {
+    "fit": {
+      "0": {
+        "four-five": {
+          "menus": 158,
+          "boards": 75
+        },
+        "six-seven": {
+          "menus": 164,
+          "boards": 75
+        }
+      },
+      "1": {
+        "four-five": {
+          "menus": 158,
+          "boards": 78
+        },
+        "six-seven": {
+          "menus": 161,
+          "boards": 75
+        }
+      }
+    },
+    "hold": {
+      "0": {
+        "four-five": {
+          "menus": 169,
+          "boards": 82
+        },
+        "six-seven": {
+          "menus": 157,
+          "boards": 73
+        }
+      },
+      "1": {
+        "four-five": {
+          "menus": 173,
+          "boards": 82
+        },
+        "six-seven": {
+          "menus": 140,
+          "boards": 75
+        }
+      }
+    }
+  },
+  "gate": false,
+  "base": "dcd89e618aabb95e102ddf3e95e33d8751e82a25",
+  "pins": {
+    "champion": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "proposal": "4a9043d7df77da3bdcde16c07a76059334a86bc54c4bca7540437722d5eb8f0f",
+    "framework": "2f769b98c1dac1facade2b6566922bef8d9fc7281583613365499560a278585e",
+    "job": "16354efeb8f582def99903b29aa2d1981eebdf20f2f98dee3f9e59554915c662"
+  },
+  "fit": {
+    "0": {
+      "menus": 16,
+      "disagree": 2,
+      "spend>reserve": 9,
+      "tapes": 96,
+      "natural_edits": 0,
+      "natural": 35,
+      "natural_first": 0,
+      "natural_second": 0,
+      "alternate_edits": 16,
+      "alternate": 34,
+      "alternate_first": 0,
+      "alternate_second": -1,
+      "bare_edits": 0,
+      "bare": 35,
+      "bare_first": 0,
+      "bare_second": 0,
+      "matched_edits": 4,
+      "matched": 38,
+      "matched_first": 2,
+      "matched_second": 1,
+      "receipt_edits": 4,
+      "receipt": 39,
+      "receipt_first": 3,
+      "receipt_second": 1,
+      "reserve>spend": 7
+    },
+    "1": {
+      "menus": 16,
+      "disagree": 4,
+      "spend>reserve": 9,
+      "tapes": 96,
+      "natural_edits": 0,
+      "natural": 42,
+      "natural_first": 0,
+      "natural_second": 0,
+      "alternate_edits": 16,
+      "alternate": 36,
+      "alternate_first": -4,
+      "alternate_second": -2,
+      "bare_edits": 0,
+      "bare": 42,
+      "bare_first": 0,
+      "bare_second": 0,
+      "matched_edits": 2,
+      "matched": 42,
+      "matched_first": 0,
+      "matched_second": 0,
+      "receipt_edits": 2,
+      "receipt": 45,
+      "receipt_first": 1,
+      "receipt_second": 2,
+      "reserve>spend": 7
+    }
+  },
+  "hold": {
+    "0": {
+      "menus": 12,
+      "disagree": 6,
+      "spend>reserve": 9,
+      "tapes": 96,
+      "natural_edits": 0,
+      "natural": 33,
+      "natural_first": 0,
+      "natural_second": 0,
+      "alternate_edits": 12,
+      "alternate": 36,
+      "alternate_first": -1,
+      "alternate_second": 4,
+      "bare_edits": 0,
+      "bare": 33,
+      "bare_first": 0,
+      "bare_second": 0,
+      "matched_edits": 4,
+      "matched": 32,
+      "matched_first": -3,
+      "matched_second": 2,
+      "receipt_edits": 4,
+      "receipt": 30,
+      "receipt_first": -4,
+      "receipt_second": 1,
+      "reserve>spend": 3
+    },
+    "1": {
+      "menus": 12,
+      "disagree": 6,
+      "spend>reserve": 6,
+      "tapes": 96,
+      "natural_edits": 0,
+      "natural": 18,
+      "natural_first": 0,
+      "natural_second": 0,
+      "alternate_edits": 12,
+      "alternate": 14,
+      "alternate_first": -2,
+      "alternate_second": -2,
+      "bare_edits": 1,
+      "bare": 19,
+      "bare_first": 1,
+      "bare_second": 0,
+      "matched_edits": 5,
+      "matched": 18,
+      "matched_first": 0,
+      "matched_second": 0,
+      "receipt_edits": 5,
+      "receipt": 15,
+      "receipt_first": -1,
+      "receipt_second": -2,
+      "reserve>spend": 6
+    }
+  },
+  "decision": "No advancement from diagnostic"
+}
