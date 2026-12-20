@@ -1,0 +1,75 @@
+{
+  "seed": 48247000,
+  "base": "e799bb46de124ece884fd0ffd53859ce688adc5a",
+  "pins": {
+    "champion": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "proposal": "4a9043d7df77da3bdcde16c07a76059334a86bc54c4bca7540437722d5eb8f0f",
+    "framework": "2f769b98c1dac1facade2b6566922bef8d9fc7281583613365499560a278585e",
+    "job": "538cc77d15a85e6e6675077b6cca8c2c84b6167f1dd04849d7b33e9859ce2b92"
+  },
+  "job": "0981a26b5dfa8c164f7abfce94df40e407f94c989262d7bba85bfae9ac8f1faa",
+  "corpus_hash": "ada2faf32b59b47cc894902442c372392783f8402fca583f63c436a5a24eea05",
+  "history_menus": 176,
+  "files": {
+    "model": "29ab2de902d8472a7cecb2d1f8cc2014dcbf394ff9ffbd210770c02f0c7bf47c",
+    "census": "adbe10ce819c964fe81bae02b78537f20b807933b48cf6e74e17548dc8a485e3",
+    "labels": "9ce0ce35e9d28711b66975b3bbf0ac5641cbeae92259ebc6109adedb21074d22"
+  },
+  "validation": "conditional diagnostic; not a prospective win-rate comparison",
+  "coverage": {
+    "0": {
+      "four-five": {
+        "menus": 395,
+        "boards": 60
+      },
+      "six-seven": {
+        "menus": 320,
+        "boards": 60
+      }
+    },
+    "1": {
+      "four-five": {
+        "menus": 399,
+        "boards": 60
+      },
+      "six-seven": {
+        "menus": 335,
+        "boards": 60
+      }
+    }
+  },
+  "held": {
+    "0": {
+      "natural_edits": 0,
+      "natural": 50,
+      "alternate_edits": 12,
+      "alternate": 49,
+      "selected_edits": 1,
+      "selected": 49,
+      "fixed_edits": 1,
+      "fixed": 49,
+      "matched_edits": 1,
+      "matched": 49,
+      "different_from_matched": 0,
+      "tapes": 96,
+      "menus": 12
+    },
+    "1": {
+      "natural_edits": 0,
+      "natural": 21,
+      "alternate_edits": 12,
+      "alternate": 17,
+      "selected_edits": 2,
+      "selected": 18,
+      "fixed_edits": 3,
+      "fixed": 20,
+      "matched_edits": 2,
+      "matched": 20,
+      "different_from_matched": 2,
+      "tapes": 96,
+      "menus": 12
+    }
+  }
+}
