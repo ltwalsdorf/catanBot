@@ -1,0 +1,233 @@
+{
+  "seed": 47547000,
+  "boards": 48,
+  "quota": {
+    "fit": 8,
+    "hold": 6
+  },
+  "tapes": {
+    "fit": 6,
+    "hold": 8
+  },
+  "files": {
+    "fit_census": "52da014dcdd6765cbad34d21669229fd5bcac348a77cff69e54385b2d9d5ae4f",
+    "fit_labels": "61f1d21c979d4aea9fb77028f1878dcb49a9593a9e0fa2f683d4926504b9cfc6",
+    "model": "1946cfae8d391e5ec55527231f64f34dfabfc67dc012db52949be3c97aedc3a1",
+    "hold_census": "9e430a82d69acabe05d1e3859194fd45335fb0ba950a0fbd78aa7fb4d03f8b36",
+    "hold_labels": "5dcb540676eb748f737eefddbb9c5807c28f3ae4341a1a6f5fb38bed7e583b23"
+  },
+  "coverage": {
+    "fit": {
+      "0": {
+        "four-five": {
+          "menus": 140,
+          "boards": 39
+        },
+        "six-seven": {
+          "menus": 157,
+          "boards": 45
+        }
+      },
+      "1": {
+        "four-five": {
+          "menus": 173,
+          "boards": 47
+        },
+        "six-seven": {
+          "menus": 151,
+          "boards": 47
+        }
+      }
+    },
+    "hold": {
+      "0": {
+        "four-five": {
+          "menus": 161,
+          "boards": 44
+        },
+        "six-seven": {
+          "menus": 180,
+          "boards": 47
+        }
+      },
+      "1": {
+        "four-five": {
+          "menus": 159,
+          "boards": 47
+        },
+        "six-seven": {
+          "menus": 173,
+          "boards": 44
+        }
+      }
+    }
+  },
+  "gate": false,
+  "base": "c83ea9ef1fac4fed6d5fe714b2439d01a7fd3b48",
+  "pins": {
+    "champion": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "proposal": "4a9043d7df77da3bdcde16c07a76059334a86bc54c4bca7540437722d5eb8f0f",
+    "framework": "2f769b98c1dac1facade2b6566922bef8d9fc7281583613365499560a278585e",
+    "job": "cd2cc6e233414a6bd9b7877576066df8282dfac7195c51c6032bb1559fbc97c6",
+    "menu": "1fb94d86548fb28d18637d6261f856a78c265a0fe776953086a142f283b2bddd"
+  },
+  "fit": {
+    "0": {
+      "menus": 16,
+      "tapes": 96,
+      "different_vs_independent": 0,
+      "different_vs_bare": 0,
+      "anchor_edits": 0,
+      "anchor": 46,
+      "anchor_first": 0,
+      "anchor_second": 0,
+      "top_edits": 16,
+      "top": 36,
+      "top_first": -5,
+      "top_second": -5,
+      "runner_edits": 16,
+      "runner": 37,
+      "runner_first": -5,
+      "runner_second": -4,
+      "bare_edits": 3,
+      "bare": 48,
+      "bare_first": 2,
+      "bare_second": 0,
+      "independent_edits": 3,
+      "independent": 48,
+      "independent_first": 2,
+      "independent_second": 0,
+      "joint_edits": 2,
+      "joint": 48,
+      "joint_first": 2,
+      "joint_second": 0,
+      "bare_matched_edits": 2,
+      "bare_matched": 48,
+      "bare_matched_first": 2,
+      "bare_matched_second": 0,
+      "independent_matched_edits": 2,
+      "independent_matched": 48,
+      "independent_matched_first": 2,
+      "independent_matched_second": 0
+    },
+    "1": {
+      "menus": 16,
+      "tapes": 96,
+      "different_vs_independent": 0,
+      "different_vs_bare": 0,
+      "anchor_edits": 0,
+      "anchor": 44,
+      "anchor_first": 0,
+      "anchor_second": 0,
+      "top_edits": 16,
+      "top": 36,
+      "top_first": -6,
+      "top_second": -2,
+      "runner_edits": 16,
+      "runner": 41,
+      "runner_first": -3,
+      "runner_second": 0,
+      "bare_edits": 3,
+      "bare": 46,
+      "bare_first": 1,
+      "bare_second": 1,
+      "independent_edits": 5,
+      "independent": 49,
+      "independent_first": 2,
+      "independent_second": 3,
+      "joint_edits": 5,
+      "joint": 49,
+      "joint_first": 2,
+      "joint_second": 3,
+      "bare_matched_edits": 5,
+      "bare_matched": 49,
+      "bare_matched_first": 2,
+      "bare_matched_second": 3,
+      "independent_matched_edits": 5,
+      "independent_matched": 49,
+      "independent_matched_first": 2,
+      "independent_matched_second": 3
+    }
+  },
+  "hold": {
+    "0": {
+      "menus": 12,
+      "tapes": 96,
+      "different_vs_independent": 0,
+      "different_vs_bare": 2,
+      "anchor_edits": 0,
+      "anchor": 44,
+      "anchor_first": 0,
+      "anchor_second": 0,
+      "top_edits": 12,
+      "top": 43,
+      "top_first": -3,
+      "top_second": 2,
+      "runner_edits": 12,
+      "runner": 41,
+      "runner_first": -5,
+      "runner_second": 2,
+      "bare_edits": 4,
+      "bare": 46,
+      "bare_first": -1,
+      "bare_second": 3,
+      "independent_edits": 3,
+      "independent": 46,
+      "independent_first": -1,
+      "independent_second": 3,
+      "joint_edits": 3,
+      "joint": 46,
+      "joint_first": -1,
+      "joint_second": 3,
+      "bare_matched_edits": 3,
+      "bare_matched": 42,
+      "bare_matched_first": -2,
+      "bare_matched_second": 0,
+      "independent_matched_edits": 3,
+      "independent_matched": 46,
+      "independent_matched_first": -1,
+      "independent_matched_second": 3
+    },
+    "1": {
+      "menus": 12,
+      "tapes": 96,
+      "different_vs_independent": 0,
+      "different_vs_bare": 0,
+      "anchor_edits": 0,
+      "anchor": 51,
+      "anchor_first": 0,
+      "anchor_second": 0,
+      "top_edits": 12,
+      "top": 50,
+      "top_first": 1,
+      "top_second": -2,
+      "runner_edits": 12,
+      "runner": 57,
+      "runner_first": 1,
+      "runner_second": 5,
+      "bare_edits": 5,
+      "bare": 50,
+      "bare_first": 0,
+      "bare_second": -1,
+      "independent_edits": 5,
+      "independent": 50,
+      "independent_first": 0,
+      "independent_second": -1,
+      "joint_edits": 5,
+      "joint": 50,
+      "joint_first": 0,
+      "joint_second": -1,
+      "bare_matched_edits": 5,
+      "bare_matched": 50,
+      "bare_matched_first": 0,
+      "bare_matched_second": -1,
+      "independent_matched_edits": 5,
+      "independent_matched": 50,
+      "independent_matched_first": 0,
+      "independent_matched_second": -1
+    }
+  },
+  "decision": "No advancement"
+}
