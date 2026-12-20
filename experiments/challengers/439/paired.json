@@ -1,0 +1,176 @@
+{
+  "base": "cc2ec83ac87f110e83101ce9ffbb1b55c7b62aef",
+  "seed": 45847000,
+  "boards": 48,
+  "quota": {
+    "fit": 12,
+    "hold": 10
+  },
+  "tapes": {
+    "fit": 6,
+    "hold": 10
+  },
+  "files": {
+    "fit_census": "ffd1a150e20c57056937c227514ab70e1968df1f559a611f6acbe3cc2e0055ed",
+    "fit_labels": "ed79ed7506f072018358914c26e8b5b250d107d98b0eab6f15d5473f63794954",
+    "model": "adebe580b4f54d1726d81b04b936979bd6e02e0aa75fa1bf20b896fbc30a84f1",
+    "hold_census": "8012c34031e785f2e51a243980ef5c63fccb4fe57593ee8dfeeeec04f792f569",
+    "hold_labels": "140675c261c73fd9bf4c6a0fe4bc98f57dcafa9d9cbf202de2e82969a7789e8a"
+  },
+  "coverage": {
+    "fit": {
+      "0": {
+        "economic": {
+          "games": 189,
+          "boards": 48
+        }
+      },
+      "1": {
+        "economic": {
+          "games": 189,
+          "boards": 48
+        }
+      }
+    },
+    "hold": {
+      "0": {
+        "economic": {
+          "games": 191,
+          "boards": 48
+        }
+      },
+      "1": {
+        "economic": {
+          "games": 192,
+          "boards": 48
+        }
+      }
+    }
+  },
+  "pins": {
+    "champion": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "proposal": "4a9043d7df77da3bdcde16c07a76059334a86bc54c4bca7540437722d5eb8f0f",
+    "framework": "2f769b98c1dac1facade2b6566922bef8d9fc7281583613365499560a278585e",
+    "job": "a0efc773fd05dbde03c247ced0e927701b1964e4159a7638c03a130899e6861f"
+  },
+  "gate": false,
+  "fit": {
+    "0:0": {
+      "mean_edits": 4,
+      "robust_edits": 4,
+      "matched_edits": 4,
+      "menus": 12,
+      "pairs": 72,
+      "anchor": 29,
+      "always": 26,
+      "mean": 31,
+      "robust": 31,
+      "matched": 31,
+      "robust_first": 2,
+      "robust_second": 0
+    },
+    "0:1": {
+      "mean_edits": 4,
+      "robust_edits": 4,
+      "matched_edits": 4,
+      "menus": 12,
+      "pairs": 72,
+      "anchor": 23,
+      "always": 27,
+      "mean": 26,
+      "robust": 26,
+      "matched": 26,
+      "robust_first": 2,
+      "robust_second": 1
+    },
+    "1:0": {
+      "mean_edits": 7,
+      "robust_edits": 4,
+      "matched_edits": 4,
+      "menus": 12,
+      "pairs": 72,
+      "anchor": 28,
+      "always": 35,
+      "mean": 33,
+      "robust": 32,
+      "matched": 33,
+      "robust_first": 2,
+      "robust_second": 2
+    },
+    "1:1": {
+      "mean_edits": 7,
+      "robust_edits": 4,
+      "matched_edits": 4,
+      "menus": 12,
+      "pairs": 72,
+      "anchor": 31,
+      "always": 33,
+      "mean": 39,
+      "robust": 36,
+      "matched": 36,
+      "robust_first": 4,
+      "robust_second": 1
+    }
+  },
+  "hold": {
+    "0:0": {
+      "mean_edits": 5,
+      "robust_edits": 4,
+      "matched_edits": 4,
+      "menus": 10,
+      "pairs": 100,
+      "anchor": 63,
+      "always": 62,
+      "mean": 60,
+      "robust": 61,
+      "matched": 61,
+      "robust_first": -1,
+      "robust_second": -1
+    },
+    "0:1": {
+      "mean_edits": 5,
+      "robust_edits": 4,
+      "matched_edits": 4,
+      "menus": 10,
+      "pairs": 100,
+      "anchor": 49,
+      "always": 53,
+      "mean": 50,
+      "robust": 50,
+      "matched": 50,
+      "robust_first": 1,
+      "robust_second": 0
+    },
+    "1:0": {
+      "mean_edits": 4,
+      "robust_edits": 2,
+      "matched_edits": 2,
+      "menus": 10,
+      "pairs": 100,
+      "anchor": 47,
+      "always": 39,
+      "mean": 46,
+      "robust": 45,
+      "matched": 44,
+      "robust_first": 0,
+      "robust_second": -2
+    },
+    "1:1": {
+      "mean_edits": 4,
+      "robust_edits": 2,
+      "matched_edits": 2,
+      "menus": 10,
+      "pairs": 100,
+      "anchor": 44,
+      "always": 43,
+      "mean": 44,
+      "robust": 44,
+      "matched": 41,
+      "robust_first": 0,
+      "robust_second": 0
+    }
+  },
+  "decision": "No advancement from paired diagnostic"
+}
