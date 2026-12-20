@@ -1,0 +1,239 @@
+{
+  "seed": 48147000,
+  "boards": 60,
+  "quota": {
+    "fit": 8,
+    "hold": 6
+  },
+  "tapes": {
+    "fit": 6,
+    "hold": 8
+  },
+  "files": {
+    "corpus": "ada2faf32b59b47cc894902442c372392783f8402fca583f63c436a5a24eea05",
+    "fit_census": "caa09ad6c7789443a1706e3feadd015903498c8ff814c0f6871959175c031708",
+    "fit_labels": "f5f22ba7f5360df564199e6db0c83ffc5d536edf40c393229e961caae5777a1a",
+    "model": "20c296cd944ffc4c6cbbcde81bcc5df6b1e6cbbbfa233c593baf3b8450402ece",
+    "hold_census": "d6d71a89b118df4d6e1915ae4ec510b816e319c71496b23fae229cc65739a4f2",
+    "hold_labels": "746ca9e8be78d6d74c4a7255425b792247c6727ca6b7b5d34673affde7dde4fa"
+  },
+  "coverage": {
+    "fit": {
+      "0": {
+        "four-five": {
+          "menus": 405,
+          "boards": 60
+        },
+        "six-seven": {
+          "menus": 360,
+          "boards": 60
+        }
+      },
+      "1": {
+        "four-five": {
+          "menus": 402,
+          "boards": 60
+        },
+        "six-seven": {
+          "menus": 347,
+          "boards": 60
+        }
+      }
+    },
+    "hold": {
+      "0": {
+        "four-five": {
+          "menus": 394,
+          "boards": 60
+        },
+        "six-seven": {
+          "menus": 316,
+          "boards": 59
+        }
+      },
+      "1": {
+        "four-five": {
+          "menus": 395,
+          "boards": 60
+        },
+        "six-seven": {
+          "menus": 345,
+          "boards": 60
+        }
+      }
+    }
+  },
+  "gate": false,
+  "pins": {
+    "champion": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "proposal": "4a9043d7df77da3bdcde16c07a76059334a86bc54c4bca7540437722d5eb8f0f",
+    "framework": "2f769b98c1dac1facade2b6566922bef8d9fc7281583613365499560a278585e",
+    "job": "538cc77d15a85e6e6675077b6cca8c2c84b6167f1dd04849d7b33e9859ce2b92"
+  },
+  "base": "b031fb8f53c4dea7803d4da8c65cc7f9a21582d1",
+  "archives": {
+    "455": {
+      "menus": 32,
+      "contrasts": 64
+    },
+    "456": {
+      "menus": 32,
+      "contrasts": 64
+    },
+    "458": {
+      "menus": 32,
+      "contrasts": 32
+    },
+    "459": {
+      "menus": 48,
+      "contrasts": 48
+    },
+    "460": {
+      "menus": 32,
+      "contrasts": 32
+    }
+  },
+  "fit": {
+    "0": {
+      "menus": 16,
+      "tapes": 96,
+      "diff_local": 0,
+      "diff_pooled": 0,
+      "natural_edits": 0,
+      "natural": 53,
+      "natural_first": 0,
+      "natural_second": 0,
+      "alternative_edits": 16,
+      "alternative": 46,
+      "alternative_first": -8,
+      "alternative_second": 1,
+      "local_edits": 1,
+      "local": 54,
+      "local_first": 0,
+      "local_second": 1,
+      "pooled_edits": 0,
+      "pooled": 53,
+      "pooled_first": 0,
+      "pooled_second": 0,
+      "local_matched_edits": 0,
+      "local_matched": 53,
+      "local_matched_first": 0,
+      "local_matched_second": 0,
+      "pooled_matched_edits": 0,
+      "pooled_matched": 53,
+      "pooled_matched_first": 0,
+      "pooled_matched_second": 0,
+      "balanced_edits": 0,
+      "balanced": 53,
+      "balanced_first": 0,
+      "balanced_second": 0
+    },
+    "1": {
+      "menus": 16,
+      "tapes": 96,
+      "diff_local": 0,
+      "diff_pooled": 0,
+      "natural_edits": 0,
+      "natural": 50,
+      "natural_first": 0,
+      "natural_second": 0,
+      "alternative_edits": 16,
+      "alternative": 44,
+      "alternative_first": -2,
+      "alternative_second": -4,
+      "local_edits": 1,
+      "local": 51,
+      "local_first": 1,
+      "local_second": 0,
+      "pooled_edits": 0,
+      "pooled": 50,
+      "pooled_first": 0,
+      "pooled_second": 0,
+      "local_matched_edits": 0,
+      "local_matched": 50,
+      "local_matched_first": 0,
+      "local_matched_second": 0,
+      "pooled_matched_edits": 0,
+      "pooled_matched": 50,
+      "pooled_matched_first": 0,
+      "pooled_matched_second": 0,
+      "balanced_edits": 0,
+      "balanced": 50,
+      "balanced_first": 0,
+      "balanced_second": 0
+    }
+  },
+  "hold": {
+    "0": {
+      "menus": 12,
+      "tapes": 96,
+      "diff_local": 0,
+      "diff_pooled": 0,
+      "natural_edits": 0,
+      "natural": 63,
+      "natural_first": 0,
+      "natural_second": 0,
+      "alternative_edits": 12,
+      "alternative": 63,
+      "alternative_first": 1,
+      "alternative_second": -1,
+      "local_edits": 0,
+      "local": 63,
+      "local_first": 0,
+      "local_second": 0,
+      "pooled_edits": 1,
+      "pooled": 62,
+      "pooled_first": -1,
+      "pooled_second": 0,
+      "local_matched_edits": 0,
+      "local_matched": 63,
+      "local_matched_first": 0,
+      "local_matched_second": 0,
+      "pooled_matched_edits": 0,
+      "pooled_matched": 63,
+      "pooled_matched_first": 0,
+      "pooled_matched_second": 0,
+      "balanced_edits": 0,
+      "balanced": 63,
+      "balanced_first": 0,
+      "balanced_second": 0
+    },
+    "1": {
+      "menus": 12,
+      "tapes": 96,
+      "diff_local": 0,
+      "diff_pooled": 0,
+      "natural_edits": 0,
+      "natural": 35,
+      "natural_first": 0,
+      "natural_second": 0,
+      "alternative_edits": 12,
+      "alternative": 39,
+      "alternative_first": 0,
+      "alternative_second": 4,
+      "local_edits": 1,
+      "local": 36,
+      "local_first": 1,
+      "local_second": 0,
+      "pooled_edits": 0,
+      "pooled": 35,
+      "pooled_first": 0,
+      "pooled_second": 0,
+      "local_matched_edits": 0,
+      "local_matched": 35,
+      "local_matched_first": 0,
+      "local_matched_second": 0,
+      "pooled_matched_edits": 0,
+      "pooled_matched": 35,
+      "pooled_matched_first": 0,
+      "pooled_matched_second": 0,
+      "balanced_edits": 0,
+      "balanced": 35,
+      "balanced_first": 0,
+      "balanced_second": 0
+    }
+  },
+  "decision": "No advancement from diagnostic"
+}
