@@ -1,0 +1,190 @@
+{
+  "seed": 45247000,
+  "boards": 72,
+  "quotas": {
+    "fit": 8,
+    "hold": 6
+  },
+  "tapes": {
+    "fit": 4,
+    "hold": 6
+  },
+  "files": {
+    "fit_census": "1ae117d004821b932e00f423e2084cad2a5db32033cec0a9cc2c6c2ade9608ef",
+    "fit_labels": "734454e975e6d11df906e92f99bc39f15bb4f3d6ada01ef9cbed7d5c338f2f1a",
+    "model": "8741869a98128f7632bf7811f2a4c3a3e3108cccadd559151844279a54de63d4",
+    "hold_census": "7f5d20a63e81df748fae629b81569f8cee171919f69ec926f81e8e493813a9ad",
+    "hold_labels": "9969d09cd24022a6f2637139810f4c6b3540c01715f98603415ac05a295472a5"
+  },
+  "coverage": {
+    "fit": {
+      "0": {
+        "construction:paid": {
+          "games": 62,
+          "boards": 46
+        },
+        "construction:wait": {
+          "games": 210,
+          "boards": 71
+        },
+        "exchange:paid": {
+          "games": 123,
+          "boards": 64
+        },
+        "exchange:wait": {
+          "games": 269,
+          "boards": 72
+        }
+      },
+      "1": {
+        "construction:paid": {
+          "games": 53,
+          "boards": 38
+        },
+        "construction:wait": {
+          "games": 185,
+          "boards": 71
+        },
+        "exchange:paid": {
+          "games": 124,
+          "boards": 63
+        },
+        "exchange:wait": {
+          "games": 259,
+          "boards": 72
+        }
+      }
+    },
+    "hold": {
+      "0": {
+        "construction:paid": {
+          "games": 71,
+          "boards": 50
+        },
+        "construction:wait": {
+          "games": 224,
+          "boards": 72
+        },
+        "exchange:paid": {
+          "games": 122,
+          "boards": 61
+        },
+        "exchange:wait": {
+          "games": 259,
+          "boards": 72
+        }
+      },
+      "1": {
+        "construction:paid": {
+          "games": 48,
+          "boards": 39
+        },
+        "construction:wait": {
+          "games": 197,
+          "boards": 72
+        },
+        "exchange:paid": {
+          "games": 108,
+          "boards": 64
+        },
+        "exchange:wait": {
+          "games": 261,
+          "boards": 72
+        }
+      }
+    }
+  },
+  "gate": false,
+  "base": "e14920df81ef9cc1dc721b49c1ed0f6cd603f7ca",
+  "pins": {
+    "champion": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "job": "ec138aaa0e6b9832c14591c53006d5b38d2f4ff700a707aeac5d82f014962f2a"
+  },
+  "fit": {
+    "0": {
+      "menus": 32,
+      "pairs": 128,
+      "history_vs_plain": 4,
+      "history_vs_placebo": 6,
+      "plain_edits": 6,
+      "history_edits": 6,
+      "placebo_edits": 10,
+      "anchor": 53,
+      "always": 47,
+      "plain": 54,
+      "plain_first": 0,
+      "history": 56,
+      "history_first": 1,
+      "placebo": 54,
+      "placebo_first": 1,
+      "plain_second": 1,
+      "history_second": 2,
+      "placebo_second": 0
+    },
+    "1": {
+      "menus": 32,
+      "pairs": 128,
+      "history_vs_plain": 2,
+      "history_vs_placebo": 6,
+      "plain_edits": 5,
+      "history_edits": 7,
+      "placebo_edits": 11,
+      "anchor": 57,
+      "always": 54,
+      "plain": 58,
+      "plain_first": 1,
+      "history": 59,
+      "history_first": 1,
+      "placebo": 59,
+      "placebo_first": 0,
+      "plain_second": 0,
+      "history_second": 1,
+      "placebo_second": 2
+    }
+  },
+  "hold": {
+    "0": {
+      "menus": 24,
+      "pairs": 144,
+      "history_vs_plain": 1,
+      "history_vs_placebo": 2,
+      "plain_edits": 2,
+      "history_edits": 3,
+      "placebo_edits": 5,
+      "anchor": 70,
+      "always": 68,
+      "plain": 71,
+      "plain_first": 1,
+      "history": 72,
+      "history_first": 1,
+      "placebo": 73,
+      "placebo_first": 2,
+      "plain_second": 0,
+      "history_second": 1,
+      "placebo_second": 1
+    },
+    "1": {
+      "menus": 24,
+      "pairs": 144,
+      "history_vs_plain": 1,
+      "history_vs_placebo": 3,
+      "plain_edits": 2,
+      "history_edits": 1,
+      "placebo_edits": 4,
+      "anchor": 54,
+      "always": 47,
+      "plain": 55,
+      "plain_first": 0,
+      "history": 54,
+      "history_first": 0,
+      "placebo": 54,
+      "placebo_first": -1,
+      "plain_second": 1,
+      "history_second": 0,
+      "placebo_second": 1
+    }
+  },
+  "decision": "Executed prefix did not clear diagnostic gate"
+}
