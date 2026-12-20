@@ -1,0 +1,177 @@
+{
+  "base": "2efcc8c7c32669c0964b55a75ffb97fd49be655c",
+  "seed": 45147000,
+  "boards": 72,
+  "tapes": 12,
+  "margin": 0.04,
+  "provenance": {
+    "414": {
+      "archive": "experiments/challengers/414/paired.fit-labels.json.gz",
+      "sha256": "2eaaf115802fe319a9a7a210b6bd510828e7461a994db266423c88a2f4c70f3e",
+      "menus": 96
+    },
+    "429": {
+      "archive": "experiments/challengers/429/paired.fit-labels.json.gz",
+      "sha256": "0d43432586e5bc79aa72880f496af75e73d4b2b883cd335c5b7b2a9990755b55",
+      "menus": 64
+    }
+  },
+  "sources": 576,
+  "pins": {
+    "job": "a294cf06c83bd1f9008dbfa358e6a9dddd8385a21a9c50e25435ea835e49b40c",
+    "champion": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054"
+  },
+  "files": {
+    "model": "30f0a39cce3b45bfa6b61cf4811452a200c2e4b57f8d266a9a58d847408057bc",
+    "census": "fb58d5f82efbffaaacc49f915bde67c693ed02ab44dc2e72f6c18436a11789a9",
+    "labels": "d05c098cc79c3fec9550bd0d29be75ed14614adfe14a0b97a6912621311df70f"
+  },
+  "gate": false,
+  "coverage": {
+    "0": {
+      "near:paid": {
+        "games": 249,
+        "boards": 72
+      },
+      "near:wait": {
+        "games": 288,
+        "boards": 72
+      },
+      "far:paid": {
+        "games": 184,
+        "boards": 71
+      },
+      "far:wait": {
+        "games": 285,
+        "boards": 72
+      }
+    },
+    "1": {
+      "near:paid": {
+        "games": 246,
+        "boards": 72
+      },
+      "near:wait": {
+        "games": 285,
+        "boards": 72
+      },
+      "far:paid": {
+        "games": 165,
+        "boards": 69
+      },
+      "far:wait": {
+        "games": 287,
+        "boards": 72
+      }
+    }
+  },
+  "results": {
+    "0": {
+      "menus": 24,
+      "pairs": 288,
+      "consensus_edits": 5,
+      "pooled_edits": 5,
+      "matched_edits": 5,
+      "exclusive": 0,
+      "wins": {
+        "anchor": [
+          65,
+          69
+        ],
+        "always": [
+          66,
+          60
+        ],
+        "pooled": [
+          67,
+          61
+        ],
+        "matched": [
+          67,
+          61
+        ],
+        "consensus": [
+          67,
+          61
+        ]
+      },
+      "cells": {
+        "far:paid": {
+          "consensus": 0,
+          "matched": 0,
+          "pooled": 0
+        },
+        "far:wait": {
+          "consensus": 2,
+          "matched": 2,
+          "pooled": 2
+        },
+        "near:paid": {
+          "consensus": 0,
+          "matched": 0,
+          "pooled": 0
+        },
+        "near:wait": {
+          "consensus": 3,
+          "matched": 3,
+          "pooled": 3
+        }
+      }
+    },
+    "1": {
+      "menus": 24,
+      "pairs": 288,
+      "consensus_edits": 3,
+      "pooled_edits": 3,
+      "matched_edits": 3,
+      "exclusive": 0,
+      "wins": {
+        "anchor": [
+          59,
+          55
+        ],
+        "always": [
+          53,
+          50
+        ],
+        "pooled": [
+          55,
+          52
+        ],
+        "matched": [
+          55,
+          52
+        ],
+        "consensus": [
+          55,
+          52
+        ]
+      },
+      "cells": {
+        "far:paid": {
+          "consensus": 0,
+          "matched": 0,
+          "pooled": 0
+        },
+        "far:wait": {
+          "consensus": 1,
+          "matched": 1,
+          "pooled": 1
+        },
+        "near:paid": {
+          "consensus": 0,
+          "matched": 0,
+          "pooled": 0
+        },
+        "near:wait": {
+          "consensus": 2,
+          "matched": 2,
+          "pooled": 2
+        }
+      }
+    }
+  },
+  "decision": "Tape consensus did not clear diagnostic gate"
+}
