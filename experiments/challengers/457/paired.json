@@ -1,0 +1,160 @@
+{
+  "seed": 47647000,
+  "boards": 72,
+  "quota": {
+    "fit": 8,
+    "hold": 6
+  },
+  "tapes": {
+    "fit": 6,
+    "hold": 8
+  },
+  "files": {
+    "fit_census": "adbd727fe413f6b872200e0a579fa28db3643db1cd9e5c5362471cb65e245752",
+    "fit_labels": "8fcd8990a0ba6640a0ac42e1196afd604f0845da63b7f5452872e40ca2db6d1b",
+    "model": "23b4291466c537f81d86fe43946c51ad5d96a4b917f40fd72d756d8167057221",
+    "hold_census": "52405a5390b3dfbca540784f3c85161b88d72dbfc056b1261ab396a60ccd6dc8",
+    "hold_labels": "534a8623dafb88a9ac799c153c5c61db4d52a79603b568c028838ba2a7fba178"
+  },
+  "coverage": {
+    "fit": {
+      "0": {
+        "four-five": {
+          "menus": 206,
+          "boards": 68
+        },
+        "six-seven": {
+          "menus": 196,
+          "boards": 67
+        }
+      },
+      "1": {
+        "four-five": {
+          "menus": 209,
+          "boards": 66
+        },
+        "six-seven": {
+          "menus": 179,
+          "boards": 63
+        }
+      }
+    },
+    "hold": {
+      "0": {
+        "four-five": {
+          "menus": 196,
+          "boards": 66
+        },
+        "six-seven": {
+          "menus": 222,
+          "boards": 66
+        }
+      },
+      "1": {
+        "four-five": {
+          "menus": 223,
+          "boards": 69
+        },
+        "six-seven": {
+          "menus": 188,
+          "boards": 62
+        }
+      }
+    }
+  },
+  "gate": false,
+  "base": "37a5736007aa5d609b0c991c0139f851077e03dd",
+  "pins": {
+    "champion": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "proposal": "4a9043d7df77da3bdcde16c07a76059334a86bc54c4bca7540437722d5eb8f0f",
+    "framework": "2f769b98c1dac1facade2b6566922bef8d9fc7281583613365499560a278585e",
+    "job": "544b197d9f07bd1bcf54728631610c6c3e49c98dde6ebdb89c5fffdf15b61dd8"
+  },
+  "fit": {
+    "0": {
+      "menus": 16,
+      "selected_prefix": 0,
+      "selected_commit": 2,
+      "tapes": 96,
+      "forced_tails": 30,
+      "completed_tails": 96,
+      "natural": 55,
+      "natural_first": 0,
+      "prefix": 54,
+      "prefix_first": 1,
+      "commit": 55,
+      "commit_first": 3,
+      "ranker": 58,
+      "ranker_first": 3,
+      "natural_second": 0,
+      "prefix_second": -2,
+      "commit_second": -3,
+      "ranker_second": 0
+    },
+    "1": {
+      "menus": 16,
+      "selected_prefix": 0,
+      "selected_commit": 0,
+      "tapes": 96,
+      "forced_tails": 18,
+      "completed_tails": 96,
+      "natural": 45,
+      "natural_first": 0,
+      "prefix": 43,
+      "prefix_first": -1,
+      "commit": 44,
+      "commit_first": -2,
+      "ranker": 45,
+      "ranker_first": 0,
+      "natural_second": 0,
+      "prefix_second": -1,
+      "commit_second": 1,
+      "ranker_second": 0
+    }
+  },
+  "hold": {
+    "0": {
+      "menus": 12,
+      "selected_prefix": 0,
+      "selected_commit": 1,
+      "tapes": 96,
+      "forced_tails": 24,
+      "completed_tails": 96,
+      "natural": 49,
+      "natural_first": 0,
+      "prefix": 55,
+      "prefix_first": 3,
+      "commit": 53,
+      "commit_first": 4,
+      "ranker": 49,
+      "ranker_first": 1,
+      "natural_second": 0,
+      "prefix_second": 3,
+      "commit_second": 0,
+      "ranker_second": -1
+    },
+    "1": {
+      "menus": 12,
+      "selected_prefix": 0,
+      "selected_commit": 4,
+      "tapes": 96,
+      "forced_tails": 32,
+      "completed_tails": 96,
+      "natural": 36,
+      "natural_first": 0,
+      "prefix": 36,
+      "prefix_first": 1,
+      "commit": 34,
+      "commit_first": 0,
+      "ranker": 35,
+      "ranker_first": -1,
+      "natural_second": 0,
+      "prefix_second": -1,
+      "commit_second": -2,
+      "ranker_second": 0
+    }
+  },
+  "decision": "No advancement from diagnostic"
+}
