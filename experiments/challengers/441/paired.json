@@ -1,0 +1,283 @@
+{
+  "base": "06fc5e2d4935d598457b303375bad03f06b47846",
+  "boards": 132,
+  "seed": 46047000,
+  "quota": {
+    "fit": 10,
+    "hold": 8
+  },
+  "tapes": {
+    "fit": 8,
+    "hold": 12
+  },
+  "files": {
+    "fit_census": "6e9af70e5153ee0b69415b448f5fca172cbc96e1247d1fc179720c36701915f5",
+    "fit_labels": "678a64135d9a3bbaec5252c8855da25ff106fdf285be24c2caa031b07e5bd95a",
+    "model": "32fe9e896ddae435f8c0dd339e338070bf2cee811453d8b4a4af084b325fc6de",
+    "hold_census": "a860ca2403f5ee2cf8815fabf6c1a132d81a38e0eec6acfba7508dc101ee957f",
+    "hold_labels": "88d427685111d0ed812dc6e5b3599809f81184062d08ee0cc8a60b3702d55526"
+  },
+  "coverage": {
+    "fit": {
+      "0": {
+        "reserves": {
+          "games": 24,
+          "boards": 23
+        }
+      },
+      "1": {
+        "reserves": {
+          "games": 21,
+          "boards": 21
+        }
+      }
+    },
+    "hold": {
+      "0": {
+        "reserves": {
+          "games": 22,
+          "boards": 22
+        }
+      },
+      "1": {
+        "reserves": {
+          "games": 30,
+          "boards": 27
+        }
+      }
+    }
+  },
+  "pins": {
+    "champion": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "proposal": "4a9043d7df77da3bdcde16c07a76059334a86bc54c4bca7540437722d5eb8f0f",
+    "framework": "2f769b98c1dac1facade2b6566922bef8d9fc7281583613365499560a278585e",
+    "job": "9593c537b9f322dce73f30d1a8b63012ffa1977ec950764346a797263072bb15",
+    "prior": "5319b48ffad294b972750903e9c732726c11f103df37e717f9777cee46a44ed6"
+  },
+  "gate": false,
+  "fit": {
+    "0": {
+      "total": {
+        "different_budget_matched": 1,
+        "positions": 10,
+        "pairs": 80,
+        "score_edits": 2,
+        "frontier_edits": 1,
+        "matched_edits": 1,
+        "anchor": 41,
+        "fixed_score": 38,
+        "fixed_frontier": 37,
+        "score": 42,
+        "score_first": 0,
+        "frontier": 42,
+        "frontier_first": 0,
+        "matched": 41,
+        "matched_first": 0,
+        "score_second": 1,
+        "frontier_second": 1,
+        "matched_second": 0
+      },
+      "cells": {
+        "reserves": {
+          "different_budget_matched": 1,
+          "positions": 10,
+          "pairs": 80,
+          "score_edits": 2,
+          "frontier_edits": 1,
+          "matched_edits": 1,
+          "anchor": 41,
+          "fixed_score": 38,
+          "fixed_frontier": 37,
+          "score": 42,
+          "score_first": 0,
+          "frontier": 42,
+          "frontier_first": 0,
+          "matched": 41,
+          "matched_first": 0,
+          "score_second": 1,
+          "frontier_second": 1,
+          "matched_second": 0
+        }
+      }
+    },
+    "1": {
+      "total": {
+        "different_budget_matched": 1,
+        "positions": 10,
+        "pairs": 80,
+        "score_edits": 2,
+        "frontier_edits": 2,
+        "matched_edits": 2,
+        "anchor": 39,
+        "fixed_score": 33,
+        "fixed_frontier": 39,
+        "score": 42,
+        "score_first": 1,
+        "frontier": 44,
+        "frontier_first": 3,
+        "matched": 42,
+        "matched_first": 1,
+        "score_second": 2,
+        "frontier_second": 2,
+        "matched_second": 2
+      },
+      "cells": {
+        "reserves": {
+          "different_budget_matched": 1,
+          "positions": 10,
+          "pairs": 80,
+          "score_edits": 2,
+          "frontier_edits": 2,
+          "matched_edits": 2,
+          "anchor": 39,
+          "fixed_score": 33,
+          "fixed_frontier": 39,
+          "score": 42,
+          "score_first": 1,
+          "frontier": 44,
+          "frontier_first": 3,
+          "matched": 42,
+          "matched_first": 1,
+          "score_second": 2,
+          "frontier_second": 2,
+          "matched_second": 2
+        }
+      }
+    },
+    "mechanism": {
+      "0": {
+        "complete_triplets": 70,
+        "anchor_total_pips": 0,
+        "anchor_had_site": 0,
+        "score_total_pips": 0,
+        "score_had_site": 0,
+        "reserve_total_pips": 168,
+        "reserve_had_site": 70,
+        "censored_triplets": 10
+      },
+      "1": {
+        "complete_triplets": 80,
+        "anchor_total_pips": 95,
+        "anchor_had_site": 19,
+        "score_total_pips": 101,
+        "score_had_site": 21,
+        "reserve_total_pips": 199,
+        "reserve_had_site": 80
+      }
+    }
+  },
+  "hold": {
+    "0": {
+      "total": {
+        "different_budget_matched": 2,
+        "positions": 8,
+        "pairs": 96,
+        "score_edits": 3,
+        "frontier_edits": 3,
+        "matched_edits": 3,
+        "anchor": 49,
+        "fixed_score": 47,
+        "fixed_frontier": 42,
+        "score": 50,
+        "score_first": 3,
+        "frontier": 45,
+        "frontier_first": -5,
+        "matched": 50,
+        "matched_first": 3,
+        "score_second": -2,
+        "frontier_second": 1,
+        "matched_second": -2
+      },
+      "cells": {
+        "reserves": {
+          "different_budget_matched": 2,
+          "positions": 8,
+          "pairs": 96,
+          "score_edits": 3,
+          "frontier_edits": 3,
+          "matched_edits": 3,
+          "anchor": 49,
+          "fixed_score": 47,
+          "fixed_frontier": 42,
+          "score": 50,
+          "score_first": 3,
+          "frontier": 45,
+          "frontier_first": -5,
+          "matched": 50,
+          "matched_first": 3,
+          "score_second": -2,
+          "frontier_second": 1,
+          "matched_second": -2
+        }
+      }
+    },
+    "1": {
+      "total": {
+        "different_budget_matched": 2,
+        "positions": 8,
+        "pairs": 96,
+        "score_edits": 2,
+        "frontier_edits": 3,
+        "matched_edits": 3,
+        "anchor": 41,
+        "fixed_score": 42,
+        "fixed_frontier": 45,
+        "score": 42,
+        "score_first": 0,
+        "frontier": 42,
+        "frontier_first": 4,
+        "matched": 41,
+        "matched_first": 0,
+        "score_second": 1,
+        "frontier_second": -3,
+        "matched_second": 0
+      },
+      "cells": {
+        "reserves": {
+          "different_budget_matched": 2,
+          "positions": 8,
+          "pairs": 96,
+          "score_edits": 2,
+          "frontier_edits": 3,
+          "matched_edits": 3,
+          "anchor": 41,
+          "fixed_score": 42,
+          "fixed_frontier": 45,
+          "score": 42,
+          "score_first": 0,
+          "frontier": 42,
+          "frontier_first": 4,
+          "matched": 41,
+          "matched_first": 0,
+          "score_second": 1,
+          "frontier_second": -3,
+          "matched_second": 0
+        }
+      }
+    },
+    "mechanism": {
+      "0": {
+        "complete_triplets": 90,
+        "anchor_total_pips": 144,
+        "anchor_had_site": 18,
+        "score_total_pips": 48,
+        "score_had_site": 6,
+        "reserve_total_pips": 334,
+        "reserve_had_site": 90,
+        "censored_triplets": 6
+      },
+      "1": {
+        "complete_triplets": 96,
+        "anchor_total_pips": 96,
+        "anchor_had_site": 12,
+        "score_total_pips": 96,
+        "score_had_site": 12,
+        "reserve_total_pips": 279,
+        "reserve_had_site": 87
+      }
+    }
+  },
+  "decision": "No advancement from paired diagnostic"
+}
