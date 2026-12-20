@@ -1,0 +1,335 @@
+{
+  "base": "fec666adcf8f74109b387a8654f8861f7d86ad2f",
+  "boards": 108,
+  "seed": 45547000,
+  "quota": {
+    "fit": 10,
+    "hold": 8
+  },
+  "tapes": {
+    "fit": 6,
+    "hold": 10
+  },
+  "files": {
+    "fit_census": "3d5b189b5caf9fcf658da699cffb0104f50ddab27419e6928a5e7d169758cd01",
+    "fit_labels": "6b98e58ccad5a66edf2fe866c5ac2b7cd1117b45f5378d8f4d9dd99c44a21c11",
+    "model": "e419749925ffb1cf310ebe71c275b6aba23a9163c7011b99f233c84133f13d8f",
+    "hold_census": "43dd11e2b673951ba1ba1763386bd3ab6ceb92125aab47c77758153a67d1c019",
+    "hold_labels": "6f4468b9da8c3fda3df2ee488d05ddc4c33b1ddd952b37d9496b8143cf368f17"
+  },
+  "coverage": {
+    "fit": {
+      "0": {
+        "cross": {
+          "games": 18,
+          "boards": 16
+        },
+        "within": {
+          "games": 33,
+          "boards": 29
+        }
+      },
+      "1": {
+        "cross": {
+          "games": 17,
+          "boards": 16
+        },
+        "within": {
+          "games": 37,
+          "boards": 34
+        }
+      }
+    },
+    "hold": {
+      "0": {
+        "cross": {
+          "games": 17,
+          "boards": 15
+        },
+        "within": {
+          "games": 44,
+          "boards": 38
+        }
+      },
+      "1": {
+        "cross": {
+          "games": 12,
+          "boards": 11
+        },
+        "within": {
+          "games": 26,
+          "boards": 22
+        }
+      }
+    }
+  },
+  "pins": {
+    "champion": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "job": "2f769b98c1dac1facade2b6566922bef8d9fc7281583613365499560a278585e",
+    "proposal": "4a9043d7df77da3bdcde16c07a76059334a86bc54c4bca7540437722d5eb8f0f"
+  },
+  "gate": false,
+  "fit": {
+    "0": {
+      "total": {
+        "different_budget_matched": 1,
+        "positions": 20,
+        "pairs": 120,
+        "score_edits": 2,
+        "graph_edits": 1,
+        "matched_edits": 1,
+        "anchor": 55,
+        "fixed_score": 51,
+        "fixed_graph": 54,
+        "score": 57,
+        "score_first": 1,
+        "graph": 56,
+        "graph_first": 1,
+        "matched": 56,
+        "matched_first": 0,
+        "score_second": 1,
+        "graph_second": 0,
+        "matched_second": 1
+      },
+      "cells": {
+        "cross": {
+          "different_budget_matched": 0,
+          "positions": 10,
+          "pairs": 60,
+          "score_edits": 2,
+          "graph_edits": 0,
+          "matched_edits": 0,
+          "anchor": 31,
+          "fixed_score": 31,
+          "fixed_graph": 29,
+          "score": 33,
+          "score_first": 1,
+          "graph": 31,
+          "graph_first": 0,
+          "matched": 31,
+          "matched_first": 0,
+          "score_second": 1,
+          "graph_second": 0,
+          "matched_second": 0
+        },
+        "within": {
+          "different_budget_matched": 1,
+          "positions": 10,
+          "pairs": 60,
+          "score_edits": 0,
+          "graph_edits": 1,
+          "matched_edits": 1,
+          "anchor": 24,
+          "fixed_score": 20,
+          "fixed_graph": 25,
+          "score": 24,
+          "score_first": 0,
+          "graph": 25,
+          "graph_first": 1,
+          "matched": 25,
+          "matched_first": 0,
+          "score_second": 0,
+          "graph_second": 0,
+          "matched_second": 1
+        }
+      }
+    },
+    "1": {
+      "total": {
+        "different_budget_matched": 0,
+        "positions": 20,
+        "pairs": 120,
+        "score_edits": 5,
+        "graph_edits": 1,
+        "matched_edits": 1,
+        "anchor": 32,
+        "fixed_score": 30,
+        "fixed_graph": 30,
+        "score": 35,
+        "score_first": 2,
+        "graph": 32,
+        "graph_first": 0,
+        "matched": 34,
+        "matched_first": 2,
+        "score_second": 1,
+        "graph_second": 0,
+        "matched_second": 0
+      },
+      "cells": {
+        "cross": {
+          "different_budget_matched": 0,
+          "positions": 10,
+          "pairs": 60,
+          "score_edits": 3,
+          "graph_edits": 0,
+          "matched_edits": 0,
+          "anchor": 16,
+          "fixed_score": 15,
+          "fixed_graph": 15,
+          "score": 17,
+          "score_first": 0,
+          "graph": 16,
+          "graph_first": 0,
+          "matched": 16,
+          "matched_first": 0,
+          "score_second": 1,
+          "graph_second": 0,
+          "matched_second": 0
+        },
+        "within": {
+          "different_budget_matched": 0,
+          "positions": 10,
+          "pairs": 60,
+          "score_edits": 2,
+          "graph_edits": 1,
+          "matched_edits": 1,
+          "anchor": 16,
+          "fixed_score": 15,
+          "fixed_graph": 15,
+          "score": 18,
+          "score_first": 2,
+          "graph": 16,
+          "graph_first": 0,
+          "matched": 18,
+          "matched_first": 2,
+          "score_second": 0,
+          "graph_second": 0,
+          "matched_second": 0
+        }
+      }
+    }
+  },
+  "hold": {
+    "0": {
+      "total": {
+        "different_budget_matched": 0,
+        "positions": 16,
+        "pairs": 160,
+        "score_edits": 4,
+        "graph_edits": 0,
+        "matched_edits": 0,
+        "anchor": 54,
+        "fixed_score": 59,
+        "fixed_graph": 53,
+        "score": 55,
+        "score_first": -1,
+        "graph": 54,
+        "graph_first": 0,
+        "matched": 54,
+        "matched_first": 0,
+        "score_second": 2,
+        "graph_second": 0,
+        "matched_second": 0
+      },
+      "cells": {
+        "cross": {
+          "different_budget_matched": 0,
+          "positions": 8,
+          "pairs": 80,
+          "score_edits": 2,
+          "graph_edits": 0,
+          "matched_edits": 0,
+          "anchor": 24,
+          "fixed_score": 22,
+          "fixed_graph": 20,
+          "score": 24,
+          "score_first": 0,
+          "graph": 24,
+          "graph_first": 0,
+          "matched": 24,
+          "matched_first": 0,
+          "score_second": 0,
+          "graph_second": 0,
+          "matched_second": 0
+        },
+        "within": {
+          "different_budget_matched": 0,
+          "positions": 8,
+          "pairs": 80,
+          "score_edits": 2,
+          "graph_edits": 0,
+          "matched_edits": 0,
+          "anchor": 30,
+          "fixed_score": 37,
+          "fixed_graph": 33,
+          "score": 31,
+          "score_first": -1,
+          "graph": 30,
+          "graph_first": 0,
+          "matched": 30,
+          "matched_first": 0,
+          "score_second": 2,
+          "graph_second": 0,
+          "matched_second": 0
+        }
+      }
+    },
+    "1": {
+      "total": {
+        "different_budget_matched": 3,
+        "positions": 16,
+        "pairs": 160,
+        "score_edits": 3,
+        "graph_edits": 4,
+        "matched_edits": 4,
+        "anchor": 56,
+        "fixed_score": 49,
+        "fixed_graph": 53,
+        "score": 49,
+        "score_first": -7,
+        "graph": 55,
+        "graph_first": 0,
+        "matched": 50,
+        "matched_first": -6,
+        "score_second": 0,
+        "graph_second": -1,
+        "matched_second": 0
+      },
+      "cells": {
+        "cross": {
+          "different_budget_matched": 1,
+          "positions": 8,
+          "pairs": 80,
+          "score_edits": 1,
+          "graph_edits": 1,
+          "matched_edits": 1,
+          "anchor": 20,
+          "fixed_score": 12,
+          "fixed_graph": 17,
+          "score": 17,
+          "score_first": -2,
+          "graph": 21,
+          "graph_first": 1,
+          "matched": 17,
+          "matched_first": -2,
+          "score_second": -1,
+          "graph_second": 0,
+          "matched_second": -1
+        },
+        "within": {
+          "different_budget_matched": 2,
+          "positions": 8,
+          "pairs": 80,
+          "score_edits": 2,
+          "graph_edits": 3,
+          "matched_edits": 3,
+          "anchor": 36,
+          "fixed_score": 37,
+          "fixed_graph": 36,
+          "score": 32,
+          "score_first": -5,
+          "graph": 34,
+          "graph_first": -1,
+          "matched": 33,
+          "matched_first": -4,
+          "score_second": 1,
+          "graph_second": -1,
+          "matched_second": 1
+        }
+      }
+    }
+  },
+  "decision": "Graph proposals did not clear paired diagnostic"
+}
