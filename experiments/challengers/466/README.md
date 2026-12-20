@@ -11,4 +11,13 @@ python -m training audit_robber_recent_request_panel --output experiments/challe
 
 The audit verifies hashes and balance, replays complete games and checks incremental public history against all 24 original Ch465 decision probes. Resume the same configuration with the remaining shard numbers.
 
-Checkpoint: shards 0 and 1 contain 336 completed games per policy in each lineup (1,344 simulations total). No performance comparison is reported. Shards 2–5 are the remaining fixed schedule, not new candidates.
+## Final results
+
+All six predeclared shards finished with zero unfinished games: **1,008 games per policy per lineup**, 4,032 full simulations chosen before outcomes were read. The paired 95% intervals use boards, not individual seats, as independent units.
+
+| Lineup | Challenger wins | Robust Evolution 70 wins | Difference | Paired 95% interval |
+| --- | ---: | ---: | ---: | ---: |
+| Ordinary | 426/1,008 | 424/1,008 | +0.20 pp | −0.76 to +1.15 pp |
+| Strict | 350/1,008 | 353/1,008 | −0.30 pp | −1.42 to +0.82 pp |
+
+The overlay changed at least one robber placement in 181 ordinary and 213 strict games, so lack of exposure does not explain the small observed differences. Neither lineup met the +1.50 pp advancement criterion. No continuation to release validation, no model release, and no changes to the published site. Reproduce the second checkpoint with `--shards 2 3 4 5` or the entire panel with `--shards 0 1 2 3 4 5`.

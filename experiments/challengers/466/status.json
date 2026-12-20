@@ -59,8 +59,84 @@
   },
   "completed_shards": {
     "0": "4be83b3aa1f43f16c7dc04d419851d3ead2fd5cf254fb47091254a4af8ec7090",
-    "1": "c4dccec94987c49214fdec008d40d76daf2acf58805055ed2eb7ada4e916f908"
+    "1": "c4dccec94987c49214fdec008d40d76daf2acf58805055ed2eb7ada4e916f908",
+    "2": "c42c96ca1b289a9be362775d5e5098484498221150e0b35c9d4c6d530c648f08",
+    "3": "67489f72e363b71f9f2f406d0463dca317c8f6b58376f4705fa46c47f32d9d3e",
+    "4": "3617218129842106d08b4d888e318a55a3ff328840ea02d7af6f56c9b9c7e2c3",
+    "5": "4275cb30088e98a91d66b2583211ebd2d32f615217136cb991fdbe2f689e4d4a"
   },
-  "completed_per_policy_per_lineup": 336,
-  "complete": false
+  "completed_per_policy_per_lineup": 1008,
+  "complete": true,
+  "panels": {
+    "ordinary": {
+      "panel_start": 48547000,
+      "boards": 252,
+      "summary": {
+        "incumbent": {
+          "wins": 424,
+          "games": 1008,
+          "rate": 0.42063492063492064,
+          "ci95": [
+            0.39518698819906356,
+            0.4460828530707777
+          ],
+          "unfinished": 0,
+          "mean_vp": 8.095238095238095
+        },
+        "candidate": {
+          "wins": 426,
+          "games": 1008,
+          "rate": 0.4226190476190476,
+          "ci95": [
+            0.39737675120786936,
+            0.44786134403022587
+          ],
+          "unfinished": 0,
+          "mean_vp": 8.104166666666666
+        }
+      },
+      "paired": {
+        "gain": 0.001984126984126984,
+        "ci95": [
+          -0.007557466426840874,
+          0.011525720395094842
+        ]
+      }
+    },
+    "strict": {
+      "panel_start": 48549000,
+      "boards": 252,
+      "summary": {
+        "incumbent": {
+          "wins": 353,
+          "games": 1008,
+          "rate": 0.3501984126984127,
+          "ci95": [
+            0.3233060441525484,
+            0.377090781244277
+          ],
+          "unfinished": 0,
+          "mean_vp": 7.724206349206349
+        },
+        "candidate": {
+          "wins": 350,
+          "games": 1008,
+          "rate": 0.3472222222222222,
+          "ci95": [
+            0.3206586997342563,
+            0.3737857447101881
+          ],
+          "unfinished": 0,
+          "mean_vp": 7.719246031746032
+        }
+      },
+      "paired": {
+        "gain": -0.002976190476190476,
+        "ci95": [
+          -0.01416234421256921,
+          0.008209963260188259
+        ]
+      }
+    }
+  }
 }
