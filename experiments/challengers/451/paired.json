@@ -1,0 +1,42 @@
+{
+  "base": "9624e73aaff117b2314152a40eb53a5e6346e32f",
+  "boards": 108,
+  "seed": 47047000,
+  "quota": {
+    "fit": 12,
+    "hold": 10
+  },
+  "tapes": {
+    "fit": 6,
+    "hold": 8
+  },
+  "files": {
+    "fit_census": "56c218f53bae8fac41fc8b4c654f75b9209bb1c6d5454c34a61579c63eb1ff39"
+  },
+  "coverage": {
+    "fit": {
+      "0": {
+        "hedge": {
+          "games": 8,
+          "boards": 8
+        }
+      },
+      "1": {
+        "hedge": {
+          "games": 6,
+          "boards": 6
+        }
+      }
+    }
+  },
+  "pins": {
+    "champion": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "proposal": "4a9043d7df77da3bdcde16c07a76059334a86bc54c4bca7540437722d5eb8f0f",
+    "framework": "2f769b98c1dac1facade2b6566922bef8d9fc7281583613365499560a278585e",
+    "job": "ed3fc79953c1ec870eed3800563d4103c15311f6c781ec194eda5a207df14d94"
+  },
+  "gate": false,
+  "decision": "fit: insufficient independent opportunities"
+}
