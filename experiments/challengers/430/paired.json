@@ -1,0 +1,64 @@
+{
+  "seed": 44947000,
+  "boards": 84,
+  "quotas": {
+    "fit": 7,
+    "hold": 6
+  },
+  "tapes": {
+    "fit": 6,
+    "hold": 8
+  },
+  "files": {
+    "fit_census": "e5a22e7a7b3e08c19ed79bb89da1816b4f209935ce6fa416758c7ef93ee99b44"
+  },
+  "coverage": {
+    "fit": {
+      "0": {
+        "city:opens": {
+          "games": 0,
+          "boards": 0
+        },
+        "city:retains": {
+          "games": 0,
+          "boards": 0
+        },
+        "settlement:opens": {
+          "games": 2,
+          "boards": 2
+        },
+        "settlement:retains": {
+          "games": 0,
+          "boards": 0
+        }
+      },
+      "1": {
+        "city:opens": {
+          "games": 0,
+          "boards": 0
+        },
+        "city:retains": {
+          "games": 0,
+          "boards": 0
+        },
+        "settlement:opens": {
+          "games": 3,
+          "boards": 3
+        },
+        "settlement:retains": {
+          "games": 0,
+          "boards": 0
+        }
+      }
+    }
+  },
+  "gate": false,
+  "base": "a8751f13b1a8f4a7295e045b26a78dc7e994e27b",
+  "pins": {
+    "champion": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "job": "500fb195a109da45e17cb817d82f9e52e63011a509bde1af5f039d2852a57772"
+  },
+  "decision": "fit: insufficient point-route menu coverage"
+}
