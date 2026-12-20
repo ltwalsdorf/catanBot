@@ -1,0 +1,150 @@
+{
+  "seed": 45347000,
+  "boards": 72,
+  "tapes": 10,
+  "menus": 320,
+  "provenance": {
+    "414": [
+      "experiments/challengers/414/paired.fit-labels.json.gz",
+      "2eaaf115802fe319a9a7a210b6bd510828e7461a994db266423c88a2f4c70f3e",
+      96
+    ],
+    "423": [
+      "experiments/challengers/423/paired.fit-labels.json.gz",
+      "8853606d0b770f04e4cb5df0530f2d475c6b44f17334c799e1e6d9ad6e79dbdb",
+      96
+    ],
+    "429": [
+      "experiments/challengers/429/paired.fit-labels.json.gz",
+      "0d43432586e5bc79aa72880f496af75e73d4b2b883cd335c5b7b2a9990755b55",
+      64
+    ],
+    "433": [
+      "experiments/challengers/433/paired.fit-labels.json.gz",
+      "734454e975e6d11df906e92f99bc39f15bb4f3d6ada01ef9cbed7d5c338f2f1a",
+      64
+    ]
+  },
+  "pins": {
+    "champion": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "job": "5f09faf69321f8f040abe0d4a107cd9c5208819c3462345d753aa3ff7b6f9a36"
+  },
+  "base": "e79443c461f0448ef445dc937c9a006f9e2040cf",
+  "files": {
+    "model": "fbea9255a2516de48201d1637e5467ee0281e6432ee86048aa7587e975ab0e33",
+    "census": "9b032533b9210625e54c66dceaa19a01231aeeab7f5c8c683ba2fee6e0e2ff61",
+    "labels": "3fa56b15f78ee69233274843ba384eac10a56c2cc675797680e2a5e726565fe0"
+  },
+  "gate": false,
+  "coverage": {
+    "0": {
+      "near:paid": {
+        "games": 249,
+        "boards": 72
+      },
+      "near:wait": {
+        "games": 288,
+        "boards": 72
+      },
+      "far:paid": {
+        "games": 175,
+        "boards": 71
+      },
+      "far:wait": {
+        "games": 288,
+        "boards": 72
+      }
+    },
+    "1": {
+      "near:paid": {
+        "games": 239,
+        "boards": 72
+      },
+      "near:wait": {
+        "games": 286,
+        "boards": 72
+      },
+      "far:paid": {
+        "games": 169,
+        "boards": 70
+      },
+      "far:wait": {
+        "games": 285,
+        "boards": 72
+      }
+    }
+  },
+  "result": {
+    "0": {
+      "menus": 24,
+      "pairs": 240,
+      "exclusive": 0,
+      "ridge_edits": 0,
+      "softmax_edits": 0,
+      "matched_edits": 0,
+      "wins": {
+        "anchor": [
+          46,
+          51
+        ],
+        "always": [
+          42,
+          39
+        ],
+        "ridge": [
+          46,
+          51
+        ],
+        "matched": [
+          46,
+          51
+        ],
+        "softmax": [
+          46,
+          51
+        ]
+      },
+      "ridge_mse": 0.0212079906925462,
+      "softmax_mse": 0.02098937574211836,
+      "brier": 0.049895783432403494,
+      "null_brier": 0.04370157877604166
+    },
+    "1": {
+      "menus": 24,
+      "pairs": 240,
+      "exclusive": 0,
+      "ridge_edits": 2,
+      "softmax_edits": 0,
+      "matched_edits": 0,
+      "wins": {
+        "anchor": [
+          39,
+          33
+        ],
+        "always": [
+          35,
+          30
+        ],
+        "ridge": [
+          38,
+          31
+        ],
+        "matched": [
+          39,
+          33
+        ],
+        "softmax": [
+          39,
+          33
+        ]
+      },
+      "ridge_mse": 0.026416023394211927,
+      "softmax_mse": 0.02496729961255592,
+      "brier": 0.0440809522521488,
+      "null_brier": 0.037790120442708346
+    }
+  },
+  "decision": "Three-class ranker did not clear the paired diagnostic"
+}
