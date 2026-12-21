@@ -1,0 +1,292 @@
+{
+  "base": "261cabfbb7a67c7ce0c5b08b50f6a603df07b6c4",
+  "seed": 50247000,
+  "boards": 84,
+  "quota": {
+    "fit": 12,
+    "hold": 10
+  },
+  "tapes": {
+    "fit": 8,
+    "hold": 8
+  },
+  "files": {
+    "fit_census": "4fa1069ada165d0c39b8905b81275622385cf3c345e9ced5f508850ae3d6b8bf",
+    "fit_labels": "5290edc13b0700a48c0564cee148dcff48a0edbefe82b98d38cfad1e80d531cc",
+    "model": "4a39874e145225c49ad46ddfc9b9a435213fa01367d8d3b0dcca17bd7e2580e2",
+    "hold_census": "36eb994a014e2a45c2c17b0ffef6e908405810caf20cda7e3ad2aa9778952e5e",
+    "hold_labels": "0d5526c5ea291ee19870746800baa5764cc7b6ad5423492405cf47ee4875a171"
+  },
+  "coverage": {
+    "fit": {
+      "0": {
+        "bank": {
+          "games": 307,
+          "boards": 84
+        },
+        "end": {
+          "games": 187,
+          "boards": 81
+        }
+      },
+      "1": {
+        "bank": {
+          "games": 301,
+          "boards": 84
+        },
+        "end": {
+          "games": 192,
+          "boards": 81
+        }
+      }
+    },
+    "hold": {
+      "0": {
+        "bank": {
+          "games": 302,
+          "boards": 84
+        },
+        "end": {
+          "games": 175,
+          "boards": 80
+        }
+      },
+      "1": {
+        "bank": {
+          "games": 291,
+          "boards": 84
+        },
+        "end": {
+          "games": 195,
+          "boards": 79
+        }
+      }
+    }
+  },
+  "pins": {
+    "champion": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "proposal": "4a9043d7df77da3bdcde16c07a76059334a86bc54c4bca7540437722d5eb8f0f",
+    "framework": "2f769b98c1dac1facade2b6566922bef8d9fc7281583613365499560a278585e",
+    "job": "8b19ec5ae62af97b75199b9df029df5a328ee37942976f8dfbc7a0be03d3914c"
+  },
+  "gate": false,
+  "fit": {
+    "0": {
+      "diff_matched": 2,
+      "menus": 24,
+      "anchor_edits": 0,
+      "always_edits": 24,
+      "base_edits": 4,
+      "aligned_edits": 2,
+      "matched_edits": 2,
+      "pairs": 192,
+      "anchor": 78,
+      "always": 70,
+      "base": 82,
+      "aligned": 80,
+      "matched": 81,
+      "aligned_first": 2,
+      "aligned_second": 0,
+      "by_direction": {
+        "bank": {
+          "diff_matched": 2,
+          "menus": 12,
+          "anchor_edits": 0,
+          "always_edits": 12,
+          "base_edits": 2,
+          "aligned_edits": 2,
+          "matched_edits": 2,
+          "pairs": 96,
+          "anchor": 46,
+          "always": 40,
+          "base": 49,
+          "aligned": 48,
+          "matched": 49,
+          "aligned_first": 2,
+          "aligned_second": 0
+        },
+        "end": {
+          "diff_matched": 0,
+          "menus": 12,
+          "anchor_edits": 0,
+          "always_edits": 12,
+          "base_edits": 2,
+          "aligned_edits": 0,
+          "matched_edits": 0,
+          "pairs": 96,
+          "anchor": 32,
+          "always": 30,
+          "base": 33,
+          "aligned": 32,
+          "matched": 32,
+          "aligned_first": 0,
+          "aligned_second": 0
+        }
+      }
+    },
+    "1": {
+      "diff_matched": 2,
+      "menus": 24,
+      "anchor_edits": 0,
+      "always_edits": 24,
+      "base_edits": 2,
+      "aligned_edits": 2,
+      "matched_edits": 2,
+      "pairs": 192,
+      "anchor": 78,
+      "always": 64,
+      "base": 77,
+      "aligned": 78,
+      "matched": 77,
+      "aligned_first": 0,
+      "aligned_second": 0,
+      "by_direction": {
+        "bank": {
+          "diff_matched": 0,
+          "menus": 12,
+          "anchor_edits": 0,
+          "always_edits": 12,
+          "base_edits": 1,
+          "aligned_edits": 1,
+          "matched_edits": 1,
+          "pairs": 96,
+          "anchor": 47,
+          "always": 37,
+          "base": 47,
+          "aligned": 47,
+          "matched": 47,
+          "aligned_first": 0,
+          "aligned_second": 0
+        },
+        "end": {
+          "diff_matched": 2,
+          "menus": 12,
+          "anchor_edits": 0,
+          "always_edits": 12,
+          "base_edits": 1,
+          "aligned_edits": 1,
+          "matched_edits": 1,
+          "pairs": 96,
+          "anchor": 31,
+          "always": 27,
+          "base": 30,
+          "aligned": 31,
+          "matched": 30,
+          "aligned_first": 0,
+          "aligned_second": 0
+        }
+      }
+    }
+  },
+  "hold": {
+    "0": {
+      "diff_matched": 2,
+      "menus": 20,
+      "anchor_edits": 0,
+      "always_edits": 20,
+      "base_edits": 3,
+      "aligned_edits": 1,
+      "matched_edits": 1,
+      "pairs": 160,
+      "anchor": 56,
+      "always": 53,
+      "base": 57,
+      "aligned": 57,
+      "matched": 56,
+      "aligned_first": 1,
+      "aligned_second": 0,
+      "by_direction": {
+        "bank": {
+          "diff_matched": 2,
+          "menus": 10,
+          "anchor_edits": 0,
+          "always_edits": 10,
+          "base_edits": 0,
+          "aligned_edits": 1,
+          "matched_edits": 1,
+          "pairs": 80,
+          "anchor": 21,
+          "always": 23,
+          "base": 21,
+          "aligned": 22,
+          "matched": 21,
+          "aligned_first": 1,
+          "aligned_second": 0
+        },
+        "end": {
+          "diff_matched": 0,
+          "menus": 10,
+          "anchor_edits": 0,
+          "always_edits": 10,
+          "base_edits": 3,
+          "aligned_edits": 0,
+          "matched_edits": 0,
+          "pairs": 80,
+          "anchor": 35,
+          "always": 30,
+          "base": 36,
+          "aligned": 35,
+          "matched": 35,
+          "aligned_first": 0,
+          "aligned_second": 0
+        }
+      }
+    },
+    "1": {
+      "diff_matched": 0,
+      "menus": 20,
+      "anchor_edits": 0,
+      "always_edits": 20,
+      "base_edits": 2,
+      "aligned_edits": 0,
+      "matched_edits": 0,
+      "pairs": 160,
+      "anchor": 35,
+      "always": 29,
+      "base": 33,
+      "aligned": 35,
+      "matched": 35,
+      "aligned_first": 0,
+      "aligned_second": 0,
+      "by_direction": {
+        "bank": {
+          "diff_matched": 0,
+          "menus": 10,
+          "anchor_edits": 0,
+          "always_edits": 10,
+          "base_edits": 0,
+          "aligned_edits": 0,
+          "matched_edits": 0,
+          "pairs": 80,
+          "anchor": 23,
+          "always": 18,
+          "base": 23,
+          "aligned": 23,
+          "matched": 23,
+          "aligned_first": 0,
+          "aligned_second": 0
+        },
+        "end": {
+          "diff_matched": 0,
+          "menus": 10,
+          "anchor_edits": 0,
+          "always_edits": 10,
+          "base_edits": 2,
+          "aligned_edits": 0,
+          "matched_edits": 0,
+          "pairs": 80,
+          "anchor": 12,
+          "always": 11,
+          "base": 10,
+          "aligned": 12,
+          "matched": 12,
+          "aligned_first": 0,
+          "aligned_second": 0
+        }
+      }
+    }
+  },
+  "decision": "No advancement from paired diagnostic"
+}
