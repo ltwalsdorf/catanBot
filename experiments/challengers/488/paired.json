@@ -1,0 +1,253 @@
+{
+  "base": "4b3fc0c949f3e31a6906686a668032338c1e5089",
+  "pins": {
+    "champion": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "job": "2f769b98c1dac1facade2b6566922bef8d9fc7281583613365499560a278585e",
+    "proposal": "4a9043d7df77da3bdcde16c07a76059334a86bc54c4bca7540437722d5eb8f0f",
+    "source": "09eba0b84b298203b06b2a9d6e336ca27aedb20f824ce7aced7fddf9889b068d",
+    "labels": "dad338e4b077c7b73efd7789a3334404d07690177a56f5b5d2332ca6c549b9d0"
+  },
+  "seed": 50747000,
+  "boards": 144,
+  "quota": {
+    "fit": 14,
+    "hold": 12
+  },
+  "tapes": {
+    "fit": 6,
+    "hold": 8
+  },
+  "files": {
+    "fit_census": "f2197eff28f239a6adca6f8460caf896128322b71081e827d0974ab90f19df4a",
+    "fit_labels": "a7b7bb429a2efd24e24962cbfb295b491150561d02f4333825636188e9164fa8",
+    "model": "250f73c8f113a02d86713352b2f516cf288528593343fe64655fccaa02da5a1c",
+    "hold_census": "e6d42e5bbf243b1420998fa4e2fb08f2ee39e5559482eab560cb181c38cd51be",
+    "hold_labels": "829c067d8820972af0a85c34d7708be04c125ca5a19699bb25bc7dba7cb5eadf"
+  },
+  "coverage": {
+    "fit": {
+      "0": {
+        "source_games": 576,
+        "funnel": {
+          "natural_paid_road": 1888,
+          "new_natural_site": 1214,
+          "natural_all_directly_contested": 225,
+          "escape_one_road_safe": 86,
+          "escape_quality_and_score": 26
+        },
+        "menus": 24,
+        "boards": 22
+      },
+      "1": {
+        "source_games": 576,
+        "funnel": {
+          "natural_paid_road": 1966,
+          "new_natural_site": 1313,
+          "natural_all_directly_contested": 233,
+          "escape_one_road_safe": 83,
+          "escape_quality_and_score": 28
+        },
+        "menus": 25,
+        "boards": 25
+      }
+    },
+    "hold": {
+      "0": {
+        "source_games": 576,
+        "funnel": {
+          "natural_paid_road": 1830,
+          "new_natural_site": 1187,
+          "natural_all_directly_contested": 222,
+          "escape_one_road_safe": 68,
+          "escape_quality_and_score": 23
+        },
+        "menus": 20,
+        "boards": 20
+      },
+      "1": {
+        "source_games": 576,
+        "funnel": {
+          "natural_paid_road": 1785,
+          "new_natural_site": 1156,
+          "natural_all_directly_contested": 224,
+          "escape_one_road_safe": 87,
+          "escape_quality_and_score": 30
+        },
+        "menus": 25,
+        "boards": 25
+      }
+    }
+  },
+  "gate": false,
+  "fit": {
+    "0": {
+      "menus": 14,
+      "tapes": 84,
+      "different": 2,
+      "natural": {
+        "wins": 28,
+        "edits": 0,
+        "next_roll": 84,
+        "live": 76,
+        "next_main": 84,
+        "funded": 3,
+        "built": 11
+      },
+      "fixed": {
+        "wins": 33,
+        "edits": 14,
+        "next_roll": 84,
+        "live": 84,
+        "next_main": 84,
+        "funded": 3,
+        "built": 11
+      },
+      "equal_score": {
+        "wins": 29,
+        "edits": 1,
+        "next_roll": 84,
+        "live": 76,
+        "next_main": 84,
+        "funded": 3,
+        "built": 11
+      },
+      "ranker": {
+        "wins": 29,
+        "edits": 1,
+        "next_roll": 84,
+        "live": 77,
+        "next_main": 84,
+        "funded": 3,
+        "built": 11
+      }
+    },
+    "1": {
+      "menus": 14,
+      "tapes": 84,
+      "different": 2,
+      "natural": {
+        "wins": 31,
+        "edits": 0,
+        "next_roll": 83,
+        "live": 76,
+        "next_main": 83,
+        "funded": 5,
+        "built": 6
+      },
+      "fixed": {
+        "wins": 30,
+        "edits": 14,
+        "next_roll": 83,
+        "live": 83,
+        "next_main": 83,
+        "funded": 5,
+        "built": 6
+      },
+      "equal_score": {
+        "wins": 31,
+        "edits": 1,
+        "next_roll": 83,
+        "live": 77,
+        "next_main": 83,
+        "funded": 5,
+        "built": 6
+      },
+      "ranker": {
+        "wins": 33,
+        "edits": 1,
+        "next_roll": 83,
+        "live": 76,
+        "next_main": 83,
+        "funded": 5,
+        "built": 6
+      }
+    }
+  },
+  "hold": {
+    "0": {
+      "menus": 12,
+      "tapes": 96,
+      "different": 0,
+      "natural": {
+        "wins": 43,
+        "edits": 0,
+        "next_roll": 93,
+        "live": 73,
+        "next_main": 93,
+        "funded": 2,
+        "built": 11
+      },
+      "fixed": {
+        "wins": 35,
+        "edits": 12,
+        "next_roll": 95,
+        "live": 95,
+        "next_main": 95,
+        "funded": 3,
+        "built": 12
+      },
+      "equal_score": {
+        "wins": 43,
+        "edits": 0,
+        "next_roll": 93,
+        "live": 73,
+        "next_main": 93,
+        "funded": 2,
+        "built": 11
+      },
+      "ranker": {
+        "wins": 43,
+        "edits": 0,
+        "next_roll": 93,
+        "live": 73,
+        "next_main": 93,
+        "funded": 2,
+        "built": 11
+      }
+    },
+    "1": {
+      "menus": 12,
+      "tapes": 96,
+      "different": 2,
+      "natural": {
+        "wins": 35,
+        "edits": 0,
+        "next_roll": 95,
+        "live": 92,
+        "next_main": 95,
+        "funded": 4,
+        "built": 22
+      },
+      "fixed": {
+        "wins": 30,
+        "edits": 12,
+        "next_roll": 95,
+        "live": 95,
+        "next_main": 95,
+        "funded": 4,
+        "built": 21
+      },
+      "equal_score": {
+        "wins": 35,
+        "edits": 1,
+        "next_roll": 95,
+        "live": 92,
+        "next_main": 95,
+        "funded": 4,
+        "built": 22
+      },
+      "ranker": {
+        "wins": 34,
+        "edits": 1,
+        "next_roll": 95,
+        "live": 92,
+        "next_main": 95,
+        "funded": 4,
+        "built": 22
+      }
+    }
+  },
+  "decision": "No advancement"
+}
