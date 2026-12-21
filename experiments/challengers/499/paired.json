@@ -1,0 +1,121 @@
+{
+  "base": "aa3e12670cb575b3ce2c46fd9eb3fd2c451fa874",
+  "seeds": {
+    "discovery": 51847000,
+    "replication": 51849000
+  },
+  "pins": {
+    "champion": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "job": "2f769b98c1dac1facade2b6566922bef8d9fc7281583613365499560a278585e",
+    "proposal": "4a9043d7df77da3bdcde16c07a76059334a86bc54c4bca7540437722d5eb8f0f",
+    "road_project_census": "068ba9548ab9ce12217a278b9ff92b3dd8a9ac0dd8be6ab79e4bfb84712ba23a"
+  },
+  "folds": {
+    "discovery": {
+      "0": {
+        "source_games": 288,
+        "funnel": {
+          "eligible_end": 14,
+          "protected_menu": 14,
+          "paid_alternates": 125,
+          "structural": 6,
+          "funded": 1
+        },
+        "eligible_source_games": 10,
+        "boards": 1,
+        "immediate": 0,
+        "sampled": 1,
+        "matched": 4,
+        "comparable": 4,
+        "next_point_options": [
+          0,
+          1
+        ],
+        "next_scores_higher": [
+          0,
+          0
+        ]
+      },
+      "1": {
+        "source_games": 288,
+        "funnel": {
+          "eligible_end": 6,
+          "protected_menu": 6,
+          "paid_alternates": 60
+        },
+        "eligible_source_games": 6,
+        "boards": 0,
+        "immediate": 0,
+        "sampled": 0,
+        "matched": 0,
+        "comparable": 0,
+        "next_point_options": [
+          0,
+          0
+        ],
+        "next_scores_higher": [
+          0,
+          0
+        ]
+      }
+    },
+    "replication": {
+      "0": {
+        "source_games": 288,
+        "funnel": {
+          "eligible_end": 13,
+          "protected_menu": 13,
+          "paid_alternates": 110,
+          "structural": 6
+        },
+        "eligible_source_games": 10,
+        "boards": 0,
+        "immediate": 0,
+        "sampled": 0,
+        "matched": 0,
+        "comparable": 0,
+        "next_point_options": [
+          0,
+          0
+        ],
+        "next_scores_higher": [
+          0,
+          0
+        ]
+      },
+      "1": {
+        "source_games": 288,
+        "funnel": {
+          "eligible_end": 16,
+          "protected_menu": 16,
+          "paid_alternates": 122,
+          "structural": 6,
+          "funded": 2
+        },
+        "eligible_source_games": 10,
+        "boards": 1,
+        "immediate": 0,
+        "sampled": 1,
+        "matched": 4,
+        "comparable": 3,
+        "next_point_options": [
+          0,
+          0
+        ],
+        "next_scores_higher": [
+          0,
+          3
+        ]
+      }
+    }
+  },
+  "files": {
+    "discovery_census": "de1d30ce5885d437d13515d2919261a77463157f580235e6d918729b322d8b3a",
+    "discovery_paired": "dfd749416879e60bee02214ca16a23a236a3262eb30c2b03823c5a0daa924220",
+    "replication_census": "59f0380c16dc84289d32fcf28f8acf8fab6bb127acbb87e086af2f34012be228",
+    "replication_paired": "49c5a84bd74c5e6fe65e152ced4fbf2957af50f5606aee257dce395ef286b404"
+  },
+  "scope": "coverage and next-turn legality, not win rates"
+}
