@@ -1,0 +1,302 @@
+{
+  "base": "df3de9ee23e8c50dc24cca811960ec3dffd4568b",
+  "seed": 52947000,
+  "pins": {
+    "champion": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "proposal": "4a9043d7df77da3bdcde16c07a76059334a86bc54c4bca7540437722d5eb8f0f",
+    "framework": "2f769b98c1dac1facade2b6566922bef8d9fc7281583613365499560a278585e",
+    "job": "331418c85c749e256a0611156df322fcb24a63f6f9ca258809eb2b8eb62b3330",
+    "source": "a0efc773fd05dbde03c247ced0e927701b1964e4159a7638c03a130899e6861f",
+    "point_passage": "9d5cb5007c908d44f4a1a73e110b05309afc50e31e87555b35ddd619de15d7a0",
+    "teacher_vote_rank": "aa02f89d51362b8e771c1af41e1d81e80e8347a654063d03ea8a0979f8b5948c",
+    "teacher_agreement": "6968f92f00a5aa8f1c8693d9529c1cb9612f10a40672ba483bb852f62d3925b3",
+    "winning_offer_55": "1e0844bfed5568fd444b9f3dbd3ab07636f748bf4e95538d2d86e722f8e03a6d"
+  },
+  "scope": "conditional diagnostic",
+  "files": {
+    "fit_census": "cc7d5a7147be07f5ad64c53abb22d1218189654e0a8561c8ede22c9ba5dbd897",
+    "fit_labels": "7569ac8b9cac778346c8c3b28d10a8ffca22de16be12b5b6e73b8c241cc1d475",
+    "model": "a64af8a9038b268d622a8e6c8951831f5ffb83819dccad9fe6172860d26c128d",
+    "hold_census": "914d8963a5e07ed66bd10749ecd7adf6527947af2c8298b8ff10a76ae9d2ed1a",
+    "hold_labels": "25e71ad88e3310d7523711b52cd91cff66982572d69fd7a5d174c4199e0cf0d7"
+  },
+  "coverage": {
+    "fit": {
+      "0": {
+        "economic": {
+          "games": 237,
+          "boards": 60
+        }
+      },
+      "1": {
+        "economic": {
+          "games": 238,
+          "boards": 60
+        }
+      }
+    },
+    "hold": {
+      "0": {
+        "economic": {
+          "games": 238,
+          "boards": 60
+        }
+      },
+      "1": {
+        "economic": {
+          "games": 239,
+          "boards": 60
+        }
+      }
+    }
+  },
+  "gate": false,
+  "fit": {
+    "0": {
+      "menus": 16,
+      "tapes": 96,
+      "signal": {
+        "graph": 16,
+        "other_votes": 16
+      },
+      "abstentions": [
+        0,
+        0,
+        0
+      ],
+      "cells": {
+        "spend_to_spend": 2,
+        "spend_to_wait": 14
+      },
+      "edits": {
+        "plain": 2,
+        "graph": 3,
+        "votes": 4,
+        "plain_equal": 4,
+        "graph_equal": 4,
+        "natural": 0,
+        "always": 16
+      },
+      "different": {
+        "plain_equal": 0,
+        "graph_equal": 2
+      },
+      "wins": {
+        "plain": [
+          24,
+          25
+        ],
+        "graph": [
+          24,
+          26
+        ],
+        "votes": [
+          24,
+          24
+        ],
+        "plain_equal": [
+          24,
+          24
+        ],
+        "graph_equal": [
+          25,
+          25
+        ],
+        "natural": [
+          23,
+          26
+        ],
+        "always": [
+          15,
+          19
+        ]
+      }
+    },
+    "1": {
+      "menus": 16,
+      "tapes": 96,
+      "signal": {
+        "graph": 16,
+        "other_votes": 16
+      },
+      "abstentions": [
+        0,
+        0,
+        0
+      ],
+      "cells": {
+        "spend_to_spend": 3,
+        "spend_to_wait": 12,
+        "wait_to_spend": 1
+      },
+      "edits": {
+        "plain": 5,
+        "graph": 5,
+        "votes": 6,
+        "plain_equal": 6,
+        "graph_equal": 6,
+        "natural": 0,
+        "always": 16
+      },
+      "different": {
+        "plain_equal": 0,
+        "graph_equal": 0
+      },
+      "wins": {
+        "plain": [
+          16,
+          17
+        ],
+        "graph": [
+          16,
+          17
+        ],
+        "votes": [
+          16,
+          18
+        ],
+        "plain_equal": [
+          16,
+          18
+        ],
+        "graph_equal": [
+          16,
+          18
+        ],
+        "natural": [
+          13,
+          14
+        ],
+        "always": [
+          16,
+          21
+        ]
+      }
+    }
+  },
+  "hold": {
+    "0": {
+      "menus": 12,
+      "tapes": 96,
+      "signal": {
+        "graph": 11,
+        "other_votes": 12
+      },
+      "abstentions": [
+        0,
+        0,
+        0
+      ],
+      "cells": {
+        "spend_to_spend": 1,
+        "spend_to_wait": 11
+      },
+      "edits": {
+        "plain": 8,
+        "graph": 7,
+        "votes": 6,
+        "plain_equal": 6,
+        "graph_equal": 6,
+        "natural": 0,
+        "always": 12
+      },
+      "different": {
+        "plain_equal": 2,
+        "graph_equal": 2
+      },
+      "wins": {
+        "plain": [
+          19,
+          24
+        ],
+        "graph": [
+          19,
+          24
+        ],
+        "votes": [
+          21,
+          23
+        ],
+        "plain_equal": [
+          20,
+          24
+        ],
+        "graph_equal": [
+          20,
+          24
+        ],
+        "natural": [
+          18,
+          22
+        ],
+        "always": [
+          23,
+          24
+        ]
+      }
+    },
+    "1": {
+      "menus": 12,
+      "tapes": 96,
+      "signal": {
+        "graph": 12,
+        "other_votes": 12
+      },
+      "abstentions": [
+        0,
+        0,
+        0
+      ],
+      "cells": {
+        "spend_to_spend": 1,
+        "spend_to_wait": 10,
+        "wait_to_spend": 1
+      },
+      "edits": {
+        "plain": 4,
+        "graph": 6,
+        "votes": 3,
+        "plain_equal": 3,
+        "graph_equal": 3,
+        "natural": 0,
+        "always": 12
+      },
+      "different": {
+        "plain_equal": 0,
+        "graph_equal": 4
+      },
+      "wins": {
+        "plain": [
+          20,
+          19
+        ],
+        "graph": [
+          21,
+          19
+        ],
+        "votes": [
+          17,
+          20
+        ],
+        "plain_equal": [
+          17,
+          20
+        ],
+        "graph_equal": [
+          19,
+          20
+        ],
+        "natural": [
+          16,
+          21
+        ],
+        "always": [
+          20,
+          18
+        ]
+      }
+    }
+  }
+}
