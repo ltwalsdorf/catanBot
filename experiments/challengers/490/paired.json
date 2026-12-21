@@ -1,0 +1,145 @@
+{
+  "base": "5e550944f18c2f4b59997853777a6d2c3e26468c",
+  "seed": 50947000,
+  "boards": 72,
+  "quota": {
+    "fit": 14,
+    "hold": 12
+  },
+  "pins": {
+    "champion": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "job": "2f769b98c1dac1facade2b6566922bef8d9fc7281583613365499560a278585e",
+    "proposal": "4a9043d7df77da3bdcde16c07a76059334a86bc54c4bca7540437722d5eb8f0f",
+    "source": "5f1f2464ae03818932a925d7c4f8622ba5dc16baed81381ea5b68f1eebd490d2",
+    "features": "202733149f4d0d183a12391ffce87cef376345ce82e3a6c7309494332b161ec7",
+    "donor": "ca56e79b179756463ed0334b09f065fe712aa4b5d44eb69cdda1bf5ee8c89561"
+  },
+  "donor_rows": 28,
+  "files": {
+    "fit_census": "67e3e965e4b969da00e68d5eac578faf4a2e3b72c5e4854da25c91136945d980",
+    "fit_labels": "c5c9a75f4171e4931ec96c6c59ed4e437f77b8c9cf59fd0431730263277ab64d",
+    "model": "77f87db34e6d8f0a674f8fb665647f9edf3cfe846b1fc9e23738ab4cbaec32e2",
+    "hold_census": "491f0c3f2aef75cbf01a98c7d4b0c6ede40cdcb5190339a42bb56dfb68e5c689",
+    "hold_labels": "9c18cf6006a429bb4c10db327a324ed169a68100f1f2434afa1bd2699fbad2be"
+  },
+  "gate": false,
+  "fit": {
+    "0": {
+      "menus": 14,
+      "tapes": 112,
+      "discordant": 32,
+      "wins": {
+        "natural": 42,
+        "alternate": 44,
+        "direct": 48,
+        "factor": 42,
+        "sign": 48,
+        "direct_matched": 42,
+        "sign_matched": 42
+      },
+      "edits": {
+        "natural": 0,
+        "alternate": 14,
+        "direct": 6,
+        "factor": 0,
+        "sign": 6,
+        "direct_matched": 0,
+        "sign_matched": 0
+      },
+      "different": {
+        "direct_matched": 0,
+        "sign_matched": 0
+      },
+      "change_brier": 0.20275926373539382
+    },
+    "1": {
+      "menus": 14,
+      "tapes": 112,
+      "discordant": 26,
+      "wins": {
+        "natural": 39,
+        "alternate": 49,
+        "direct": 44,
+        "factor": 39,
+        "sign": 46,
+        "direct_matched": 39,
+        "sign_matched": 39
+      },
+      "edits": {
+        "natural": 0,
+        "alternate": 14,
+        "direct": 7,
+        "factor": 0,
+        "sign": 9,
+        "direct_matched": 0,
+        "sign_matched": 0
+      },
+      "different": {
+        "direct_matched": 0,
+        "sign_matched": 0
+      },
+      "change_brier": 0.17787247542003776
+    }
+  },
+  "hold": {
+    "0": {
+      "menus": 12,
+      "tapes": 96,
+      "discordant": 20,
+      "wins": {
+        "natural": 41,
+        "alternate": 51,
+        "direct": 44,
+        "factor": 41,
+        "sign": 48,
+        "direct_matched": 41,
+        "sign_matched": 41
+      },
+      "edits": {
+        "natural": 0,
+        "alternate": 12,
+        "direct": 3,
+        "factor": 0,
+        "sign": 5,
+        "direct_matched": 0,
+        "sign_matched": 0
+      },
+      "different": {
+        "direct_matched": 0,
+        "sign_matched": 0
+      },
+      "change_brier": 0.1683056409366488
+    },
+    "1": {
+      "menus": 12,
+      "tapes": 96,
+      "discordant": 31,
+      "wins": {
+        "natural": 37,
+        "alternate": 38,
+        "direct": 36,
+        "factor": 37,
+        "sign": 38,
+        "direct_matched": 37,
+        "sign_matched": 37
+      },
+      "edits": {
+        "natural": 0,
+        "alternate": 12,
+        "direct": 2,
+        "factor": 0,
+        "sign": 4,
+        "direct_matched": 0,
+        "sign_matched": 0
+      },
+      "different": {
+        "direct_matched": 0,
+        "sign_matched": 0
+      },
+      "change_brier": 0.22414599413462308
+    }
+  },
+  "decision": "No advancement"
+}
