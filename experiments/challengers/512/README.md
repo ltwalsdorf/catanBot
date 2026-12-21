@@ -1,0 +1,11 @@
+# Ch512: balanced paid decision corpus and partially pooled ranks
+
+Use Ch511's protected legal paid pairs and base afterstate features. Record the first natural occurrence of each unordered pair (bank/buy, bank/road, buy/road) in each source game, not just the first eligible pair of any kind. The incumbent's score determines the alternative, so labels compare identical moves for all heads. Only the recorded first action is changed in each continuation; no teacher vote, follow-up commitment, or move ordering feature is used.
+
+Both folds use 84 boards, seeded from 53147000 and 53149000, all four focal seats, six opponent orders, actual Robust Evolution 70, Graph Imitation and Frozen Planning, in ordinary and conservative markets. Pre-specified quotas are 12 fit and eight held menus per move pair per market, distinct boards within each market. Select scarce groups first using coverage without outcomes and favor underrepresented seats/orders. Compare a shared linear ranker, group offsets with shared slopes, and stronger-regularized group deviations from the shared slopes. Features are normalized on the fit fold only; all models see the same balanced rows, actions, and paired tapes. No earlier holdout labels are used. Match controls by number of edits within each paid pair and market, without consulting held outcomes.
+
+Terminal continuation counts here are selected-menu diagnostics, not prospective full-game win rates.
+
+## Outcome
+
+All six pair-by-market cells met quota in both folds. The scarcest pair, buy/road, had 61 ordinary and 56 conservative fit boards and 62 ordinary and 47 conservative held boards. Labeled 72 fit and 48 held menus, using 816 paired tapes and 1,632 completed branches. Held natural / always alternate / shared / offsets / equal shared / equal offsets / partial counts, out of 192 conditional tapes each: ordinary 85/87/90/90/90/90/90; conservative 84/74/81/81/81/81/81. The partial head switched one held menu per market, exactly the same menus as the equal-edit controls. No prospective test or release. Archive audit replays one matched position per market and pair in each fold (12 total), verifies partition, fit and data hashes, and checks the tape sets. The training suite ran 1,648 tests with one skip.
