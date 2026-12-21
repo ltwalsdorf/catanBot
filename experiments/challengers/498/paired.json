@@ -1,0 +1,160 @@
+{
+  "base": "3e5ced98954b29f42ab538890d2cc738a8111cfa",
+  "seeds": {
+    "fit": 51747000,
+    "hold": 51749000
+  },
+  "pins": {
+    "champion": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "job": "2f769b98c1dac1facade2b6566922bef8d9fc7281583613365499560a278585e",
+    "proposal": "4a9043d7df77da3bdcde16c07a76059334a86bc54c4bca7540437722d5eb8f0f",
+    "pressure_census": "51538b87869bd2741e26b4aef975863fd2ce341d886f939186d3c44785a0c7fc",
+    "paired_rank": "06611d7b6882b63afc2dd60030d5ed0566bc0dab8005caf6c2193798a4d95733"
+  },
+  "files": {
+    "fit_census": "a001fbf820d7f2f0ff7b440c3764ac1b16e2d61a74dc19538b93d8a66d6877db",
+    "fit_labels": "24d9a7d74b8185b5d52fab0b6a57dd11f20301c1fc6810acc57a8e45257f01b1",
+    "model": "0e78276af2ae15270b698c52d2349ec3d4b6c746a1d082e31e9c26b39b096782",
+    "hold_census": "c19341157d7d8846285f0679060621dd5534a3ba460ebc0e8c45e88b4334eeb9",
+    "hold_labels": "3cc3e8d0d6dd3fae1bb9faef415a10a35bb2dfb8629bb2eff8d3783157d6fd03"
+  },
+  "folds": {
+    "fit": {
+      "coverage": {
+        "0": {
+          "eight_plus/close/bank>end": {
+            "games": 39,
+            "boards": 30,
+            "urgent_games": 14,
+            "urgent_boards": 13
+          },
+          "eight_plus/behind/bank>end": {
+            "games": 34,
+            "boards": 29,
+            "urgent_games": 4,
+            "urgent_boards": 4
+          }
+        },
+        "1": {
+          "eight_plus/close/bank>end": {
+            "games": 47,
+            "boards": 36,
+            "urgent_games": 11,
+            "urgent_boards": 10
+          },
+          "eight_plus/behind/bank>end": {
+            "games": 46,
+            "boards": 38,
+            "urgent_games": 15,
+            "urgent_boards": 15
+          }
+        }
+      },
+      "menus": 32,
+      "stats": {
+        "0": {
+          "tapes": 96,
+          "wins": {
+            "representative": 17,
+            "enriched": 17,
+            "equal_edit": 17,
+            "natural": 17,
+            "fixed": 18
+          },
+          "edits": {
+            "representative": 2,
+            "enriched": 0,
+            "equal_edit": 0,
+            "natural": 0,
+            "fixed": 16
+          },
+          "different": 0
+        },
+        "1": {
+          "tapes": 96,
+          "wins": {
+            "representative": 16,
+            "enriched": 16,
+            "equal_edit": 16,
+            "natural": 16,
+            "fixed": 17
+          },
+          "edits": {
+            "representative": 2,
+            "enriched": 1,
+            "equal_edit": 1,
+            "natural": 0,
+            "fixed": 16
+          },
+          "different": 0
+        }
+      }
+    },
+    "hold": {
+      "coverage": {
+        "0": {
+          "eight_plus/close/bank>end": {
+            "games": 44,
+            "boards": 35
+          },
+          "eight_plus/behind/bank>end": {
+            "games": 42,
+            "boards": 35
+          }
+        },
+        "1": {
+          "eight_plus/close/bank>end": {
+            "games": 43,
+            "boards": 38
+          },
+          "eight_plus/behind/bank>end": {
+            "games": 42,
+            "boards": 35
+          }
+        }
+      },
+      "menus": 24,
+      "stats": {
+        "0": {
+          "tapes": 96,
+          "wins": {
+            "representative": 34,
+            "enriched": 34,
+            "equal_edit": 34,
+            "natural": 34,
+            "fixed": 31
+          },
+          "edits": {
+            "representative": 4,
+            "enriched": 1,
+            "equal_edit": 1,
+            "natural": 0,
+            "fixed": 12
+          },
+          "different": 0
+        },
+        "1": {
+          "tapes": 96,
+          "wins": {
+            "representative": 27,
+            "enriched": 26,
+            "equal_edit": 26,
+            "natural": 26,
+            "fixed": 16
+          },
+          "edits": {
+            "representative": 3,
+            "enriched": 0,
+            "equal_edit": 0,
+            "natural": 0,
+            "fixed": 12
+          },
+          "different": 0
+        }
+      }
+    }
+  },
+  "scope": "selected conditional terminal labels"
+}
