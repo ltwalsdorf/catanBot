@@ -1,0 +1,152 @@
+{
+  "base": "033607d7207e5b3e0b8d7a569f4def582604128b",
+  "seed": 49347000,
+  "boards": 72,
+  "quota": {
+    "fit": 14,
+    "hold": 12
+  },
+  "tapes": {
+    "fit": 8,
+    "hold": 8
+  },
+  "files": {
+    "fit_census": "b8415d2d90bc964f805dd253e2805d37383268d9a20e247f2bc1e6b6cb067dcd",
+    "fit_labels": "730f132943320e10e638ca0f49953495483ba184b91373f870c7d673394c2230",
+    "model": "9dd92d90c3472c7d68b44a638eb6554cb5626f4adc22abb9bc4f4a1f91246521",
+    "hold_census": "9a7736e1cab43b5d5572c6554b7eb82ebf5f246d8afebbba5ea6a7746d888824",
+    "hold_labels": "e4bfae8840286cc5f1e0d54bd99bdff5dd05bf0caaf53e7f64e68b313e2c5349"
+  },
+  "coverage": {
+    "fit": {
+      "0": {
+        "economic": {
+          "games": 37,
+          "boards": 30
+        }
+      },
+      "1": {
+        "economic": {
+          "games": 22,
+          "boards": 19
+        }
+      }
+    },
+    "hold": {
+      "0": {
+        "economic": {
+          "games": 44,
+          "boards": 35
+        }
+      },
+      "1": {
+        "economic": {
+          "games": 35,
+          "boards": 29
+        }
+      }
+    }
+  },
+  "pins": {
+    "champion": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "proposal": "4a9043d7df77da3bdcde16c07a76059334a86bc54c4bca7540437722d5eb8f0f",
+    "framework": "2f769b98c1dac1facade2b6566922bef8d9fc7281583613365499560a278585e",
+    "job": "67be8ed2b997c0c7c036e84b21e6d0f1a21bd765cd2c9c80c0b16f0703f1c1f4"
+  },
+  "gate": false,
+  "fit": {
+    "0": {
+      "menus": 14,
+      "anchor_edits": 0,
+      "always_edits": 14,
+      "base_edits": 3,
+      "portfolio_edits": 3,
+      "matched_edits": 3,
+      "pairs": 112,
+      "structural_pairs": 94,
+      "anchor": 54,
+      "anchor_built": 44,
+      "always": 55,
+      "always_built": 52,
+      "base": 59,
+      "base_built": 46,
+      "portfolio": 59,
+      "portfolio_built": 46,
+      "matched": 59,
+      "matched_built": 46,
+      "portfolio_first": 4,
+      "portfolio_second": 1
+    },
+    "1": {
+      "menus": 14,
+      "anchor_edits": 0,
+      "always_edits": 14,
+      "base_edits": 4,
+      "portfolio_edits": 4,
+      "matched_edits": 4,
+      "pairs": 112,
+      "structural_pairs": 100,
+      "anchor": 55,
+      "anchor_built": 50,
+      "always": 50,
+      "always_built": 43,
+      "base": 55,
+      "base_built": 49,
+      "portfolio": 58,
+      "portfolio_built": 48,
+      "matched": 55,
+      "matched_built": 49,
+      "portfolio_first": 1,
+      "portfolio_second": 2
+    }
+  },
+  "hold": {
+    "0": {
+      "menus": 12,
+      "anchor_edits": 0,
+      "always_edits": 12,
+      "base_edits": 1,
+      "portfolio_edits": 1,
+      "matched_edits": 1,
+      "pairs": 96,
+      "structural_pairs": 91,
+      "anchor": 41,
+      "anchor_built": 42,
+      "always": 42,
+      "always_built": 39,
+      "base": 42,
+      "base_built": 42,
+      "portfolio": 42,
+      "portfolio_built": 42,
+      "matched": 42,
+      "matched_built": 42,
+      "portfolio_first": 1,
+      "portfolio_second": 0
+    },
+    "1": {
+      "menus": 12,
+      "anchor_edits": 0,
+      "always_edits": 12,
+      "base_edits": 1,
+      "portfolio_edits": 1,
+      "matched_edits": 1,
+      "pairs": 96,
+      "structural_pairs": 89,
+      "anchor": 51,
+      "always": 56,
+      "base": 51,
+      "portfolio": 51,
+      "matched": 51,
+      "portfolio_first": 0,
+      "anchor_built": 33,
+      "always_built": 38,
+      "base_built": 33,
+      "portfolio_built": 33,
+      "matched_built": 33,
+      "portfolio_second": 0
+    }
+  },
+  "decision": "No advancement from paired diagnostic"
+}
