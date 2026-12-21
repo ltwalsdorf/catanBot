@@ -1,0 +1,296 @@
+{
+  "base": "c6b057f2f6d17ba24b990a6b8778bb334d514f8b",
+  "seeds": [
+    52047000,
+    52049000
+  ],
+  "pins": {
+    "champion": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "proposal": "4a9043d7df77da3bdcde16c07a76059334a86bc54c4bca7540437722d5eb8f0f",
+    "framework": "2f769b98c1dac1facade2b6566922bef8d9fc7281583613365499560a278585e",
+    "job": "331418c85c749e256a0611156df322fcb24a63f6f9ca258809eb2b8eb62b3330",
+    "source": "a0efc773fd05dbde03c247ced0e927701b1964e4159a7638c03a130899e6861f",
+    "point_passage": "9d5cb5007c908d44f4a1a73e110b05309afc50e31e87555b35ddd619de15d7a0"
+  },
+  "files": {
+    "fit_census": "96a31be9bc9d8b96b4e831911ce89b1b2eeb93289509d0649cb99eb720215bd4",
+    "fit_labels": "f650d204f2f7d4ab9e9a10bcabb078c70c7f06e8540d7bee849863b9bd5eb59b",
+    "model": "a28a85e22e14aa3fc141c8dfb402bdc8b1d63b38398dd9376cff5deaa034d64f",
+    "hold_census": "28ae6023ab062f559a596f66aa0799758cfb70e2cfe189aeb24c548362e2b0fc",
+    "hold_labels": "fba5f70969d3e1fbc4c1bcb97114ed001e3ede05fc3741dd22878d404e8ee021"
+  },
+  "coverage": {
+    "fit": {
+      "0": {
+        "economic": {
+          "games": 191,
+          "boards": 48
+        }
+      },
+      "1": {
+        "economic": {
+          "games": 188,
+          "boards": 48
+        }
+      }
+    },
+    "hold": {
+      "0": {
+        "economic": {
+          "games": 191,
+          "boards": 48
+        }
+      },
+      "1": {
+        "economic": {
+          "games": 192,
+          "boards": 48
+        }
+      }
+    }
+  },
+  "gate": false,
+  "scope": "conditional diagnostic",
+  "fit": {
+    "0": {
+      "positions": 16,
+      "tapes": 96,
+      "directions": {
+        "bank>buy": 1,
+        "bank>end": 6,
+        "buy>end": 4,
+        "buy>road": 1,
+        "road>end": 4
+      },
+      "edits": {
+        "natural": 0,
+        "always": 16,
+        "binary": 5,
+        "equal": 4,
+        "passage": 4
+      },
+      "different": 0,
+      "event_counts": {
+        "None": [
+          48,
+          41
+        ],
+        "-1": [
+          25,
+          36
+        ],
+        "0": [
+          0,
+          0
+        ],
+        "1": [
+          23,
+          19
+        ]
+      },
+      "wins": {
+        "natural": [
+          21,
+          18
+        ],
+        "always": [
+          19,
+          17
+        ],
+        "binary": [
+          23,
+          21
+        ],
+        "equal": [
+          23,
+          21
+        ],
+        "passage": [
+          23,
+          21
+        ]
+      }
+    },
+    "1": {
+      "positions": 16,
+      "tapes": 96,
+      "directions": {
+        "bank>end": 5,
+        "buy>end": 6,
+        "end>bank": 2,
+        "end>road": 1,
+        "road>buy": 1,
+        "road>end": 1
+      },
+      "edits": {
+        "natural": 0,
+        "always": 16,
+        "binary": 6,
+        "equal": 4,
+        "passage": 4
+      },
+      "different": 0,
+      "event_counts": {
+        "None": [
+          43,
+          31
+        ],
+        "-1": [
+          38,
+          57
+        ],
+        "0": [
+          0,
+          0
+        ],
+        "1": [
+          15,
+          8
+        ]
+      },
+      "wins": {
+        "natural": [
+          22,
+          19
+        ],
+        "always": [
+          28,
+          17
+        ],
+        "binary": [
+          24,
+          21
+        ],
+        "equal": [
+          24,
+          22
+        ],
+        "passage": [
+          24,
+          22
+        ]
+      }
+    }
+  },
+  "hold": {
+    "0": {
+      "positions": 12,
+      "tapes": 96,
+      "directions": {
+        "bank>end": 1,
+        "buy>end": 3,
+        "end>bank": 1,
+        "road>buy": 1,
+        "road>end": 6
+      },
+      "edits": {
+        "natural": 0,
+        "always": 12,
+        "binary": 4,
+        "equal": 3,
+        "passage": 3
+      },
+      "different": 0,
+      "event_counts": {
+        "None": [
+          29,
+          29
+        ],
+        "-1": [
+          47,
+          39
+        ],
+        "0": [
+          0,
+          0
+        ],
+        "1": [
+          20,
+          28
+        ]
+      },
+      "wins": {
+        "natural": [
+          22,
+          23
+        ],
+        "always": [
+          23,
+          25
+        ],
+        "binary": [
+          25,
+          23
+        ],
+        "equal": [
+          25,
+          22
+        ],
+        "passage": [
+          25,
+          22
+        ]
+      }
+    },
+    "1": {
+      "positions": 12,
+      "tapes": 96,
+      "directions": {
+        "bank>end": 2,
+        "buy>end": 2,
+        "end>bank": 2,
+        "road>end": 6
+      },
+      "edits": {
+        "natural": 0,
+        "always": 12,
+        "binary": 4,
+        "equal": 4,
+        "passage": 4
+      },
+      "different": 0,
+      "event_counts": {
+        "None": [
+          42,
+          44
+        ],
+        "-1": [
+          34,
+          38
+        ],
+        "0": [
+          0,
+          0
+        ],
+        "1": [
+          20,
+          14
+        ]
+      },
+      "wins": {
+        "natural": [
+          23,
+          22
+        ],
+        "always": [
+          24,
+          24
+        ],
+        "binary": [
+          22,
+          23
+        ],
+        "equal": [
+          22,
+          23
+        ],
+        "passage": [
+          22,
+          23
+        ]
+      }
+    }
+  }
+}
