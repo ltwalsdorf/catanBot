@@ -1,0 +1,242 @@
+{
+  "seed": 51147000,
+  "base": "2881f3554d594b9f7cee3a1d0d908f41c93a8a2b",
+  "boards": 84,
+  "pins": {
+    "champion": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "job": "2f769b98c1dac1facade2b6566922bef8d9fc7281583613365499560a278585e",
+    "proposal": "4a9043d7df77da3bdcde16c07a76059334a86bc54c4bca7540437722d5eb8f0f",
+    "source": "8e9486de54ef6f94b59ec6271d0b8c2aca6fefbd3911db8e26c3ac9df1a09442",
+    "menu": "8aa811201bf5d8edce1be4c71e2aca0ff2523e25843172e11146025a4b74c03b"
+  },
+  "coverage": {
+    "fit": {
+      "0": {
+        "games": 336,
+        "first": {
+          "end>bank": 43,
+          "road>end": 159,
+          "bank>end": 108,
+          "road>bank": 11,
+          "bank>road": 5,
+          "end>road": 1
+        },
+        "all": {
+          "end>bank": 319,
+          "bank>end": 1037,
+          "road>end": 1007,
+          "end>road": 140,
+          "road>bank": 121,
+          "bank>road": 41
+        },
+        "boards": {
+          "end>bank": 39,
+          "road>end": 77,
+          "bank>end": 65,
+          "road>bank": 11,
+          "bank>road": 5,
+          "end>road": 1
+        }
+      },
+      "1": {
+        "games": 336,
+        "first": {
+          "road>end": 141,
+          "bank>end": 123,
+          "end>bank": 44,
+          "road>bank": 11,
+          "end>road": 6,
+          "bank>road": 2
+        },
+        "all": {
+          "road>end": 962,
+          "road>bank": 110,
+          "bank>end": 1013,
+          "end>bank": 316,
+          "end>road": 210,
+          "bank>road": 47
+        },
+        "boards": {
+          "road>end": 77,
+          "bank>end": 73,
+          "end>bank": 32,
+          "road>bank": 11,
+          "end>road": 6,
+          "bank>road": 2
+        }
+      }
+    },
+    "hold": {
+      "0": {
+        "games": 336,
+        "first": {
+          "road>end": 141,
+          "end>road": 4,
+          "bank>end": 121,
+          "end>bank": 42,
+          "road>bank": 16,
+          "bank>road": 6
+        },
+        "all": {
+          "road>end": 945,
+          "road>bank": 117,
+          "bank>end": 919,
+          "bank>road": 38,
+          "end>road": 139,
+          "end>bank": 301
+        },
+        "boards": {
+          "road>end": 79,
+          "end>road": 4,
+          "bank>end": 67,
+          "end>bank": 35,
+          "road>bank": 14,
+          "bank>road": 6
+        }
+      },
+      "1": {
+        "games": 336,
+        "first": {
+          "road>end": 142,
+          "bank>end": 117,
+          "end>bank": 54,
+          "bank>road": 3,
+          "road>bank": 10,
+          "end>road": 4
+        },
+        "all": {
+          "road>end": 935,
+          "bank>end": 993,
+          "end>road": 144,
+          "end>bank": 342,
+          "bank>road": 49,
+          "road>bank": 108
+        },
+        "boards": {
+          "road>end": 74,
+          "bank>end": 68,
+          "end>bank": 40,
+          "bank>road": 3,
+          "road>bank": 10,
+          "end>road": 4
+        }
+      }
+    }
+  },
+  "files": {
+    "fit_census": "98bb9f23eac4e852d5169b156a361410657b05a463354bacc364ddcabbbc83d1",
+    "fit_labels": "3138b533db6f9eff7bffe214cb658801dfdafe1a5b903324c20d06dee334df05",
+    "model": "1c664f767ffe5c5406fadf4d92871d784ca714ccb95d27571e536b7223e41a13",
+    "hold_census": "9bc364f5de44bb5dbcf9765248c7ac5d71e33d963198b2a017bbe7bda6f834f8",
+    "hold_labels": "c2f235fe0ea27e206240c289803164c39182962c9ec1a6bf119384c8b3043b45"
+  },
+  "gate": false,
+  "directions": [
+    "road>end",
+    "bank>end",
+    "end>bank"
+  ],
+  "fit": {
+    "0": {
+      "menus": 18,
+      "tapes": 108,
+      "directions": {
+        "road>end": 6,
+        "bank>end": 6,
+        "end>bank": 6
+      },
+      "wins": {
+        "balanced": 58,
+        "prevalence": 58,
+        "equal_edit": 58,
+        "natural": 57,
+        "fixed": 48
+      },
+      "edits": {
+        "balanced": 2,
+        "prevalence": 2,
+        "equal_edit": 2,
+        "natural": 0,
+        "fixed": 18
+      },
+      "different": 0
+    },
+    "1": {
+      "menus": 18,
+      "tapes": 108,
+      "directions": {
+        "road>end": 6,
+        "bank>end": 6,
+        "end>bank": 6
+      },
+      "wins": {
+        "balanced": 29,
+        "prevalence": 29,
+        "equal_edit": 29,
+        "natural": 29,
+        "fixed": 25
+      },
+      "edits": {
+        "balanced": 0,
+        "prevalence": 0,
+        "equal_edit": 0,
+        "natural": 0,
+        "fixed": 18
+      },
+      "different": 0
+    }
+  },
+  "hold": {
+    "0": {
+      "menus": 16,
+      "tapes": 128,
+      "directions": {
+        "bank>end": 9,
+        "end>bank": 3,
+        "road>end": 4
+      },
+      "wins": {
+        "balanced": 39,
+        "prevalence": 39,
+        "equal_edit": 39,
+        "natural": 37,
+        "fixed": 39
+      },
+      "edits": {
+        "balanced": 3,
+        "prevalence": 3,
+        "equal_edit": 3,
+        "natural": 0,
+        "fixed": 16
+      },
+      "different": 0
+    },
+    "1": {
+      "menus": 16,
+      "tapes": 128,
+      "directions": {
+        "bank>end": 7,
+        "road>end": 7,
+        "end>bank": 2
+      },
+      "wins": {
+        "balanced": 57,
+        "prevalence": 57,
+        "equal_edit": 57,
+        "natural": 58,
+        "fixed": 51
+      },
+      "edits": {
+        "balanced": 3,
+        "prevalence": 3,
+        "equal_edit": 3,
+        "natural": 0,
+        "fixed": 16
+      },
+      "different": 0
+    }
+  },
+  "decision": "No advancement"
+}
