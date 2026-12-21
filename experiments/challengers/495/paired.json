@@ -1,0 +1,42 @@
+{
+  "base": "b6532cd56153e3d313718c759e7577f9379e752f",
+  "seed": 51447000,
+  "pins": {
+    "champion": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "job": "2f769b98c1dac1facade2b6566922bef8d9fc7281583613365499560a278585e",
+    "proposal": "5609c657486ca3275b0241df8e45adb5a080d05936a395e56745671031ea30cb"
+  },
+  "files": {
+    "fit_census": "bcc1db08a2ecb7d1c76e36425698e7f4aff66ad764a8b0cc1570ab986d5d945f"
+  },
+  "folds": {
+    "fit": {
+      "boards": {
+        "0": 2,
+        "1": 2
+      },
+      "menus": 0,
+      "funnel": {
+        "0": {
+          "natural_routes": 305,
+          "alternates": 11342,
+          "different_route": 1421,
+          "production_gate": 857,
+          "frontier_gain_gate": 72,
+          "same_resource_basis_gate": 2
+        },
+        "1": {
+          "natural_routes": 305,
+          "alternates": 11342,
+          "different_route": 1421,
+          "production_gate": 857,
+          "frontier_gain_gate": 72,
+          "same_resource_basis_gate": 2
+        }
+      }
+    }
+  },
+  "scope": "conditional terminal diagnostics"
+}
