@@ -1,0 +1,13 @@
+# Ch516: equal-count counteroffer with a different card paid
+
+For a natural one-for-one incoming offer that the incumbent accepts or rejects, keep the exact card already offered by the maker and propose substituting a different card from the focal hand as payment. The substitute must put a currently reachable settlement or upgradable city closer than accepting the original, without making the best such recipe less affordable than before the trade. The proposal uses exact focal cards, legal public board geometry and public production, not the maker's hidden cards. It differs from earlier neutral-substitution tests that kept the outgoing card and asked for a different resource. This tests value at equal card count in both markets; it does not test whether a rival gives two cards for one. In particular, the conservative wrapper is unchanged.
+
+Compare natural play with the same legal counter proposal for a plain response head and a public point-recipe head, plus the plain control at matched edit count within market and natural response kind. Track confirmation of the literal quoted terms separately from any eventual deal during the negotiation and from terminal wins. A legally proposed counter does not imply the maker will accept or confirm.
+
+84 boards per independent fold, starting at 53547000 and 53549000, all focal seats and rotating six opponent orders. Actual Robust Evolution 70, Graph Imitation and Frozen Planning in ordinary and conservative trading. The actual bots answer each proposed offer. Paired terminal continuations on selected legal menus are diagnostic only, not whole-game win rates.
+
+## Outcome
+
+Fit coverage was 227/336 ordinary and 232/336 conservative natural games, both on 84 boards. Held coverage was 224/336 ordinary games on 82 boards and 248/336 conservative on 84 boards. Evaluated 32 fit and 24 held menus, 384 match sets, 768 completed terminal branches. Always making the proposed equal-count counteroffer confirmed the exact terms on 56/96 ordinary and 32/96 conservative held tapes. No deal in this selected sample confirmed a different set of terms during the initial negotiation.
+
+Held natural / always counter / plain / plain at matched edits / recipe head terminal wins were 35/28/34/34/34 ordinary and 16/15/18/17/17 conservative, out of 96 conditional tapes. The recipe head made two changes in each market; it matched the equal-edit control exactly in ordinary and had no terminal advantage over that control in conservative. Closure is a behavior result, not evidence of greater full-game strength. No prospective test or release. Four exact replays, board and tape partition checks, and 1,657 training tests with one skip.

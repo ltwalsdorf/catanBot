@@ -1,0 +1,286 @@
+{
+  "base": "2d7de73528498b4eb6a20da5b2595cd414d95e9d",
+  "seed": 53547000,
+  "pins": {
+    "champion": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "proposal": "4a9043d7df77da3bdcde16c07a76059334a86bc54c4bca7540437722d5eb8f0f",
+    "framework": "2f769b98c1dac1facade2b6566922bef8d9fc7281583613365499560a278585e",
+    "job": "331418c85c749e256a0611156df322fcb24a63f6f9ca258809eb2b8eb62b3330",
+    "source": "a0efc773fd05dbde03c247ced0e927701b1964e4159a7638c03a130899e6861f",
+    "point_passage": "9d5cb5007c908d44f4a1a73e110b05309afc50e31e87555b35ddd619de15d7a0",
+    "counter_collateral": "c82a9de83b531eb426d0debc4ed7b0cfa68ec25927b8e3dc9efd2c0505431ece"
+  },
+  "scope": "conditional diagnostic",
+  "files": {
+    "fit_census": "38220c419be4fd192fe5b94430e5d6e64ae22533659f3c296de3b766b79c6d7a",
+    "fit_labels": "30c378f33ced48ffa0f0337b2792c7af6ab36584d134c290e251784444403794",
+    "model": "523b20373233ad23a12f6a661a1ed091400e5a184b15cbfb41a439fb062a93b8",
+    "hold_census": "3de6d8e800a0b93daa6d962cd3e1748c5e31c829e017d07b7ab5a4cab45b1949",
+    "hold_labels": "1b74a800b8a32556ec7f5e8c3f98dbb371a2006168368dd10e498e0818c4d957"
+  },
+  "coverage": {
+    "fit": {
+      "0": {
+        "economic": {
+          "games": 227,
+          "boards": 84
+        }
+      },
+      "1": {
+        "economic": {
+          "games": 232,
+          "boards": 84
+        }
+      }
+    },
+    "hold": {
+      "0": {
+        "economic": {
+          "games": 224,
+          "boards": 82
+        }
+      },
+      "1": {
+        "economic": {
+          "games": 248,
+          "boards": 84
+        }
+      }
+    }
+  },
+  "gate": false,
+  "fit": {
+    "0": {
+      "menus": 16,
+      "tapes": 96,
+      "signal": {
+        "recipe": 16
+      },
+      "cells": {
+        "accept": 4,
+        "reject": 12
+      },
+      "edits": {
+        "plain": 2,
+        "recipe": 2,
+        "plain_equal": 2,
+        "natural": 0,
+        "always": 16
+      },
+      "different": {
+        "plain_equal": 2
+      },
+      "exact": {
+        "plain": 30,
+        "recipe": 30,
+        "plain_equal": 30,
+        "natural": 24,
+        "always": 30
+      },
+      "any_deal": {
+        "plain": 30,
+        "recipe": 30,
+        "plain_equal": 30,
+        "natural": 24,
+        "always": 30
+      },
+      "wins": {
+        "plain": [
+          21,
+          17
+        ],
+        "recipe": [
+          21,
+          17
+        ],
+        "plain_equal": [
+          21,
+          17
+        ],
+        "natural": [
+          19,
+          16
+        ],
+        "always": [
+          19,
+          20
+        ]
+      }
+    },
+    "1": {
+      "menus": 16,
+      "tapes": 96,
+      "signal": {
+        "recipe": 16
+      },
+      "cells": {
+        "accept": 4,
+        "reject": 12
+      },
+      "edits": {
+        "plain": 1,
+        "recipe": 3,
+        "plain_equal": 3,
+        "natural": 0,
+        "always": 16
+      },
+      "different": {
+        "plain_equal": 0
+      },
+      "exact": {
+        "plain": 24,
+        "recipe": 36,
+        "plain_equal": 36,
+        "natural": 24,
+        "always": 42
+      },
+      "any_deal": {
+        "plain": 24,
+        "recipe": 36,
+        "plain_equal": 36,
+        "natural": 24,
+        "always": 42
+      },
+      "wins": {
+        "plain": [
+          16,
+          22
+        ],
+        "recipe": [
+          18,
+          21
+        ],
+        "plain_equal": [
+          18,
+          21
+        ],
+        "natural": [
+          16,
+          22
+        ],
+        "always": [
+          14,
+          16
+        ]
+      }
+    }
+  },
+  "hold": {
+    "0": {
+      "menus": 12,
+      "tapes": 96,
+      "signal": {
+        "recipe": 12
+      },
+      "cells": {
+        "accept": 2,
+        "reject": 10
+      },
+      "edits": {
+        "plain": 2,
+        "recipe": 2,
+        "plain_equal": 2,
+        "natural": 0,
+        "always": 12
+      },
+      "different": {
+        "plain_equal": 0
+      },
+      "exact": {
+        "plain": 32,
+        "recipe": 32,
+        "plain_equal": 32,
+        "natural": 16,
+        "always": 56
+      },
+      "any_deal": {
+        "plain": 32,
+        "recipe": 32,
+        "plain_equal": 32,
+        "natural": 16,
+        "always": 56
+      },
+      "wins": {
+        "plain": [
+          16,
+          18
+        ],
+        "recipe": [
+          16,
+          18
+        ],
+        "plain_equal": [
+          16,
+          18
+        ],
+        "natural": [
+          17,
+          18
+        ],
+        "always": [
+          15,
+          13
+        ]
+      }
+    },
+    "1": {
+      "menus": 12,
+      "tapes": 96,
+      "signal": {
+        "recipe": 12
+      },
+      "cells": {
+        "accept": 2,
+        "reject": 10
+      },
+      "edits": {
+        "plain": 2,
+        "recipe": 2,
+        "plain_equal": 2,
+        "natural": 0,
+        "always": 12
+      },
+      "different": {
+        "plain_equal": 2
+      },
+      "exact": {
+        "plain": 24,
+        "recipe": 8,
+        "plain_equal": 16,
+        "natural": 16,
+        "always": 32
+      },
+      "any_deal": {
+        "plain": 24,
+        "recipe": 8,
+        "plain_equal": 16,
+        "natural": 16,
+        "always": 32
+      },
+      "wins": {
+        "plain": [
+          7,
+          11
+        ],
+        "recipe": [
+          6,
+          11
+        ],
+        "plain_equal": [
+          7,
+          10
+        ],
+        "natural": [
+          6,
+          10
+        ],
+        "always": [
+          7,
+          8
+        ]
+      }
+    }
+  }
+}
