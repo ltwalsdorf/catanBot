@@ -1,0 +1,282 @@
+{
+  "base": "e5f21b18058d5f9d24fb296a4aa42db44ad6fe68",
+  "seed": 52547000,
+  "pins": {
+    "champion": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "proposal": "4a9043d7df77da3bdcde16c07a76059334a86bc54c4bca7540437722d5eb8f0f",
+    "framework": "2f769b98c1dac1facade2b6566922bef8d9fc7281583613365499560a278585e",
+    "job": "331418c85c749e256a0611156df322fcb24a63f6f9ca258809eb2b8eb62b3330",
+    "source": "a0efc773fd05dbde03c247ced0e927701b1964e4159a7638c03a130899e6861f",
+    "point_passage": "9d5cb5007c908d44f4a1a73e110b05309afc50e31e87555b35ddd619de15d7a0",
+    "post_dev_receipt": "724248fd9bac34a17a8df743f6efac97507055482e5d496031ea58817fc7c28c"
+  },
+  "scope": "conditional diagnostic",
+  "files": {
+    "fit_census": "656ac2f26e6a7500f997cbdc5222c61b79825c98289d6cc6a04df0d88b9f2690",
+    "fit_labels": "e3cae1031a35f3a78b7d6ad5befb72608ce504e8f115651a34b8a3c9e73e489e",
+    "model": "fc21215eaae7efb54983fd0737e4cca397b709f99126902be9a018846e8ad033",
+    "hold_census": "100f5846942baab22b61bfbe20817561bbc92c48edc5200356ddedd9612f642c",
+    "hold_labels": "a768e60783ad24a87a6ab749a91774f07f074dc327c0dd57d55026d6e832bbcb"
+  },
+  "coverage": {
+    "fit": {
+      "0": {
+        "economic": {
+          "games": 116,
+          "boards": 62
+        }
+      },
+      "1": {
+        "economic": {
+          "games": 131,
+          "boards": 67
+        }
+      }
+    },
+    "hold": {
+      "0": {
+        "economic": {
+          "games": 112,
+          "boards": 60
+        }
+      },
+      "1": {
+        "economic": {
+          "games": 125,
+          "boards": 64
+        }
+      }
+    }
+  },
+  "gate": false,
+  "fit": {
+    "0": {
+      "menus": 16,
+      "tapes": 96,
+      "signal": {
+        "receipt": 16,
+        "project": 16
+      },
+      "sources": {
+        "plenty": 7,
+        "monopoly": 8,
+        "knight": 1
+      },
+      "edits": {
+        "plain": 4,
+        "receipt": 4,
+        "project": 3,
+        "plain_equal": 3,
+        "receipt_equal": 3,
+        "natural": 0,
+        "always": 16
+      },
+      "different": {
+        "plain_equal": 2,
+        "receipt_equal": 2
+      },
+      "wins": {
+        "plain": [
+          16,
+          18
+        ],
+        "receipt": [
+          17,
+          18
+        ],
+        "project": [
+          16,
+          18
+        ],
+        "plain_equal": [
+          17,
+          18
+        ],
+        "receipt_equal": [
+          18,
+          18
+        ],
+        "natural": [
+          16,
+          16
+        ],
+        "always": [
+          16,
+          17
+        ]
+      }
+    },
+    "1": {
+      "menus": 16,
+      "tapes": 96,
+      "signal": {
+        "receipt": 16,
+        "project": 16
+      },
+      "sources": {
+        "plenty": 9,
+        "monopoly": 7,
+        "knight": 0
+      },
+      "edits": {
+        "plain": 3,
+        "receipt": 4,
+        "project": 3,
+        "plain_equal": 3,
+        "receipt_equal": 3,
+        "natural": 0,
+        "always": 16
+      },
+      "different": {
+        "plain_equal": 2,
+        "receipt_equal": 0
+      },
+      "wins": {
+        "plain": [
+          19,
+          15
+        ],
+        "receipt": [
+          19,
+          16
+        ],
+        "project": [
+          19,
+          16
+        ],
+        "plain_equal": [
+          19,
+          15
+        ],
+        "receipt_equal": [
+          19,
+          16
+        ],
+        "natural": [
+          18,
+          15
+        ],
+        "always": [
+          18,
+          12
+        ]
+      }
+    }
+  },
+  "hold": {
+    "0": {
+      "menus": 12,
+      "tapes": 96,
+      "signal": {
+        "receipt": 12,
+        "project": 12
+      },
+      "sources": {
+        "plenty": 9,
+        "monopoly": 3,
+        "knight": 0
+      },
+      "edits": {
+        "plain": 3,
+        "receipt": 3,
+        "project": 3,
+        "plain_equal": 3,
+        "receipt_equal": 3,
+        "natural": 0,
+        "always": 12
+      },
+      "different": {
+        "plain_equal": 4,
+        "receipt_equal": 0
+      },
+      "wins": {
+        "plain": [
+          23,
+          25
+        ],
+        "receipt": [
+          24,
+          22
+        ],
+        "project": [
+          24,
+          22
+        ],
+        "plain_equal": [
+          23,
+          25
+        ],
+        "receipt_equal": [
+          24,
+          22
+        ],
+        "natural": [
+          25,
+          24
+        ],
+        "always": [
+          22,
+          24
+        ]
+      }
+    },
+    "1": {
+      "menus": 12,
+      "tapes": 96,
+      "signal": {
+        "receipt": 12,
+        "project": 12
+      },
+      "sources": {
+        "plenty": 7,
+        "monopoly": 5,
+        "knight": 0
+      },
+      "edits": {
+        "plain": 2,
+        "receipt": 4,
+        "project": 4,
+        "plain_equal": 4,
+        "receipt_equal": 4,
+        "natural": 0,
+        "always": 12
+      },
+      "different": {
+        "plain_equal": 4,
+        "receipt_equal": 2
+      },
+      "wins": {
+        "plain": [
+          15,
+          16
+        ],
+        "receipt": [
+          13,
+          16
+        ],
+        "project": [
+          13,
+          15
+        ],
+        "plain_equal": [
+          14,
+          17
+        ],
+        "receipt_equal": [
+          13,
+          16
+        ],
+        "natural": [
+          15,
+          19
+        ],
+        "always": [
+          13,
+          13
+        ]
+      }
+    }
+  }
+}
