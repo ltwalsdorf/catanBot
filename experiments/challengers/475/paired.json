@@ -1,0 +1,58 @@
+{
+  "base": "88fe2ea22cd4606fa7418f15a2e9216a65061b69",
+  "seed": 49447000,
+  "boards": 72,
+  "quota": {
+    "fit": 16,
+    "hold": 14
+  },
+  "tapes": {
+    "fit": 8,
+    "hold": 8
+  },
+  "files": {
+    "fit_census": "2aa47a9ff2622b63dbd8dc060f81c019b1c06fc97ba830872c4bc55ec572b7f1"
+  },
+  "coverage": {
+    "fit": {
+      "0": {
+        "economic": {
+          "games": 0,
+          "boards": 0
+        }
+      },
+      "1": {
+        "economic": {
+          "games": 0,
+          "boards": 0
+        }
+      }
+    }
+  },
+  "pins": {
+    "champion": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "proposal": "4a9043d7df77da3bdcde16c07a76059334a86bc54c4bca7540437722d5eb8f0f",
+    "framework": "2f769b98c1dac1facade2b6566922bef8d9fc7281583613365499560a278585e",
+    "job": "3fcb8bc223dff3242fc1c5054560a9ae4a9a457b60ac09ae471c15fd06551217"
+  },
+  "gate": false,
+  "funnel": {
+    "fit": {
+      "0": {
+        "incoming": 3898,
+        "maker_turn_and_points": 2273,
+        "literal_two_way": 2180,
+        "observable_path": 0
+      },
+      "1": {
+        "incoming": 4552,
+        "maker_turn_and_points": 2725,
+        "literal_two_way": 2568,
+        "observable_path": 0
+      }
+    }
+  },
+  "decision": "Insufficient independent menus"
+}
