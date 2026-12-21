@@ -1,0 +1,93 @@
+{
+  "seed": 50347000,
+  "base": "444f8c957b5d536f1ea22f5a069f476520bd72fd",
+  "pins": {
+    "champion": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "job": "2f769b98c1dac1facade2b6566922bef8d9fc7281583613365499560a278585e",
+    "proposal": "4a9043d7df77da3bdcde16c07a76059334a86bc54c4bca7540437722d5eb8f0f"
+  },
+  "job": "672fa8c37ee66b304ebe8c9e8d894f7821394586edb6410b8918fba287f019af",
+  "files": {
+    "fit_census": "7205a66b282b46faa415ea0ce14f3f5ac092ae224a12b7679d96695d4af6af5d",
+    "fit_labels": "b6275c308d92935476a3cb29b98300b4758eee380204863f2f5b77966d9dab35",
+    "model": "12fa5900110e73cdf05093d589e997e9e8b89eeb3b638d5860ba67787e155509",
+    "hold_census": "5661cba99f0578332dc833fb88e3ce632f044ca613ef4f2d852cf637df0beab2",
+    "hold_labels": "4828a92fc5532948bbb1ef1caac66322d0c434ec307fca55d27ff0f27c284877"
+  },
+  "coverage": {
+    "fit": {
+      "0": 15,
+      "1": 15
+    },
+    "hold": {
+      "0": 14,
+      "1": 14
+    }
+  },
+  "fit": {
+    "0": {
+      "tapes": 120,
+      "menus": 15,
+      "nominal_edits": 6,
+      "nominal_wins": 52,
+      "funding_edits": 6,
+      "funding_wins": 54,
+      "equal_nominal_edits": 6,
+      "equal_nominal_wins": 52,
+      "natural_edits": 0,
+      "natural_wins": 46,
+      "alternate_edits": 15,
+      "alternate_wins": 50,
+      "diff": 2
+    },
+    "1": {
+      "tapes": 120,
+      "menus": 15,
+      "nominal_edits": 6,
+      "nominal_wins": 42,
+      "funding_edits": 6,
+      "funding_wins": 44,
+      "equal_nominal_edits": 6,
+      "equal_nominal_wins": 42,
+      "natural_edits": 0,
+      "natural_wins": 33,
+      "alternate_edits": 15,
+      "alternate_wins": 32,
+      "diff": 2
+    }
+  },
+  "hold": {
+    "0": {
+      "tapes": 112,
+      "menus": 14,
+      "nominal_edits": 8,
+      "nominal_wins": 49,
+      "funding_edits": 8,
+      "funding_wins": 51,
+      "equal_nominal_edits": 8,
+      "equal_nominal_wins": 49,
+      "natural_edits": 0,
+      "natural_wins": 45,
+      "alternate_edits": 14,
+      "alternate_wins": 52,
+      "diff": 6
+    },
+    "1": {
+      "tapes": 112,
+      "menus": 14,
+      "nominal_edits": 8,
+      "nominal_wins": 29,
+      "funding_edits": 8,
+      "funding_wins": 31,
+      "equal_nominal_edits": 8,
+      "equal_nominal_wins": 29,
+      "natural_edits": 0,
+      "natural_wins": 29,
+      "alternate_edits": 14,
+      "alternate_wins": 39,
+      "diff": 6
+    }
+  }
+}

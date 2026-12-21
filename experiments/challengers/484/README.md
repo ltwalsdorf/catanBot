@@ -1,0 +1,12 @@
+# Ch484: opening hand flexibility after two placements
+
+Forecast the rest of the intervening snake draft with three public proxy opponents. For each first-settlement choice, take the ordinary highest-scoring second site still legal in each of the three forecasts. Compute known initial cards from that second site and the joint resource payouts of both sites for two independent fair dice totals. Under the frozen forecast, a seven gives zero resources; the proxy omits trades, spending, moves, robber effects, and opponent bank claims. Count the probability of being able to pay for at least two *alternative* production tracks (road, development card, city). Do not count settlement as another track on top of road, as that recipe contains road's recipe. This is liquidity flexibility, not simultaneous payment or a forecast of an actual game.
+
+Nominate a different first site when this probability rises by at least 3.5 percentage points on the uniform proxy-style average, with no more than .45 loss in nominal pair value. Both continuation arms force only the first settlement. They let the incumbent choose its own actual roads and second settlement against the actual rivals. Compare literal play, fixed alternate, nominal-only, equal-edit nominal and liquidity-augmented rankers on fresh held boards. This is a conditional training diagnostic, not whole-game win-rate validation.
+
+```
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -m training train_snake_launch_portfolio --output experiments/challengers/484/paired.json
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -m training audit_snake_launch_portfolio --report experiments/challengers/484/paired.json --output experiments/challengers/484/audit.json
+```
+
+Fifteen fit and fourteen held positions per market qualified (22 and 17 trajectories per 240 per market). The 30 fit and 28 held menus yielded 928 terminal branches. Held natural/fixed/nominal/equal-edit/funding terminal tallies were 45/52/49/49/51 ordinary and 29/39/29/29/31 conservative, each out of 112 conditional tapes. Funding and equal-edit disagreed at six menus per market; the fitted head did not exceed the fixed change. On the actual two sites chosen by each branch, the frozen launch-flexibility proxy increased in 11 of 14 held positions and tied in three, averaging +7.88 percentage points in proxy units. Neither this proxy movement nor the conditional terminal totals establish a whole-game lift. No prospective comparison or release. Exact audit: four terminal menu replays, 1,575 tests with one skip.
