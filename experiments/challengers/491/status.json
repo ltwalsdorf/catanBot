@@ -1,0 +1,154 @@
+{
+  "protocol": {
+    "starts": {
+      "ordinary": 51047000,
+      "strict": 51049000
+    },
+    "boards_per_lineup": 252,
+    "shards": 6,
+    "boards_per_shard": 42,
+    "games_per_policy_per_lineup": 1008,
+    "orders": [
+      [
+        "incumbent",
+        "graph",
+        "frozen"
+      ],
+      [
+        "incumbent",
+        "frozen",
+        "graph"
+      ],
+      [
+        "graph",
+        "incumbent",
+        "frozen"
+      ],
+      [
+        "graph",
+        "frozen",
+        "incumbent"
+      ],
+      [
+        "frozen",
+        "incumbent",
+        "graph"
+      ],
+      [
+        "frozen",
+        "graph",
+        "incumbent"
+      ]
+    ],
+    "ruleset": "classic-knight-preroll-v1",
+    "pins": {
+      "champion": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+      "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+      "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+      "job": "2f769b98c1dac1facade2b6566922bef8d9fc7281583613365499560a278585e",
+      "proposal": "4a9043d7df77da3bdcde16c07a76059334a86bc54c4bca7540437722d5eb8f0f",
+      "run.py": "b2d46e565de296bd2c45d2d00e4a3b50efa434f3e2e81d8fe12a7387d7a7b5ff",
+      "training/jobs/train_buy_wait_race_value.py": "202733149f4d0d183a12391ffce87cef376345ce82e3a6c7309494332b161ec7",
+      "planning_snake.py": "c66216dda97144c599e95fa22c238779df4e4aabd7b990a4c87d3314c1d1daf1",
+      "training/jobs/train_recent_pooled_economic_rank.py": "8b3b4db443b743a3416f31d56cb5e74d01e867123559e240e4d8d856b1da55a6",
+      "training/jobs/train_discard_horizon.py": "144ca1f1e7fb60ad751602524062ce7f9ba2ca78296a701ceee3a8c131138aa0",
+      "training/jobs/train_coverage_first_rank.py": "8aa811201bf5d8edce1be4c71e2aca0ff2523e25843172e11146025a4b74c03b",
+      "training/evaluation/validate_strong.py": "0b99bfd1d557b596cc84df4a5663591500f75259abdcd00209e8bb878209fabf",
+      "training/evaluation/validate_buy_wait_once.py": "8ab7157677c0c8d5596d4a2d725afa1aa6a8229aa380bbff3db480ad81977145"
+    },
+    "design": "exact Ch469 literal opposite buy/end only at first eligible menu, no fitted threshold; shared board, deck and independent dice seed",
+    "next_minimum_pp_each": 1.5
+  },
+  "completed_shards": {
+    "0": "e3609d922c771edafafeab1e047b12fef4379f9b9f5eccd2772a99deb774c82a",
+    "1": "b85c015a01c8353088fe58ec14a8c3992e3a47db28cca69de27cb608e3d8e46e",
+    "2": "0070b8cddd2eefafcec2cba03d408bdf546ee8ac5f951c79ed977b4c66838a0d",
+    "3": "e0ff94c8de8fec91b44e81380aebb52dbec934f2c8606633a0993c2b788a1c61",
+    "4": "20581a8bb4ae6662a256972b971a046d1a0723516af5ac529640a57556889b0f",
+    "5": "36bbaec45a4d7f811eb1a2ae4126ea3cb3c09b23ee0c0f6529f6b0ea199d5553"
+  },
+  "completed_per_policy_per_lineup": 1008,
+  "complete": true,
+  "panels": {
+    "ordinary": {
+      "panel_start": 51047000,
+      "boards": 252,
+      "summary": {
+        "incumbent": {
+          "wins": 428,
+          "games": 1008,
+          "rate": 0.4246031746031746,
+          "ci95": [
+            0.3957655366102824,
+            0.4534408125960668
+          ],
+          "unfinished": 0,
+          "mean_vp": 8.030753968253968
+        },
+        "candidate": {
+          "wins": 398,
+          "games": 1008,
+          "rate": 0.3948412698412698,
+          "ci95": [
+            0.36407192639380437,
+            0.4256106132887353
+          ],
+          "unfinished": 0,
+          "mean_vp": 7.830357142857143
+        }
+      },
+      "paired": {
+        "gain": -0.02976190476190476,
+        "ci95": [
+          -0.058688205153768505,
+          -0.0008356043700410189
+        ]
+      },
+      "edited_games": 933,
+      "directions": {
+        "buy": 933,
+        "end": 0
+      }
+    },
+    "strict": {
+      "panel_start": 51049000,
+      "boards": 252,
+      "summary": {
+        "incumbent": {
+          "wins": 353,
+          "games": 1008,
+          "rate": 0.3501984126984127,
+          "ci95": [
+            0.31973237315127323,
+            0.3806644522455521
+          ],
+          "unfinished": 0,
+          "mean_vp": 7.630952380952381
+        },
+        "candidate": {
+          "wins": 308,
+          "games": 1008,
+          "rate": 0.3055555555555556,
+          "ci95": [
+            0.27735169632546164,
+            0.3337594147856495
+          ],
+          "unfinished": 0,
+          "mean_vp": 7.529761904761905
+        }
+      },
+      "paired": {
+        "gain": -0.044642857142857144,
+        "ci95": [
+          -0.07550775968509774,
+          -0.013777954600616555
+        ]
+      },
+      "edited_games": 931,
+      "directions": {
+        "buy": 931,
+        "end": 0
+      }
+    }
+  }
+}
