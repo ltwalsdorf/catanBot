@@ -1,0 +1,156 @@
+{
+  "base": "28e4ec8e666619f8614375516c988605f236a181",
+  "seed": 49847000,
+  "boards": 60,
+  "quota": {
+    "fit": 14,
+    "hold": 12
+  },
+  "tapes": {
+    "fit": 8,
+    "hold": 8
+  },
+  "files": {
+    "fit_census": "296ba076dbbf908a0c053d76cc11d339763050b655fa1cc50f7b0a69a967aeae",
+    "fit_labels": "c30b362be57498218db283181cbea60da3820258058090e6a9ce2adcc051b804",
+    "model": "f166de675bc979e02f11ea1ea5cdc1363606279bcc46b29f5a404fc4dc692e2a",
+    "hold_census": "c100b557286bacec6b449b74c8839e23cfb1036fc242e3edd3fc1456245ba4c1",
+    "hold_labels": "158a67538484295e4871cdda06f8a38e84df0686bb7a29471c556592052bc274"
+  },
+  "coverage": {
+    "fit": {
+      "0": {
+        "economic": {
+          "games": 160,
+          "boards": 58
+        }
+      },
+      "1": {
+        "economic": {
+          "games": 169,
+          "boards": 60
+        }
+      }
+    },
+    "hold": {
+      "0": {
+        "economic": {
+          "games": 173,
+          "boards": 60
+        }
+      },
+      "1": {
+        "economic": {
+          "games": 174,
+          "boards": 58
+        }
+      }
+    }
+  },
+  "pins": {
+    "champion": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "proposal": "4a9043d7df77da3bdcde16c07a76059334a86bc54c4bca7540437722d5eb8f0f",
+    "framework": "2f769b98c1dac1facade2b6566922bef8d9fc7281583613365499560a278585e",
+    "job": "cadf73df3fa188cfe424508a300245f5c18919d4c47af09834e297f6c4a116c2"
+  },
+  "gate": false,
+  "fit": {
+    "0": {
+      "diff_matched": 0,
+      "menus": 14,
+      "anchor_edits": 0,
+      "always_edits": 14,
+      "base_edits": 1,
+      "augmented_edits": 2,
+      "matched_edits": 2,
+      "pairs": 112,
+      "observed_pairs": 112,
+      "anchor": 38,
+      "anchor_rival_conversion": 23,
+      "always": 33,
+      "always_rival_conversion": 20,
+      "base": 38,
+      "base_rival_conversion": 23,
+      "augmented": 38,
+      "augmented_rival_conversion": 23,
+      "matched": 38,
+      "matched_rival_conversion": 23,
+      "augmented_first": -1,
+      "augmented_second": 1
+    },
+    "1": {
+      "diff_matched": 0,
+      "menus": 14,
+      "anchor_edits": 0,
+      "always_edits": 14,
+      "base_edits": 2,
+      "augmented_edits": 3,
+      "matched_edits": 3,
+      "pairs": 112,
+      "observed_pairs": 112,
+      "anchor": 19,
+      "anchor_rival_conversion": 26,
+      "always": 20,
+      "always_rival_conversion": 24,
+      "base": 23,
+      "base_rival_conversion": 26,
+      "augmented": 23,
+      "augmented_rival_conversion": 24,
+      "matched": 23,
+      "matched_rival_conversion": 24,
+      "augmented_first": 1,
+      "augmented_second": 3
+    }
+  },
+  "hold": {
+    "0": {
+      "diff_matched": 0,
+      "menus": 12,
+      "anchor_edits": 0,
+      "always_edits": 12,
+      "base_edits": 2,
+      "augmented_edits": 2,
+      "matched_edits": 2,
+      "pairs": 96,
+      "observed_pairs": 96,
+      "anchor": 30,
+      "anchor_rival_conversion": 16,
+      "always": 28,
+      "always_rival_conversion": 16,
+      "base": 28,
+      "base_rival_conversion": 16,
+      "augmented": 28,
+      "augmented_rival_conversion": 16,
+      "matched": 28,
+      "matched_rival_conversion": 16,
+      "augmented_first": 0,
+      "augmented_second": -2
+    },
+    "1": {
+      "diff_matched": 0,
+      "menus": 12,
+      "anchor_edits": 0,
+      "always_edits": 12,
+      "base_edits": 5,
+      "augmented_edits": 6,
+      "matched_edits": 6,
+      "pairs": 96,
+      "observed_pairs": 96,
+      "anchor": 18,
+      "anchor_rival_conversion": 15,
+      "always": 17,
+      "always_rival_conversion": 19,
+      "base": 18,
+      "base_rival_conversion": 15,
+      "augmented": 17,
+      "augmented_rival_conversion": 15,
+      "matched": 17,
+      "matched_rival_conversion": 15,
+      "augmented_first": -3,
+      "augmented_second": 2
+    }
+  },
+  "decision": "No advancement from paired diagnostic"
+}
