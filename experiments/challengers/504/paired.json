@@ -1,0 +1,157 @@
+{
+  "base": "73026cc3e2cd4206d4210f17e0dc8719925e1345",
+  "seeds": {
+    "fit": 52347000,
+    "hold": 52349000
+  },
+  "pins": {
+    "champion": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "job": "2f769b98c1dac1facade2b6566922bef8d9fc7281583613365499560a278585e",
+    "proposal": "4a9043d7df77da3bdcde16c07a76059334a86bc54c4bca7540437722d5eb8f0f",
+    "robot_recipe": "87f7c167699144caf05949b89b0aacf3e71335d3e1b9dac442b54d1059f61de5"
+  },
+  "files": {
+    "fit_census": "45c0e60a289433703601a5116521fb719503f31261a194337c6764277fae135c",
+    "fit_labels": "d7c427b067306c02998d7f1a11ae4e975de11cfc3aa03fef5d0ed0bda847cdee",
+    "model": "f44be62c0dc6684047edcdde08c1c89c1d70dd68490a0015aceb78e447eded8f",
+    "hold_census": "3c9f38aba2fa12778877c9d370da42f3184ef157ee7cef9ffc24386f06e460ce",
+    "hold_labels": "5e30da91b87f513a1c3000540a6d3066e4591bb87a3c61ba9c5c8e95c2580ced"
+  },
+  "coverage": {
+    "fit": {
+      "0": {
+        "sources": 240,
+        "funnel": {
+          "same_victim": 588,
+          "point_recipe": 550,
+          "different_recipe": 110
+        },
+        "games": 110,
+        "boards": 53
+      },
+      "1": {
+        "sources": 240,
+        "funnel": {
+          "same_victim": 628,
+          "point_recipe": 588,
+          "different_recipe": 124
+        },
+        "games": 124,
+        "boards": 54
+      }
+    },
+    "hold": {
+      "0": {
+        "sources": 240,
+        "funnel": {
+          "same_victim": 561,
+          "point_recipe": 529,
+          "different_recipe": 102
+        },
+        "games": 102,
+        "boards": 52
+      },
+      "1": {
+        "sources": 240,
+        "funnel": {
+          "same_victim": 546,
+          "point_recipe": 526,
+          "different_recipe": 129
+        },
+        "games": 129,
+        "boards": 56
+      }
+    }
+  },
+  "scope": "conditional diagnostic",
+  "fit": {
+    "0": {
+      "menus": 14,
+      "tapes": 70,
+      "disagreement": 1,
+      "edits": {
+        "base": 3,
+        "recipe": 3,
+        "base_equal": 3,
+        "natural": 0,
+        "gross": 8,
+        "bottleneck": 14
+      },
+      "wins": {
+        "base": 39,
+        "recipe": 41,
+        "base_equal": 39,
+        "natural": 35,
+        "gross": 36,
+        "bottleneck": 37
+      }
+    },
+    "1": {
+      "menus": 14,
+      "tapes": 70,
+      "disagreement": 2,
+      "edits": {
+        "base": 4,
+        "recipe": 4,
+        "base_equal": 4,
+        "natural": 0,
+        "gross": 6,
+        "bottleneck": 14
+      },
+      "wins": {
+        "base": 21,
+        "recipe": 20,
+        "base_equal": 21,
+        "natural": 20,
+        "gross": 17,
+        "bottleneck": 18
+      }
+    }
+  },
+  "hold": {
+    "0": {
+      "menus": 12,
+      "tapes": 72,
+      "disagreement": 0,
+      "edits": {
+        "base": 2,
+        "recipe": 2,
+        "base_equal": 2,
+        "natural": 0,
+        "gross": 8,
+        "bottleneck": 12
+      },
+      "wins": {
+        "base": 32,
+        "recipe": 32,
+        "base_equal": 32,
+        "natural": 30,
+        "gross": 29,
+        "bottleneck": 28
+      }
+    },
+    "1": {
+      "menus": 12,
+      "tapes": 72,
+      "disagreement": 0,
+      "edits": {
+        "base": 4,
+        "recipe": 4,
+        "base_equal": 4,
+        "natural": 0,
+        "gross": 10,
+        "bottleneck": 12
+      },
+      "wins": {
+        "base": 26,
+        "recipe": 26,
+        "base_equal": 26,
+        "natural": 26,
+        "gross": 29,
+        "bottleneck": 29
+      }
+    }
+  }
+}
