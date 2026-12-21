@@ -1,0 +1,155 @@
+{
+  "base": "d258feaa5dccb25235021ac5f6520e3dbf28e9e5",
+  "seed": 50147000,
+  "boards": 66,
+  "quota": {
+    "fit": 18,
+    "hold": 14
+  },
+  "tapes": {
+    "fit": 8,
+    "hold": 8
+  },
+  "files": {
+    "donor": "a25a4a388156d0178f6d65c1f350dad7d12c1aa474523444d6b55a7889d13a92",
+    "fit_census": "197087d7232de02fd9613fa1725ba78c8f02ca00e48d2239c8ed56c38077b16b",
+    "fit_labels": "4ff7fbf124874e7b79593689cf5c6c39efc179fb49809d2272d48420bd666316",
+    "model": "488328df45d48dee450e809c774dd4dad480d7b46985616f3041f2218baee9c0",
+    "hold_census": "386c336ac11d9098744fd40a25b7e6a2d4e289d25a5b74e33f7113e3e8eb90fe",
+    "hold_labels": "7c434d0bc5ffb8557dc70cdfb1bece93e7786ee06ee2aba4d987f715debb07f9"
+  },
+  "coverage": {
+    "fit": {
+      "0": {
+        "economic": {
+          "games": 257,
+          "boards": 66
+        }
+      },
+      "1": {
+        "economic": {
+          "games": 255,
+          "boards": 66
+        }
+      }
+    },
+    "hold": {
+      "0": {
+        "economic": {
+          "games": 260,
+          "boards": 66
+        }
+      },
+      "1": {
+        "economic": {
+          "games": 254,
+          "boards": 66
+        }
+      }
+    }
+  },
+  "pins": {
+    "champion": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "proposal": "4a9043d7df77da3bdcde16c07a76059334a86bc54c4bca7540437722d5eb8f0f",
+    "framework": "2f769b98c1dac1facade2b6566922bef8d9fc7281583613365499560a278585e",
+    "canonical_afterstate": "08ebb6530f344c1875dba79d996fb664a919eac0c69345058eec3447ae7938a6",
+    "donor_fit_labels": {
+      "455": "e2986c3b90cd1780d058be3c6958576d9cc3cb01b6d4016bc365393807ff9a4c",
+      "479": "c30b362be57498218db283181cbea60da3820258058090e6a9ce2adcc051b804",
+      "480": "a4c7fe27c144d2e95f3afe0c1a9ad8098c01bf4a3af098576a3b67d8caca3040"
+    },
+    "job": "b89327e1415ab9f3df872543e995db5f7c9ae9158289692efcc90bf11528e8c1"
+  },
+  "gate": false,
+  "donors": {
+    "boards": 71,
+    "contrasts": 120
+  },
+  "fit": {
+    "0": {
+      "different": 2,
+      "menus": 18,
+      "unanimity_veto": 0,
+      "anchor_edits": 0,
+      "always_edits": 18,
+      "base_edits": 3,
+      "pool_edits": 1,
+      "stable_edits": 1,
+      "matched_edits": 1,
+      "pairs": 144,
+      "anchor": 82,
+      "always": 84,
+      "base": 87,
+      "pool": 83,
+      "stable": 83,
+      "matched": 85,
+      "stable_first": 1,
+      "stable_second": 0
+    },
+    "1": {
+      "different": 2,
+      "menus": 18,
+      "unanimity_veto": 0,
+      "anchor_edits": 0,
+      "always_edits": 18,
+      "base_edits": 6,
+      "pool_edits": 1,
+      "stable_edits": 1,
+      "matched_edits": 1,
+      "pairs": 144,
+      "anchor": 65,
+      "always": 63,
+      "base": 69,
+      "pool": 67,
+      "stable": 67,
+      "matched": 65,
+      "stable_first": 0,
+      "stable_second": 2
+    }
+  },
+  "hold": {
+    "0": {
+      "different": 2,
+      "menus": 14,
+      "unanimity_veto": 0,
+      "anchor_edits": 0,
+      "always_edits": 14,
+      "base_edits": 6,
+      "pool_edits": 1,
+      "stable_edits": 1,
+      "matched_edits": 1,
+      "pairs": 112,
+      "anchor": 48,
+      "always": 54,
+      "base": 52,
+      "pool": 49,
+      "stable": 49,
+      "matched": 50,
+      "stable_first": 0,
+      "stable_second": 1
+    },
+    "1": {
+      "different": 0,
+      "menus": 14,
+      "unanimity_veto": 0,
+      "anchor_edits": 0,
+      "always_edits": 14,
+      "base_edits": 6,
+      "pool_edits": 0,
+      "stable_edits": 0,
+      "matched_edits": 0,
+      "pairs": 112,
+      "anchor": 38,
+      "always": 35,
+      "base": 37,
+      "pool": 38,
+      "stable": 38,
+      "matched": 38,
+      "stable_first": 0,
+      "stable_second": 0
+    }
+  },
+  "decision": "No advancement from paired diagnostic"
+}
