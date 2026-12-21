@@ -1,0 +1,1633 @@
+{
+  "base": "6e32ff031f1fc66e098108dfdd1ba4296680e421",
+  "pins": {
+    "champion": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "job": "2f769b98c1dac1facade2b6566922bef8d9fc7281583613365499560a278585e",
+    "proposal": "4a9043d7df77da3bdcde16c07a76059334a86bc54c4bca7540437722d5eb8f0f",
+    "pressure_census": "51538b87869bd2741e26b4aef975863fd2ce341d886f939186d3c44785a0c7fc"
+  },
+  "seeds": {
+    "discovery": 51647000,
+    "replication": 51649000
+  },
+  "boards": 96,
+  "horizon": 4,
+  "floor": 12,
+  "folds": {
+    "discovery": {
+      "sha": "670f8b29ccee328a5512b09eb46464777566b9c7b5d33940fdc6037abc8801e3",
+      "coverage": {
+        "0": {
+          "source_games": 384,
+          "first": {
+            "eight_plus/behind": 94,
+            "eight_plus/close": 92,
+            "seven/behind": 79,
+            "seven/close": 191
+          },
+          "no_window": 130,
+          "no_menu": 154,
+          "cells": {
+            "eight_plus/behind/bank>buy": {
+              "exposed": 5,
+              "eventual_loss": 3,
+              "loss_in_four": 1,
+              "boards": 5,
+              "urgent_loss_boards": 1
+            },
+            "eight_plus/behind/bank>end": {
+              "exposed": 42,
+              "eventual_loss": 37,
+              "loss_in_four": 9,
+              "boards": 32,
+              "urgent_loss_boards": 9
+            },
+            "eight_plus/behind/bank>road": {
+              "exposed": 10,
+              "eventual_loss": 9,
+              "loss_in_four": 3,
+              "boards": 8,
+              "urgent_loss_boards": 3
+            },
+            "eight_plus/behind/buy>bank": {
+              "exposed": 14,
+              "eventual_loss": 12,
+              "loss_in_four": 3,
+              "boards": 13,
+              "urgent_loss_boards": 3
+            },
+            "eight_plus/behind/buy>end": {
+              "exposed": 34,
+              "eventual_loss": 28,
+              "loss_in_four": 8,
+              "boards": 26,
+              "urgent_loss_boards": 7
+            },
+            "eight_plus/behind/buy>road": {
+              "exposed": 8,
+              "eventual_loss": 7,
+              "loss_in_four": 2,
+              "boards": 8,
+              "urgent_loss_boards": 2
+            },
+            "eight_plus/behind/city>settlement": {
+              "exposed": 1,
+              "eventual_loss": 1,
+              "loss_in_four": 1,
+              "boards": 1,
+              "urgent_loss_boards": 1
+            },
+            "eight_plus/behind/end>bank": {
+              "exposed": 20,
+              "eventual_loss": 18,
+              "loss_in_four": 5,
+              "boards": 18,
+              "urgent_loss_boards": 5
+            },
+            "eight_plus/behind/end>road": {
+              "exposed": 11,
+              "eventual_loss": 10,
+              "loss_in_four": 3,
+              "boards": 10,
+              "urgent_loss_boards": 3
+            },
+            "eight_plus/behind/road>bank": {
+              "exposed": 17,
+              "eventual_loss": 14,
+              "loss_in_four": 3,
+              "boards": 15,
+              "urgent_loss_boards": 3
+            },
+            "eight_plus/behind/road>buy": {
+              "exposed": 4,
+              "eventual_loss": 4,
+              "loss_in_four": 1,
+              "boards": 4,
+              "urgent_loss_boards": 1
+            },
+            "eight_plus/behind/road>end": {
+              "exposed": 37,
+              "eventual_loss": 31,
+              "loss_in_four": 8,
+              "boards": 29,
+              "urgent_loss_boards": 7
+            },
+            "eight_plus/behind/settlement>buy": {
+              "exposed": 1,
+              "eventual_loss": 0,
+              "loss_in_four": 0,
+              "boards": 1,
+              "urgent_loss_boards": 0
+            },
+            "eight_plus/close/bank>buy": {
+              "exposed": 5,
+              "eventual_loss": 2,
+              "loss_in_four": 2,
+              "boards": 5,
+              "urgent_loss_boards": 2
+            },
+            "eight_plus/close/bank>end": {
+              "exposed": 54,
+              "eventual_loss": 36,
+              "loss_in_four": 10,
+              "boards": 41,
+              "urgent_loss_boards": 10
+            },
+            "eight_plus/close/bank>road": {
+              "exposed": 15,
+              "eventual_loss": 13,
+              "loss_in_four": 5,
+              "boards": 15,
+              "urgent_loss_boards": 5
+            },
+            "eight_plus/close/buy>bank": {
+              "exposed": 26,
+              "eventual_loss": 16,
+              "loss_in_four": 4,
+              "boards": 25,
+              "urgent_loss_boards": 4
+            },
+            "eight_plus/close/buy>end": {
+              "exposed": 41,
+              "eventual_loss": 26,
+              "loss_in_four": 9,
+              "boards": 35,
+              "urgent_loss_boards": 9
+            },
+            "eight_plus/close/buy>road": {
+              "exposed": 6,
+              "eventual_loss": 5,
+              "loss_in_four": 3,
+              "boards": 6,
+              "urgent_loss_boards": 3
+            },
+            "eight_plus/close/city>settlement": {
+              "exposed": 1,
+              "eventual_loss": 1,
+              "loss_in_four": 0,
+              "boards": 1,
+              "urgent_loss_boards": 0
+            },
+            "eight_plus/close/end>bank": {
+              "exposed": 23,
+              "eventual_loss": 19,
+              "loss_in_four": 3,
+              "boards": 21,
+              "urgent_loss_boards": 3
+            },
+            "eight_plus/close/end>road": {
+              "exposed": 21,
+              "eventual_loss": 20,
+              "loss_in_four": 7,
+              "boards": 20,
+              "urgent_loss_boards": 7
+            },
+            "eight_plus/close/road>bank": {
+              "exposed": 13,
+              "eventual_loss": 7,
+              "loss_in_four": 1,
+              "boards": 12,
+              "urgent_loss_boards": 1
+            },
+            "eight_plus/close/road>end": {
+              "exposed": 26,
+              "eventual_loss": 18,
+              "loss_in_four": 5,
+              "boards": 24,
+              "urgent_loss_boards": 5
+            },
+            "seven/behind/bank>buy": {
+              "exposed": 1,
+              "eventual_loss": 1,
+              "loss_in_four": 0,
+              "boards": 1,
+              "urgent_loss_boards": 0
+            },
+            "seven/behind/bank>end": {
+              "exposed": 33,
+              "eventual_loss": 29,
+              "loss_in_four": 2,
+              "boards": 27,
+              "urgent_loss_boards": 2
+            },
+            "seven/behind/bank>road": {
+              "exposed": 9,
+              "eventual_loss": 5,
+              "loss_in_four": 1,
+              "boards": 9,
+              "urgent_loss_boards": 1
+            },
+            "seven/behind/buy>bank": {
+              "exposed": 15,
+              "eventual_loss": 15,
+              "loss_in_four": 1,
+              "boards": 13,
+              "urgent_loss_boards": 1
+            },
+            "seven/behind/buy>end": {
+              "exposed": 32,
+              "eventual_loss": 27,
+              "loss_in_four": 1,
+              "boards": 28,
+              "urgent_loss_boards": 1
+            },
+            "seven/behind/buy>road": {
+              "exposed": 7,
+              "eventual_loss": 7,
+              "loss_in_four": 0,
+              "boards": 7,
+              "urgent_loss_boards": 0
+            },
+            "seven/behind/city>settlement": {
+              "exposed": 3,
+              "eventual_loss": 3,
+              "loss_in_four": 0,
+              "boards": 3,
+              "urgent_loss_boards": 0
+            },
+            "seven/behind/end>bank": {
+              "exposed": 13,
+              "eventual_loss": 13,
+              "loss_in_four": 0,
+              "boards": 12,
+              "urgent_loss_boards": 0
+            },
+            "seven/behind/end>road": {
+              "exposed": 11,
+              "eventual_loss": 10,
+              "loss_in_four": 0,
+              "boards": 9,
+              "urgent_loss_boards": 0
+            },
+            "seven/behind/road>bank": {
+              "exposed": 8,
+              "eventual_loss": 7,
+              "loss_in_four": 0,
+              "boards": 8,
+              "urgent_loss_boards": 0
+            },
+            "seven/behind/road>end": {
+              "exposed": 25,
+              "eventual_loss": 23,
+              "loss_in_four": 2,
+              "boards": 22,
+              "urgent_loss_boards": 2
+            },
+            "seven/close/bank>buy": {
+              "exposed": 14,
+              "eventual_loss": 7,
+              "loss_in_four": 3,
+              "boards": 14,
+              "urgent_loss_boards": 3
+            },
+            "seven/close/bank>end": {
+              "exposed": 125,
+              "eventual_loss": 71,
+              "loss_in_four": 13,
+              "boards": 74,
+              "urgent_loss_boards": 13
+            },
+            "seven/close/bank>road": {
+              "exposed": 28,
+              "eventual_loss": 18,
+              "loss_in_four": 5,
+              "boards": 24,
+              "urgent_loss_boards": 5
+            },
+            "seven/close/buy>bank": {
+              "exposed": 51,
+              "eventual_loss": 29,
+              "loss_in_four": 4,
+              "boards": 40,
+              "urgent_loss_boards": 4
+            },
+            "seven/close/buy>end": {
+              "exposed": 92,
+              "eventual_loss": 52,
+              "loss_in_four": 6,
+              "boards": 62,
+              "urgent_loss_boards": 6
+            },
+            "seven/close/buy>road": {
+              "exposed": 16,
+              "eventual_loss": 13,
+              "loss_in_four": 2,
+              "boards": 14,
+              "urgent_loss_boards": 2
+            },
+            "seven/close/city>settlement": {
+              "exposed": 1,
+              "eventual_loss": 1,
+              "loss_in_four": 0,
+              "boards": 1,
+              "urgent_loss_boards": 0
+            },
+            "seven/close/end>bank": {
+              "exposed": 56,
+              "eventual_loss": 35,
+              "loss_in_four": 2,
+              "boards": 42,
+              "urgent_loss_boards": 2
+            },
+            "seven/close/end>road": {
+              "exposed": 33,
+              "eventual_loss": 25,
+              "loss_in_four": 4,
+              "boards": 26,
+              "urgent_loss_boards": 3
+            },
+            "seven/close/road>bank": {
+              "exposed": 31,
+              "eventual_loss": 17,
+              "loss_in_four": 3,
+              "boards": 26,
+              "urgent_loss_boards": 3
+            },
+            "seven/close/road>buy": {
+              "exposed": 8,
+              "eventual_loss": 2,
+              "loss_in_four": 0,
+              "boards": 8,
+              "urgent_loss_boards": 0
+            },
+            "seven/close/road>end": {
+              "exposed": 80,
+              "eventual_loss": 43,
+              "loss_in_four": 5,
+              "boards": 57,
+              "urgent_loss_boards": 5
+            },
+            "seven/close/settlement>city": {
+              "exposed": 1,
+              "eventual_loss": 0,
+              "loss_in_four": 0,
+              "boards": 1,
+              "urgent_loss_boards": 0
+            }
+          }
+        },
+        "1": {
+          "source_games": 384,
+          "first": {
+            "eight_plus/close": 90,
+            "seven/close": 212,
+            "seven/behind": 96,
+            "eight_plus/behind": 88
+          },
+          "no_window": 112,
+          "no_menu": 144,
+          "cells": {
+            "eight_plus/behind/bank>buy": {
+              "exposed": 9,
+              "eventual_loss": 8,
+              "loss_in_four": 2,
+              "boards": 8,
+              "urgent_loss_boards": 2
+            },
+            "eight_plus/behind/bank>end": {
+              "exposed": 50,
+              "eventual_loss": 42,
+              "loss_in_four": 10,
+              "boards": 39,
+              "urgent_loss_boards": 8
+            },
+            "eight_plus/behind/bank>road": {
+              "exposed": 5,
+              "eventual_loss": 5,
+              "loss_in_four": 1,
+              "boards": 5,
+              "urgent_loss_boards": 1
+            },
+            "eight_plus/behind/buy>bank": {
+              "exposed": 20,
+              "eventual_loss": 19,
+              "loss_in_four": 7,
+              "boards": 17,
+              "urgent_loss_boards": 7
+            },
+            "eight_plus/behind/buy>end": {
+              "exposed": 40,
+              "eventual_loss": 34,
+              "loss_in_four": 11,
+              "boards": 30,
+              "urgent_loss_boards": 10
+            },
+            "eight_plus/behind/buy>road": {
+              "exposed": 4,
+              "eventual_loss": 4,
+              "loss_in_four": 1,
+              "boards": 4,
+              "urgent_loss_boards": 1
+            },
+            "eight_plus/behind/end>bank": {
+              "exposed": 20,
+              "eventual_loss": 18,
+              "loss_in_four": 5,
+              "boards": 18,
+              "urgent_loss_boards": 5
+            },
+            "eight_plus/behind/end>road": {
+              "exposed": 7,
+              "eventual_loss": 7,
+              "loss_in_four": 3,
+              "boards": 7,
+              "urgent_loss_boards": 3
+            },
+            "eight_plus/behind/road>bank": {
+              "exposed": 19,
+              "eventual_loss": 17,
+              "loss_in_four": 3,
+              "boards": 16,
+              "urgent_loss_boards": 3
+            },
+            "eight_plus/behind/road>buy": {
+              "exposed": 3,
+              "eventual_loss": 3,
+              "loss_in_four": 1,
+              "boards": 3,
+              "urgent_loss_boards": 1
+            },
+            "eight_plus/behind/road>end": {
+              "exposed": 40,
+              "eventual_loss": 35,
+              "loss_in_four": 8,
+              "boards": 32,
+              "urgent_loss_boards": 7
+            },
+            "eight_plus/close/bank>buy": {
+              "exposed": 1,
+              "eventual_loss": 0,
+              "loss_in_four": 0,
+              "boards": 1,
+              "urgent_loss_boards": 0
+            },
+            "eight_plus/close/bank>end": {
+              "exposed": 48,
+              "eventual_loss": 36,
+              "loss_in_four": 22,
+              "boards": 36,
+              "urgent_loss_boards": 19
+            },
+            "eight_plus/close/bank>road": {
+              "exposed": 11,
+              "eventual_loss": 10,
+              "loss_in_four": 5,
+              "boards": 11,
+              "urgent_loss_boards": 5
+            },
+            "eight_plus/close/buy>bank": {
+              "exposed": 10,
+              "eventual_loss": 7,
+              "loss_in_four": 5,
+              "boards": 9,
+              "urgent_loss_boards": 4
+            },
+            "eight_plus/close/buy>end": {
+              "exposed": 27,
+              "eventual_loss": 19,
+              "loss_in_four": 9,
+              "boards": 24,
+              "urgent_loss_boards": 9
+            },
+            "eight_plus/close/buy>road": {
+              "exposed": 8,
+              "eventual_loss": 5,
+              "loss_in_four": 2,
+              "boards": 8,
+              "urgent_loss_boards": 2
+            },
+            "eight_plus/close/end>bank": {
+              "exposed": 22,
+              "eventual_loss": 20,
+              "loss_in_four": 7,
+              "boards": 20,
+              "urgent_loss_boards": 7
+            },
+            "eight_plus/close/end>road": {
+              "exposed": 13,
+              "eventual_loss": 12,
+              "loss_in_four": 9,
+              "boards": 13,
+              "urgent_loss_boards": 9
+            },
+            "eight_plus/close/road>bank": {
+              "exposed": 13,
+              "eventual_loss": 11,
+              "loss_in_four": 6,
+              "boards": 13,
+              "urgent_loss_boards": 6
+            },
+            "eight_plus/close/road>end": {
+              "exposed": 29,
+              "eventual_loss": 24,
+              "loss_in_four": 13,
+              "boards": 24,
+              "urgent_loss_boards": 12
+            },
+            "seven/behind/bank>buy": {
+              "exposed": 1,
+              "eventual_loss": 0,
+              "loss_in_four": 0,
+              "boards": 1,
+              "urgent_loss_boards": 0
+            },
+            "seven/behind/bank>end": {
+              "exposed": 40,
+              "eventual_loss": 36,
+              "loss_in_four": 5,
+              "boards": 34,
+              "urgent_loss_boards": 5
+            },
+            "seven/behind/bank>road": {
+              "exposed": 5,
+              "eventual_loss": 4,
+              "loss_in_four": 0,
+              "boards": 5,
+              "urgent_loss_boards": 0
+            },
+            "seven/behind/buy>bank": {
+              "exposed": 14,
+              "eventual_loss": 12,
+              "loss_in_four": 2,
+              "boards": 14,
+              "urgent_loss_boards": 2
+            },
+            "seven/behind/buy>end": {
+              "exposed": 37,
+              "eventual_loss": 32,
+              "loss_in_four": 3,
+              "boards": 32,
+              "urgent_loss_boards": 3
+            },
+            "seven/behind/buy>road": {
+              "exposed": 6,
+              "eventual_loss": 6,
+              "loss_in_four": 0,
+              "boards": 6,
+              "urgent_loss_boards": 0
+            },
+            "seven/behind/city>settlement": {
+              "exposed": 2,
+              "eventual_loss": 2,
+              "loss_in_four": 0,
+              "boards": 2,
+              "urgent_loss_boards": 0
+            },
+            "seven/behind/end>bank": {
+              "exposed": 16,
+              "eventual_loss": 14,
+              "loss_in_four": 1,
+              "boards": 15,
+              "urgent_loss_boards": 1
+            },
+            "seven/behind/end>road": {
+              "exposed": 9,
+              "eventual_loss": 8,
+              "loss_in_four": 2,
+              "boards": 9,
+              "urgent_loss_boards": 2
+            },
+            "seven/behind/road>bank": {
+              "exposed": 17,
+              "eventual_loss": 15,
+              "loss_in_four": 2,
+              "boards": 17,
+              "urgent_loss_boards": 2
+            },
+            "seven/behind/road>buy": {
+              "exposed": 1,
+              "eventual_loss": 1,
+              "loss_in_four": 0,
+              "boards": 1,
+              "urgent_loss_boards": 0
+            },
+            "seven/behind/road>end": {
+              "exposed": 39,
+              "eventual_loss": 30,
+              "loss_in_four": 2,
+              "boards": 34,
+              "urgent_loss_boards": 2
+            },
+            "seven/close/bank>buy": {
+              "exposed": 18,
+              "eventual_loss": 5,
+              "loss_in_four": 1,
+              "boards": 18,
+              "urgent_loss_boards": 1
+            },
+            "seven/close/bank>end": {
+              "exposed": 127,
+              "eventual_loss": 84,
+              "loss_in_four": 11,
+              "boards": 74,
+              "urgent_loss_boards": 10
+            },
+            "seven/close/bank>road": {
+              "exposed": 28,
+              "eventual_loss": 19,
+              "loss_in_four": 5,
+              "boards": 25,
+              "urgent_loss_boards": 5
+            },
+            "seven/close/buy>bank": {
+              "exposed": 33,
+              "eventual_loss": 19,
+              "loss_in_four": 6,
+              "boards": 30,
+              "urgent_loss_boards": 6
+            },
+            "seven/close/buy>end": {
+              "exposed": 72,
+              "eventual_loss": 44,
+              "loss_in_four": 7,
+              "boards": 54,
+              "urgent_loss_boards": 7
+            },
+            "seven/close/buy>road": {
+              "exposed": 13,
+              "eventual_loss": 9,
+              "loss_in_four": 3,
+              "boards": 13,
+              "urgent_loss_boards": 3
+            },
+            "seven/close/city>settlement": {
+              "exposed": 2,
+              "eventual_loss": 2,
+              "loss_in_four": 1,
+              "boards": 2,
+              "urgent_loss_boards": 1
+            },
+            "seven/close/end>bank": {
+              "exposed": 62,
+              "eventual_loss": 42,
+              "loss_in_four": 5,
+              "boards": 47,
+              "urgent_loss_boards": 5
+            },
+            "seven/close/end>road": {
+              "exposed": 31,
+              "eventual_loss": 27,
+              "loss_in_four": 4,
+              "boards": 28,
+              "urgent_loss_boards": 4
+            },
+            "seven/close/road>bank": {
+              "exposed": 38,
+              "eventual_loss": 22,
+              "loss_in_four": 6,
+              "boards": 29,
+              "urgent_loss_boards": 6
+            },
+            "seven/close/road>buy": {
+              "exposed": 2,
+              "eventual_loss": 0,
+              "loss_in_four": 0,
+              "boards": 2,
+              "urgent_loss_boards": 0
+            },
+            "seven/close/road>end": {
+              "exposed": 94,
+              "eventual_loss": 59,
+              "loss_in_four": 7,
+              "boards": 62,
+              "urgent_loss_boards": 7
+            }
+          }
+        }
+      },
+      "nominated_counts": {
+        "eight_plus/close/bank>end": {
+          "0": {
+            "exposed": 54,
+            "eventual_loss": 36,
+            "loss_in_four": 10,
+            "boards": 41,
+            "urgent_loss_boards": 10
+          },
+          "1": {
+            "exposed": 48,
+            "eventual_loss": 36,
+            "loss_in_four": 22,
+            "boards": 36,
+            "urgent_loss_boards": 19
+          }
+        },
+        "eight_plus/close/buy>end": {
+          "0": {
+            "exposed": 41,
+            "eventual_loss": 26,
+            "loss_in_four": 9,
+            "boards": 35,
+            "urgent_loss_boards": 9
+          },
+          "1": {
+            "exposed": 27,
+            "eventual_loss": 19,
+            "loss_in_four": 9,
+            "boards": 24,
+            "urgent_loss_boards": 9
+          }
+        },
+        "eight_plus/behind/bank>end": {
+          "0": {
+            "exposed": 42,
+            "eventual_loss": 37,
+            "loss_in_four": 9,
+            "boards": 32,
+            "urgent_loss_boards": 9
+          },
+          "1": {
+            "exposed": 50,
+            "eventual_loss": 42,
+            "loss_in_four": 10,
+            "boards": 39,
+            "urgent_loss_boards": 8
+          }
+        },
+        "eight_plus/behind/road>end": {
+          "0": {
+            "exposed": 37,
+            "eventual_loss": 31,
+            "loss_in_four": 8,
+            "boards": 29,
+            "urgent_loss_boards": 7
+          },
+          "1": {
+            "exposed": 40,
+            "eventual_loss": 35,
+            "loss_in_four": 8,
+            "boards": 32,
+            "urgent_loss_boards": 7
+          }
+        },
+        "eight_plus/behind/buy>end": {
+          "0": {
+            "exposed": 34,
+            "eventual_loss": 28,
+            "loss_in_four": 8,
+            "boards": 26,
+            "urgent_loss_boards": 7
+          },
+          "1": {
+            "exposed": 40,
+            "eventual_loss": 34,
+            "loss_in_four": 11,
+            "boards": 30,
+            "urgent_loss_boards": 10
+          }
+        },
+        "eight_plus/close/end>road": {
+          "0": {
+            "exposed": 21,
+            "eventual_loss": 20,
+            "loss_in_four": 7,
+            "boards": 20,
+            "urgent_loss_boards": 7
+          },
+          "1": {
+            "exposed": 13,
+            "eventual_loss": 12,
+            "loss_in_four": 9,
+            "boards": 13,
+            "urgent_loss_boards": 9
+          }
+        },
+        "eight_plus/close/road>end": {
+          "0": {
+            "exposed": 26,
+            "eventual_loss": 18,
+            "loss_in_four": 5,
+            "boards": 24,
+            "urgent_loss_boards": 5
+          },
+          "1": {
+            "exposed": 29,
+            "eventual_loss": 24,
+            "loss_in_four": 13,
+            "boards": 24,
+            "urgent_loss_boards": 12
+          }
+        },
+        "eight_plus/behind/end>bank": {
+          "0": {
+            "exposed": 20,
+            "eventual_loss": 18,
+            "loss_in_four": 5,
+            "boards": 18,
+            "urgent_loss_boards": 5
+          },
+          "1": {
+            "exposed": 20,
+            "eventual_loss": 18,
+            "loss_in_four": 5,
+            "boards": 18,
+            "urgent_loss_boards": 5
+          }
+        }
+      }
+    },
+    "replication": {
+      "sha": "16f1766b788ce43b6835931fdced668911df97203659de13abbbfc0b4fa5fa55",
+      "coverage": {
+        "0": {
+          "source_games": 384,
+          "first": {
+            "seven/close": 181,
+            "eight_plus/close": 90,
+            "seven/behind": 86,
+            "eight_plus/behind": 79
+          },
+          "no_window": 143,
+          "no_menu": 159,
+          "cells": {
+            "eight_plus/behind/bank>buy": {
+              "exposed": 8,
+              "eventual_loss": 7,
+              "loss_in_four": 3,
+              "boards": 8,
+              "urgent_loss_boards": 3
+            },
+            "eight_plus/behind/bank>end": {
+              "exposed": 40,
+              "eventual_loss": 35,
+              "loss_in_four": 7,
+              "boards": 34,
+              "urgent_loss_boards": 7
+            },
+            "eight_plus/behind/bank>road": {
+              "exposed": 7,
+              "eventual_loss": 4,
+              "loss_in_four": 2,
+              "boards": 6,
+              "urgent_loss_boards": 2
+            },
+            "eight_plus/behind/buy>bank": {
+              "exposed": 21,
+              "eventual_loss": 14,
+              "loss_in_four": 2,
+              "boards": 19,
+              "urgent_loss_boards": 2
+            },
+            "eight_plus/behind/buy>end": {
+              "exposed": 38,
+              "eventual_loss": 31,
+              "loss_in_four": 5,
+              "boards": 30,
+              "urgent_loss_boards": 5
+            },
+            "eight_plus/behind/buy>road": {
+              "exposed": 5,
+              "eventual_loss": 3,
+              "loss_in_four": 0,
+              "boards": 5,
+              "urgent_loss_boards": 0
+            },
+            "eight_plus/behind/end>bank": {
+              "exposed": 21,
+              "eventual_loss": 18,
+              "loss_in_four": 4,
+              "boards": 21,
+              "urgent_loss_boards": 4
+            },
+            "eight_plus/behind/end>road": {
+              "exposed": 8,
+              "eventual_loss": 8,
+              "loss_in_four": 1,
+              "boards": 8,
+              "urgent_loss_boards": 1
+            },
+            "eight_plus/behind/road>bank": {
+              "exposed": 13,
+              "eventual_loss": 11,
+              "loss_in_four": 4,
+              "boards": 12,
+              "urgent_loss_boards": 4
+            },
+            "eight_plus/behind/road>buy": {
+              "exposed": 1,
+              "eventual_loss": 0,
+              "loss_in_four": 0,
+              "boards": 1,
+              "urgent_loss_boards": 0
+            },
+            "eight_plus/behind/road>end": {
+              "exposed": 32,
+              "eventual_loss": 28,
+              "loss_in_four": 5,
+              "boards": 26,
+              "urgent_loss_boards": 5
+            },
+            "eight_plus/close/bank>buy": {
+              "exposed": 3,
+              "eventual_loss": 0,
+              "loss_in_four": 0,
+              "boards": 3,
+              "urgent_loss_boards": 0
+            },
+            "eight_plus/close/bank>end": {
+              "exposed": 53,
+              "eventual_loss": 37,
+              "loss_in_four": 11,
+              "boards": 38,
+              "urgent_loss_boards": 9
+            },
+            "eight_plus/close/bank>road": {
+              "exposed": 16,
+              "eventual_loss": 7,
+              "loss_in_four": 5,
+              "boards": 14,
+              "urgent_loss_boards": 5
+            },
+            "eight_plus/close/buy>bank": {
+              "exposed": 20,
+              "eventual_loss": 11,
+              "loss_in_four": 4,
+              "boards": 16,
+              "urgent_loss_boards": 4
+            },
+            "eight_plus/close/buy>end": {
+              "exposed": 31,
+              "eventual_loss": 17,
+              "loss_in_four": 5,
+              "boards": 25,
+              "urgent_loss_boards": 5
+            },
+            "eight_plus/close/buy>road": {
+              "exposed": 6,
+              "eventual_loss": 3,
+              "loss_in_four": 1,
+              "boards": 5,
+              "urgent_loss_boards": 1
+            },
+            "eight_plus/close/city>settlement": {
+              "exposed": 1,
+              "eventual_loss": 0,
+              "loss_in_four": 0,
+              "boards": 1,
+              "urgent_loss_boards": 0
+            },
+            "eight_plus/close/end>bank": {
+              "exposed": 27,
+              "eventual_loss": 22,
+              "loss_in_four": 8,
+              "boards": 22,
+              "urgent_loss_boards": 7
+            },
+            "eight_plus/close/end>road": {
+              "exposed": 17,
+              "eventual_loss": 13,
+              "loss_in_four": 4,
+              "boards": 15,
+              "urgent_loss_boards": 4
+            },
+            "eight_plus/close/road>bank": {
+              "exposed": 15,
+              "eventual_loss": 11,
+              "loss_in_four": 4,
+              "boards": 14,
+              "urgent_loss_boards": 4
+            },
+            "eight_plus/close/road>end": {
+              "exposed": 31,
+              "eventual_loss": 23,
+              "loss_in_four": 4,
+              "boards": 27,
+              "urgent_loss_boards": 4
+            },
+            "seven/behind/bank>buy": {
+              "exposed": 3,
+              "eventual_loss": 2,
+              "loss_in_four": 0,
+              "boards": 3,
+              "urgent_loss_boards": 0
+            },
+            "seven/behind/bank>end": {
+              "exposed": 32,
+              "eventual_loss": 19,
+              "loss_in_four": 2,
+              "boards": 29,
+              "urgent_loss_boards": 2
+            },
+            "seven/behind/bank>road": {
+              "exposed": 5,
+              "eventual_loss": 4,
+              "loss_in_four": 0,
+              "boards": 5,
+              "urgent_loss_boards": 0
+            },
+            "seven/behind/buy>bank": {
+              "exposed": 12,
+              "eventual_loss": 5,
+              "loss_in_four": 0,
+              "boards": 12,
+              "urgent_loss_boards": 0
+            },
+            "seven/behind/buy>end": {
+              "exposed": 33,
+              "eventual_loss": 21,
+              "loss_in_four": 4,
+              "boards": 29,
+              "urgent_loss_boards": 4
+            },
+            "seven/behind/buy>road": {
+              "exposed": 5,
+              "eventual_loss": 3,
+              "loss_in_four": 0,
+              "boards": 5,
+              "urgent_loss_boards": 0
+            },
+            "seven/behind/end>bank": {
+              "exposed": 8,
+              "eventual_loss": 5,
+              "loss_in_four": 2,
+              "boards": 8,
+              "urgent_loss_boards": 2
+            },
+            "seven/behind/end>road": {
+              "exposed": 4,
+              "eventual_loss": 4,
+              "loss_in_four": 2,
+              "boards": 4,
+              "urgent_loss_boards": 2
+            },
+            "seven/behind/road>bank": {
+              "exposed": 7,
+              "eventual_loss": 3,
+              "loss_in_four": 0,
+              "boards": 7,
+              "urgent_loss_boards": 0
+            },
+            "seven/behind/road>buy": {
+              "exposed": 1,
+              "eventual_loss": 1,
+              "loss_in_four": 1,
+              "boards": 1,
+              "urgent_loss_boards": 1
+            },
+            "seven/behind/road>end": {
+              "exposed": 28,
+              "eventual_loss": 17,
+              "loss_in_four": 1,
+              "boards": 26,
+              "urgent_loss_boards": 1
+            },
+            "seven/close/bank>buy": {
+              "exposed": 15,
+              "eventual_loss": 9,
+              "loss_in_four": 0,
+              "boards": 13,
+              "urgent_loss_boards": 0
+            },
+            "seven/close/bank>end": {
+              "exposed": 119,
+              "eventual_loss": 73,
+              "loss_in_four": 15,
+              "boards": 67,
+              "urgent_loss_boards": 15
+            },
+            "seven/close/bank>road": {
+              "exposed": 34,
+              "eventual_loss": 23,
+              "loss_in_four": 2,
+              "boards": 28,
+              "urgent_loss_boards": 2
+            },
+            "seven/close/buy>bank": {
+              "exposed": 50,
+              "eventual_loss": 32,
+              "loss_in_four": 7,
+              "boards": 41,
+              "urgent_loss_boards": 7
+            },
+            "seven/close/buy>end": {
+              "exposed": 94,
+              "eventual_loss": 59,
+              "loss_in_four": 8,
+              "boards": 57,
+              "urgent_loss_boards": 8
+            },
+            "seven/close/buy>road": {
+              "exposed": 16,
+              "eventual_loss": 10,
+              "loss_in_four": 0,
+              "boards": 16,
+              "urgent_loss_boards": 0
+            },
+            "seven/close/city>settlement": {
+              "exposed": 1,
+              "eventual_loss": 0,
+              "loss_in_four": 0,
+              "boards": 1,
+              "urgent_loss_boards": 0
+            },
+            "seven/close/end>bank": {
+              "exposed": 48,
+              "eventual_loss": 28,
+              "loss_in_four": 8,
+              "boards": 37,
+              "urgent_loss_boards": 8
+            },
+            "seven/close/end>road": {
+              "exposed": 30,
+              "eventual_loss": 22,
+              "loss_in_four": 1,
+              "boards": 29,
+              "urgent_loss_boards": 1
+            },
+            "seven/close/road>bank": {
+              "exposed": 28,
+              "eventual_loss": 17,
+              "loss_in_four": 5,
+              "boards": 23,
+              "urgent_loss_boards": 5
+            },
+            "seven/close/road>buy": {
+              "exposed": 1,
+              "eventual_loss": 1,
+              "loss_in_four": 0,
+              "boards": 1,
+              "urgent_loss_boards": 0
+            },
+            "seven/close/road>end": {
+              "exposed": 83,
+              "eventual_loss": 48,
+              "loss_in_four": 13,
+              "boards": 49,
+              "urgent_loss_boards": 11
+            }
+          }
+        },
+        "1": {
+          "source_games": 384,
+          "first": {
+            "seven/behind": 94,
+            "seven/close": 179,
+            "eight_plus/close": 93,
+            "eight_plus/behind": 99
+          },
+          "no_window": 131,
+          "no_menu": 146,
+          "cells": {
+            "eight_plus/behind/bank>buy": {
+              "exposed": 12,
+              "eventual_loss": 10,
+              "loss_in_four": 4,
+              "boards": 11,
+              "urgent_loss_boards": 4
+            },
+            "eight_plus/behind/bank>end": {
+              "exposed": 57,
+              "eventual_loss": 48,
+              "loss_in_four": 17,
+              "boards": 45,
+              "urgent_loss_boards": 16
+            },
+            "eight_plus/behind/bank>road": {
+              "exposed": 13,
+              "eventual_loss": 12,
+              "loss_in_four": 6,
+              "boards": 13,
+              "urgent_loss_boards": 6
+            },
+            "eight_plus/behind/buy>bank": {
+              "exposed": 22,
+              "eventual_loss": 15,
+              "loss_in_four": 6,
+              "boards": 20,
+              "urgent_loss_boards": 6
+            },
+            "eight_plus/behind/buy>end": {
+              "exposed": 42,
+              "eventual_loss": 35,
+              "loss_in_four": 12,
+              "boards": 37,
+              "urgent_loss_boards": 12
+            },
+            "eight_plus/behind/buy>road": {
+              "exposed": 8,
+              "eventual_loss": 7,
+              "loss_in_four": 3,
+              "boards": 8,
+              "urgent_loss_boards": 3
+            },
+            "eight_plus/behind/city>settlement": {
+              "exposed": 1,
+              "eventual_loss": 1,
+              "loss_in_four": 1,
+              "boards": 1,
+              "urgent_loss_boards": 1
+            },
+            "eight_plus/behind/end>bank": {
+              "exposed": 24,
+              "eventual_loss": 22,
+              "loss_in_four": 1,
+              "boards": 22,
+              "urgent_loss_boards": 1
+            },
+            "eight_plus/behind/end>road": {
+              "exposed": 15,
+              "eventual_loss": 15,
+              "loss_in_four": 4,
+              "boards": 15,
+              "urgent_loss_boards": 4
+            },
+            "eight_plus/behind/road>bank": {
+              "exposed": 15,
+              "eventual_loss": 11,
+              "loss_in_four": 5,
+              "boards": 14,
+              "urgent_loss_boards": 4
+            },
+            "eight_plus/behind/road>buy": {
+              "exposed": 1,
+              "eventual_loss": 0,
+              "loss_in_four": 0,
+              "boards": 1,
+              "urgent_loss_boards": 0
+            },
+            "eight_plus/behind/road>end": {
+              "exposed": 38,
+              "eventual_loss": 32,
+              "loss_in_four": 15,
+              "boards": 30,
+              "urgent_loss_boards": 13
+            },
+            "eight_plus/close/bank>buy": {
+              "exposed": 2,
+              "eventual_loss": 2,
+              "loss_in_four": 2,
+              "boards": 2,
+              "urgent_loss_boards": 2
+            },
+            "eight_plus/close/bank>end": {
+              "exposed": 58,
+              "eventual_loss": 45,
+              "loss_in_four": 17,
+              "boards": 45,
+              "urgent_loss_boards": 13
+            },
+            "eight_plus/close/bank>road": {
+              "exposed": 17,
+              "eventual_loss": 11,
+              "loss_in_four": 6,
+              "boards": 15,
+              "urgent_loss_boards": 6
+            },
+            "eight_plus/close/buy>bank": {
+              "exposed": 18,
+              "eventual_loss": 11,
+              "loss_in_four": 3,
+              "boards": 16,
+              "urgent_loss_boards": 3
+            },
+            "eight_plus/close/buy>end": {
+              "exposed": 33,
+              "eventual_loss": 23,
+              "loss_in_four": 6,
+              "boards": 29,
+              "urgent_loss_boards": 6
+            },
+            "eight_plus/close/buy>road": {
+              "exposed": 7,
+              "eventual_loss": 3,
+              "loss_in_four": 1,
+              "boards": 7,
+              "urgent_loss_boards": 1
+            },
+            "eight_plus/close/end>bank": {
+              "exposed": 28,
+              "eventual_loss": 21,
+              "loss_in_four": 7,
+              "boards": 24,
+              "urgent_loss_boards": 7
+            },
+            "eight_plus/close/end>road": {
+              "exposed": 22,
+              "eventual_loss": 16,
+              "loss_in_four": 5,
+              "boards": 19,
+              "urgent_loss_boards": 5
+            },
+            "eight_plus/close/road>bank": {
+              "exposed": 12,
+              "eventual_loss": 8,
+              "loss_in_four": 3,
+              "boards": 12,
+              "urgent_loss_boards": 3
+            },
+            "eight_plus/close/road>buy": {
+              "exposed": 1,
+              "eventual_loss": 1,
+              "loss_in_four": 0,
+              "boards": 1,
+              "urgent_loss_boards": 0
+            },
+            "eight_plus/close/road>end": {
+              "exposed": 31,
+              "eventual_loss": 22,
+              "loss_in_four": 11,
+              "boards": 28,
+              "urgent_loss_boards": 10
+            },
+            "seven/behind/bank>buy": {
+              "exposed": 6,
+              "eventual_loss": 3,
+              "loss_in_four": 0,
+              "boards": 6,
+              "urgent_loss_boards": 0
+            },
+            "seven/behind/bank>end": {
+              "exposed": 45,
+              "eventual_loss": 35,
+              "loss_in_four": 1,
+              "boards": 38,
+              "urgent_loss_boards": 1
+            },
+            "seven/behind/bank>road": {
+              "exposed": 12,
+              "eventual_loss": 11,
+              "loss_in_four": 2,
+              "boards": 12,
+              "urgent_loss_boards": 2
+            },
+            "seven/behind/buy>bank": {
+              "exposed": 12,
+              "eventual_loss": 9,
+              "loss_in_four": 1,
+              "boards": 12,
+              "urgent_loss_boards": 1
+            },
+            "seven/behind/buy>end": {
+              "exposed": 33,
+              "eventual_loss": 27,
+              "loss_in_four": 3,
+              "boards": 31,
+              "urgent_loss_boards": 3
+            },
+            "seven/behind/buy>road": {
+              "exposed": 4,
+              "eventual_loss": 4,
+              "loss_in_four": 0,
+              "boards": 4,
+              "urgent_loss_boards": 0
+            },
+            "seven/behind/end>bank": {
+              "exposed": 16,
+              "eventual_loss": 12,
+              "loss_in_four": 2,
+              "boards": 16,
+              "urgent_loss_boards": 2
+            },
+            "seven/behind/end>road": {
+              "exposed": 9,
+              "eventual_loss": 9,
+              "loss_in_four": 0,
+              "boards": 8,
+              "urgent_loss_boards": 0
+            },
+            "seven/behind/road>bank": {
+              "exposed": 13,
+              "eventual_loss": 9,
+              "loss_in_four": 2,
+              "boards": 11,
+              "urgent_loss_boards": 2
+            },
+            "seven/behind/road>buy": {
+              "exposed": 1,
+              "eventual_loss": 1,
+              "loss_in_four": 0,
+              "boards": 1,
+              "urgent_loss_boards": 0
+            },
+            "seven/behind/road>end": {
+              "exposed": 30,
+              "eventual_loss": 21,
+              "loss_in_four": 2,
+              "boards": 25,
+              "urgent_loss_boards": 2
+            },
+            "seven/close/bank>buy": {
+              "exposed": 12,
+              "eventual_loss": 4,
+              "loss_in_four": 1,
+              "boards": 12,
+              "urgent_loss_boards": 1
+            },
+            "seven/close/bank>end": {
+              "exposed": 123,
+              "eventual_loss": 77,
+              "loss_in_four": 11,
+              "boards": 72,
+              "urgent_loss_boards": 11
+            },
+            "seven/close/bank>road": {
+              "exposed": 23,
+              "eventual_loss": 10,
+              "loss_in_four": 1,
+              "boards": 20,
+              "urgent_loss_boards": 1
+            },
+            "seven/close/buy>bank": {
+              "exposed": 41,
+              "eventual_loss": 22,
+              "loss_in_four": 2,
+              "boards": 34,
+              "urgent_loss_boards": 2
+            },
+            "seven/close/buy>end": {
+              "exposed": 87,
+              "eventual_loss": 54,
+              "loss_in_four": 5,
+              "boards": 61,
+              "urgent_loss_boards": 5
+            },
+            "seven/close/buy>road": {
+              "exposed": 14,
+              "eventual_loss": 10,
+              "loss_in_four": 1,
+              "boards": 13,
+              "urgent_loss_boards": 1
+            },
+            "seven/close/end>bank": {
+              "exposed": 57,
+              "eventual_loss": 36,
+              "loss_in_four": 5,
+              "boards": 42,
+              "urgent_loss_boards": 5
+            },
+            "seven/close/end>road": {
+              "exposed": 32,
+              "eventual_loss": 22,
+              "loss_in_four": 3,
+              "boards": 26,
+              "urgent_loss_boards": 3
+            },
+            "seven/close/road>bank": {
+              "exposed": 39,
+              "eventual_loss": 23,
+              "loss_in_four": 6,
+              "boards": 32,
+              "urgent_loss_boards": 6
+            },
+            "seven/close/road>buy": {
+              "exposed": 2,
+              "eventual_loss": 0,
+              "loss_in_four": 0,
+              "boards": 2,
+              "urgent_loss_boards": 0
+            },
+            "seven/close/road>end": {
+              "exposed": 81,
+              "eventual_loss": 55,
+              "loss_in_four": 5,
+              "boards": 54,
+              "urgent_loss_boards": 5
+            }
+          }
+        }
+      },
+      "nominated_counts": {
+        "eight_plus/close/bank>end": {
+          "0": {
+            "exposed": 53,
+            "eventual_loss": 37,
+            "loss_in_four": 11,
+            "boards": 38,
+            "urgent_loss_boards": 9
+          },
+          "1": {
+            "exposed": 58,
+            "eventual_loss": 45,
+            "loss_in_four": 17,
+            "boards": 45,
+            "urgent_loss_boards": 13
+          }
+        },
+        "eight_plus/close/buy>end": {
+          "0": {
+            "exposed": 31,
+            "eventual_loss": 17,
+            "loss_in_four": 5,
+            "boards": 25,
+            "urgent_loss_boards": 5
+          },
+          "1": {
+            "exposed": 33,
+            "eventual_loss": 23,
+            "loss_in_four": 6,
+            "boards": 29,
+            "urgent_loss_boards": 6
+          }
+        },
+        "eight_plus/behind/bank>end": {
+          "0": {
+            "exposed": 40,
+            "eventual_loss": 35,
+            "loss_in_four": 7,
+            "boards": 34,
+            "urgent_loss_boards": 7
+          },
+          "1": {
+            "exposed": 57,
+            "eventual_loss": 48,
+            "loss_in_four": 17,
+            "boards": 45,
+            "urgent_loss_boards": 16
+          }
+        },
+        "eight_plus/behind/road>end": {
+          "0": {
+            "exposed": 32,
+            "eventual_loss": 28,
+            "loss_in_four": 5,
+            "boards": 26,
+            "urgent_loss_boards": 5
+          },
+          "1": {
+            "exposed": 38,
+            "eventual_loss": 32,
+            "loss_in_four": 15,
+            "boards": 30,
+            "urgent_loss_boards": 13
+          }
+        },
+        "eight_plus/behind/buy>end": {
+          "0": {
+            "exposed": 38,
+            "eventual_loss": 31,
+            "loss_in_four": 5,
+            "boards": 30,
+            "urgent_loss_boards": 5
+          },
+          "1": {
+            "exposed": 42,
+            "eventual_loss": 35,
+            "loss_in_four": 12,
+            "boards": 37,
+            "urgent_loss_boards": 12
+          }
+        },
+        "eight_plus/close/end>road": {
+          "0": {
+            "exposed": 17,
+            "eventual_loss": 13,
+            "loss_in_four": 4,
+            "boards": 15,
+            "urgent_loss_boards": 4
+          },
+          "1": {
+            "exposed": 22,
+            "eventual_loss": 16,
+            "loss_in_four": 5,
+            "boards": 19,
+            "urgent_loss_boards": 5
+          }
+        },
+        "eight_plus/close/road>end": {
+          "0": {
+            "exposed": 31,
+            "eventual_loss": 23,
+            "loss_in_four": 4,
+            "boards": 27,
+            "urgent_loss_boards": 4
+          },
+          "1": {
+            "exposed": 31,
+            "eventual_loss": 22,
+            "loss_in_four": 11,
+            "boards": 28,
+            "urgent_loss_boards": 10
+          }
+        },
+        "eight_plus/behind/end>bank": {
+          "0": {
+            "exposed": 21,
+            "eventual_loss": 18,
+            "loss_in_four": 4,
+            "boards": 21,
+            "urgent_loss_boards": 4
+          },
+          "1": {
+            "exposed": 24,
+            "eventual_loss": 22,
+            "loss_in_four": 1,
+            "boards": 22,
+            "urgent_loss_boards": 1
+          }
+        }
+      }
+    }
+  },
+  "nominated": [
+    "eight_plus/close/bank>end",
+    "eight_plus/close/buy>end",
+    "eight_plus/behind/bank>end",
+    "eight_plus/behind/road>end",
+    "eight_plus/behind/buy>end",
+    "eight_plus/close/end>road",
+    "eight_plus/close/road>end",
+    "eight_plus/behind/end>bank"
+  ]
+}
