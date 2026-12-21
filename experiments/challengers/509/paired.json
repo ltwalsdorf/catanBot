@@ -1,0 +1,76 @@
+{
+  "base": "9e2ef379841f688dcd60b391519e75f03a7a54bd",
+  "seed": 52847000,
+  "pins": {
+    "champion": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "proposal": "4a9043d7df77da3bdcde16c07a76059334a86bc54c4bca7540437722d5eb8f0f",
+    "framework": "2f769b98c1dac1facade2b6566922bef8d9fc7281583613365499560a278585e",
+    "job": "331418c85c749e256a0611156df322fcb24a63f6f9ca258809eb2b8eb62b3330",
+    "source": "a0efc773fd05dbde03c247ced0e927701b1964e4159a7638c03a130899e6861f",
+    "point_passage": "9d5cb5007c908d44f4a1a73e110b05309afc50e31e87555b35ddd619de15d7a0",
+    "teacher_agreement": "6968f92f00a5aa8f1c8693d9529c1cb9612f10a40672ba483bb852f62d3925b3",
+    "winning_offer_55": "1e0844bfed5568fd444b9f3dbd3ab07636f748bf4e95538d2d86e722f8e03a6d"
+  },
+  "scope": "conditional diagnostic",
+  "files": {
+    "fit_census": "1585a79d074cb562858bbd134bdb16e4f9df2e0080b82a882bc88f1e810a62db",
+    "hold_census": "112f803c81af754ef5066185fc167c5d22637acbdbcc83fc06223436a9d83c37"
+  },
+  "coverage": {
+    "fit": {
+      "0": {
+        "economic": {
+          "games": 3,
+          "boards": 3
+        },
+        "candidate_menus": {
+          "legal": 1162,
+          "teacher": 248,
+          "consensus": 67,
+          "different": 3
+        }
+      },
+      "1": {
+        "economic": {
+          "games": 5,
+          "boards": 5
+        },
+        "candidate_menus": {
+          "legal": 1220,
+          "teacher": 226,
+          "consensus": 54,
+          "different": 5
+        }
+      }
+    },
+    "hold": {
+      "0": {
+        "economic": {
+          "games": 10,
+          "boards": 10
+        },
+        "candidate_menus": {
+          "legal": 1160,
+          "teacher": 280,
+          "consensus": 78,
+          "different": 10
+        }
+      },
+      "1": {
+        "economic": {
+          "games": 6,
+          "boards": 6
+        },
+        "candidate_menus": {
+          "legal": 1225,
+          "teacher": 211,
+          "consensus": 48,
+          "different": 6
+        }
+      }
+    }
+  },
+  "gate": false
+}
