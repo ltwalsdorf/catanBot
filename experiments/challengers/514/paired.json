@@ -1,0 +1,359 @@
+{
+  "base": "9d7d92ad492511b8c2505241f1e1bbda06b236a3",
+  "seed": 53347000,
+  "pins": {
+    "champion": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "proposal": "4a9043d7df77da3bdcde16c07a76059334a86bc54c4bca7540437722d5eb8f0f",
+    "framework": "2f769b98c1dac1facade2b6566922bef8d9fc7281583613365499560a278585e",
+    "job": "331418c85c749e256a0611156df322fcb24a63f6f9ca258809eb2b8eb62b3330",
+    "source": "a0efc773fd05dbde03c247ced0e927701b1964e4159a7638c03a130899e6861f",
+    "point_passage": "9d5cb5007c908d44f4a1a73e110b05309afc50e31e87555b35ddd619de15d7a0",
+    "paid_repeat_teacher": "95973ce006d30845a0df426033831a23366ba50b6c515c172b1f26185df1701a",
+    "paid_order_source": "e92a0be6159c067137936d1286359ba9327f068c6296c4fea05897f10397b267"
+  },
+  "scope": "conditional diagnostic",
+  "files": {
+    "fit_census": "3084944a576cf7e800b78636ebefa3037f4ce8b256b3bc09a8343b5976edc731",
+    "fit_labels": "faae4fbf857d0638558e7250ef63a8608c0009fbab7db86b18a43f5b4dabcc10",
+    "model": "d2da2130e15c14741d95a268568150246ce7b6f987e31c3df4bf842b5b4c195f",
+    "hold_census": "1619122aa9dfd56cd21eaf435c3f01f2503afba3fe54239bca23cb397e77fc76",
+    "hold_labels": "78ab22b71beb1d8ca3c1ab73ac5aa744f2585303d26c9fce37e0f9f642a64f63"
+  },
+  "coverage": {
+    "fit": {
+      "0": {
+        "bank/buy": {
+          "games": 93,
+          "boards": 58
+        },
+        "bank/road": {
+          "games": 75,
+          "boards": 50
+        },
+        "buy/road": {
+          "games": 12,
+          "boards": 11
+        }
+      },
+      "1": {
+        "bank/buy": {
+          "games": 94,
+          "boards": 60
+        },
+        "bank/road": {
+          "games": 74,
+          "boards": 52
+        },
+        "buy/road": {
+          "games": 10,
+          "boards": 10
+        }
+      }
+    },
+    "hold": {
+      "0": {
+        "bank/buy": {
+          "games": 95,
+          "boards": 58
+        },
+        "bank/road": {
+          "games": 100,
+          "boards": 59
+        },
+        "buy/road": {
+          "games": 22,
+          "boards": 20
+        }
+      },
+      "1": {
+        "bank/buy": {
+          "games": 93,
+          "boards": 61
+        },
+        "bank/road": {
+          "games": 90,
+          "boards": 58
+        },
+        "buy/road": {
+          "games": 18,
+          "boards": 16
+        }
+      }
+    }
+  },
+  "gate": false,
+  "fit": {
+    "0": {
+      "menus": 24,
+      "tapes": 144,
+      "cells": {
+        "buy/road": 8,
+        "bank/road": 8,
+        "bank/buy": 8
+      },
+      "edits": {
+        "natural_labels": 9,
+        "repeat_teacher": 9,
+        "equal_natural_labels": 9,
+        "natural": 0,
+        "always": 24
+      },
+      "wins": {
+        "0": {
+          "natural_labels": [
+            39,
+            40
+          ],
+          "repeat_teacher": [
+            39,
+            40
+          ],
+          "equal_natural_labels": [
+            39,
+            40
+          ],
+          "natural": [
+            35,
+            34
+          ],
+          "always": [
+            39,
+            33
+          ]
+        },
+        "1": {
+          "natural_labels": [
+            35,
+            43
+          ],
+          "repeat_teacher": [
+            35,
+            43
+          ],
+          "equal_natural_labels": [
+            35,
+            43
+          ],
+          "natural": [
+            34,
+            36
+          ],
+          "always": [
+            41,
+            38
+          ]
+        }
+      },
+      "different": 0,
+      "repeat_fires": [
+        69,
+        67
+      ]
+    },
+    "1": {
+      "menus": 24,
+      "tapes": 144,
+      "cells": {
+        "buy/road": 8,
+        "bank/road": 8,
+        "bank/buy": 8
+      },
+      "edits": {
+        "natural_labels": 3,
+        "repeat_teacher": 3,
+        "equal_natural_labels": 3,
+        "natural": 0,
+        "always": 24
+      },
+      "wins": {
+        "0": {
+          "natural_labels": [
+            33,
+            33
+          ],
+          "repeat_teacher": [
+            33,
+            33
+          ],
+          "equal_natural_labels": [
+            33,
+            33
+          ],
+          "natural": [
+            32,
+            33
+          ],
+          "always": [
+            30,
+            31
+          ]
+        },
+        "1": {
+          "natural_labels": [
+            34,
+            31
+          ],
+          "repeat_teacher": [
+            34,
+            31
+          ],
+          "equal_natural_labels": [
+            34,
+            31
+          ],
+          "natural": [
+            32,
+            32
+          ],
+          "always": [
+            25,
+            30
+          ]
+        }
+      },
+      "different": 0,
+      "repeat_fires": [
+        81,
+        70
+      ]
+    }
+  },
+  "hold": {
+    "0": {
+      "menus": 18,
+      "tapes": 144,
+      "cells": {
+        "buy/road": 6,
+        "bank/buy": 6,
+        "bank/road": 6
+      },
+      "edits": {
+        "natural_labels": 4,
+        "repeat_teacher": 3,
+        "equal_natural_labels": 3,
+        "natural": 0,
+        "always": 18
+      },
+      "wins": {
+        "0": {
+          "natural_labels": [
+            31,
+            33
+          ],
+          "repeat_teacher": [
+            31,
+            33
+          ],
+          "equal_natural_labels": [
+            31,
+            33
+          ],
+          "natural": [
+            29,
+            33
+          ],
+          "always": [
+            35,
+            30
+          ]
+        },
+        "1": {
+          "natural_labels": [
+            30,
+            32
+          ],
+          "repeat_teacher": [
+            30,
+            32
+          ],
+          "equal_natural_labels": [
+            30,
+            32
+          ],
+          "natural": [
+            31,
+            30
+          ],
+          "always": [
+            31,
+            27
+          ]
+        }
+      },
+      "different": 0,
+      "repeat_fires": [
+        76,
+        73
+      ]
+    },
+    "1": {
+      "menus": 18,
+      "tapes": 144,
+      "cells": {
+        "buy/road": 6,
+        "bank/road": 6,
+        "bank/buy": 6
+      },
+      "edits": {
+        "natural_labels": 4,
+        "repeat_teacher": 3,
+        "equal_natural_labels": 3,
+        "natural": 0,
+        "always": 18
+      },
+      "wins": {
+        "0": {
+          "natural_labels": [
+            34,
+            34
+          ],
+          "repeat_teacher": [
+            34,
+            35
+          ],
+          "equal_natural_labels": [
+            34,
+            34
+          ],
+          "natural": [
+            34,
+            34
+          ],
+          "always": [
+            30,
+            32
+          ]
+        },
+        "1": {
+          "natural_labels": [
+            35,
+            35
+          ],
+          "repeat_teacher": [
+            36,
+            33
+          ],
+          "equal_natural_labels": [
+            36,
+            35
+          ],
+          "natural": [
+            36,
+            33
+          ],
+          "always": [
+            30,
+            36
+          ]
+        }
+      },
+      "different": 2,
+      "repeat_fires": [
+        75,
+        73
+      ]
+    }
+  }
+}
