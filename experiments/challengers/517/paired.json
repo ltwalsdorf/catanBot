@@ -1,0 +1,114 @@
+{
+  "base": "0b8d03b467530838f4a314ae08f8cf29f9bb2c82",
+  "seed": 53647000,
+  "pins": {
+    "champion": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "proposal": "4a9043d7df77da3bdcde16c07a76059334a86bc54c4bca7540437722d5eb8f0f",
+    "framework": "2f769b98c1dac1facade2b6566922bef8d9fc7281583613365499560a278585e",
+    "job": "331418c85c749e256a0611156df322fcb24a63f6f9ca258809eb2b8eb62b3330",
+    "source": "a0efc773fd05dbde03c247ced0e927701b1964e4159a7638c03a130899e6861f",
+    "point_passage": "9d5cb5007c908d44f4a1a73e110b05309afc50e31e87555b35ddd619de15d7a0",
+    "counter_closure_choice": "a7fd91b71c7178a293eaf657e278fb573162df8e238714c412c8f98d62136982"
+  },
+  "scope": "conditional diagnostic",
+  "coverage": {
+    "fit": {
+      "0": {
+        "economic": {
+          "games": 117,
+          "boards": 70
+        }
+      },
+      "1": {
+        "economic": {
+          "games": 124,
+          "boards": 69
+        }
+      }
+    },
+    "hold": {
+      "0": {
+        "economic": {
+          "games": 97,
+          "boards": 63
+        }
+      },
+      "1": {
+        "economic": {
+          "games": 115,
+          "boards": 68
+        }
+      }
+    }
+  },
+  "files": {
+    "fit_census": "397663862a15cc6ac14b63e2274bcea40627c03b2ceda920b23315995fb2d44f",
+    "model": "bd5fab620c4620b818ae1415e01d438ff6638bf2da51d418907c44cc0cba5136",
+    "fit_labels": "842471f0e2470e9472b7c6ff0e3f27ed5f01e7ad9fe4dfed12313bb5e4cf6c8c",
+    "hold_census": "43b2e980e220edd4a9bd7042f0ff51ed116e1d7c2e3bcb84f93c5c419d44bef5",
+    "hold_labels": "ff01ab47e78a768631da989992292202b7e9c6eb32f9aa8bfad05d74f8c13473"
+  },
+  "gate": false,
+  "fit": {
+    "0": [
+      50,
+      16
+    ],
+    "1": [
+      50,
+      20
+    ]
+  },
+  "hold": {
+    "0": {
+      "menus": 12,
+      "tapes": 96,
+      "different": 7,
+      "options": 27,
+      "closed_options": 13,
+      "results": {
+        "natural": [
+          30,
+          16,
+          16
+        ],
+        "own": [
+          20,
+          48,
+          48
+        ],
+        "closure": [
+          19,
+          40,
+          40
+        ]
+      }
+    },
+    "1": {
+      "menus": 12,
+      "tapes": 96,
+      "different": 7,
+      "options": 26,
+      "closed_options": 6,
+      "results": {
+        "natural": [
+          46,
+          32,
+          32
+        ],
+        "own": [
+          38,
+          24,
+          24
+        ],
+        "closure": [
+          44,
+          24,
+          24
+        ]
+      }
+    }
+  }
+}
