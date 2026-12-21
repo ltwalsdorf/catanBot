@@ -1,0 +1,262 @@
+{
+  "base": "bdf48ca051543f1aa35f90953f85822c1e5f5686",
+  "seed": 52647000,
+  "pins": {
+    "champion": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "proposal": "4a9043d7df77da3bdcde16c07a76059334a86bc54c4bca7540437722d5eb8f0f",
+    "framework": "2f769b98c1dac1facade2b6566922bef8d9fc7281583613365499560a278585e",
+    "job": "331418c85c749e256a0611156df322fcb24a63f6f9ca258809eb2b8eb62b3330",
+    "source": "a0efc773fd05dbde03c247ced0e927701b1964e4159a7638c03a130899e6861f",
+    "point_passage": "9d5cb5007c908d44f4a1a73e110b05309afc50e31e87555b35ddd619de15d7a0",
+    "first_road_overlap": "49cf3208041c21377e1f82cd9e0cb6fb9d5cde8a317d65f2e934e54ee424c85d"
+  },
+  "scope": "conditional diagnostic",
+  "files": {
+    "fit_census": "1d8085876f46efee993e2897abd10381aa48a72c06b3d4db7d39bf89681935ae",
+    "fit_labels": "66b6edbeae0a6791ab0206a39ee976990d86922a75e100c4881f04d6a9cbe1e7",
+    "model": "c911178ade7ad790819e3d684594adaa10cfebcc1b9df848d5d847f65670d5c6",
+    "hold_census": "d50d1b3280883cfdeb5f92aaddc9da77ecd747e8cff754c1d6f7e81bcfc6c506",
+    "hold_labels": "0ce2607d525516485d9a1430933e82421db2754a271a5a03f5097c5195097077"
+  },
+  "coverage": {
+    "fit": {
+      "0": {
+        "economic": {
+          "games": 240,
+          "boards": 60
+        }
+      },
+      "1": {
+        "economic": {
+          "games": 240,
+          "boards": 60
+        }
+      }
+    },
+    "hold": {
+      "0": {
+        "economic": {
+          "games": 240,
+          "boards": 60
+        }
+      },
+      "1": {
+        "economic": {
+          "games": 240,
+          "boards": 60
+        }
+      }
+    }
+  },
+  "gate": false,
+  "fit": {
+    "0": {
+      "menus": 16,
+      "tapes": 96,
+      "signal": {
+        "geometry": 16,
+        "overlap": 16
+      },
+      "edits": {
+        "plain": 9,
+        "geometry": 9,
+        "overlap": 9,
+        "plain_equal": 9,
+        "geometry_equal": 9,
+        "natural": 0,
+        "always": 16
+      },
+      "different": {
+        "plain_equal": 2,
+        "geometry_equal": 0
+      },
+      "wins": {
+        "plain": [
+          19,
+          18
+        ],
+        "geometry": [
+          19,
+          20
+        ],
+        "overlap": [
+          19,
+          20
+        ],
+        "plain_equal": [
+          19,
+          18
+        ],
+        "geometry_equal": [
+          19,
+          20
+        ],
+        "natural": [
+          18,
+          15
+        ],
+        "always": [
+          16,
+          17
+        ]
+      }
+    },
+    "1": {
+      "menus": 16,
+      "tapes": 96,
+      "signal": {
+        "geometry": 16,
+        "overlap": 16
+      },
+      "edits": {
+        "plain": 9,
+        "geometry": 9,
+        "overlap": 9,
+        "plain_equal": 9,
+        "geometry_equal": 9,
+        "natural": 0,
+        "always": 16
+      },
+      "different": {
+        "plain_equal": 2,
+        "geometry_equal": 0
+      },
+      "wins": {
+        "plain": [
+          15,
+          19
+        ],
+        "geometry": [
+          16,
+          20
+        ],
+        "overlap": [
+          16,
+          20
+        ],
+        "plain_equal": [
+          15,
+          19
+        ],
+        "geometry_equal": [
+          16,
+          20
+        ],
+        "natural": [
+          10,
+          15
+        ],
+        "always": [
+          16,
+          19
+        ]
+      }
+    }
+  },
+  "hold": {
+    "0": {
+      "menus": 12,
+      "tapes": 96,
+      "signal": {
+        "geometry": 12,
+        "overlap": 12
+      },
+      "edits": {
+        "plain": 4,
+        "geometry": 4,
+        "overlap": 5,
+        "plain_equal": 5,
+        "geometry_equal": 5,
+        "natural": 0,
+        "always": 12
+      },
+      "different": {
+        "plain_equal": 2,
+        "geometry_equal": 2
+      },
+      "wins": {
+        "plain": [
+          22,
+          21
+        ],
+        "geometry": [
+          22,
+          21
+        ],
+        "overlap": [
+          21,
+          21
+        ],
+        "plain_equal": [
+          20,
+          22
+        ],
+        "geometry_equal": [
+          20,
+          22
+        ],
+        "natural": [
+          23,
+          19
+        ],
+        "always": [
+          19,
+          25
+        ]
+      }
+    },
+    "1": {
+      "menus": 12,
+      "tapes": 96,
+      "signal": {
+        "geometry": 12,
+        "overlap": 12
+      },
+      "edits": {
+        "plain": 4,
+        "geometry": 4,
+        "overlap": 5,
+        "plain_equal": 5,
+        "geometry_equal": 5,
+        "natural": 0,
+        "always": 12
+      },
+      "different": {
+        "plain_equal": 2,
+        "geometry_equal": 2
+      },
+      "wins": {
+        "plain": [
+          15,
+          23
+        ],
+        "geometry": [
+          15,
+          23
+        ],
+        "overlap": [
+          16,
+          22
+        ],
+        "plain_equal": [
+          13,
+          23
+        ],
+        "geometry_equal": [
+          13,
+          23
+        ],
+        "natural": [
+          17,
+          20
+        ],
+        "always": [
+          13,
+          16
+        ]
+      }
+    }
+  }
+}
