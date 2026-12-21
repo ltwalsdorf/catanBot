@@ -1,0 +1,262 @@
+{
+  "base": "1a6a3588e6cb51e9e73113c9c89d685500298d06",
+  "seed": 52147000,
+  "pins": {
+    "champion": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "proposal": "4a9043d7df77da3bdcde16c07a76059334a86bc54c4bca7540437722d5eb8f0f",
+    "framework": "2f769b98c1dac1facade2b6566922bef8d9fc7281583613365499560a278585e",
+    "job": "331418c85c749e256a0611156df322fcb24a63f6f9ca258809eb2b8eb62b3330",
+    "source": "a0efc773fd05dbde03c247ced0e927701b1964e4159a7638c03a130899e6861f",
+    "point_passage": "9d5cb5007c908d44f4a1a73e110b05309afc50e31e87555b35ddd619de15d7a0",
+    "robber_exposure": "b565e8058828ffb66f78535643281a31b6bd3ed02c8a2c2769a3703fcfd8f028"
+  },
+  "scope": "conditional diagnostic",
+  "files": {
+    "fit_census": "1d72684132535e06c17649d6c94b3be96ca9520259d1453a46e497ab40a1a773",
+    "fit_labels": "81d2e29c0f76b6f5b1abce3107d3e9677a978be373084b798219d42af9f2d562",
+    "model": "d01abdb789f24e41c3176feb51c95b989ec851b4ff087bdbad86370e8d5ec480",
+    "hold_census": "6f6e0f248ad56326f87a48ce85afb6734eed5a7ad7d84423aa867ee192a70de8",
+    "hold_labels": "40e80016a9cd8164d3cdc3c31c5332c796c66d947a295476a334c35e9519ab18"
+  },
+  "coverage": {
+    "fit": {
+      "0": {
+        "economic": {
+          "games": 192,
+          "boards": 48
+        }
+      },
+      "1": {
+        "economic": {
+          "games": 192,
+          "boards": 48
+        }
+      }
+    },
+    "hold": {
+      "0": {
+        "economic": {
+          "games": 188,
+          "boards": 48
+        }
+      },
+      "1": {
+        "economic": {
+          "games": 187,
+          "boards": 48
+        }
+      }
+    }
+  },
+  "gate": false,
+  "fit": {
+    "0": {
+      "menus": 16,
+      "tapes": 96,
+      "signal": {
+        "nominal": 5,
+        "stress": 4
+      },
+      "edits": {
+        "plain": 2,
+        "nominal": 2,
+        "stress": 2,
+        "plain_equal": 2,
+        "nominal_equal": 2,
+        "natural": 0,
+        "always": 16
+      },
+      "different": {
+        "plain_equal": 2,
+        "nominal_equal": 2
+      },
+      "wins": {
+        "plain": [
+          21,
+          14
+        ],
+        "nominal": [
+          21,
+          14
+        ],
+        "stress": [
+          21,
+          15
+        ],
+        "plain_equal": [
+          21,
+          14
+        ],
+        "nominal_equal": [
+          21,
+          14
+        ],
+        "natural": [
+          20,
+          14
+        ],
+        "always": [
+          18,
+          15
+        ]
+      }
+    },
+    "1": {
+      "menus": 16,
+      "tapes": 96,
+      "signal": {
+        "nominal": 7,
+        "stress": 7
+      },
+      "edits": {
+        "plain": 1,
+        "nominal": 1,
+        "stress": 1,
+        "plain_equal": 1,
+        "nominal_equal": 1,
+        "natural": 0,
+        "always": 16
+      },
+      "different": {
+        "plain_equal": 0,
+        "nominal_equal": 0
+      },
+      "wins": {
+        "plain": [
+          21,
+          17
+        ],
+        "nominal": [
+          21,
+          17
+        ],
+        "stress": [
+          21,
+          17
+        ],
+        "plain_equal": [
+          21,
+          17
+        ],
+        "nominal_equal": [
+          21,
+          17
+        ],
+        "natural": [
+          21,
+          16
+        ],
+        "always": [
+          16,
+          14
+        ]
+      }
+    }
+  },
+  "hold": {
+    "0": {
+      "menus": 12,
+      "tapes": 96,
+      "signal": {
+        "nominal": 2,
+        "stress": 2
+      },
+      "edits": {
+        "plain": 1,
+        "nominal": 2,
+        "stress": 2,
+        "plain_equal": 2,
+        "nominal_equal": 2,
+        "natural": 0,
+        "always": 12
+      },
+      "different": {
+        "plain_equal": 2,
+        "nominal_equal": 0
+      },
+      "wins": {
+        "plain": [
+          22,
+          26
+        ],
+        "nominal": [
+          22,
+          26
+        ],
+        "stress": [
+          22,
+          26
+        ],
+        "plain_equal": [
+          21,
+          27
+        ],
+        "nominal_equal": [
+          22,
+          26
+        ],
+        "natural": [
+          22,
+          26
+        ],
+        "always": [
+          18,
+          22
+        ]
+      }
+    },
+    "1": {
+      "menus": 12,
+      "tapes": 96,
+      "signal": {
+        "nominal": 2,
+        "stress": 2
+      },
+      "edits": {
+        "plain": 0,
+        "nominal": 0,
+        "stress": 1,
+        "plain_equal": 1,
+        "nominal_equal": 1,
+        "natural": 0,
+        "always": 12
+      },
+      "different": {
+        "plain_equal": 0,
+        "nominal_equal": 0
+      },
+      "wins": {
+        "plain": [
+          12,
+          12
+        ],
+        "nominal": [
+          12,
+          12
+        ],
+        "stress": [
+          11,
+          11
+        ],
+        "plain_equal": [
+          11,
+          11
+        ],
+        "nominal_equal": [
+          11,
+          11
+        ],
+        "natural": [
+          12,
+          12
+        ],
+        "always": [
+          6,
+          10
+        ]
+      }
+    }
+  }
+}
