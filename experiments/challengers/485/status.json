@@ -1,0 +1,146 @@
+{
+  "protocol": {
+    "starts": {
+      "ordinary": 50447000,
+      "strict": 50449000
+    },
+    "boards_per_lineup": 252,
+    "shards": 6,
+    "boards_per_shard": 42,
+    "games_per_policy_per_lineup": 1008,
+    "orders": [
+      [
+        "incumbent",
+        "graph",
+        "frozen"
+      ],
+      [
+        "incumbent",
+        "frozen",
+        "graph"
+      ],
+      [
+        "graph",
+        "incumbent",
+        "frozen"
+      ],
+      [
+        "graph",
+        "frozen",
+        "incumbent"
+      ],
+      [
+        "frozen",
+        "incumbent",
+        "graph"
+      ],
+      [
+        "frozen",
+        "graph",
+        "incumbent"
+      ]
+    ],
+    "ruleset": "classic-knight-preroll-v1",
+    "pins": {
+      "champion": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+      "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+      "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+      "job": "2f769b98c1dac1facade2b6566922bef8d9fc7281583613365499560a278585e",
+      "proposal": "4a9043d7df77da3bdcde16c07a76059334a86bc54c4bca7540437722d5eb8f0f",
+      "run.py": "b2d46e565de296bd2c45d2d00e4a3b50efa434f3e2e81d8fe12a7387d7a7b5ff",
+      "training/jobs/train_snake_launch_portfolio.py": "672fa8c37ee66b304ebe8c9e8d894f7821394586edb6410b8918fba287f019af",
+      "planning_snake.py": "c66216dda97144c599e95fa22c238779df4e4aabd7b990a4c87d3314c1d1daf1",
+      "training/jobs/train_recent_pooled_economic_rank.py": "8b3b4db443b743a3416f31d56cb5e74d01e867123559e240e4d8d856b1da55a6",
+      "training/jobs/train_discard_horizon.py": "144ca1f1e7fb60ad751602524062ce7f9ba2ca78296a701ceee3a8c131138aa0",
+      "training/jobs/train_coverage_first_rank.py": "8aa811201bf5d8edce1be4c71e2aca0ff2523e25843172e11146025a4b74c03b",
+      "training/evaluation/validate_strong.py": "0b99bfd1d557b596cc84df4a5663591500f75259abdcd00209e8bb878209fabf",
+      "training/evaluation/validate_launch_portfolio.py": "b058dd4d5ef5c28937492669928c8e930677f7a5b3bc35e50eaf3fe2536f8f9e"
+    },
+    "design": "exact Ch484 fixed nominee once at first settlement, no refit; shared board, deck and independent dice seed",
+    "next_minimum_pp_each": 1.5
+  },
+  "completed_shards": {
+    "0": "cc8b8e4b5850138a775c7c381682fd4c23fcc4b0d5af73b2d33fa0e4ca85656c",
+    "1": "c2c9663102271602797a4fd08c0a9bd03c678df2bcec87e4c4412193839d9c2b",
+    "2": "8ed3aa5fe8e9778d49b217e0bdbf41e7e402620432a148a859e2e04dd8d6bf11",
+    "3": "32d0bb36e2f88e33803106ad34d623ef1e9afdb7845bbd2c9e660d82342c7a36",
+    "4": "3a0502c08e521ad8d5f609826e71a309275ebb1924a09dfcfbf33b154c3810f7",
+    "5": "47a0e658903e97749af8a08f2c875c8f083e8dc02d4eccc1a1800f25db2e3a6d"
+  },
+  "completed_per_policy_per_lineup": 1008,
+  "complete": true,
+  "panels": {
+    "ordinary": {
+      "panel_start": 50447000,
+      "boards": 252,
+      "summary": {
+        "incumbent": {
+          "wins": 420,
+          "games": 1008,
+          "rate": 0.4166666666666667,
+          "ci95": [
+            0.3867360992354401,
+            0.44659723409789326
+          ],
+          "unfinished": 0,
+          "mean_vp": 7.978174603174603
+        },
+        "candidate": {
+          "wins": 413,
+          "games": 1008,
+          "rate": 0.4097222222222222,
+          "ci95": [
+            0.3792799243768502,
+            0.4401645200675942
+          ],
+          "unfinished": 0,
+          "mean_vp": 7.961309523809524
+        }
+      },
+      "paired": {
+        "gain": -0.006944444444444444,
+        "ci95": [
+          -0.01969147473663336,
+          0.005802585847744469
+        ]
+      },
+      "edited_games": 99
+    },
+    "strict": {
+      "panel_start": 50449000,
+      "boards": 252,
+      "summary": {
+        "incumbent": {
+          "wins": 356,
+          "games": 1008,
+          "rate": 0.3531746031746032,
+          "ci95": [
+            0.32254952632161815,
+            0.38379968002758824
+          ],
+          "unfinished": 0,
+          "mean_vp": 7.631944444444445
+        },
+        "candidate": {
+          "wins": 347,
+          "games": 1008,
+          "rate": 0.34424603174603174,
+          "ci95": [
+            0.3131225766362502,
+            0.3753694868558133
+          ],
+          "unfinished": 0,
+          "mean_vp": 7.641865079365079
+        }
+      },
+      "paired": {
+        "gain": -0.008928571428571428,
+        "ci95": [
+          -0.018607314400451345,
+          0.0007501715433084893
+        ]
+      },
+      "edited_games": 68
+    }
+  }
+}
