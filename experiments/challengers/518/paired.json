@@ -1,0 +1,288 @@
+{
+  "base": "bebb749aefc747c0f90a7b3a6c6105321a1c8b17",
+  "seed": 53747000,
+  "pins": {
+    "champion": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "proposal": "4a9043d7df77da3bdcde16c07a76059334a86bc54c4bca7540437722d5eb8f0f",
+    "framework": "2f769b98c1dac1facade2b6566922bef8d9fc7281583613365499560a278585e",
+    "job": "331418c85c749e256a0611156df322fcb24a63f6f9ca258809eb2b8eb62b3330",
+    "source": "a0efc773fd05dbde03c247ced0e927701b1964e4159a7638c03a130899e6861f",
+    "point_passage": "9d5cb5007c908d44f4a1a73e110b05309afc50e31e87555b35ddd619de15d7a0",
+    "bank_peer_recipient": "007dbf083064e59eaac2b06af3c90d3b6cb8f06e70086d20072da56538238a37"
+  },
+  "scope": "conditional diagnostic",
+  "files": {
+    "fit_census": "2fc6655a5d1012a4211c07ab3f52b363dca5847adf8a5b15017c7131a845ff36",
+    "fit_labels": "9e0c7b0a0a696528858d0e32819e9c8bc0c0ea2da33a1b0167eac5e33445761d",
+    "model": "239335513cb01257f8e17e689cecd0607b5849b311c2f6565b1eb45b43e5d19c",
+    "hold_census": "ea1d81bc19cb4346ae8a1899da54bf7639e49c6734651c88f5723003922d240b",
+    "hold_labels": "5befac05760002d70e4277ab5b58926b71a6f8fbec8ebed5cd9aae345e7c4a43"
+  },
+  "coverage": {
+    "fit": {
+      "0": {
+        "economic": {
+          "games": 233,
+          "boards": 83
+        }
+      },
+      "1": {
+        "economic": {
+          "games": 227,
+          "boards": 83
+        }
+      }
+    },
+    "hold": {
+      "0": {
+        "economic": {
+          "games": 239,
+          "boards": 84
+        }
+      },
+      "1": {
+        "economic": {
+          "games": 239,
+          "boards": 83
+        }
+      }
+    }
+  },
+  "gate": false,
+  "fit": {
+    "0": {
+      "menus": 16,
+      "tapes": 96,
+      "signal": {
+        "recipient": 16
+      },
+      "cells": {
+        "1": 1,
+        "2": 4,
+        "3": 11
+      },
+      "edits": {
+        "plain": 3,
+        "recipient": 3,
+        "plain_equal": 3,
+        "natural": 0,
+        "always": 16
+      },
+      "different": {
+        "plain_equal": 4
+      },
+      "exact": {
+        "plain": 18,
+        "recipient": 18,
+        "plain_equal": 18,
+        "natural": 24,
+        "always": 0
+      },
+      "next_rival_points": {
+        "plain": 22,
+        "recipient": 17,
+        "plain_equal": 22,
+        "natural": 20,
+        "always": 21
+      },
+      "wins": {
+        "plain": [
+          19,
+          15
+        ],
+        "recipient": [
+          20,
+          17
+        ],
+        "plain_equal": [
+          19,
+          15
+        ],
+        "natural": [
+          19,
+          15
+        ],
+        "always": [
+          14,
+          19
+        ]
+      }
+    },
+    "1": {
+      "menus": 16,
+      "tapes": 96,
+      "signal": {
+        "recipient": 16
+      },
+      "cells": {
+        "1": 1,
+        "2": 3,
+        "3": 12
+      },
+      "edits": {
+        "plain": 3,
+        "recipient": 6,
+        "plain_equal": 6,
+        "natural": 0,
+        "always": 16
+      },
+      "different": {
+        "plain_equal": 2
+      },
+      "exact": {
+        "plain": 12,
+        "recipient": 12,
+        "plain_equal": 12,
+        "natural": 12,
+        "always": 0
+      },
+      "next_rival_points": {
+        "plain": 20,
+        "recipient": 20,
+        "plain_equal": 21,
+        "natural": 20,
+        "always": 23
+      },
+      "wins": {
+        "plain": [
+          21,
+          22
+        ],
+        "recipient": [
+          22,
+          25
+        ],
+        "plain_equal": [
+          22,
+          24
+        ],
+        "natural": [
+          21,
+          19
+        ],
+        "always": [
+          20,
+          21
+        ]
+      }
+    }
+  },
+  "hold": {
+    "0": {
+      "menus": 12,
+      "tapes": 96,
+      "signal": {
+        "recipient": 12
+      },
+      "cells": {
+        "3": 12
+      },
+      "edits": {
+        "plain": 2,
+        "recipient": 4,
+        "plain_equal": 4,
+        "natural": 0,
+        "always": 12
+      },
+      "different": {
+        "plain_equal": 4
+      },
+      "exact": {
+        "plain": 16,
+        "recipient": 24,
+        "plain_equal": 16,
+        "natural": 24,
+        "always": 0
+      },
+      "next_rival_points": {
+        "plain": 20,
+        "recipient": 19,
+        "plain_equal": 17,
+        "natural": 20,
+        "always": 19
+      },
+      "wins": {
+        "plain": [
+          16,
+          17
+        ],
+        "recipient": [
+          16,
+          16
+        ],
+        "plain_equal": [
+          16,
+          17
+        ],
+        "natural": [
+          19,
+          17
+        ],
+        "always": [
+          18,
+          17
+        ]
+      }
+    },
+    "1": {
+      "menus": 12,
+      "tapes": 96,
+      "signal": {
+        "recipient": 12
+      },
+      "cells": {
+        "1": 1,
+        "2": 1,
+        "3": 10
+      },
+      "edits": {
+        "plain": 4,
+        "recipient": 6,
+        "plain_equal": 6,
+        "natural": 0,
+        "always": 12
+      },
+      "different": {
+        "plain_equal": 2
+      },
+      "exact": {
+        "plain": 0,
+        "recipient": 0,
+        "plain_equal": 0,
+        "natural": 0,
+        "always": 0
+      },
+      "next_rival_points": {
+        "plain": 25,
+        "recipient": 24,
+        "plain_equal": 24,
+        "natural": 27,
+        "always": 23
+      },
+      "wins": {
+        "plain": [
+          19,
+          13
+        ],
+        "recipient": [
+          19,
+          13
+        ],
+        "plain_equal": [
+          19,
+          14
+        ],
+        "natural": [
+          19,
+          14
+        ],
+        "always": [
+          19,
+          16
+        ]
+      }
+    }
+  }
+}
