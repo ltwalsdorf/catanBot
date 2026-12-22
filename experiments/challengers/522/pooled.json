@@ -1,0 +1,1509 @@
+{
+  "scope": "fit-only selection",
+  "sources": {
+    "520": {
+      "report": "fbfd7b26ed5f9811fe3b60eee44043ef685be1ec3ec3247d06edb31556e724ef",
+      "audit": "9ff9a68873aed74e7d80abea00e319b0b402ff2d5c8c9d4d3ebad33ee40d0733",
+      "files": {
+        "census": "854d111d4e80d124360d5027aa5ff70ee997a1047fbfc28e00cd3dfbb21a2007",
+        "labels": "01ae4853a5a619e03c6cea12f81b43b8d113cd067d4b79579bdc96d3c5361670",
+        "model": "e3742c9d5866a013066d743cf51fb6c17dbbd14341ba44002215a09cc84032f3"
+      }
+    },
+    "521": {
+      "report": "5d3c635d3e3cff349a86a4f0b39d64e0f68ec36fd5b9c5325ea1f93733a33b67",
+      "audit": "006c036fb517167dc813c8839e1f3e3f2b490b1fcaaa7cc6e60cc9d8a6a10bff",
+      "files": {
+        "census": "4f9c54b8e93408d1dd9b731cc7a818160ef13f1111ea61f4104df0e8a79f2a0c",
+        "labels": "17ab2d9caa31967b6042d659d48a754b39d69d3ad32eb81d3d510a4e17c36fbb",
+        "model": "dddbfb31a428b106f6c37fa17ac3066b03b71d8b6d5c90f78d9474f4b6e944b1"
+      }
+    },
+    "522": {
+      "report": "5c77d16094287f45bbb1d9177ef6c9e7ca6760d15aa83f5ba95b85502bfe014f",
+      "audit": "f88ffb6a5dbc1ca81bfe7f5db6972d9f5ba894672f7acb81db145fe1f6ec6b2b",
+      "files": {
+        "census": "e861b9c8aaba4106bbd2af2cec147eed4ec159dee2f50b71e56e9022ae87912b",
+        "labels": "a54dee2de86f3e37dd02350afe80ec3ea0a8e417a6f4449fae4b3a6df3a75f1b",
+        "model": "be389dc222e032284f8200a54219b2971892f92b12416d98f437be57766082d8"
+      }
+    }
+  },
+  "fit_ids": [
+    520,
+    521,
+    522
+  ],
+  "collector_sha256": "5e8293971e5889064bc4c24d93603186a5881cb45406130a090cb196947aa4e2",
+  "selection_sha256": "3eacfd65f675783d8f914ddbcc2c017c12a37f17244facb82810cb52e84202f5",
+  "overlay_sha256": "da7254372bc832aaad3a02ed16cf6e2592975422fc4236aff2392f050e2ac45a",
+  "comparisons": [
+    {
+      "head": "plain",
+      "margin": 0.025,
+      "folds": [
+        {
+          "0": {
+            "menus": 72,
+            "tapes": 288,
+            "natural": 137,
+            "predicted": 140,
+            "gain": 3,
+            "edits": 24,
+            "first_gain": 2,
+            "second_gain": 1,
+            "transitions": {
+              "end>bank": 4,
+              "end>road": 7,
+              "city>buy": 5,
+              "city>end": 1,
+              "city>road": 1,
+              "city>bank": 1,
+              "bank>road": 1,
+              "bank>end": 3,
+              "road>bank": 1
+            }
+          },
+          "1": {
+            "menus": 72,
+            "tapes": 288,
+            "natural": 96,
+            "predicted": 101,
+            "gain": 5,
+            "edits": 21,
+            "first_gain": 2,
+            "second_gain": 3,
+            "transitions": {
+              "city>road": 1,
+              "city>buy": 2,
+              "city>end": 2,
+              "city>settlement": 2,
+              "city>bank": 2,
+              "road>bank": 1,
+              "bank>buy": 3,
+              "bank>end": 2,
+              "end>bank": 3,
+              "end>road": 3
+            }
+          }
+        },
+        {
+          "0": {
+            "menus": 72,
+            "tapes": 288,
+            "natural": 131,
+            "predicted": 136,
+            "gain": 5,
+            "edits": 15,
+            "first_gain": 4,
+            "second_gain": 1,
+            "transitions": {
+              "city>buy": 10,
+              "city>bank": 1,
+              "bank>road": 1,
+              "settlement>road": 3
+            }
+          },
+          "1": {
+            "menus": 72,
+            "tapes": 288,
+            "natural": 125,
+            "predicted": 125,
+            "gain": 0,
+            "edits": 14,
+            "first_gain": -2,
+            "second_gain": 2,
+            "transitions": {
+              "city>buy": 6,
+              "city>settlement": 1,
+              "city>road": 1,
+              "bank>road": 2,
+              "end>bank": 1,
+              "end>road": 1,
+              "settlement>road": 2
+            }
+          }
+        },
+        {
+          "0": {
+            "menus": 72,
+            "tapes": 288,
+            "natural": 137,
+            "predicted": 147,
+            "gain": 10,
+            "edits": 15,
+            "first_gain": 5,
+            "second_gain": 5,
+            "transitions": {
+              "end>bank": 3,
+              "city>bank": 2,
+              "city>end": 3,
+              "city>buy": 2,
+              "bank>end": 3,
+              "bank>buy": 1,
+              "buy>bank": 1
+            }
+          },
+          "1": {
+            "menus": 72,
+            "tapes": 288,
+            "natural": 125,
+            "predicted": 128,
+            "gain": 3,
+            "edits": 14,
+            "first_gain": -1,
+            "second_gain": 4,
+            "transitions": {
+              "city>buy": 6,
+              "city>end": 1,
+              "bank>end": 4,
+              "buy>bank": 1,
+              "end>bank": 1,
+              "road>bank": 1
+            }
+          }
+        }
+      ],
+      "pooled": {
+        "0": {
+          "menus": 216,
+          "tapes": 864,
+          "natural": 405,
+          "predicted": 423,
+          "gain": 18,
+          "edits": 54,
+          "first_gain": 11,
+          "second_gain": 7,
+          "transitions": {
+            "end>bank": 7,
+            "end>road": 7,
+            "city>buy": 17,
+            "city>end": 4,
+            "city>road": 1,
+            "city>bank": 4,
+            "bank>road": 2,
+            "bank>end": 6,
+            "road>bank": 1,
+            "settlement>road": 3,
+            "bank>buy": 1,
+            "buy>bank": 1
+          }
+        },
+        "1": {
+          "menus": 216,
+          "tapes": 864,
+          "natural": 346,
+          "predicted": 354,
+          "gain": 8,
+          "edits": 49,
+          "first_gain": -1,
+          "second_gain": 9,
+          "transitions": {
+            "city>road": 2,
+            "city>buy": 14,
+            "city>end": 3,
+            "city>settlement": 3,
+            "city>bank": 2,
+            "road>bank": 2,
+            "bank>buy": 3,
+            "bank>end": 6,
+            "end>bank": 5,
+            "end>road": 4,
+            "bank>road": 2,
+            "settlement>road": 2,
+            "buy>bank": 1
+          }
+        }
+      }
+    },
+    {
+      "head": "plain",
+      "margin": 0.04,
+      "folds": [
+        {
+          "0": {
+            "menus": 72,
+            "tapes": 288,
+            "natural": 137,
+            "predicted": 142,
+            "gain": 5,
+            "edits": 17,
+            "first_gain": 2,
+            "second_gain": 3,
+            "transitions": {
+              "end>bank": 3,
+              "end>road": 3,
+              "city>buy": 5,
+              "city>road": 1,
+              "bank>road": 1,
+              "bank>end": 3,
+              "road>bank": 1
+            }
+          },
+          "1": {
+            "menus": 72,
+            "tapes": 288,
+            "natural": 96,
+            "predicted": 100,
+            "gain": 4,
+            "edits": 12,
+            "first_gain": 1,
+            "second_gain": 3,
+            "transitions": {
+              "city>road": 1,
+              "city>buy": 2,
+              "city>settlement": 2,
+              "city>end": 1,
+              "city>bank": 1,
+              "road>bank": 1,
+              "bank>buy": 1,
+              "end>bank": 2,
+              "end>road": 1
+            }
+          }
+        },
+        {
+          "0": {
+            "menus": 72,
+            "tapes": 288,
+            "natural": 131,
+            "predicted": 135,
+            "gain": 4,
+            "edits": 11,
+            "first_gain": 3,
+            "second_gain": 1,
+            "transitions": {
+              "city>buy": 9,
+              "city>bank": 1,
+              "bank>road": 1
+            }
+          },
+          "1": {
+            "menus": 72,
+            "tapes": 288,
+            "natural": 125,
+            "predicted": 124,
+            "gain": -1,
+            "edits": 8,
+            "first_gain": -2,
+            "second_gain": 1,
+            "transitions": {
+              "city>buy": 5,
+              "city>settlement": 1,
+              "bank>road": 1,
+              "end>bank": 1
+            }
+          }
+        },
+        {
+          "0": {
+            "menus": 72,
+            "tapes": 288,
+            "natural": 137,
+            "predicted": 144,
+            "gain": 7,
+            "edits": 9,
+            "first_gain": 5,
+            "second_gain": 2,
+            "transitions": {
+              "end>bank": 2,
+              "city>end": 2,
+              "city>buy": 2,
+              "bank>end": 2,
+              "bank>buy": 1
+            }
+          },
+          "1": {
+            "menus": 72,
+            "tapes": 288,
+            "natural": 125,
+            "predicted": 126,
+            "gain": 1,
+            "edits": 8,
+            "first_gain": -1,
+            "second_gain": 2,
+            "transitions": {
+              "city>buy": 5,
+              "bank>end": 3
+            }
+          }
+        }
+      ],
+      "pooled": {
+        "0": {
+          "menus": 216,
+          "tapes": 864,
+          "natural": 405,
+          "predicted": 421,
+          "gain": 16,
+          "edits": 37,
+          "first_gain": 10,
+          "second_gain": 6,
+          "transitions": {
+            "end>bank": 5,
+            "end>road": 3,
+            "city>buy": 16,
+            "city>road": 1,
+            "bank>road": 2,
+            "bank>end": 5,
+            "road>bank": 1,
+            "city>bank": 1,
+            "city>end": 2,
+            "bank>buy": 1
+          }
+        },
+        "1": {
+          "menus": 216,
+          "tapes": 864,
+          "natural": 346,
+          "predicted": 350,
+          "gain": 4,
+          "edits": 28,
+          "first_gain": -2,
+          "second_gain": 6,
+          "transitions": {
+            "city>road": 1,
+            "city>buy": 12,
+            "city>settlement": 3,
+            "city>end": 1,
+            "city>bank": 1,
+            "road>bank": 1,
+            "bank>buy": 1,
+            "end>bank": 3,
+            "end>road": 1,
+            "bank>road": 1,
+            "bank>end": 3
+          }
+        }
+      }
+    },
+    {
+      "head": "plain",
+      "margin": 0.06,
+      "folds": [
+        {
+          "0": {
+            "menus": 72,
+            "tapes": 288,
+            "natural": 137,
+            "predicted": 139,
+            "gain": 2,
+            "edits": 11,
+            "first_gain": 1,
+            "second_gain": 1,
+            "transitions": {
+              "end>bank": 2,
+              "end>road": 3,
+              "city>buy": 5,
+              "city>road": 1
+            }
+          },
+          "1": {
+            "menus": 72,
+            "tapes": 288,
+            "natural": 96,
+            "predicted": 101,
+            "gain": 5,
+            "edits": 9,
+            "first_gain": 2,
+            "second_gain": 3,
+            "transitions": {
+              "city>road": 1,
+              "city>buy": 2,
+              "city>settlement": 2,
+              "city>bank": 1,
+              "road>bank": 1,
+              "end>bank": 1,
+              "end>road": 1
+            }
+          }
+        },
+        {
+          "0": {
+            "menus": 72,
+            "tapes": 288,
+            "natural": 131,
+            "predicted": 134,
+            "gain": 3,
+            "edits": 5,
+            "first_gain": 2,
+            "second_gain": 1,
+            "transitions": {
+              "city>buy": 4,
+              "city>bank": 1
+            }
+          },
+          "1": {
+            "menus": 72,
+            "tapes": 288,
+            "natural": 125,
+            "predicted": 124,
+            "gain": -1,
+            "edits": 4,
+            "first_gain": -1,
+            "second_gain": 0,
+            "transitions": {
+              "city>buy": 2,
+              "city>settlement": 1,
+              "end>bank": 1
+            }
+          }
+        },
+        {
+          "0": {
+            "menus": 72,
+            "tapes": 288,
+            "natural": 137,
+            "predicted": 140,
+            "gain": 3,
+            "edits": 3,
+            "first_gain": 2,
+            "second_gain": 1,
+            "transitions": {
+              "city>buy": 1,
+              "bank>end": 1,
+              "bank>buy": 1
+            }
+          },
+          "1": {
+            "menus": 72,
+            "tapes": 288,
+            "natural": 125,
+            "predicted": 127,
+            "gain": 2,
+            "edits": 4,
+            "first_gain": 0,
+            "second_gain": 2,
+            "transitions": {
+              "city>buy": 3,
+              "bank>end": 1
+            }
+          }
+        }
+      ],
+      "pooled": {
+        "0": {
+          "menus": 216,
+          "tapes": 864,
+          "natural": 405,
+          "predicted": 413,
+          "gain": 8,
+          "edits": 19,
+          "first_gain": 5,
+          "second_gain": 3,
+          "transitions": {
+            "end>bank": 2,
+            "end>road": 3,
+            "city>buy": 10,
+            "city>road": 1,
+            "city>bank": 1,
+            "bank>end": 1,
+            "bank>buy": 1
+          }
+        },
+        "1": {
+          "menus": 216,
+          "tapes": 864,
+          "natural": 346,
+          "predicted": 352,
+          "gain": 6,
+          "edits": 17,
+          "first_gain": 1,
+          "second_gain": 5,
+          "transitions": {
+            "city>road": 1,
+            "city>buy": 7,
+            "city>settlement": 3,
+            "city>bank": 1,
+            "road>bank": 1,
+            "end>bank": 2,
+            "end>road": 1,
+            "bank>end": 1
+          }
+        }
+      }
+    },
+    {
+      "head": "context",
+      "margin": 0.025,
+      "folds": [
+        {
+          "0": {
+            "menus": 72,
+            "tapes": 288,
+            "natural": 137,
+            "predicted": 141,
+            "gain": 4,
+            "edits": 23,
+            "first_gain": 2,
+            "second_gain": 2,
+            "transitions": {
+              "end>bank": 3,
+              "end>road": 3,
+              "city>buy": 5,
+              "city>end": 3,
+              "city>road": 1,
+              "bank>road": 3,
+              "bank>end": 3,
+              "road>bank": 1,
+              "settlement>buy": 1
+            }
+          },
+          "1": {
+            "menus": 72,
+            "tapes": 288,
+            "natural": 96,
+            "predicted": 108,
+            "gain": 12,
+            "edits": 21,
+            "first_gain": 5,
+            "second_gain": 7,
+            "transitions": {
+              "city>road": 1,
+              "city>buy": 3,
+              "city>end": 1,
+              "city>settlement": 1,
+              "city>bank": 2,
+              "road>bank": 2,
+              "settlement>road": 1,
+              "bank>buy": 2,
+              "bank>end": 3,
+              "bank>road": 1,
+              "end>bank": 2,
+              "end>road": 2
+            }
+          }
+        },
+        {
+          "0": {
+            "menus": 72,
+            "tapes": 288,
+            "natural": 131,
+            "predicted": 134,
+            "gain": 3,
+            "edits": 22,
+            "first_gain": 5,
+            "second_gain": -2,
+            "transitions": {
+              "city>bank": 2,
+              "city>buy": 7,
+              "end>bank": 1,
+              "end>road": 1,
+              "bank>road": 1,
+              "bank>end": 1,
+              "buy>end": 3,
+              "buy>bank": 1,
+              "settlement>road": 4,
+              "settlement>bank": 1
+            }
+          },
+          "1": {
+            "menus": 72,
+            "tapes": 288,
+            "natural": 125,
+            "predicted": 121,
+            "gain": -4,
+            "edits": 18,
+            "first_gain": -4,
+            "second_gain": 0,
+            "transitions": {
+              "city>buy": 5,
+              "city>settlement": 1,
+              "city>bank": 1,
+              "city>road": 1,
+              "bank>end": 1,
+              "bank>road": 2,
+              "buy>end": 1,
+              "buy>road": 1,
+              "end>bank": 2,
+              "road>bank": 1,
+              "settlement>buy": 1,
+              "settlement>road": 1
+            }
+          }
+        },
+        {
+          "0": {
+            "menus": 72,
+            "tapes": 288,
+            "natural": 137,
+            "predicted": 143,
+            "gain": 6,
+            "edits": 22,
+            "first_gain": 2,
+            "second_gain": 4,
+            "transitions": {
+              "end>bank": 5,
+              "city>end": 4,
+              "city>bank": 1,
+              "city>buy": 2,
+              "bank>end": 4,
+              "bank>buy": 2,
+              "buy>end": 3,
+              "road>end": 1
+            }
+          },
+          "1": {
+            "menus": 72,
+            "tapes": 288,
+            "natural": 125,
+            "predicted": 127,
+            "gain": 2,
+            "edits": 21,
+            "first_gain": -1,
+            "second_gain": 3,
+            "transitions": {
+              "city>buy": 5,
+              "city>end": 3,
+              "bank>end": 4,
+              "buy>bank": 1,
+              "end>bank": 3,
+              "road>end": 1,
+              "road>bank": 1,
+              "settlement>road": 1,
+              "settlement>end": 2
+            }
+          }
+        }
+      ],
+      "pooled": {
+        "0": {
+          "menus": 216,
+          "tapes": 864,
+          "natural": 405,
+          "predicted": 418,
+          "gain": 13,
+          "edits": 67,
+          "first_gain": 9,
+          "second_gain": 4,
+          "transitions": {
+            "end>bank": 9,
+            "end>road": 4,
+            "city>buy": 14,
+            "city>end": 7,
+            "city>road": 1,
+            "bank>road": 4,
+            "bank>end": 8,
+            "road>bank": 1,
+            "settlement>buy": 1,
+            "city>bank": 3,
+            "buy>end": 6,
+            "buy>bank": 1,
+            "settlement>road": 4,
+            "settlement>bank": 1,
+            "bank>buy": 2,
+            "road>end": 1
+          }
+        },
+        "1": {
+          "menus": 216,
+          "tapes": 864,
+          "natural": 346,
+          "predicted": 356,
+          "gain": 10,
+          "edits": 60,
+          "first_gain": 0,
+          "second_gain": 10,
+          "transitions": {
+            "city>road": 2,
+            "city>buy": 13,
+            "city>end": 4,
+            "city>settlement": 2,
+            "city>bank": 3,
+            "road>bank": 4,
+            "settlement>road": 3,
+            "bank>buy": 2,
+            "bank>end": 8,
+            "bank>road": 3,
+            "end>bank": 7,
+            "end>road": 2,
+            "buy>end": 1,
+            "buy>road": 1,
+            "settlement>buy": 1,
+            "buy>bank": 1,
+            "road>end": 1,
+            "settlement>end": 2
+          }
+        }
+      }
+    },
+    {
+      "head": "context",
+      "margin": 0.04,
+      "folds": [
+        {
+          "0": {
+            "menus": 72,
+            "tapes": 288,
+            "natural": 137,
+            "predicted": 141,
+            "gain": 4,
+            "edits": 17,
+            "first_gain": 2,
+            "second_gain": 2,
+            "transitions": {
+              "end>bank": 3,
+              "end>road": 3,
+              "city>buy": 4,
+              "city>end": 2,
+              "city>road": 1,
+              "bank>road": 2,
+              "road>bank": 1,
+              "settlement>buy": 1
+            }
+          },
+          "1": {
+            "menus": 72,
+            "tapes": 288,
+            "natural": 96,
+            "predicted": 104,
+            "gain": 8,
+            "edits": 16,
+            "first_gain": 4,
+            "second_gain": 4,
+            "transitions": {
+              "city>road": 1,
+              "city>buy": 3,
+              "city>settlement": 1,
+              "city>bank": 1,
+              "road>bank": 2,
+              "settlement>road": 1,
+              "bank>buy": 2,
+              "bank>end": 2,
+              "bank>road": 1,
+              "end>bank": 2
+            }
+          }
+        },
+        {
+          "0": {
+            "menus": 72,
+            "tapes": 288,
+            "natural": 131,
+            "predicted": 138,
+            "gain": 7,
+            "edits": 17,
+            "first_gain": 7,
+            "second_gain": 0,
+            "transitions": {
+              "city>bank": 2,
+              "city>buy": 7,
+              "end>bank": 1,
+              "end>road": 1,
+              "buy>end": 3,
+              "settlement>road": 3
+            }
+          },
+          "1": {
+            "menus": 72,
+            "tapes": 288,
+            "natural": 125,
+            "predicted": 124,
+            "gain": -1,
+            "edits": 13,
+            "first_gain": -2,
+            "second_gain": 1,
+            "transitions": {
+              "city>buy": 5,
+              "city>settlement": 1,
+              "city>bank": 1,
+              "city>road": 1,
+              "bank>road": 2,
+              "buy>road": 1,
+              "road>bank": 1,
+              "settlement>road": 1
+            }
+          }
+        },
+        {
+          "0": {
+            "menus": 72,
+            "tapes": 288,
+            "natural": 137,
+            "predicted": 143,
+            "gain": 6,
+            "edits": 16,
+            "first_gain": 2,
+            "second_gain": 4,
+            "transitions": {
+              "end>bank": 4,
+              "city>bank": 1,
+              "city>end": 2,
+              "city>buy": 2,
+              "bank>end": 2,
+              "bank>buy": 2,
+              "buy>end": 2,
+              "road>end": 1
+            }
+          },
+          "1": {
+            "menus": 72,
+            "tapes": 288,
+            "natural": 125,
+            "predicted": 126,
+            "gain": 1,
+            "edits": 13,
+            "first_gain": -2,
+            "second_gain": 3,
+            "transitions": {
+              "city>buy": 4,
+              "city>end": 1,
+              "bank>end": 4,
+              "buy>bank": 1,
+              "end>bank": 1,
+              "settlement>road": 1,
+              "settlement>end": 1
+            }
+          }
+        }
+      ],
+      "pooled": {
+        "0": {
+          "menus": 216,
+          "tapes": 864,
+          "natural": 405,
+          "predicted": 422,
+          "gain": 17,
+          "edits": 50,
+          "first_gain": 11,
+          "second_gain": 6,
+          "transitions": {
+            "end>bank": 8,
+            "end>road": 4,
+            "city>buy": 13,
+            "city>end": 4,
+            "city>road": 1,
+            "bank>road": 2,
+            "road>bank": 1,
+            "settlement>buy": 1,
+            "city>bank": 3,
+            "buy>end": 5,
+            "settlement>road": 3,
+            "bank>end": 2,
+            "bank>buy": 2,
+            "road>end": 1
+          }
+        },
+        "1": {
+          "menus": 216,
+          "tapes": 864,
+          "natural": 346,
+          "predicted": 354,
+          "gain": 8,
+          "edits": 42,
+          "first_gain": 0,
+          "second_gain": 8,
+          "transitions": {
+            "city>road": 2,
+            "city>buy": 12,
+            "city>settlement": 2,
+            "city>bank": 2,
+            "road>bank": 3,
+            "settlement>road": 3,
+            "bank>buy": 2,
+            "bank>end": 6,
+            "bank>road": 3,
+            "end>bank": 3,
+            "buy>road": 1,
+            "city>end": 1,
+            "buy>bank": 1,
+            "settlement>end": 1
+          }
+        }
+      }
+    },
+    {
+      "head": "context",
+      "margin": 0.06,
+      "folds": [
+        {
+          "0": {
+            "menus": 72,
+            "tapes": 288,
+            "natural": 137,
+            "predicted": 137,
+            "gain": 0,
+            "edits": 9,
+            "first_gain": 1,
+            "second_gain": -1,
+            "transitions": {
+              "end>bank": 1,
+              "end>road": 1,
+              "city>buy": 4,
+              "city>road": 1,
+              "bank>road": 1,
+              "road>bank": 1
+            }
+          },
+          "1": {
+            "menus": 72,
+            "tapes": 288,
+            "natural": 96,
+            "predicted": 99,
+            "gain": 3,
+            "edits": 11,
+            "first_gain": 2,
+            "second_gain": 1,
+            "transitions": {
+              "city>road": 1,
+              "city>buy": 3,
+              "city>settlement": 1,
+              "city>bank": 1,
+              "road>bank": 1,
+              "settlement>road": 1,
+              "bank>end": 1,
+              "bank>road": 1,
+              "bank>buy": 1
+            }
+          }
+        },
+        {
+          "0": {
+            "menus": 72,
+            "tapes": 288,
+            "natural": 131,
+            "predicted": 133,
+            "gain": 2,
+            "edits": 13,
+            "first_gain": 3,
+            "second_gain": -1,
+            "transitions": {
+              "city>bank": 2,
+              "city>buy": 7,
+              "buy>end": 2,
+              "settlement>road": 2
+            }
+          },
+          "1": {
+            "menus": 72,
+            "tapes": 288,
+            "natural": 125,
+            "predicted": 124,
+            "gain": -1,
+            "edits": 9,
+            "first_gain": -1,
+            "second_gain": 0,
+            "transitions": {
+              "city>buy": 3,
+              "city>settlement": 1,
+              "city>bank": 1,
+              "city>road": 1,
+              "bank>road": 1,
+              "buy>road": 1,
+              "settlement>road": 1
+            }
+          }
+        },
+        {
+          "0": {
+            "menus": 72,
+            "tapes": 288,
+            "natural": 137,
+            "predicted": 143,
+            "gain": 6,
+            "edits": 11,
+            "first_gain": 2,
+            "second_gain": 4,
+            "transitions": {
+              "end>bank": 3,
+              "city>bank": 1,
+              "city>end": 1,
+              "city>buy": 1,
+              "bank>end": 2,
+              "bank>buy": 2,
+              "road>end": 1
+            }
+          },
+          "1": {
+            "menus": 72,
+            "tapes": 288,
+            "natural": 125,
+            "predicted": 126,
+            "gain": 1,
+            "edits": 10,
+            "first_gain": -2,
+            "second_gain": 3,
+            "transitions": {
+              "city>buy": 4,
+              "city>end": 1,
+              "bank>end": 3,
+              "buy>bank": 1,
+              "end>bank": 1
+            }
+          }
+        }
+      ],
+      "pooled": {
+        "0": {
+          "menus": 216,
+          "tapes": 864,
+          "natural": 405,
+          "predicted": 413,
+          "gain": 8,
+          "edits": 33,
+          "first_gain": 6,
+          "second_gain": 2,
+          "transitions": {
+            "end>bank": 4,
+            "end>road": 1,
+            "city>buy": 12,
+            "city>road": 1,
+            "bank>road": 1,
+            "road>bank": 1,
+            "city>bank": 3,
+            "buy>end": 2,
+            "settlement>road": 2,
+            "city>end": 1,
+            "bank>end": 2,
+            "bank>buy": 2,
+            "road>end": 1
+          }
+        },
+        "1": {
+          "menus": 216,
+          "tapes": 864,
+          "natural": 346,
+          "predicted": 349,
+          "gain": 3,
+          "edits": 30,
+          "first_gain": -1,
+          "second_gain": 4,
+          "transitions": {
+            "city>road": 2,
+            "city>buy": 10,
+            "city>settlement": 2,
+            "city>bank": 2,
+            "road>bank": 1,
+            "settlement>road": 2,
+            "bank>end": 4,
+            "bank>road": 2,
+            "bank>buy": 1,
+            "buy>road": 1,
+            "city>end": 1,
+            "buy>bank": 1,
+            "end>bank": 1
+          }
+        }
+      }
+    }
+  ],
+  "nominee": {
+    "head": "context",
+    "margin": 0.025
+  },
+  "model": {
+    "plain": {
+      "scale": [
+        0.3447131568330798,
+        0.3402069087198864,
+        0.5638273091717909,
+        0.6161409170227464,
+        0.5099322152968291,
+        0.898816093742408,
+        0.732542615608333,
+        0.5314201797141395,
+        0.12,
+        0.7071067811865482,
+        2.703307302244854,
+        0.7866556810281274,
+        1.7756063127218764,
+        1.2564647642109579,
+        0.9860132971832671,
+        1.136175629789862,
+        0.4444444444444451,
+        0.5099322152968291,
+        0.26922599965250094,
+        0.2523997478525856,
+        0.303735107342069,
+        0.3477079935311115,
+        0.35321222155637483,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12
+      ],
+      "weights": [
+        -0.009686609791140112,
+        0.010154560017785964,
+        0.012784972981769338,
+        -0.011755337911963518,
+        0.010977447633188902,
+        -0.006318173534649177,
+        0.008018664647666093,
+        0.005964486124764712,
+        0.0004721735794789255,
+        0.003410299539042636,
+        -0.011614121927142416,
+        0.005313843351737451,
+        -0.009061204693737885,
+        -0.014918983249781722,
+        -0.005697526032356598,
+        -0.009166299888155257,
+        0.006720773559655227,
+        0.010977447633188885,
+        0.003884717626158703,
+        -0.017394448478815633,
+        -0.00988502781175965,
+        -0.01094597398799842,
+        0.00652238163237879,
+        -0.0031291071770452174,
+        0.0027850766376770596,
+        -0.0042303439111368545,
+        0.003131905851421424,
+        0.001914642178562566,
+        -0.00035737106994161445,
+        -0.011198047734772251,
+        -0.0035491225810531926,
+        0.004661401280974665,
+        0.0017344628949219657
+      ],
+      "menus": 432,
+      "pairs": 826
+    },
+    "context": {
+      "scale": [
+        0.3447131568330798,
+        0.3402069087198864,
+        0.5638273091717909,
+        0.6161409170227464,
+        0.5099322152968291,
+        0.898816093742408,
+        0.732542615608333,
+        0.5314201797141395,
+        0.12,
+        0.7071067811865482,
+        2.703307302244854,
+        0.7866556810281274,
+        1.7756063127218764,
+        1.2564647642109579,
+        0.9860132971832671,
+        1.136175629789862,
+        0.4444444444444451,
+        0.5099322152968291,
+        0.26922599965250094,
+        0.2523997478525856,
+        0.303735107342069,
+        0.3477079935311115,
+        0.35321222155637483,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.1839076302411223,
+        0.1846055744201564,
+        0.3214176844020334,
+        0.344837489806224,
+        0.30432552647305217,
+        0.5161777522126324,
+        0.39071198435304755,
+        0.27770060656423773,
+        0.12,
+        0.3692111488403127,
+        1.5542805069793073,
+        0.39636768135192574,
+        1.029965139847175,
+        0.714314495794818,
+        0.564511150913932,
+        0.6705295749157985,
+        0.25425055958788845,
+        0.30432552647305217,
+        0.16462467574723794,
+        0.15383072200388256,
+        0.16479546937026385,
+        0.19740837914950854,
+        0.19670138037603618,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.1451704511136589,
+        0.13678969169161265,
+        0.2287454040555637,
+        0.23126146951870416,
+        0.20541943691318096,
+        0.3543708561714743,
+        0.2950592613021795,
+        0.20775382363404982,
+        0.12,
+        0.27899040870278696,
+        1.0835781418551098,
+        0.3469443332443554,
+        0.7271135115248344,
+        0.5025494417050174,
+        0.4015186257076043,
+        0.4354006066504789,
+        0.20565406798556726,
+        0.20541943691318096,
+        0.12,
+        0.12,
+        0.12,
+        0.13346618815126782,
+        0.14737528076183481,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.18544407829003193,
+        0.18028483978635068,
+        0.29031552120383064,
+        0.313859511899634,
+        0.24407152741323013,
+        0.45183345628917565,
+        0.38939282335630554,
+        0.29574085669888023,
+        0.12,
+        0.36475659903997615,
+        1.369145335827166,
+        0.3822492722986397,
+        0.9028938386934631,
+        0.6435021247578758,
+        0.5045436301167203,
+        0.5570593536211295,
+        0.22605855245002893,
+        0.24407152741323013,
+        0.1308046345912696,
+        0.12,
+        0.17195271811901813,
+        0.17002500440203952,
+        0.17992926904638915,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.26886750948063803,
+        0.23376191533050233,
+        0.33015135054413747,
+        0.3996995506572534,
+        0.34447213399256826,
+        0.5301633464021368,
+        0.5347604644155505,
+        0.363322702963,
+        0.12,
+        0.47442410580339645,
+        1.7380328869692192,
+        0.6245883417962739,
+        1.1831330794736723,
+        0.6817119804432337,
+        0.5248660747595242,
+        0.6517180128803844,
+        0.3358875263895459,
+        0.34447213399256826,
+        0.17524310103850377,
+        0.1601065140119123,
+        0.2086048256726,
+        0.22574859867867184,
+        0.25354355921567606,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12
+      ],
+      "weights": [
+        -0.008962509822740073,
+        0.010147797659929564,
+        0.005347892520790004,
+        -0.01243364671176977,
+        0.0003913871042595823,
+        0.004542813546005387,
+        0.004500361240407938,
+        0.00307934786403507,
+        0.0016001995650712893,
+        -0.0011372429718886706,
+        -0.001012182796499884,
+        0.007194205577700329,
+        -0.005819113151097509,
+        -0.007443645023588899,
+        -0.0028020905881216717,
+        -0.0036125076162692497,
+        0.006177637907077679,
+        0.0003913871042595828,
+        0.005713046239843852,
+        -0.003936338511533564,
+        -0.003979049928863457,
+        -0.00968011969386011,
+        0.009472498190910731,
+        -0.0021519386436138197,
+        0.0023941136228814003,
+        -0.0038657624021801035,
+        0.00273157741480148,
+        0.0024922095731823336,
+        -0.0007927966353679435,
+        -0.010277214887207823,
+        -0.0039232567502946085,
+        0.003417288131182629,
+        -0.00021435879202514734,
+        -0.0013101695150680877,
+        -0.004539895288424464,
+        0.0029433192043201955,
+        0.006982461810099639,
+        -0.00993044609511446,
+        0.00144771628511852,
+        -0.01129614400441735,
+        0.010854411043073177,
+        -0.0009191271932241929,
+        -0.004974682868582812,
+        0.007649406061208598,
+        -0.004769215460606476,
+        0.005488263901728915,
+        0.0019719645586336143,
+        -0.010256615308662795,
+        0.007451787433639829,
+        -0.008506730749721267,
+        -0.00993044609511446,
+        0.004204709437658483,
+        0.007742406441592349,
+        0.0158853087253264,
+        0.0003829334269626043,
+        -0.008156065755973134,
+        -0.0074416674158087155,
+        0.002666501431543268,
+        0.005953781051593007,
+        0.0003195593527595194,
+        -0.0024173016133112566,
+        0.00017899367977199023,
+        0.000436951623363735,
+        -0.00034274967271579176,
+        0.00013744558730210306,
+        0.003527614769753675,
+        -0.007933587281047358,
+        0.003553722795121275,
+        0.004933520488574882,
+        -0.002272005801743331,
+        0.0017081708800915135,
+        -0.0008137645446568296,
+        -0.0011865555253474445,
+        -0.0004606568070199908,
+        0.0002941839201363949,
+        -0.006295106960787735,
+        0.005861207372043227,
+        0.0014479699831960054,
+        0.008372700637741173,
+        0.00799442653610657,
+        0.008270632856131912,
+        0.002144531077240714,
+        -0.004452785029350155,
+        0.001708170880091511,
+        0.0025100560330105818,
+        0.018463942667238737,
+        -0.0030033070864502404,
+        -0.001321647321971239,
+        -0.0026620387976701142,
+        -0.0012691841920765164,
+        0.002946018767959864,
+        0.00018831123019391786,
+        -0.00027525988202986313,
+        -0.0012957020039110051,
+        3.897754986475241e-05,
+        -9.08233182124223e-05,
+        -0.0005424117184137119,
+        -0.000506579984734458,
+        5.424376237546934e-05,
+        -0.006681714112669799,
+        0.0032306409374059405,
+        0.009038881137046366,
+        -0.002641359698235697,
+        -0.0015833250591209083,
+        -0.0016643706115794744,
+        -0.0025142287354652753,
+        0.009881158402959368,
+        -0.0007408296708507098,
+        0.003558558096183131,
+        -0.0042005212861768795,
+        0.006195620653707399,
+        -0.008015345873525969,
+        -0.004638795003881133,
+        -0.006193036976639903,
+        0.0010411946768454801,
+        0.0013863221955797717,
+        -0.0015833250591209083,
+        0.0023385855326995904,
+        -0.008153270425340791,
+        -0.004317770408651794,
+        -0.005336498341555896,
+        0.004915843375047259,
+        -0.003969942290576229,
+        0.0011268540304343892,
+        -0.0009585847930416771,
+        0.0023091115227351373,
+        0.0007517318595976593,
+        -0.0010812254130460818,
+        -0.004960644986653939,
+        -0.0017025063539219043,
+        0.0019026389150151363,
+        0.0009078389087774701,
+        -0.0021272578111661044,
+        -0.0006744511035209609,
+        0.005025414407887984,
+        -0.0015992982326385745,
+        0.01122888797452237,
+        -0.007843499760131148,
+        0.002960969913596764,
+        0.0001190961253601062,
+        0.0008461742378615856,
+        0.005634542838834976,
+        -0.016273341325087946,
+        -0.009117552841039727,
+        0.0024967639021414487,
+        -0.011912802152421536,
+        -0.0037767330069787526,
+        -0.0038926670782148402,
+        0.004823254935084082,
+        0.011228887974522369,
+        -0.005431448540085918,
+        -0.010831360639177955,
+        -0.005392763290867116,
+        -0.0014915848073892833,
+        -0.011529481184647812,
+        -0.002826987953880336,
+        0.0031041257372453708,
+        -0.0016479671448699138,
+        0.0006264531036547388,
+        0.0015905504957117386,
+        0.002767277343913931,
+        -0.005222614906157544,
+        0.002577861401299163,
+        0.006357095633033612,
+        0.005384374715879385
+      ],
+      "menus": 432,
+      "pairs": 826
+    }
+  },
+  "intervention": "first eligible family/stage with prediction >= margin; one intervention per game"
+}
