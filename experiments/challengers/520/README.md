@@ -1,0 +1,23 @@
+# Ch520: broad economic action-utility corpus, fitting shard 0 of 3
+
+The preceding narrow experiments often had fewer than 40 fitting positions and learned almost no useful switches. Grow one common, much wider corpus before choosing a policy. This is a multi-wake plan, not a new release proposal on every wake.
+
+Collect the first natural legal menu in each of six action families (city, settlement, road, bank, buy, end) and two public own-score bands (3–5, 6–8), per source game. Exclude open negotiations, any public/focal score of 9 or more, certified wins and immediate ten-point predictions. For each natural action, take the best-scoring legal alternative of up to two other families, no outcome-driven proposal selection. Record exact actions and a compact hash of the full feature menu. Sample 12 menus per natural family per market, with different boards within each market, balancing the score bands, seats and opponent orders without seeing outcomes. Unlike narrow experiments, permit competing actions which change a point or award. Every branch is simulator-validated before intervention; the incumbent resumes immediately afterward.
+
+Use only focal hand, visible board, standings and bot scores. Per-action features include exact afterstate point score, production, available settlement sites, hand, maritime rates, recipe deficits, action family and incumbent action score relative to the natural move via utility differences. One utility model uses these features; another adds interactions with turn, score gap, own points, and hand size. Fit all within-menu pairs, with equal menu weights, normalized fit-only contrasts and fixed regularization. Do not use opponent hidden hands or market identity as model features.
+
+## Planned shards and frozen experiment protocol
+
+- Fit shards 0, 1, 2: seed starts 53947000, 54047000, 54147000 respectively; 108 boards per shard, four focal seats, six opponent orders, exact Robust Evolution 70/Graph Imitation/Frozen Planning in ordinary and conservative markets. Four matched independent chance tapes per menu.
+- Gather 144 labeled menus per shard, 432 in total if all quotas pass; no reused board seeds across shards.
+- Diagnostic hold shard 3: 54249000 start, same 108-board layout and sampling rule, eight matched tapes. Do not fit on this shard.
+- Before collecting or opening hold labels, fit pooled heads and use leave-one-fit-shard-out predictions to choose between plain/context heads and thresholds 0.025, 0.04 and 0.06. Compare harm/gain vs the natural policy on matched terminal branches in each market; choose largest minimum pooled market gain among candidates with positive gains in both markets (ties: fewer interventions, plain head, higher threshold). Freeze the pooled model and threshold after selecting from fit-only data. If no fit-only candidate shows dual-market signal, retain natural and record no nominee. A nonzero nominated policy needs independent held diagnostic support before prospectively testing; no change to the frozen weights or threshold after opening hold labels.
+- If nominated and held diagnostic shows positive paired gains in both markets, with nonnegative gains on both tape halves of each market, run fresh prospective full-game comparison: at least 1,008 completed games per policy per market. All existing release thresholds, independent final panels, mirror, tests and live verification stay intact. Conditional diagnostic branches are not full-game performance measurements.
+
+This shard's model files are provisional fit-only artifacts, not the nominee and not for the live site. All three fit shards should be collected with the same job and pinned champion/engine before a pooled fit.
+
+## Shard 0 outcome
+
+All twelve natural-family-by-market quotas filled, with a 36/36 early/late split in both markets. 864 source games censused, 144 fit-only menus selected from 108 distinct board seeds, 576 matched tape sets, 1,432 completed terminal branches (700 ordinary, 732 conservative). Alternatives were predominantly end (56 ordinary, 55 conservative) with bank, road, buy and two conservative settlement alternatives; the protocol broadens natural-family coverage but the available alternatives are still selected by the incumbent's score. No held labels were generated.
+
+At the fixed illustrative 0.04 threshold, the provisional single-shard plain/context heads would change 11/21 ordinary and 15/29 conservative fit menus; these are training decisions, not evidence of stronger play. Audit passed 12 exact replays (one per family/market), fit recomputation, source partitions, tape uniqueness and all artifact hashes. 1,667 tests ran with one skip. Continue shard 1 unchanged, then shard 2 and fit-only cross-shard selection.

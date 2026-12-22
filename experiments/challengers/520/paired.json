@@ -1,0 +1,132 @@
+{
+  "base": "a8c25f799abf6630aaadfb6c3c6bdd647dfb3dbf",
+  "shard": 0,
+  "seed": 53947000,
+  "boards": 108,
+  "pins": {
+    "champion": "be57a94d82ebab00aa8c2f4fb9cb51b610ec8737d13ad8601e1ebede90aee13d",
+    "graph": "0815dbf9c454194f79cc52c43ffca22fc1beced95c7557305b807804ff7de054",
+    "simulator": "16a5f6960d4ea87e773d0bf44cdbd4aca425589c4c7d7a0d43f3e8f09ae75c54",
+    "job": "2f769b98c1dac1facade2b6566922bef8d9fc7281583613365499560a278585e",
+    "proposal": "4a9043d7df77da3bdcde16c07a76059334a86bc54c4bca7540437722d5eb8f0f",
+    "wide_corpus": "5e8293971e5889064bc4c24d93603186a5881cb45406130a090cb196947aa4e2",
+    "core": "8aa811201bf5d8edce1be4c71e2aca0ff2523e25843172e11146025a4b74c03b"
+  },
+  "files": {
+    "census": "854d111d4e80d124360d5027aa5ff70ee997a1047fbfc28e00cd3dfbb21a2007",
+    "labels": "01ae4853a5a619e03c6cea12f81b43b8d113cd067d4b79579bdc96d3c5361670",
+    "model": "e3742c9d5866a013066d743cf51fb6c17dbbd14341ba44002215a09cc84032f3"
+  },
+  "scope": "fit only",
+  "coverage": {
+    "0": {
+      "city": {
+        "early": 198,
+        "late": 179
+      },
+      "settlement": {
+        "early": 305,
+        "late": 193
+      },
+      "road": {
+        "early": 381,
+        "late": 275
+      },
+      "bank": {
+        "early": 332,
+        "late": 298
+      },
+      "buy": {
+        "early": 370,
+        "late": 260
+      },
+      "end": {
+        "early": 183,
+        "late": 196
+      }
+    },
+    "1": {
+      "city": {
+        "early": 197,
+        "late": 140
+      },
+      "settlement": {
+        "early": 306,
+        "late": 192
+      },
+      "road": {
+        "early": 366,
+        "late": 250
+      },
+      "bank": {
+        "early": 329,
+        "late": 281
+      },
+      "buy": {
+        "early": 370,
+        "late": 245
+      },
+      "end": {
+        "early": 221,
+        "late": 189
+      }
+    }
+  },
+  "fit_diagnostic": {
+    "0": {
+      "menus": 72,
+      "tapes": 288,
+      "branches": 700,
+      "family_counts": {
+        "end": 12,
+        "city": 12,
+        "bank": 12,
+        "buy": 12,
+        "road": 12,
+        "settlement": 12
+      },
+      "stage_counts": {
+        "late": 36,
+        "early": 36
+      },
+      "alternatives": {
+        "bank": 15,
+        "road": 21,
+        "end": 56,
+        "buy": 11
+      },
+      "fit_edits": {
+        "plain": 11,
+        "context": 21
+      }
+    },
+    "1": {
+      "menus": 72,
+      "tapes": 288,
+      "branches": 732,
+      "family_counts": {
+        "city": 12,
+        "road": 12,
+        "settlement": 12,
+        "bank": 12,
+        "buy": 12,
+        "end": 12
+      },
+      "stage_counts": {
+        "late": 36,
+        "early": 36
+      },
+      "alternatives": {
+        "road": 15,
+        "end": 55,
+        "buy": 14,
+        "bank": 25,
+        "settlement": 2
+      },
+      "fit_edits": {
+        "plain": 15,
+        "context": 29
+      }
+    }
+  }
+}
