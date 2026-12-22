@@ -1,0 +1,13 @@
+# Ch519: preserve a point project paid for by the roll
+
+Use the focal player's first main decision after an actual non-seven production roll. The roll must make a currently board-legal city or settlement newly affordable. Compare the incumbent's natural move with its highest-scoring legal alternative from another action family that changes how many of those newly affordable projects it executes or leaves payable. Executing the project counts; spending its cards elsewhere can destroy the option. Natural and alternate can each be the move that preserves more options. Protect incumbent certified finishes and skip immediate ten-point afterstates. Hand receipts use the focal player's true pre-roll and post-roll hand rather than projected or hidden opponent cards.
+
+The plain ranking model sees current turn, points, hand size, action-family change and incumbent score gap. The receipt head adds realized resource gains and the payment's dependency on those receipts. The project head adds exact immediately payable or executed city/settlement differences, visible score and residual hand change. Compare both equal-edit heads as well as natural and always-alternate baselines.
+
+Fit and hold each use 84 independent boards (starts 53847000 and 53849000), four focal seats and six rotated opponent orders. Natural trajectories use exact Robust Evolution 70, Graph Imitation and Frozen Planning with ordinary and conservative trade rules. Selected legal menus are continued to terminal play on matched chance tapes without refitting on held outcomes. Counts from these branches are conditional diagnostics, not entire-game win-rate estimates.
+
+## Outcome
+
+Fit qualifying source games: 84/336 ordinary (55 boards), 82/336 conservative (59 boards). Held: 70/336 ordinary (49 boards), 88/336 conservative (56 boards). Sampled 32 fit and 24 held menus, 384 matched tapes and 768 terminal branches. The natural action already preserved or executed more newly funded projects than the alternate on 31/32 fit and all 24 held menus. This changes the interpretation: the diagnostic mostly tests giving up an immediate point project, not correcting a tendency to spend its resources.
+
+Held terminal wins out of 96 paired tapes per market, in order natural / always alternate / plain / receipt / plain equal / receipt equal / project: ordinary 25/30/26/25/26/24/24; conservative 40/35/40/40/40/40/40. The project head changed two ordinary menus and none conservative. This did not isolate an actionable receipt/project signal across markets. No prospective test or release. Four exact replays and all tape, board and hash checks passed; 1,664 tests ran with one skip.
